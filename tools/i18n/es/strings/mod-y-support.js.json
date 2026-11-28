@@ -1,0 +1,106 @@
+{
+ "0413eccf7fae": {
+  "en": "Is it tax-deductible?",
+  "t": "¿Es deducible de impuestos?"
+ },
+ "198a2fc77845": {
+  "en": "The read-only connection service behind the Portfolio page, which charges for each person who connects.",
+  "t": "El servicio de conexión de solo lectura detrás de la página de Portafolio, que cobra por cada persona que se conecta."
+ },
+ "27eeec7f5011": {
+  "en": "Everything. Chipping in unlocks nothing.",
+  "t": "Todo. Aportar no desbloquea nada."
+ },
+ "31511fb4cc35": {
+  "en": "The servers, the domain and the accounts database, so pages load fast, work offline and keep your progress.",
+  "t": "Los servidores, el dominio y la base de datos de cuentas, para que las páginas carguen rápido, funcionen sin conexión y guarden tu progreso."
+ },
+ "3ac057511563": {
+  "en": "Is there another way to help?",
+  "t": "¿Hay otra forma de ayudar?"
+ },
+ "424b416bdb55": {
+  "en": "Brokerage connections",
+  "t": "Conexiones con brókers"
+ },
+ "4a5368ed65ae": {
+  "en": "No. Support doesn’t buy a say in what any page says, and nobody gets a mention or a lesson in return. The <a href=\"#editorial\">editorial standards</a> apply the same way.",
+  "t": "No. El apoyo no compra voz en lo que dice ninguna página, y nadie recibe una mención ni una lección a cambio. Los <a href=\"#editorial\">estándares editoriales</a> aplican igual."
+ },
+ "66bf52d8ba9e": {
+  "en": "The software and AI tools used to draft lessons, build the calculators and test the site.",
+  "t": "El software y las herramientas de IA que se usan para redactar lecciones, construir las calculadoras y probar el sitio."
+ },
+ "6b50e31a7e13": {
+  "en": "Thank you",
+  "t": "Gracias"
+ },
+ "6c3357e011b5": {
+  "en": "No. FiredBunny is not a charity or a nonprofit, so what you give is not a charitable donation and can’t be deducted from your taxes.",
+  "t": "No. FiredBunny no es una organización benéfica ni sin ánimo de lucro, así que lo que das no es una donación benéfica y no se puede deducir de tus impuestos."
+ },
+ "78ef9c608362": {
+  "en": "Every lesson, tool and simulator here is free, and it stays free. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.",
+  "t": "Todas las lecciones, herramientas y simuladores de aquí son gratis, y siguen siendo gratis. Construir y mantener FiredBunny igual cuesta tiempo y dinero. Aportar es opcional y no desbloquea nada, y si nunca lo haces, está perfectamente bien: úsalo todo de todas formas."
+ },
+ "8766cde61214": {
+  "en": "Hosting",
+  "t": "Alojamiento"
+ },
+ "a2dccfb827c2": {
+  "en": "Does it change what the lessons say?",
+  "t": "¿Cambia lo que dicen las lecciones?"
+ },
+ "b34fd7dbb80c": {
+  "en": "A free site still has bills.",
+  "t": "Un sitio gratis igual tiene cuentas."
+ },
+ "ba17a4ec40bc": {
+  "en": "Getting, checking and updating the market and company figures behind the lessons, the calendar and the earnings lookup.",
+  "t": "Conseguir, verificar y actualizar las cifras de mercados y empresas detrás de las lecciones, el calendario y la consulta de resultados."
+ },
+ "c05daeb0c9d3": {
+  "en": "Who handles the payment?",
+  "t": "¿Quién maneja el pago?"
+ },
+ "d15a09d3a7e0": {
+  "en": "{0}<span><b>No ads and no affiliate links.</b> Brokers, funds and companies are named to teach, not to sell. <a class=\"ulink\" href=\"#editorial\">Editorial standards</a></span>",
+  "t": "{0}<span><b>Sin anuncios y sin enlaces de afiliados.</b> Los brókers, fondos y empresas se nombran para enseñar, no para vender. <a class=\"ulink\" href=\"#editorial\">Estándares editoriales</a></span>"
+ },
+ "d1c4a6a8abc1": {
+  "en": "<b>There’s no way to chip in yet.</b> For now the best help is a note: tell me what’s wrong, out of date or missing, on the <a href=\"#about\">About page</a> or in the help chat.",
+  "t": "<b>Todavía no hay forma de aportar.</b> Por ahora la mejor ayuda es una nota: cuéntame qué está mal, desactualizado o hace falta, en la <a href=\"#about\">página Acerca de</a> o en el chat de ayuda."
+ },
+ "d3a0a5d560c0": {
+  "en": "Yes, and it’s worth as much: point out a mistake, suggest a topic, or share a lesson with someone who needs it. Notes go through the <a href=\"#about\">About page</a> or the help chat.",
+  "t": "Sí, y vale lo mismo: señala un error, sugiere un tema o comparte una lección con alguien que la necesite. Las notas llegan por la <a href=\"#about\">página Acerca de</a> o el chat de ayuda."
+ },
+ "d45684aa0bb4": {
+  "en": "Writing lessons, checking every figure against its source each year, and reading every piece of feedback.",
+  "t": "Escribir lecciones, verificar cada año cada cifra con su fuente y leer cada comentario."
+ },
+ "d4f56864f045": {
+  "en": "{0}<span><b>Every lesson, quiz, tool and simulator</b>, the glossary, the calendar and your dashboard. There is no paywall, no members-only lesson and no early access, and none of it will move into a paid plan.</span>",
+  "t": "{0}<span><b>Todas las lecciones, quices, herramientas y simuladores</b>, el glosario, el calendario y tu panel. No hay muro de pago, ni lecciones solo para miembros, ni acceso anticipado, y nada de eso va a pasar a un plan pago.</span>"
+ },
+ "dc4729706138": {
+  "en": "{0}<span><b>No pop-ups and no reminders.</b> Nothing interrupts a lesson or a tool to ask you for money.</span>",
+  "t": "{0}<span><b>Sin ventanas emergentes y sin recordatorios.</b> Nada interrumpe una lección o una herramienta para pedirte dinero.</span>"
+ },
+ "e9c702b3a7f0": {
+  "en": "Stripe. You pay on Stripe’s own checkout page and FiredBunny never sees or stores your card details. Like any seller using Stripe, FluidWeb LLC, which runs FiredBunny, sees the amount and the name and email you enter there.",
+  "t": "Stripe. Pagas en la propia página de pago de Stripe y FiredBunny nunca ve ni guarda los datos de tu tarjeta. Como cualquier vendedor que usa Stripe, FluidWeb LLC, que maneja FiredBunny, ve el monto y el nombre y el correo que escribas allá."
+ },
+ "ef2c5bba0ff1": {
+  "en": "<a class=\"btn btn-p\" href=\"#learn\">Back to the lessons {0}</a><a class=\"btn btn-g\" href=\"#support\">Support page</a>",
+  "t": "<a class=\"btn btn-p\" href=\"#learn\">Volver a las lecciones {0}</a><a class=\"btn btn-g\" href=\"#support\">Página de Apoyo</a>"
+ },
+ "f5282f32dfcb": {
+  "en": "{0}<span><b>Chipping in changes nothing you see.</b> No badge, no extra features, no special treatment. It’s a tip for lessons and tools you’ve already used, not a way into the optional <a href=\"#plans\">paid plan being considered</a> for a few new extras.</span>",
+  "t": "{0}<span><b>Aportar no cambia nada de lo que ves.</b> Sin insignias, sin funciones extra, sin trato especial. Es una propina por lecciones y herramientas que ya usaste, no una entrada al <a href=\"#plans\">plan pago opcional en consideración</a> para unos pocos extras nuevos.</span>"
+ },
+ "f8fb63b6e0c5": {
+  "en": "Plain answers.",
+  "t": "Respuestas claras."
+ }
+}

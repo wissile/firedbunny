@@ -1,0 +1,242 @@
+{
+ "0588c9986be2": {
+  "en": "Ask what your own figures mean and get explanations that point to the lessons and tools, never a recommendation.",
+  "t": "Pregunta qué significan tus propias cifras y recibe explicaciones que apuntan a las lecciones y las herramientas, nunca una recomendación."
+ },
+ "05c6412ba89b": {
+  "en": "Have an account? <a href=\"#signin\">Sign in</a> to join with one click.",
+  "t": "¿Tienes cuenta? <a href=\"#signin\">Inicia sesión</a> para unirte con un clic."
+ },
+ "066ec67684e8": {
+  "en": "A lesson costs about the same to run whether one person reads it or many. An AI explanation of your portfolio, a PDF report or years of stored history cost money every time one person uses them. A plan would pay for those running costs.",
+  "t": "Una lección cuesta más o menos lo mismo de mantener ya sea que la lea una persona o muchas. Una explicación con IA de tu portafolio, un informe en PDF o años de historial guardado cuestan dinero cada vez que una persona los usa. Un plan pagaría esos costos de funcionamiento."
+ },
+ "06d532adc778": {
+  "en": "Would it tell me what to buy or sell?",
+  "t": "¿Me diría qué comprar o vender?"
+ },
+ "15709e59bd1d": {
+  "en": "What happens to my sign-up?",
+  "t": "¿Qué pasa con mi inscripción?"
+ },
+ "1d619d2fbfd2": {
+  "en": "What a plan would change, and what it would not.",
+  "t": "Lo que cambiaría un plan, y lo que no."
+ },
+ "1eea37e8102a": {
+  "en": "in all three tracks: trading, retirement and wealth, and FIRE.",
+  "t": "en los tres recorridos: trading, retiro y riqueza, y FIRE."
+ },
+ "202365216c12": {
+  "en": "When, and how much?",
+  "t": "¿Cuándo, y cuánto?"
+ },
+ "27ad1d833422": {
+  "en": "Maybe later",
+  "t": "Tal vez más adelante"
+ },
+ "2a16da019a95": {
+  "en": "No. Chipping in on the <a href=\"#support\">Support page</a> is a tip: it unlocks nothing, now or later, and it doesn’t put you on the waitlist or give early access.",
+  "t": "No. Aportar en la <a href=\"#support\">página de Apoyo</a> es una propina: no desbloquea nada, ni ahora ni después, y no te pone en la lista de espera ni te da acceso anticipado."
+ },
+ "2b8c9941c02f": {
+  "en": "<span>Anything else? (optional) <span class=\"pl-cnt\" aria-hidden=\"true\">0 / {0}</span></span>",
+  "t": "<span>¿Algo más? (opcional) <span class=\"pl-cnt\" aria-hidden=\"true\">0 / {0}</span></span>"
+ },
+ "2bc04a01ece1": {
+  "en": "A possible paid plan for a few new extras that cost money each time one person uses them. Nothing here is built, priced or promised, and the list may change.",
+  "t": "Un posible plan pago para unos pocos extras nuevos que cuestan dinero cada vez que una persona los usa. Nada de esto está construido, tiene precio ni está prometido, y la lista puede cambiar."
+ },
+ "2dc094f2cf05": {
+  "en": "Deeper portfolio history",
+  "t": "Historial más profundo del portafolio"
+ },
+ "320a368c4316": {
+  "en": "The TradingView indicator and the spreadsheets,",
+  "t": "El indicador de TradingView y las hojas de cálculo,"
+ },
+ "35f0aa6a62d8": {
+  "en": "Portfolio review in plain words",
+  "t": "Revisión del portafolio en palabras sencillas"
+ },
+ "3bcfab016735": {
+  "en": "that keeps your progress on every device where you sign in.",
+  "t": "que guarda tu progreso en cada dispositivo donde inicies sesión."
+ },
+ "3e60ff1fc402": {
+  "en": "Is chipping in the same thing?",
+  "t": "¿Aportar es lo mismo?"
+ },
+ "45b391726147": {
+  "en": "Every calculator and simulator,",
+  "t": "Todas las calculadoras y simuladores,"
+ },
+ "46ec1c90cef0": {
+  "en": "Tick the extras you would use. One email if the plan opens, nothing else.",
+  "t": "Marca los extras que usarías. Un correo si el plan abre, nada más."
+ },
+ "4a66d1480779": {
+  "en": "Everything",
+  "t": "Todo"
+ },
+ "4cb39db74c42": {
+  "en": "Your self-assessment results as a PDF to print or keep: your investor profile, risk picture and learning path.",
+  "t": "Los resultados de tu autoevaluación en PDF para imprimir o guardar: tu perfil de inversionista, tu panorama de riesgo y tu ruta de aprendizaje."
+ },
+ "5e588e6b1fdc": {
+  "en": "What gets stored: your email, the extras you tick, your note if you write one, and the time. The email is used only to tell you if the plan opens: no newsletter, no marketing, and it is never sold or shared. Only the person who runs FiredBunny can see the list. To leave it, send a note from the About page or the help chat with the email you used, and it will be deleted.",
+  "t": "Lo que se guarda: tu correo, los extras que marques, tu nota si escribes una y la hora. El correo se usa solo para avisarte si el plan abre: sin boletines, sin mercadeo, y nunca se vende ni se comparte. Solo la persona que maneja FiredBunny puede ver la lista. Para salir, envía una nota desde la página Acerca de o el chat de ayuda con el correo que usaste, y se borrará."
+ },
+ "5e7ee7e5d651": {
+  "en": "The Portfolio page,",
+  "t": "La página de Portafolio,"
+ },
+ "5ffe52ce4f79": {
+  "en": "<span>Your email</span>",
+  "t": "<span>Tu correo</span>"
+ },
+ "60879cdb2d9f": {
+  "en": "Why would anything cost money?",
+  "t": "¿Por qué algo costaría dinero?"
+ },
+ "64f65f83c870": {
+  "en": "The self-assessment and your dashboard:",
+  "t": "La autoevaluación y tu panel:"
+ },
+ "6b43b41497de": {
+  "en": "including the trade replay and the wheel simulator.",
+  "t": "incluidos la repetición de operaciones y el simulador de la rueda."
+ },
+ "6cbee51d2cce": {
+  "en": "No. The extras being considered are education: they explain your own numbers using the lessons. They would not recommend trades or investments, manage money or promise returns. The <a href=\"#editorial\">editorial standards</a> apply to them too.",
+  "t": "No. Los extras en consideración son educación: explican tus propios números usando las lecciones. No recomendarían operaciones ni inversiones, no manejarían dinero ni prometerían rentabilidades. Los <a href=\"#editorial\">estándares editoriales</a> también aplican a ellos."
+ },
+ "6fb8813689b0": {
+  "en": "An extra you would want, or one you would not",
+  "t": "Un extra que querrías, o uno que no"
+ },
+ "7390087b0f85": {
+  "en": "<a class=\"btn btn-p\" href=\"#pl-join\" data-jump=\"pl-join\">Join the waitlist {0}</a>",
+  "t": "<a class=\"btn btn-p\" href=\"#pl-join\" data-jump=\"pl-join\">Únete a la lista de espera {0}</a>"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "Gratis"
+ },
+ "7945fc154704": {
+  "en": "One is here today. The other is only an idea.",
+  "t": "Uno está aquí hoy. El otro es solo una idea."
+ },
+ "7a7ad8792427": {
+  "en": "An AI-written explanation of your own portfolio: allocation, concentration, costs and taxes, each tied to the lesson behind it.",
+  "t": "Una explicación escrita con IA de tu propio portafolio: asignación, concentración, costos e impuestos, cada cosa amarrada a la lección detrás."
+ },
+ "7e7585bb9e95": {
+  "en": "Which extras you tick is the most useful thing you can tell me: it decides what gets built first, or whether anything does.",
+  "t": "Los extras que marques son lo más útil que me puedes contar: deciden qué se construye primero, o si se construye algo."
+ },
+ "821eb4060311": {
+  "en": "including connecting a brokerage read-only once connections are switched on.",
+  "t": "incluida la conexión de una cuenta de corretaje en modo solo lectura una vez se activen las conexiones."
+ },
+ "8289433a8dfc": {
+  "en": "FiredBunny Plus <small>(working name)</small>",
+  "t": "FiredBunny Plus <small>(nombre provisional)</small>"
+ },
+ "8d85f45410d8": {
+  "en": "goals, net worth and your investor profile.",
+  "t": "metas, patrimonio neto y tu perfil de inversionista."
+ },
+ "8d8971b95ca8": {
+  "en": "to copy and keep.",
+  "t": "para copiar y guardar."
+ },
+ "92d08fc2d872": {
+  "en": "Every lesson and quiz",
+  "t": "Todas las lecciones y quices"
+ },
+ "939951e55734": {
+  "en": "Join the waitlist",
+  "t": "Únete a la lista de espera"
+ },
+ "97144a863cd4": {
+  "en": "The glossary and the market & tax calendar,",
+  "t": "El glosario y el calendario de mercados e impuestos,"
+ },
+ "ab1a7042fe55": {
+  "en": "Not decided. There is no price and no date, and the plan may change or never happen. The waitlist, and which extras people tick, is how I find out whether it’s worth building.",
+  "t": "No está decidido. No hay precio ni fecha, y el plan puede cambiar o no llegar nunca. La lista de espera, y los extras que marca la gente, es como averiguo si vale la pena construirlo."
+ },
+ "abc3d2aba8ed": {
+  "en": "Printable self-assessment report",
+  "t": "Informe imprimible de la autoevaluación"
+ },
+ "af0555ef1279": {
+  "en": "with why each date matters.",
+  "t": "con por qué importa cada fecha."
+ },
+ "b0df6d605e97": {
+  "en": "Every lesson, quiz, tool and simulator on FiredBunny is free, and it stays free. An optional paid plan is being considered for a few extras that cost real money each time one person uses them. There is no price and no date. If you would use it, join the waitlist and tell me which extras matter.",
+  "t": "Todas las lecciones, quices, herramientas y simuladores de FiredBunny son gratis, y siguen siendo gratis. Se está considerando un plan pago opcional para unos pocos extras que cuestan dinero de verdad cada vez que una persona los usa. No hay precio ni fecha. Si lo usarías, únete a la lista de espera y cuéntame qué extras te importan."
+ },
+ "b138962713cf": {
+  "en": "Questions about your numbers",
+  "t": "Preguntas sobre tus números"
+ },
+ "b1dba5e0b7ef": {
+  "en": "Will anything that’s free now become paid?",
+  "t": "¿Algo que hoy es gratis se volverá pago?"
+ },
+ "b34df9bab53f": {
+  "en": "<span class=\"pill pl-pill-maybe\">Being considered</span>",
+  "t": "<span class=\"pill pl-pill-maybe\">En consideración</span>"
+ },
+ "be4288ab3267": {
+  "en": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Join the waitlist</a>",
+  "t": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Únete a la lista de espera</a>"
+ },
+ "c35d695c9784": {
+  "en": "Joining doesn’t commit you to anything, and you can leave the list any time.",
+  "t": "Unirte no te compromete a nada, y puedes salir de la lista cuando quieras."
+ },
+ "c75f85e79961": {
+  "en": "No account needed.",
+  "t": "No necesitas cuenta."
+ },
+ "d09823617885": {
+  "en": "<b>It stays free.</b> Nothing on this list will move into a paid plan.",
+  "t": "<b>Sigue siendo gratis.</b> Nada de esta lista va a pasar a un plan pago."
+ },
+ "d84aabdfb346": {
+  "en": "How a connected portfolio’s allocation, income and gains changed over months and years, not just today.",
+  "t": "Cómo cambiaron durante meses y años la asignación, los ingresos y las ganancias de un portafolio conectado, no solo hoy."
+ },
+ "d9d9fcdf2f0b": {
+  "en": "<b>Education, not advice.</b> Each extra would explain your own numbers with the lessons. None would tell you what to buy or sell, manage money for you or promise a return.",
+  "t": "<b>Educación, no asesoría.</b> Cada extra explicaría tus propios números con las lecciones. Ninguno te diría qué comprar o vender, manejaría dinero por ti ni prometería una rentabilidad."
+ },
+ "dc0df0195143": {
+  "en": "No. Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page stay free. A plan would only add new extras on top.",
+  "t": "No. Las lecciones, los quices, las herramientas, los simuladores, el calendario, tu panel, tu cuenta y la página de Portafolio siguen siendo gratis. Un plan solo agregaría extras nuevos encima."
+ },
+ "e2ad8cec094f": {
+  "en": "<span class=\"pill pl-pill-on\">Today, and for good</span>",
+  "t": "<span class=\"pill pl-pill-on\">Hoy, y para siempre</span>"
+ },
+ "e438d4ad506d": {
+  "en": "<b>One email, only if the plan opens.</b> No newsletter, no marketing, and your address is never sold or shared.",
+  "t": "<b>Un correo, solo si el plan abre.</b> Sin boletines, sin mercadeo, y tu dirección nunca se vende ni se comparte."
+ },
+ "e8f3490d9765": {
+  "en": "It’s kept only to tell you if the plan opens: no newsletter, no marketing, never sold or shared. The form below says exactly what is stored and how to leave the list.",
+  "t": "Se guarda solo para avisarte si el plan abre: sin boletines, sin mercadeo, nunca se vende ni se comparte. El formulario de abajo dice exactamente qué se guarda y cómo salir de la lista."
+ },
+ "ef21c7054eb1": {
+  "en": "No ads, no affiliate links and no paywall.",
+  "t": "Sin anuncios, sin enlaces de afiliados y sin muro de pago."
+ },
+ "f1c1f76533d8": {
+  "en": "All of FiredBunny as it is today, for everyone, with or without an account.",
+  "t": "Todo FiredBunny tal como es hoy, para todo el mundo, con o sin cuenta."
+ }
+}
