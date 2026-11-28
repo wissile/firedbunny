@@ -15,6 +15,10 @@
   "en": "$6,000 cash − $5,000 cart loan = <b>$1,000</b> net cash.",
   "t": "US$6.000 de efectivo − US$5.000 del préstamo del carrito = <b>US$1.000</b> de caja neta."
  },
+ "04a2259ef80e": {
+  "en": "Bought {0}, matured {1}, sold {2}: <b>{3}</b> {4} securities in fiscal 2026.",
+  "t": "Compró {0}, vencieron {1}, vendió {2}: <b>{3}</b> {4} valores en el año fiscal 2026."
+ },
  "04b41d1761ae": {
   "en": "<b>Investing:</b> equipment and securities, {0}.",
   "t": "<b>Inversión:</b> equipos y valores, {0}."
@@ -50,6 +54,10 @@
  "09e56b5d0b2f": {
   "en": "Using price to book on a company whose real value (brand, software, loyal customers) is not on the balance sheet, or ignoring a line that suddenly doubles, like inventory, without asking why.",
   "t": "Usar el precio sobre valor en libros en una empresa cuyo valor real (marca, software, clientes fieles) no está en el balance, o ignorar una línea que de repente se duplica, como el inventario, sin preguntar por qué."
+ },
+ "0a23355375e2": {
+  "en": "Price / book",
+  "t": "Precio / valor en libros"
  },
  "0b6c15ce4652": {
   "en": "All the profit a company has earned since it began, minus what it paid out in dividends and, at companies like Apple that retire the shares they buy back, buybacks.",
@@ -91,6 +99,22 @@
   "en": "Total debt divided by shareholders’ equity: how much the company borrowed for each dollar of book value.",
   "t": "La deuda total dividida entre el patrimonio de los accionistas: cuánto se endeudó la empresa por cada dólar de valor en libros."
  },
+ "11a07dd20b82": {
+  "en": "Cash + securities",
+  "t": "Efectivo + valores"
+ },
+ "12538af3272c": {
+  "en": "− First 9 months",
+  "t": "− Primeros 9 meses"
+ },
+ "13549b2152da": {
+  "en": "What is left after everything: the change in the cash balance.",
+  "t": "Lo que queda después de todo: el cambio en el saldo de efectivo."
+ },
+ "1367930ccf89": {
+  "en": "{0} · {1} of {2}",
+  "t": "{0} · {1} de {2}"
+ },
  "136dcacaa237": {
   "en": "Assets minus liabilities: what would be left for shareholders if every asset fetched its book value and every bill were paid. Also called book value.",
   "t": "Los activos menos los pasivos: lo que les quedaría a los accionistas si cada activo se vendiera a su valor en libros y se pagaran todas las cuentas. También se llama valor en libros."
@@ -119,6 +143,10 @@
   "en": "<b>{0}</b> in fiscal 2026. The latest: <b>${1}</b> a share, announced with the November 2 results, payable {2} to shareholders on record {3}.",
   "t": "<b>{0}</b> en el año fiscal 2026. El último: <b>US${1}</b> por acción, anunciado con los resultados del 2 de noviembre, pagadero el {2} a los accionistas registrados al {3}."
  },
+ "159778bf3c25": {
+  "en": "ST securities",
+  "t": "Valores CP"
+ },
  "15b072e56f48": {
   "en": "<b>Quality check.</b> Operating cash of {0} times net income says the profit is real cash. Watch one-time items too, like Apple’s tariff refunds (<a href=\"#l-rc-apple-income\">the income statement</a>).",
   "t": "<b>Control de calidad.</b> Un efectivo operativo de {0} veces la utilidad neta dice que la utilidad es efectivo real. Mira también las partidas que pasan una sola vez, como los reembolsos de aranceles de Apple (<a href=\"#l-rc-apple-income\">el estado de resultados</a>)."
@@ -130,6 +158,10 @@
  "17970b7e18ef": {
   "en": "None. A 2-year Treasury note bought with spare cash would go here.",
   "t": "Ninguna. Una nota del Tesoro a 2 años comprada con efectivo sobrante iría aquí."
+ },
+ "18cac579514b": {
+  "en": "What if the share count were… (diluted, millions)",
+  "t": "¿Y si el número de acciones fuera… (diluidas, millones)"
  },
  "18ce3c8735db": {
   "en": "Cash the business itself brought in: profit, plus non-cash costs, plus or minus working capital.",
@@ -146,6 +178,10 @@
  "190ab39803e9": {
   "en": "Big but slow-moving. It matters mostly when it jumps without an explanation.",
   "t": "Grande pero de movimiento lento. Importa sobre todo cuando salta sin explicación."
+ },
+ "1aba0c52fcf6": {
+  "en": "For all of fiscal 2026: {0}, {1}.",
+  "t": "Para todo el año fiscal 2026: {0}, {1}."
  },
  "1bf135f4d5a4": {
   "en": "<b>Slow, not sudden.</b> On results day, prices jump on earnings and guidance. The balance sheet works more slowly, through risk and payouts.",
@@ -215,6 +251,10 @@
   "en": "Repaying debt from cash is a quiet way to return value: less interest, more safety. Borrowing to pay dividends would be the warning sign.",
   "t": "Pagar deuda con efectivo es una forma silenciosa de devolver valor: menos intereses, más seguridad. Endeudarse para pagar dividendos sería la señal de alerta."
  },
+ "2301510d5693": {
+  "en": "A full fiscal year of Apple’s business, from September 27, 2025{0} to September 26, 2026. Watch equity grow and retained earnings cross zero.",
+  "t": "Un año fiscal completo del negocio de Apple, del 27 de septiembre de 2025{0} al 26 de septiembre de 2026. Mira cómo crece el patrimonio y cómo las utilidades retenidas cruzan el cero."
+ },
  "236acb506155": {
   "en": "Paid-in capital",
   "t": "Capital aportado"
@@ -247,6 +287,14 @@
   "en": "Costs that lowered profit but did not use cash this period: wear and tear, stock pay and a few other items.",
   "t": "Costos que bajaron la utilidad pero no usaron efectivo en este periodo: desgaste, pago en acciones y algunas otras partidas."
  },
+ "25f8fc6acebc": {
+  "en": "Follow a year of Apple’s cash",
+  "t": "Sigue un año del efectivo de Apple"
+ },
+ "27842dc3522e": {
+  "en": "Other current",
+  "t": "Otros corrientes"
+ },
  "279ace844e02": {
   "en": "Higher means more risk when sales drop. For Apple the ratio overstates the risk: buybacks keep equity small, while its cash and securities are bigger than its debt.",
   "t": "Más alto significa más riesgo cuando caen las ventas. Para Apple, la relación exagera el riesgo: las recompras mantienen pequeño el patrimonio, mientras que su efectivo y sus valores son más grandes que su deuda."
@@ -258,6 +306,10 @@
  "27ad2ddc7883": {
   "en": "Fewer shares lift EPS even when profit is flat. Buying above book value lowers book value per share, one more reason price to book says little about Apple.",
   "t": "Menos acciones suben la UPA incluso cuando la utilidad está plana. Comprar por encima del valor en libros baja el valor en libros por acción, una razón más por la que el precio sobre valor en libros dice poco de Apple."
+ },
+ "280b1a7ef34f": {
+  "en": "Three sections, one change in cash",
+  "t": "Tres secciones, un cambio en el efectivo"
  },
  "285dcde5687f": {
   "en": "The September quarter alone: {0} (our math, matching the {1} Apple’s finance chief gave on the call).",
@@ -275,6 +327,10 @@
   "en": "The company buys back its own shares and retires them.",
   "t": "La empresa recompra sus propias acciones y las retira."
  },
+ "298c39056151": {
+  "en": "Playing",
+  "t": "Reproduciendo"
+ },
  "298fd3787e8b": {
   "en": "Total liabilities",
   "t": "Pasivos totales"
@@ -290,6 +346,14 @@
  "2a5cb02ce00a": {
   "en": "Apple paid less tax",
   "t": "Apple pagó menos impuestos"
+ },
+ "2af979a5b084": {
+  "en": "The size of the pie. EPS divides it among the shares.",
+  "t": "El tamaño de la torta. La UPA la reparte entre las acciones."
+ },
+ "2bbd4caf8653": {
+  "en": "Owes + owner’s stake",
+  "t": "Debe + participación del dueño"
  },
  "2bfaa259af2d": {
   "en": "A shrinking share count makes EPS grow faster than net income: {0} vs {1} in the September quarter.",
@@ -335,6 +399,10 @@
   "en": "Like moving spare cash from the register into a savings bond: still Hoppy’s money.",
   "t": "Como pasar efectivo sobrante de la caja registradora a un bono de ahorro: sigue siendo dinero de Hoppy."
  },
+ "323c66119b71": {
+  "en": "Buyback size",
+  "t": "Tamaño de la recompra"
+ },
  "32d71ee6dd35": {
   "en": "{0} figures from Apple’s fourth-quarter results.",
   "t": "Cifras {0} de los resultados del cuarto trimestre de Apple."
@@ -354,6 +422,10 @@
  "35abd772531e": {
   "en": "Where the cash went",
   "t": "A dónde se fue el efectivo"
+ },
+ "35b064d609b5": {
+  "en": "<b>{0}</b>: cash went from {1} to {2}, the exact number on the balance sheet.",
+  "t": "<b>{0}</b>: el efectivo pasó de {1} a {2}, el número exacto del balance."
  },
  "35fed9ea8bab": {
   "en": "Net cash neutral",
@@ -383,9 +455,17 @@
   "en": "WHERE THE CASH CAME FROM",
   "t": "DE DÓNDE VINO EL EFECTIVO"
  },
+ "3b0fbc5f7bb4": {
+  "en": "Six health checks",
+  "t": "Seis chequeos de salud"
+ },
  "3d73b3f50563": {
   "en": "Comparing a September balance sheet with a June one without allowing for the season: receivables, vendor receivables and payables swell every September as the new iPhones ship.",
   "t": "Comparar un balance de septiembre con uno de junio sin tener en cuenta la temporada: las cuentas por cobrar, las cuentas por cobrar a proveedores y las cuentas por pagar se inflan cada septiembre, cuando se despachan los nuevos iPhone."
+ },
+ "3d9b4361aa7a": {
+  "en": "Capex and free cash flow",
+  "t": "Capex y flujo de caja libre"
  },
  "3dad2e768385": {
   "en": "Gains and losses not yet counted in profit, mostly price changes on bond investments and currency moves. Short name: AOCI.",
@@ -419,6 +499,10 @@
   "en": "Operating cash minus capex: the cash left that the company can freely use for dividends, buybacks, debt or savings.",
   "t": "El efectivo operativo menos el capex: el efectivo que queda y que la empresa puede usar libremente para dividendos, recompras, deuda o ahorro."
  },
+ "428a16bdb007": {
+  "en": "How many shares the profit is split between. \"Diluted\" also counts shares that employee awards could add.",
+  "t": "Entre cuántas acciones se reparte la utilidad. \"Diluidas\" también cuenta las acciones que podrían sumar los pagos en acciones a empleados."
+ },
  "42ac91694b06": {
   "en": " in the cash flow statement, our math",
   "t": " en el estado de flujos de efectivo, cálculo nuestro"
@@ -435,6 +519,10 @@
   "en": ", more than Apple spent in its whole fiscal year",
   "t": ", más de lo que Apple gastó en todo su año fiscal"
  },
+ "454579776b31": {
+  "en": " through June 27, 2026",
+  "t": " hasta el 27 de junio de 2026"
+ },
  "460a598d8c3e": {
   "en": "Counting cash parked in securities as \"spent\". It is still the company’s money, in another pocket.",
   "t": "Contar como \"gastado\" el efectivo guardado en valores. Sigue siendo dinero de la empresa, en otro bolsillo."
@@ -446,6 +534,10 @@
  "4651c90a96b7": {
   "en": "building inventory",
   "t": "acumular inventario"
+ },
+ "47334fbfaa77": {
+  "en": "Buybacks + dividends",
+  "t": "Recompras + dividendos"
  },
  "4809a9792e28": {
   "en": "Many analysts like well above 1 for an ordinary company. Apple runs near 1 partly because it keeps most of its savings in long-term securities, which do not count as current.",
@@ -611,6 +703,10 @@
   "en": "the rise in ",
   "t": "el aumento de "
  },
+ "5c8ab425194b": {
+  "en": "Cash river",
+  "t": "Río de efectivo"
+ },
  "5cce14f94523": {
   "en": "Other (AOCI)",
   "t": "Otros (ORI acumulado)"
@@ -651,6 +747,10 @@
   "en": "Gains and losses not yet counted in profit, mostly on bond investments and currency.",
   "t": "Ganancias y pérdidas que todavía no cuentan en la utilidad, sobre todo de inversiones en bonos y de monedas."
  },
+ "627cb97c0bd8": {
+  "en": "Fewer shares, faster EPS",
+  "t": "Menos acciones, UPA más rápida"
+ },
  "6315e4108801": {
   "en": "<b>Payouts set expectations.</b> Investors count on Apple’s buybacks and dividend. A cut would be read as a warning about future cash.{0}",
   "t": "<b>Los repartos fijan expectativas.</b> Los inversionistas cuentan con las recompras y el dividendo de Apple. Un recorte se leería como una advertencia sobre el efectivo futuro.{0}"
@@ -658,6 +758,10 @@
  "632b7a35e960": {
   "en": "Other items",
   "t": "Otras partidas"
+ },
+ "6334d1cdf126": {
+  "en": "This is where the statements tie together: the cash flow statement explains the cash line on the balance sheet.",
+  "t": "Aquí es donde los estados se amarran entre sí: el estado de flujos de efectivo explica la línea de efectivo del balance."
  },
  "636234d7fdf7": {
   "en": "({0} in {1})",
@@ -702,6 +806,10 @@
  "6b1b934f1602": {
   "en": "Money spent on long-lasting things like buildings, data centers and machines.",
   "t": "El dinero gastado en cosas que duran, como edificios, centros de datos y máquinas."
+ },
+ "6b1eaa13593d": {
+  "en": "At Apple",
+  "t": "En Apple"
  },
  "6b9500a22218": {
   "en": "Shareholders’ equity divided by the number of shares.",
@@ -751,6 +859,10 @@
   "en": "Net income ",
   "t": "Utilidad neta "
  },
+ "707e859a882f": {
+  "en": "EPS at your count",
+  "t": "UPA con tu número"
+ },
  "71454a646961": {
   "en": "The swing came late: {0}, after the first nine months {1} {2} (our math).",
   "t": "El cambio llegó tarde: {0}, después de que los primeros nueve meses {1} {2} (cálculo nuestro)."
@@ -766,6 +878,10 @@
  "741449a83b58": {
   "en": "Very short IOUs, usually lasting a few weeks to a few months, that large companies with top credit ratings sell to borrow cheaply.",
   "t": "Pagarés muy cortos, por lo general de unas semanas a unos meses, que venden las grandes empresas con las mejores calificaciones de crédito para endeudarse barato."
+ },
+ "7601252bed6d": {
+  "en": "No shrink",
+  "t": "Sin reducción"
  },
  "770c7ffed954": {
   "en": "Bills the company owes its suppliers for parts and services already received.",
@@ -787,6 +903,10 @@
   "en": "customers owing more",
   "t": "clientes que deben más"
  },
+ "7c37d13d1e64": {
+  "en": "{0}Hoppy’s Coffee Cart · end of June",
+  "t": "{0}Carrito de café de Hoppy · fin de junio"
+ },
  "7c4c45d2675a": {
   "en": "Everything the company owns or is owed that has value: cash, investments, money customers owe, products on the shelf, buildings and machines.",
   "t": "Todo lo que la empresa tiene o le deben y que tiene valor: efectivo, inversiones, dinero que le deben los clientes, productos en la estantería, edificios y máquinas."
@@ -794,6 +914,10 @@
  "7d21ca9c9c7f": {
   "en": "A year earlier (no shrink)",
   "t": "Un año antes (sin reducción)"
+ },
+ "7e2cdcc1a827": {
+  "en": "<b>$3,040</b> this June vs $1,920 last June: +58.3%.",
+  "t": "<b>US$3.040</b> este junio frente a US$1.920 el junio pasado: +58,3 %."
  },
  "7ed53640191a": {
   "en": "The rest of the $5,000 cart loan.",
@@ -846,6 +970,10 @@
  "83753a72a703": {
   "en": "Operating cash of {0} matches the {1} Apple’s finance chief gave on the call, and buybacks plus dividends of {2} match the \"about {3} returned\" from the call. In the quarter Apple handed back more than its {4} of free cash, which helps explain why net cash dipped from June. The same subtraction works for any company’s fourth quarter; our <a href=\"#tool-earnings\">earnings lookup</a> does it for you.",
   "t": "El efectivo operativo de {0} coincide con los {1} que dio la directora financiera de Apple en la llamada, y las recompras más los dividendos de {2} coinciden con los \"cerca de {3} devueltos\" de la llamada. En el trimestre Apple devolvió más que sus {4} de efectivo libre, lo que ayuda a explicar por qué la caja neta bajó frente a junio. La misma resta sirve para el cuarto trimestre de cualquier empresa; nuestra <a href=\"#tool-earnings\">consulta de resultados</a> la hace por ti."
+ },
+ "84a23406b586": {
+  "en": "1,000 shares this June and last June: unchanged.",
+  "t": "1.000 acciones este junio y el junio pasado: sin cambios."
  },
  "84b742fb179d": {
   "en": "in fiscal 2026",
@@ -991,6 +1119,10 @@
   "en": "Smaller items that turn into cash or get used up within a year, such as costs paid in advance.",
   "t": "Partidas más pequeñas que se convierten en efectivo o se usan dentro de un año, como costos pagados por adelantado."
  },
+ "94764373b520": {
+  "en": "Follow the cash",
+  "t": "Sigue el efectivo"
+ },
  "9558a4abe2be": {
   "en": "Paying back bonds as they come due, plus short-term commercial paper.",
   "t": "Pagar los bonos a medida que vencen, más los papeles comerciales de corto plazo."
@@ -1023,9 +1155,17 @@
   "en": ", all of it by June",
   "t": ", todo para junio"
  },
+ "98608d630d49": {
+  "en": "Shares retired",
+  "t": "Acciones retiradas"
+ },
  "987a954e675a": {
   "en": ", which reports in millions",
   "t": ", que reporta en millones"
+ },
+ "999bf8f99027": {
+  "en": "LT securities",
+  "t": "Valores LP"
  },
  "9a9707be07da": {
   "en": "None.",
@@ -1059,6 +1199,10 @@
   "en": "The <b>$6,000</b> in the register and the bank.",
   "t": "Los <b>US$6.000</b> en la caja registradora y en el banco."
  },
+ "9da46c2f3650": {
+  "en": "Apple’s retained earnings were {0} in September 2025. What does that most likely mean?",
+  "t": "Las utilidades retenidas de Apple eran de {0} en septiembre de 2025. ¿Qué es lo más probable que signifique?"
+ },
  "9da593a9f96f": {
   "en": "Long-term securities",
   "t": "Valores de largo plazo"
@@ -1079,6 +1223,10 @@
   "en": "The rest went to securities ({0}{1}), taxes on employee stock ({2}) and other items ({3}). Cash itself {4} {5}, from {6} to {7}.",
   "t": "El resto se fue a valores ({0}{1}), a impuestos de las acciones de empleados ({2}) y a otras partidas ({3}). El efectivo en sí {4} {5}, de {6} a {7}."
  },
+ "a18b0e5c4647": {
+  "en": "Check Apple’s balance sheet in five steps",
+  "t": "Revisa el balance de Apple en cinco pasos"
+ },
  "a279b72272b0": {
   "en": "LIABILITIES + EQUITY",
   "t": "PASIVOS + PATRIMONIO"
@@ -1094,6 +1242,10 @@
  "a4c95b34a53c": {
   "en": "this line",
   "t": "esta línea"
+ },
+ "a5aae3853dd0": {
+  "en": "Profit for the three months from late June to late September, the quarter behind the November 2 report.",
+  "t": "La utilidad de los tres meses de finales de junio a finales de septiembre, el trimestre detrás del informe del 2 de noviembre."
  },
  "a64352936c47": {
   "en": "cash + securities − debt",
@@ -1131,9 +1283,21 @@
   "en": "INSIDE EQUITY",
   "t": "DENTRO DEL PATRIMONIO"
  },
+ "ac481aaaa2a9": {
+  "en": "Fewer slices",
+  "t": "Menos porciones"
+ },
+ "ae445414c07a": {
+  "en": "Share price (for P/B and buybacks)",
+  "t": "Precio de la acción (para P/VL y recompras)"
+ },
  "aec6574d87b5": {
   "en": "Shareholders’ equity divided by the number of shares: the book value behind each share.",
   "t": "El patrimonio de los accionistas dividido entre el número de acciones: el valor en libros detrás de cada acción."
+ },
+ "aeeca32cbb2e": {
+  "en": "It moves cash from one pocket to another. That is why investors add securities to cash when they judge a balance sheet.",
+  "t": "Pasa el efectivo de un bolsillo a otro. Por eso los inversionistas suman los valores al efectivo cuando juzgan un balance."
  },
  "aef4c4a523cd": {
   "en": "Start with net income: {0}.",
@@ -1155,6 +1319,10 @@
   "en": "What Apple owns, owes and keeps at the end of fiscal 2026, with every real number and why it matters.",
   "t": "Lo que Apple tiene, debe y conserva al final del año fiscal 2026, con cada número real y por qué importa."
  },
+ "b2435b453551": {
+  "en": "Owns (assets)",
+  "t": "Tiene (activos)"
+ },
  "b24b5155246a": {
   "en": "Apple paid down {0} of it, net, during fiscal 2026{1}.",
   "t": "Apple pagó {0} de eso, en neto, durante el año fiscal 2026{1}."
@@ -1167,6 +1335,22 @@
   "en": "Taxes on employee stock awards",
   "t": "Impuestos sobre las acciones entregadas a empleados"
  },
+ "b310ddd643ae": {
+  "en": "Vendor receiv.",
+  "t": "Cxc proveedores"
+ },
+ "b335245bfd04": {
+  "en": "<b>{0} million</b> in the September quarter vs {1} million a year earlier: {2}.",
+  "t": "<b>{0} millones</b> en el trimestre de septiembre frente a {1} millones un año antes: {2}."
+ },
+ "b34bf103e3d9": {
+  "en": "Profit vs cash",
+  "t": "Utilidad frente a efectivo"
+ },
+ "b36a968c80ca": {
+  "en": "<span><i style=\"--c:var(--info)\"></i>Current asset</span><span><i style=\"--c:color-mix(in srgb,var(--info) 40%,var(--bg))\"></i>Long-term asset</span><span><i style=\"--c:var(--down)\"></i>Current liability</span><span><i style=\"--c:color-mix(in srgb,var(--down) 40%,var(--bg))\"></i>Long-term liability</span><span><i style=\"--c:var(--up)\"></i>Equity</span><span><i class=\"dash\"></i>1-year line</span>",
+  "t": "<span><i style=\"--c:var(--info)\"></i>Activo corriente</span><span><i style=\"--c:color-mix(in srgb,var(--info) 40%,var(--bg))\"></i>Activo de largo plazo</span><span><i style=\"--c:var(--down)\"></i>Pasivo corriente</span><span><i style=\"--c:color-mix(in srgb,var(--down) 40%,var(--bg))\"></i>Pasivo de largo plazo</span><span><i style=\"--c:var(--up)\"></i>Patrimonio</span><span><i class=\"dash\"></i>Línea de 1 año</span>"
+ },
  "b371cf8b4e83": {
   "en": "<b>{0}</b> in fiscal 2026.",
   "t": "<b>{0}</b> en el año fiscal 2026."
@@ -1174,6 +1358,10 @@
  "b39ce8fd4721": {
   "en": "$13,800 ÷ 1,000 shares = <b>$13.80</b> a share.",
   "t": "US$13.800 ÷ 1.000 acciones = <b>US$13,80</b> por acción."
+ },
+ "b542a43958c9": {
+  "en": "September quarter 2026 vs 2025",
+  "t": "Trimestre de septiembre de 2026 frente a 2025"
  },
  "b55a732b812d": {
   "en": "With cash and the long-term securities, Apple holds {0}.",
@@ -1195,6 +1383,10 @@
   "en": "Total assets",
   "t": "Activos totales"
  },
+ "b832223bb9a1": {
+  "en": "Small at Apple. Large, repeated \"other\" items deserve a look in the notes.",
+  "t": "Pequeño en Apple. Partidas \"otras\" grandes y repetidas merecen una mirada a las notas."
+ },
  "b85cfc2fcb90": {
   "en": "Current ratio: current assets {0} ÷ current liabilities {1} = {2}. Next year’s bills are just covered.",
   "t": "Razón corriente: activos corrientes {0} ÷ pasivos corrientes {1} = {2}. Las cuentas del próximo año quedan justo cubiertas."
@@ -1206,6 +1398,10 @@
  "b9d4e76d1985": {
   "en": "Net income divided by diluted shares: the profit behind each share.",
   "t": "La utilidad neta dividida entre las acciones diluidas: la utilidad detrás de cada acción."
+ },
+ "b9e2482e257f": {
+  "en": "Other long-term",
+  "t": "Otros de largo plazo"
  },
  "b9e3cac8dac6": {
   "en": "{0} used {1} of cash",
@@ -1231,6 +1427,10 @@
   "en": "The cash flow statement shows exactly why: see the next lesson.",
   "t": "El estado de flujos de efectivo muestra exactamente por qué: mira la próxima lección."
  },
+ "bbe5a54a6fde": {
+  "en": "more parked in",
+  "t": "más guardado en"
+ },
  "bc94d5054b6e": {
   "en": "June’s $3,040 profit minus the $1,000 dividend adds <b>$2,040</b> to Hoppy’s retained earnings.",
   "t": "La utilidad de junio de US$3.040 menos el dividendo de US$1.000 le suma <b>US$2.040</b> a las utilidades retenidas de Hoppy."
@@ -1242,6 +1442,10 @@
  "bcdd40af31d8": {
   "en": "This is where profit and cash split apart. A drain can be fine, like stocking up parts before a busy season, or a warning, like customers not paying. Watch the trend.",
   "t": "Aquí es donde la utilidad y el efectivo se separan. Un drenaje puede estar bien, como abastecerse de partes antes de una temporada agitada, o ser una advertencia, como clientes que no pagan. Mira la tendencia."
+ },
+ "bce327704929": {
+  "en": "With last year’s share count, EPS would be {0}, growing exactly as fast as profit ({1}). The buybacks are what pushed reported EPS up to {2}.",
+  "t": "Con el número de acciones del año pasado, la UPA sería {0}, creciendo exactamente tan rápido como la utilidad ({1}). Las recompras son lo que empujó la UPA reportada hasta {2}."
  },
  "bdcde5301dc2": {
   "en": "In fiscal 2026, profit of {0}, with non-cash costs added back and {1} of cash {2} working capital, became {3} of operating cash. After {4} of capex, {5} was free. The biggest stream, {6}, went to buying back shares.",
@@ -1271,6 +1475,10 @@
   "en": "Price ≈ EPS × P/E. Faster EPS growth from buybacks supports the price even when profit growth is the same.",
   "t": "Precio ≈ UPA × P/U. Un crecimiento de la UPA más rápido gracias a las recompras sostiene el precio incluso cuando el crecimiento de la utilidad es el mismo."
  },
+ "c28d6ad6801e": {
+  "en": "From net income to operating cash",
+  "t": "De la utilidad neta al efectivo operativo"
+ },
  "c33bb084414e": {
   "en": "It was {0} in {1}.",
   "t": "Fue de {0} en {1}."
@@ -1279,6 +1487,10 @@
   "en": " from fiscal 2025",
   "t": " frente al año fiscal 2025"
  },
+ "c43577c6d93b": {
+  "en": "Smaller investing and financing payments that do not fit the other lines.",
+  "t": "Pagos más pequeños de inversión y de financiación que no caben en las otras líneas."
+ },
  "c4abb13303c0": {
   "en": "current assets ÷ liabilities",
   "t": "activos corrientes ÷ pasivos"
@@ -1286,6 +1498,14 @@
  "c4efb1d553ef": {
   "en": "Net income (the starting point)",
   "t": "Utilidad neta (el punto de partida)"
+ },
+ "c51e8857c68f": {
+  "en": "How the balance sheet moves the stock",
+  "t": "Cómo el balance mueve la acción"
+ },
+ "c5beb7d934ae": {
+  "en": "Shares & EPS",
+  "t": "Acciones y UPA"
  },
  "c61f70aa4304": {
   "en": "Working capital (change)",
@@ -1299,6 +1519,10 @@
   "en": "{0} − {1} = <b>{2}</b> in fiscal 2026 (our math), {3}.{4}",
   "t": "{0} − {1} = <b>{2}</b> en el año fiscal 2026 (cálculo nuestro), {3}.{4}"
  },
+ "c778465d81cd": {
+  "en": "A falling share count lifts EPS on its own. Buybacks have to outrun the new shares from stock pay to shrink it.",
+  "t": "Un número de acciones que baja sube la UPA por sí solo. Las recompras tienen que ir más rápido que las acciones nuevas del pago en acciones para achicarlo."
+ },
  "c7d5eab9543d": {
   "en": "A balance sheet is a snapshot: what a company owns, what it owes, and what is left for shareholders. It always balances.",
   "t": "Un balance es una foto: lo que una empresa tiene, lo que debe y lo que queda para los accionistas. Siempre cuadra."
@@ -1306,6 +1530,10 @@
  "c80d3ad2992a": {
   "en": "It is a real cost to shareholders: new shares dilute them. Part of every buyback just soaks up these new shares, so check how much the share count actually falls.",
   "t": "Es un costo real para los accionistas: las acciones nuevas los diluyen. Parte de cada recompra solo absorbe estas acciones nuevas, así que revisa cuánto baja de verdad el número de acciones."
+ },
+ "c8f5dfd76c80": {
+  "en": "<b>{0}</b> vs {1} a year earlier: {2}.{3}",
+  "t": "<b>{0}</b> frente a {1} un año antes: {2}.{3}"
  },
  "ca0c16386937": {
   "en": "Change in cash",
@@ -1355,6 +1583,14 @@
   "en": "$3,040 ÷ 1,000 = <b>$3.04</b>, up from $1.92. Same share count, so EPS grows exactly as fast as profit: +58.3%.",
   "t": "US$3.040 ÷ 1.000 = <b>US$3,04</b>, frente a US$1,92. El mismo número de acciones, así que la UPA crece exactamente tan rápido como la utilidad: +58,3 %."
  },
+ "cf85e1ab28eb": {
+  "en": "Book value / share",
+  "t": "Valor en libros / acción"
+ },
+ "cf9e342c36be": {
+  "en": ", playing the year",
+  "t": ", reproduciendo el año"
+ },
  "cfc6068ec0d4": {
   "en": "Apple sold more iPhones",
   "t": "Apple vendió más iPhone"
@@ -1375,6 +1611,10 @@
   "en": "Current means within a year; Apple’s current ratio is {0}.",
   "t": "Corriente significa dentro de un año; la razón corriente de Apple es de {0}."
  },
+ "d16a2cebf124": {
+  "en": "Apple’s September-quarter net income rose {0}, but EPS rose {1}. Why?",
+  "t": "La utilidad neta de Apple del trimestre de septiembre subió {0}, pero la UPA subió {1}. ¿Por qué?"
+ },
  "d1d9a8238a1e": {
   "en": "grew about ",
   "t": "creció cerca de "
@@ -1382,6 +1622,14 @@
  "d1ddcad9dea6": {
   "en": "The September quarter alone: {0} (our math; Apple said about {1}).",
   "t": "Solo el trimestre de septiembre: {0} (cálculo nuestro; Apple dijo cerca de {1})."
+ },
+ "d2f478ed858d": {
+  "en": "= Sep quarter",
+  "t": "= Trim. sep."
+ },
+ "d37f2276c6ce": {
+  "en": "Why it matters · the stock",
+  "t": "Por qué importa · la acción"
  },
  "d3b3174189c8": {
   "en": "Money Apple’s manufacturing partners owe it for components Apple bought and resold to them.",
@@ -1398,6 +1646,10 @@
  "d647bb4e5041": {
   "en": "<b>Capex tells the strategy.</b> Apple spent {0} in a whole year; {1} and burns cash as a result (<a href=\"#l-rc-spacex\">SpaceX lesson</a>).",
   "t": "<b>El capex cuenta la estrategia.</b> Apple gastó {0} en todo un año; {1} y por eso quema efectivo (<a href=\"#l-rc-spacex\">lección de SpaceX</a>)."
+ },
+ "d68b9f0c4c70": {
+  "en": "How cash flow moves the stock",
+  "t": "Cómo el flujo de caja mueve la acción"
  },
  "d8114c11e350": {
   "en": "Non-cash costs (net)",
@@ -1555,6 +1807,10 @@
   "en": "The <b>$800</b> catering invoice an office has not paid yet.",
   "t": "La factura de catering de <b>US$800</b> que una oficina todavía no ha pagado."
  },
+ "ea9676003762": {
+  "en": "Line",
+  "t": "Línea"
+ },
  "ec31bf49a895": {
   "en": "Treating net income as cash. Check operating cash flow and free cash flow every time.",
   "t": "Tratar la utilidad neta como efectivo. Revisa siempre el flujo de caja operativo y el flujo de caja libre."
@@ -1566,6 +1822,10 @@
  "ed7baa6f42ab": {
   "en": "A liability that is good news: the cash is already in, and it turns into revenue as Apple delivers. Growing deferred revenue hints at future sales.",
   "t": "Un pasivo que es una buena noticia: el efectivo ya entró, y se convierte en ingresos a medida que Apple entrega. Unos ingresos diferidos que crecen sugieren ventas futuras."
+ },
+ "edc4a294efaf": {
+  "en": "The September quarter, by subtraction",
+  "t": "El trimestre de septiembre, por resta"
  },
  "ee3b5a9173a6": {
   "en": "Term debt {0} + commercial paper {1} = <b>{2}</b> in fiscal 2026{3}.",
@@ -1582,6 +1842,10 @@
  "efab01c34736": {
   "en": "Comparing it with capex shows whether a company is replacing what wears out. It is also why profit and cash differ.",
   "t": "Compararlo con el capex muestra si una empresa está reponiendo lo que se desgasta. También es la razón por la que la utilidad y el efectivo difieren."
+ },
+ "efc3effbec3a": {
+  "en": "The 1-year line",
+  "t": "La línea de 1 año"
  },
  "f0aa1f3c908e": {
   "en": "Assets are the tools a company earns with and the cushion it pays bills from. The total says little on its own: what matters is how much is cash and how much is owed against it.",
@@ -1611,6 +1875,10 @@
   "en": "The money Hoppy’s owner put in to start the cart. The coffee-cart sheet keeps it inside the $13,800 of equity.",
   "t": "El dinero que puso el dueño de Hoppy para empezar el carrito. El balance del carrito de café lo deja dentro de los US$13.800 de patrimonio."
  },
+ "f44cf6629245": {
+  "en": "One snapshot, one equation",
+  "t": "Una foto, una ecuación"
+ },
  "f51137597b63": {
   "en": "<b>Book value rarely sets Apple’s price.</b> At about {0} times book, investors pay for earning power, not assets.",
   "t": "<b>El valor en libros rara vez fija el precio de Apple.</b> A cerca de {0} veces el valor en libros, los inversionistas pagan por la capacidad de generar utilidades, no por los activos."
@@ -1619,9 +1887,17 @@
   "en": "None. Hoppy’s would have one if it bought cups in bulk at a discount and resold some to the smoothie cart next door, to be paid at month end.",
   "t": "Ninguna. Hoppy tendría una si comprara vasos al por mayor con descuento y le revendiera algunos al carrito de batidos de al lado, para que le pagara a fin de mes."
  },
+ "f609e6c7b47a": {
+  "en": "EPS, Sep qtr",
+  "t": "UPA, trim. sep."
+ },
  "f79d1d90d93a": {
   "en": "A full year of Apple’s real cash, fiscal 2026: from profit to buybacks, dividends and debt, plus the September quarter.",
   "t": "Un año completo del efectivo real de Apple, año fiscal 2026: de la utilidad a las recompras, los dividendos y la deuda, más el trimestre de septiembre."
+ },
+ "f7d2c1888c34": {
+  "en": "A year of change",
+  "t": "Un año de cambios"
  },
  "f928cb0cc9db": {
   "en": "Each side is split by time. <b>Current</b> assets should turn into cash within 12 months; <b>current</b> liabilities are due within 12 months. Everything else is long-term. Apple’s current assets ({0}) and current liabilities ({1}) are almost level: a current ratio of {2}. A year earlier it was {3}{4}.",
@@ -1634,6 +1910,14 @@
  "f9c07b5f6862": {
   "en": "more than",
   "t": "más que"
+ },
+ "fa2849d5e8f6": {
+  "en": "Why profit and cash differ",
+  "t": "Por qué la utilidad y el efectivo difieren"
+ },
+ "fcfbe013db9e": {
+  "en": "Fiscal 2026, 12 months to Sep 26, 2026",
+  "t": "Año fiscal 2026, 12 meses hasta el 26 de sep. de 2026"
  },
  "fd238627d7ea": {
   "en": "Free cash flow ",
@@ -1650,6 +1934,14 @@
  "fe0252291b84": {
   "en": "owing suppliers ",
   "t": "deberles a los proveedores "
+ },
+ "fe8a18bc4fd8": {
+  "en": "$3,040 − $600 grinder − $1,000 dividend = <b>+$1,440</b> more in the register.",
+  "t": "US$3.040 − molino de US$600 − dividendo de US$1.000 = <b>+US$1.440</b> más en la caja registradora."
+ },
+ "fec202e911f5": {
+  "en": "EPS, reported",
+  "t": "UPA reportada"
  },
  "ff253a3bf56f": {
   "en": "but down from {0} in June",

@@ -43,6 +43,10 @@
   "en": "A <b>one-time item</b> is temporary or unusual, so it says little about the repeatable business. Apple’s September EPS included {0} from tariff refunds, down from {1} in June; without them it was about {2}. The refunds are temporary, and they are fading.",
   "t": "Una <b>partida única</b> es temporal o inusual, así que dice poco sobre el negocio que se repite. La UPA de septiembre de Apple incluyó {0} de reembolsos de aranceles, frente a {1} en junio; sin ellos fue de cerca de {2}. Los reembolsos son temporales, y se están apagando."
  },
+ "0a1d92b7beb7": {
+  "en": "Sales: products and services",
+  "t": "Ventas: productos y servicios"
+ },
  "0bcd8a64ad44": {
   "en": "Both times Apple beat, both times the help from refunds made the beat look bigger, and both times the next-quarter guide fell short of hopes. The July guide also proved cautious: September revenue grew {0}, above its {1}% to {2}% range. Whether the December guide does the same is what the January report will show.",
   "t": "Las dos veces Apple superó lo esperado, las dos veces la ayuda de los reembolsos hizo que la sorpresa se viera más grande, y las dos veces la proyección del próximo trimestre se quedó corta frente a las esperanzas. La proyección de julio también resultó prudente: los ingresos de septiembre crecieron {0}, por encima de su rango del {1} % al {2} %. Si la proyección de diciembre hace lo mismo es lo que va a mostrar el informe de enero."
@@ -54,6 +58,10 @@
  "0e0221eb67c0": {
   "en": "Apple’s last two reports tell the same story, which is why investors read guidance first.",
   "t": "Los dos últimos informes de Apple cuentan la misma historia, por eso los inversionistas leen primero las proyecciones."
+ },
+ "0e36de5d467c": {
+  "en": "Full fiscal year (12 months to September)",
+  "t": "Año fiscal completo (12 meses hasta septiembre)"
  },
  "0e7bd8e5389f": {
   "en": "Out of {0} of sales Apple kept {1}: {2}, {3} {4} a year earlier. EPS of {5} beat the roughly {6} expected, yet the stock {7} as the December-quarter guide disappointed. See <a href=\"#l-rc-price\">why</a>.",
@@ -79,6 +87,10 @@
   "en": "Revenue is the first number traders hold up against the consensus. A top-line beat shows customers are really buying; a miss is hard to fix with cost cuts.",
   "t": "Los ingresos son el primer número que los traders comparan con el consenso. Superar lo esperado en la primera línea muestra que los clientes de verdad están comprando; quedarse corto es difícil de arreglar recortando costos."
  },
+ "143fa837683c": {
+  "en": "revenue − cost of sales",
+  "t": "ingresos − costo de ventas"
+ },
  "14c5f4319f1a": {
   "en": "Tap a line to see what it means.",
   "t": "Toca una línea para ver qué significa."
@@ -87,9 +99,17 @@
   "en": "Use YoY for seasonal businesses; QoQ shows the pace of a fast grower like SpaceX.",
   "t": "Usa la comparación interanual para los negocios de temporada; la trimestral muestra el ritmo de una empresa de crecimiento rápido como SpaceX."
  },
+ "15b5002a8234": {
+  "en": "Why it matters for the stock",
+  "t": "Por qué importa para la acción"
+ },
  "15d4099645cb": {
   "en": "A made-up headline for a made-up cart, built from the numbers in this lesson.",
   "t": "Un titular inventado para un carrito inventado, armado con los números de esta lección."
+ },
+ "170e70217d81": {
+  "en": "vs prior qtr",
+  "t": "frente al trim. anterior"
  },
  "17ac7f446865": {
   "en": "{0}–{1}% vs ~{2}% hoped",
@@ -103,9 +123,17 @@
   "en": "It slipped a little, to about {0}",
   "t": "Bajó un poco, a cerca de {0}"
  },
+ "1ab5261f5d19": {
+  "en": "The quarter at a glance",
+  "t": "El trimestre de un vistazo"
+ },
  "1f21f65cfb20": {
   "en": "Reading only the headline beat. Check temporary items (Apple’s {0} of tariff refunds, SpaceX’s $1.6 billion of non-operating profit from below the operating line, some of which may not recur) and the guidance before deciding what the number means.",
   "t": "Leer solo el titular positivo. Revisa las partidas temporales (los {0} de reembolsos de aranceles de Apple, los US$1.600 millones de utilidad no operativa de SpaceX de debajo de la línea operativa, parte de la cual puede no repetirse) y las proyecciones antes de decidir qué significa el número."
+ },
+ "1ff17aa72c34": {
+  "en": "Cash the business itself brought in after paying suppliers, staff and taxes.",
+  "t": "El efectivo que trajo el propio negocio después de pagar proveedores, personal e impuestos."
  },
  "20d27b13c033": {
   "en": "Where it went",
@@ -118,6 +146,10 @@
  "21fb03cb82e9": {
   "en": "Adjustments and cash",
   "t": "Ajustes y efectivo"
+ },
+ "2498481dc8d7": {
+  "en": "Products vs services",
+  "t": "Productos frente a servicios"
  },
  "251fb7e876de": {
   "en": "About {0} of the {1} EPS came from temporary tariff refunds, down from {2} in June.",
@@ -146,6 +178,10 @@
  "2ec156e1d32c": {
   "en": "Operating income: {0} − {1} R&D − {2} SG&A = {3}, a {4} operating margin ({5} a year earlier).",
   "t": "Utilidad operativa: {0} − {1} de investigación y desarrollo − {2} de gastos de ventas, generales y administrativos = {3}, un margen operativo de {4} ({5} un año antes)."
+ },
+ "313a4379e0c1": {
+  "en": "Capex, 9 mo",
+  "t": "Capex, 9 meses"
  },
  "35f1795a8b99": {
   "en": "Interest on the cart loan",
@@ -183,9 +219,17 @@
   "en": "Help from tariff refunds",
   "t": "Ayuda de los reembolsos de aranceles"
  },
+ "3f42073f42b7": {
+  "en": "SpaceX’s Q3 capex was {0}× its revenue and it guided {1}–{2} for Q4. In August a capex jump, plus the first lockup release on August 6, sank the stock {3} in a day; in October, guidance far above expectations lifted it.",
+  "t": "El capex del Q3 de SpaceX fue {0}× sus ingresos y proyectó {1}–{2} para el Q4. En agosto, un salto del capex, más la primera liberación del periodo de bloqueo el 6 de agosto, hundió la acción un {3} en un día; en octubre, unas proyecciones muy por encima de lo esperado la subieron."
+ },
  "3fa1c76946ef": {
   "en": "Next-quarter gross margin guide",
   "t": "Proyección de margen bruto del próximo trimestre"
+ },
+ "4170ababb980": {
+  "en": "Below the line: tax, net income and EPS",
+  "t": "Debajo de la línea: impuestos, utilidad neta y UPA"
  },
  "42ed8ebdaf3b": {
   "en": "{0} about {1} the next day",
@@ -207,9 +251,17 @@
   "en": "{0}, July to September 2026, three months ended {1}",
   "t": "{0}, julio a septiembre de 2026, tres meses terminados el {1}"
  },
+ "47107aea3e12": {
+  "en": "A new grinder: {0}.",
+  "t": "Un molino nuevo: {0}."
+ },
  "47728c7e5dcd": {
   "en": "not reported for this period",
   "t": "no reportado para este periodo"
+ },
+ "47b2d57694de": {
+  "en": "Meet Hoppy’s Coffee Cart",
+  "t": "Conoce el carrito de café de Hoppy"
  },
  "48178a0887f2": {
   "en": "Gross margin: {0} minus about {1} point ≈ {2}, {3} the {4} of a year earlier. Apple’s December guide ({5}% to {6}%) is lower still, mainly because of memory costs.",
@@ -219,9 +271,21 @@
   "en": "Tax (20%)",
   "t": "Impuestos (20 %)"
  },
+ "4a4088d09d4b": {
+  "en": "sales · the top line",
+  "t": "ventas · la línea superior"
+ },
  "4b34da1b0e75": {
   "en": "Other income added {0} (Apple had guided about {1}). Tax took {2}, a {3} rate vs {4} a year earlier and the roughly {5}% Apple had guided. Net income rose {6} to <b>{7}</b>. Diluted EPS rose {8} to <b>{9}</b>, faster than profit, because buybacks cut the diluted share count {10} to {11} billion. The cash side of those buybacks is in <a href=\"#l-rc-apple-cash\">Apple’s cash flow</a>.",
   "t": "Los otros ingresos sumaron {0} (Apple había proyectado cerca de {1}). Los impuestos se llevaron {2}, una tasa de {3} frente a {4} un año antes y al cerca de {5} % que había proyectado Apple. La utilidad neta subió {6} a <b>{7}</b>. La UPA diluida subió {8} a <b>{9}</b>, más rápido que la utilidad, porque las recompras redujeron el número de acciones diluidas {10} a {11} mil millones. El lado del efectivo de esas recompras está en <a href=\"#l-rc-apple-cash\">el flujo de caja de Apple</a>."
+ },
+ "4d834f9f15a6": {
+  "en": "Operating cash, 9 mo",
+  "t": "Efectivo operativo, 9 meses"
+ },
+ "5117c1fa7d58": {
+  "en": "Adjusted numbers, one-time items, segments and cash",
+  "t": "Números ajustados, partidas de una sola vez, segmentos y efectivo"
  },
  "51802ba8fa25": {
   "en": "Next ›",
@@ -287,6 +351,10 @@
   "en": "<b>Cost of sales</b>: what it cost to make exactly what was sold. Revenue minus cost of sales is <b>gross profit</b>; divide it by revenue for the <b>gross margin</b> (Hoppy’s 60%, Apple {0}).",
   "t": "El <b>costo de ventas</b>: lo que costó fabricar exactamente lo que se vendió. Los ingresos menos el costo de ventas son la <b>utilidad bruta</b>; divídela entre los ingresos para obtener el <b>margen bruto</b> (Hoppy 60 %, Apple {0})."
  },
+ "608d72ed466f": {
+  "en": "What each line meant for the stock",
+  "t": "Qué significó cada línea para la acción"
+ },
  "626458c64258": {
   "en": "Figures in millions exactly as reported: 109,417 means $109.4 billion. Change shows % for like-signed values and the difference otherwise; pts = percentage points. Ratios and lines marked computed are FiredBunny’s math. ",
   "t": "Cifras en millones exactamente como se reportaron: 109,417 significa US$109.400 millones. El cambio muestra el % para valores del mismo signo y la diferencia en los demás casos; pts = puntos porcentuales. Los indicadores y las líneas marcadas como calculadas son cuentas de FiredBunny. "
@@ -302,6 +370,14 @@
  "6a32caba075c": {
   "en": "Last June: {0} − {1} = {2}.",
   "t": "El junio pasado: {0} − {1} = {2}."
+ },
+ "6bc286614893": {
+  "en": "Line · tap for meaning",
+  "t": "Línea · toca para ver el significado"
+ },
+ "6ccb60071be8": {
+  "en": "Categories",
+  "t": "Categorías"
  },
  "6d501f0c771d": {
   "en": "Treating adjusted EBITDA as profit. In Q2 2026 SpaceX showed positive $3.5 billion on its own adjusted EBITDA measure in a quarter with a $541 million GAAP net loss.",
@@ -347,6 +423,22 @@
   "en": "New recipes, barista training (R&amp;D)",
   "t": "Recetas nuevas, formación de baristas (investigación y desarrollo)"
  },
+ "76ac575035b9": {
+  "en": "Cash spent on long-lasting things during one quarter.",
+  "t": "El efectivo gastado en cosas que duran durante un trimestre."
+ },
+ "76c3519e688a": {
+  "en": "Capex by quarter",
+  "t": "Capex por trimestre"
+ },
+ "772c8533bf65": {
+  "en": "Decode Apple’s quarter in six steps",
+  "t": "Descifra el trimestre de Apple en seis pasos"
+ },
+ "786a18565734": {
+  "en": "Two reports, one pattern",
+  "t": "Dos informes, un patrón"
+ },
  "7949045087da": {
   "en": "{0} {1}: where each sales dollar went",
   "t": "{0} {1}: a dónde fue cada dólar de ventas"
@@ -363,9 +455,25 @@
   "en": "Every earnings word decoded with a coffee cart, then Apple and SpaceX.",
   "t": "Cada palabra de los resultados explicada con un carrito de café, y luego con Apple y SpaceX."
  },
+ "7be5e5ddd054": {
+  "en": "The cash the business brings in from operations minus what it spends on long-lasting things (capex). It is what is left for dividends, buybacks or paying down debt.",
+  "t": "El efectivo que trae el negocio de sus operaciones menos lo que gasta en cosas que duran (capex). Es lo que queda para dividendos, recompras o pagar deudas."
+ },
+ "7cdee23ac09d": {
+  "en": "June 2026 qtr",
+  "t": "Trim. jun. 2026"
+ },
+ "7d7c4e9b4e42": {
+  "en": "At Apple, ",
+  "t": "En Apple, "
+ },
  "7da3734b6d27": {
   "en": "Basic EPS",
   "t": "UPA básica"
+ },
+ "7dd6f0793467": {
+  "en": "A year earlier: {0} a share on {1}M shares. Analysts expected about {2}–{3}.",
+  "t": "Un año antes: {0} por acción sobre {1} millones de acciones. Los analistas esperaban cerca de {2}–{3}."
  },
  "7eaaaa369bd9": {
   "en": "{0}, up {1} from {2}. Products {3} ({4}), Services {5} ({6}). Analysts expected about {7}; Apple’s own July guide implied {8}–{9} (our math).",
@@ -382,6 +490,10 @@
  "81276066caf8": {
   "en": "<b>Guidance</b> for the December quarter: {0}% to {1}% growth (about {2} to {3}, our math) vs about {4}% hoped for; Services {5}% to {6}% vs about {7}%; and a {8}% to {9}% gross margin vs about {10}%, mainly because of memory costs. Apple still expects its best revenue quarter ever.",
   "t": "<b>Proyecciones</b> para el trimestre de diciembre: crecimiento del {0} % al {1} % (cerca de {2} a {3}, cálculo nuestro) frente a cerca del {4} % esperado; servicios del {5} % al {6} % frente a cerca del {7} %; y un margen bruto del {8} % al {9} % frente a cerca del {10} %, sobre todo por los costos de memoria. Apple todavía espera su mejor trimestre de ingresos de la historia."
+ },
+ "82177387063b": {
+  "en": "Negative free cash flow means the company must keep raising money or spend its savings. SpaceX guided fourth-quarter capex of {0}–{1}, up from {2} in Q3.",
+  "t": "Un flujo de caja libre negativo significa que la empresa tiene que seguir consiguiendo dinero o gastar sus ahorros. SpaceX proyectó un capex del cuarto trimestre de {0}–{1}, frente a {2} en el Q3."
  },
  "82c92fb2213d": {
   "en": "Financing",
@@ -406,6 +518,10 @@
  "87cf09804ed9": {
   "en": "$ billions",
   "t": "US$ miles de millones"
+ },
+ "88fdfb9cdd53": {
+  "en": "{0} ÷ {1}M diluted shares = {2}",
+  "t": "{0} ÷ {1} millones de acciones diluidas = {2}"
  },
  "89b5ad36c46e": {
   "en": "Beans, milk, cups (cost of sales)",
@@ -443,6 +559,18 @@
   "en": "July 30",
   "t": "30 de julio"
  },
+ "90f51eeab014": {
+  "en": "Net sales",
+  "t": "Ventas netas"
+ },
+ "91652e85abed": {
+  "en": "Compared with what? YoY, QoQ and fiscal quarters",
+  "t": "¿Comparado con qué? Año contra año, trimestre contra trimestre y trimestres fiscales"
+ },
+ "92053c6d4c94": {
+  "en": "When the lines turn red, and back to black",
+  "t": "Cuando las líneas se ponen en rojo, y vuelven al negro"
+ },
  "93b00617e855": {
   "en": "SpaceX’s previous quarter shows a loss. In Q2 2026, its first report as a public company, revenue was $7.8 billion and the gross margin 55.3%, but research and other operating costs were bigger than gross profit. That is an <b>operating loss</b>: −$143 million. After interest and tax the <b>net loss</b> was −$541 million, or −$0.09 per share.",
   "t": "El trimestre anterior de SpaceX muestra una pérdida. En el 2.º trimestre de 2026, su primer informe como empresa en bolsa, los ingresos fueron de US$7.800 millones y el margen bruto del 55,3 %, pero la investigación y otros costos operativos fueron más grandes que la utilidad bruta. Eso es una <b>pérdida operativa</b>: −US$143 millones. Después de intereses e impuestos, la <b>pérdida neta</b> fue de −US$541 millones, o −US$0,09 por acción."
@@ -455,9 +583,17 @@
   "en": "Income before taxes",
   "t": "Utilidad antes de impuestos"
  },
+ "96e36825b3cd": {
+  "en": "Apple’s September 2026 quarter sales were {0} higher than a year earlier and {1} higher than the June quarter. Which number shows the real growth?",
+  "t": "Las ventas del trimestre de septiembre de 2026 de Apple fueron {0} más altas que un año antes y {1} más altas que las del trimestre de junio. ¿Qué número muestra el crecimiento real?"
+ },
  "977d3d7a0bc4": {
   "en": "Hoppy’s Coffee Cart: June {0} up {1} {2} to {3}; {4} widens to {5}; {6} {7}; {8} {9}, or {10} of {11} vs {12}; {13} {14}.",
   "t": "El carrito de café de Hoppy: junio {0}, sube {1} {2} a {3}; el {4} se amplía a {5}; {6} {7}; {8} {9}, o {10} de {11} frente a {12}; {13} {14}."
+ },
+ "98230da2f61f": {
+  "en": "Operating plus investing plus financing cash flow.",
+  "t": "El flujo de caja de operación más el de inversión más el de financiación."
  },
  "991e5a6bdd94": {
   "en": "<b>Part of the beat was temporary</b>: {0} of tariff refunds, so the underlying beat was about {1} cents (FiredBunny’s math, assuming the consensus did not include the refunds).",
@@ -470,6 +606,10 @@
  "993880aaeb76": {
   "en": "Apple’s latest reported quarter as of November 2026 is its <b>fiscal Q4 2026</b>: the three months from July to September, ended September 26, 2026, which also closes Apple’s fiscal year. Results came out on November 2, 2026, after the market closed, on John Ternus’s first earnings call as CEO (he took over from Tim Cook on September 1). It was a September-quarter record: revenue {0}, net income {1} and diluted EPS {2}. For the whole of fiscal 2026, revenue was {3} ({4}) and EPS {5} ({6}). The June quarter, the previous one, is the contrast all through this lesson. If the words are new, start with <a href=\"#l-rc-words\">earnings words in plain English</a>.",
   "t": "El último trimestre reportado de Apple a noviembre de 2026 es su <b>4.º trimestre fiscal de 2026</b>: los tres meses de julio a septiembre, terminados el 26 de septiembre de 2026, que también cierran el año fiscal de Apple. Los resultados salieron el 2 de noviembre de 2026, después del cierre del mercado, en la primera llamada de resultados de John Ternus como CEO (reemplazó a Tim Cook el 1 de septiembre). Fue un récord para un trimestre de septiembre: ingresos de {0}, utilidad neta de {1} y UPA diluida de {2}. Para todo el año fiscal 2026, los ingresos fueron de {3} ({4}) y la UPA de {5} ({6}). El trimestre de junio, el anterior, es el contraste a lo largo de toda esta lección. Si las palabras son nuevas, empieza por <a href=\"#l-rc-words\">las palabras de los resultados en lenguaje sencillo</a>."
+ },
+ "9b39e47a7442": {
+  "en": "Apple’s September-quarter gross margin was {0}, including about {1} point from temporary tariff refunds. A year earlier it was {2}. What happened to the underlying margin?",
+  "t": "El margen bruto del trimestre de septiembre de Apple fue del {0}, incluido cerca de {1} punto de reembolsos temporales de aranceles. Un año antes era del {2}. ¿Qué le pasó al margen de fondo?"
  },
  "9ce21eac3f08": {
   "en": "All the money customers paid for what the company sold in the period, before any cost comes out. It is the first line of the income statement, so people call it the top line.",
@@ -511,6 +651,10 @@
   "en": "Every earnings report uses the same few words. To learn them, picture one small business: Hoppy’s Coffee Cart. Here is its June next to last June. Apple’s income statement has the very same lines, just with much bigger numbers. New to the three reports? Start with <a href=\"#l-statements\">the three statements</a>.",
   "t": "Todos los informes de resultados usan las mismas pocas palabras. Para aprenderlas, imagina un negocio pequeño: el carrito de café de Hoppy. Aquí está su junio al lado del junio pasado. El estado de resultados de Apple tiene exactamente las mismas líneas, solo que con números mucho más grandes. ¿Nuevo con los tres informes? Empieza por <a href=\"#l-statements\">los tres estados financieros</a>."
  },
+ "a8b22459f4df": {
+  "en": "Free cash flow, 9 mo",
+  "t": "Flujo de caja libre, 9 meses"
+ },
  "a913c5947c04": {
   "en": ", closing at ",
   "t": ", y cerró en "
@@ -523,6 +667,10 @@
   "en": "Split net income across the shares and you get <b>EPS</b>. Headlines quote <b>diluted EPS</b>, which also counts shares promised to employees: Apple {0}.",
   "t": "Reparte la utilidad neta entre las acciones y obtienes la <b>UPA</b>. Los titulares citan la <b>UPA diluida</b>, que también cuenta las acciones prometidas a los empleados: Apple {0}."
  },
+ "addb696e1572": {
+  "en": "Last June",
+  "t": "El junio pasado"
+ },
  "aead945bb5c4": {
   "en": "Provision for income taxes",
   "t": "Provisión para impuesto de renta"
@@ -530,6 +678,10 @@
  "aefcd2460b82": {
   "en": "Compare balance sheet with",
   "t": "Comparar el balance con"
+ },
+ "b1fb67c61f23": {
+  "en": "Strip out the tariff refund",
+  "t": "Quita el reembolso de aranceles"
  },
  "b24981385cdc": {
   "en": "{0} vs {1}–{2}",
@@ -571,6 +723,10 @@
   "en": "Apple turned {0} of sales into {1} of profit: {2} cents per dollar.",
   "t": "Apple convirtió {0} de ventas en {1} de utilidad: {2} centavos por dólar."
  },
+ "c1bef5c3c491": {
+  "en": "Spending and operating income",
+  "t": "Gasto y utilidad operativa"
+ },
  "c2578d6a38e6": {
   "en": "Sales and growth",
   "t": "Ventas y crecimiento"
@@ -579,9 +735,17 @@
   "en": "Total net sales",
   "t": "Ventas netas totales"
  },
+ "c6ff7765723e": {
+  "en": "Q3 capex ÷ revenue",
+  "t": "Capex del Q3 ÷ ingresos"
+ },
  "c8842d59aa70": {
   "en": "<b>Net income</b>",
   "t": "<b>Utilidad neta</b>"
+ },
+ "c8def9d8e144": {
+  "en": "This June",
+  "t": "Este junio"
  },
  "cc8586953895": {
   "en": "The stock closed at {0} on November 2 and {1}. Hear how the call unfolded in <a href=\"#l-rc-apple-call\">Apple’s earnings call, explained</a>, and see the math in <a href=\"#l-rc-price\">how earnings move the stock price</a>. For options traders, that kind of gap is why <a href=\"#l-iv-crush\">IV crush</a> and position size matter around earnings.",
@@ -599,6 +763,10 @@
   "en": "Calling a quarter a boom or a slowdown from QoQ alone. Apple’s sales rose {0} from June to September mostly because new iPhones launch in September; the fair test is the same quarter a year earlier ({1}).",
   "t": "Llamar a un trimestre auge o desaceleración solo con la comparación trimestral. Las ventas de Apple subieron {0} de junio a septiembre sobre todo porque los nuevos iPhone salen en septiembre; la prueba justa es el mismo trimestre un año antes ({1})."
  },
+ "d00747a80b72": {
+  "en": "Links the cash flow statement to the cash line on the balance sheet.",
+  "t": "Amarra el estado de flujos de efectivo con la línea de efectivo del balance."
+ },
  "d02745eb6f38": {
   "en": "Top line: revenue was {0} vs {1} a year earlier. ({2} − {3}) ÷ {4} = {5} YoY. Against the June quarter’s {6} it is {7} QoQ: new iPhones make September a little bigger than June.",
   "t": "Primera línea: los ingresos fueron de {0} frente a {1} un año antes. ({2} − {3}) ÷ {4} = {5} interanual. Frente a los {6} del trimestre de junio es {7} trimestral: los nuevos iPhone hacen que septiembre sea un poco más grande que junio."
@@ -607,9 +775,21 @@
   "en": "Shares used: diluted",
   "t": "Acciones usadas: diluidas"
  },
+ "d19158ed1420": {
+  "en": "Remove tariff refund",
+  "t": "Quitar el reembolso de aranceles"
+ },
  "d19d09ded320": {
   "en": "<b>Operating income</b>",
   "t": "<b>Utilidad operativa</b>"
+ },
+ "d1ad9badfb7a": {
+  "en": "Expectations: consensus, beat, miss and guidance",
+  "t": "Expectativas: consenso, superar, quedar por debajo y proyecciones"
+ },
+ "d3016488b725": {
+  "en": "Capex in earlier 2026 quarters",
+  "t": "Capex de los trimestres anteriores de 2026"
  },
  "d3bbb0959e62": {
   "en": "Read a results headline in this order: revenue against the consensus, EPS against the consensus, then guidance. The third one usually decides the next day.",
@@ -627,6 +807,10 @@
   "en": "Stock the next day",
   "t": "La acción al día siguiente"
  },
+ "d59f3b775852": {
+  "en": "Margins, memory and the tariff refund",
+  "t": "Márgenes, memoria y el reembolso de aranceles"
+ },
  "d61efb30dcbb": {
   "en": "Bottom line: {0} + {1} other income − {2} tax = {3}. Divided by {4} diluted shares, that is {5} of EPS.",
   "t": "Última línea: {0} + {1} de otros ingresos − {2} de impuestos = {3}. Dividido entre {4} acciones diluidas, eso es {5} de UPA."
@@ -642,6 +826,14 @@
  "da198866baa1": {
   "en": "Always read adjusted numbers and one-time items next to the GAAP line.",
   "t": "Lee siempre los números ajustados y las partidas únicas al lado de la línea GAAP."
+ },
+ "da983b8da363": {
+  "en": "9 months to Sep 2025",
+  "t": "9 meses hasta sep. de 2025"
+ },
+ "db926c6c2b7e": {
+  "en": "Nine months to September 30 (totals as published)",
+  "t": "Nueve meses hasta el 30 de septiembre (totales como se publicaron)"
  },
  "dc2246792c35": {
   "en": "nine months to September 30, 2026 (SpaceX reports cash flow year to date)",
@@ -667,6 +859,10 @@
   "en": "Example to read",
   "t": "Ejemplo para leer"
  },
+ "e204584dd6bd": {
+  "en": "Nine months to September 2026. Most of the capex went to Super Intelligence computing capacity ({0} in Q3 alone), paid for with IPO money ({1} raised) and debt.",
+  "t": "Nueve meses hasta septiembre de 2026. La mayor parte del capex fue a capacidad de cómputo de Super Intelligence ({0} solo en el Q3), pagada con el dinero de la OPI ({1} recaudados) y deuda."
+ },
  "e23bb676405e": {
   "en": "A <b>fiscal year</b> is a company’s own accounting year. Apple’s ends in late September, so October to December is its fiscal Q1 and July to September 2026 is <b>fiscal Q4 2026</b>, the last quarter of its fiscal year. SpaceX uses the calendar year, so the very same months are its Q3 2026. These are the latest reported quarters as of November 2026: SpaceX reported on October 20 and Apple on November 2. Apple usually reports its December quarter in late January.",
   "t": "Un <b>año fiscal</b> es el año contable propio de una empresa. El de Apple termina a finales de septiembre, así que octubre a diciembre es su 1.er trimestre fiscal y julio a septiembre de 2026 es su <b>4.º trimestre fiscal de 2026</b>, el último trimestre de su año fiscal. SpaceX usa el año calendario, así que esos mismos meses son su 3.er trimestre de 2026. Son los últimos trimestres reportados a noviembre de 2026: SpaceX reportó el 20 de octubre y Apple el 2 de noviembre. Apple por lo general reporta su trimestre de diciembre a finales de enero."
@@ -691,6 +887,10 @@
   "en": "<b>GAAP</b> numbers follow the official rules. <b>Adjusted</b> (non-GAAP) numbers leave some costs out. <b>EBITDA</b> skips interest, taxes, depreciation and amortization. In Q3 2026 SpaceX showed positive $8.8 billion on its own adjusted EBITDA measure, double its $4.4 billion GAAP net income; <a href=\"#l-rc-spacex\">the SpaceX lesson</a> goes deeper.",
   "t": "Los números <b>GAAP</b> siguen las reglas oficiales. Los números <b>ajustados</b> (no GAAP) dejan por fuera algunos costos. El <b>EBITDA</b> se salta los intereses, los impuestos, la depreciación y la amortización. En el 3.er trimestre de 2026 SpaceX mostró un positivo de US$8.800 millones según su propia medida de EBITDA ajustado, el doble de su utilidad neta GAAP de US$4.400 millones; <a href=\"#l-rc-spacex\">la lección de SpaceX</a> va más a fondo."
  },
+ "e9ca27923fe8": {
+  "en": "Per $1 of sales",
+  "t": "Por cada US$1 de ventas"
+ },
  "eaa547dc2caf": {
   "en": "≈{0} pt, {1}",
   "t": "≈{0} pt, {1}"
@@ -699,6 +899,14 @@
   "en": "Running costs and operating profit",
   "t": "Gastos de funcionamiento y utilidad operativa"
  },
+ "efd2a732436e": {
+  "en": "<a href=\"#l-rc-price\">Price ≈ EPS × P/E</a>. A higher EPS than expected raises what each share is worth, as long as investors keep paying the same multiple.",
+  "t": "<a href=\"#l-rc-price\">Precio ≈ UPA × P/U</a>. Una UPA más alta de lo esperado sube lo que vale cada acción, siempre que los inversionistas sigan pagando el mismo múltiplo."
+ },
+ "f07526c1ff44": {
+  "en": "The income statement, top to bottom",
+  "t": "El estado de resultados, de arriba abajo"
+ },
  "f317c96df15f": {
   "en": "Gross margin (gross profit)",
   "t": "Margen bruto (utilidad bruta)"
@@ -706,6 +914,10 @@
  "f36dfb4c5f3a": {
   "en": "Assuming sales growth flows straight to profit. Operating expenses grew {0}, so operating income grew only {1} on {2} sales growth.",
   "t": "Suponer que el crecimiento de las ventas pasa directo a la utilidad. Los gastos operativos crecieron {0}, así que la utilidad operativa creció solo {1} con un crecimiento de ventas de {2}."
+ },
+ "f3ef823bd852": {
+  "en": "The engine for everything else: capex, dividends, buybacks.",
+  "t": "El motor de todo lo demás: capex, dividendos, recompras."
  },
  "f54220ea4cf7": {
   "en": "¢ per $1",
@@ -727,6 +939,10 @@
   "en": "Mixing up fiscal and calendar quarters. Apple’s fiscal Q4 is July to September; its fiscal Q1 is the holiday quarter.",
   "t": "Confundir los trimestres fiscales con los del calendario. El 4.º trimestre fiscal de Apple es julio a septiembre; su 1.er trimestre fiscal es el trimestre de fin de año."
  },
+ "f762bc48922b": {
+  "en": "Net income divided by the number of shares: your slice of the profit for each share you own.",
+  "t": "La utilidad neta dividida entre el número de acciones: tu tajada de la utilidad por cada acción que tienes."
+ },
  "f9484a2ec378": {
   "en": "Against the {0} consensus, the beat shrinks from {1} cents to {2} cents (our math, assuming the consensus did not include the refunds).",
   "t": "Frente al consenso de {0}, la sorpresa se encoge de {1} centavos a {2} centavos (cálculo nuestro, suponiendo que el consenso no incluía los reembolsos)."
@@ -734,6 +950,10 @@
  "fbdec080ffde": {
   "en": "≈{0} pts, {1}",
   "t": "≈{0} pts, {1}"
+ },
+ "fc201e3ca080": {
+  "en": "A year ago",
+  "t": "Hace un año"
  },
  "fd91b3cc1b4b": {
   "en": "Breakdown",
