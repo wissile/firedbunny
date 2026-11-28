@@ -11,6 +11,10 @@
   "en": "A big city with beaches and cheap public transport.",
   "t": "Una ciudad grande con playas y transporte público barato."
  },
+ "05ad46ac37e4": {
+  "en": "Value lost per year",
+  "t": "Valor perdido por año"
+ },
  "0b645d1b6599": {
   "en": "Fuel",
   "t": "Combustible"
@@ -51,6 +55,10 @@
   "en": "Pick a home to edit its price; tap a bar to switch. Value lost is the average yearly drop in resale value over the years you keep it, assumed at 10% a year for a van, 13% for a trailer and truck and 15% for a motorhome: the hidden rent of a vehicle home. Insurance, repairs, internet and campsite prices are rough estimates, not quotes. Food, health insurance and fun are the same for every option, so they are left out.",
   "t": "Escoge una vivienda para editar su precio; toca una barra para cambiar. El valor perdido es la caída anual promedio del valor de reventa durante los años que la conservas, supuesta en un 10 % al año para una van, un 13 % para un tráiler con camioneta y un 15 % para una casa rodante: el arriendo oculto de vivir en un vehículo. Seguro, reparaciones, internet y campings son estimados aproximados, no cotizaciones. La comida, el seguro médico y la diversión son iguales en todas las opciones, así que se dejan por fuera."
  },
+ "1c8642dd81d2": {
+  "en": "A home state on paper",
+  "t": "Un estado de residencia en el papel"
+ },
  "1c9722a02da0": {
   "en": "Insurance ($165), repairs and upkeep (about $175) and internet, mail and phone (about $175) bring the total to about $1,585 a month.",
   "t": "El seguro (US$165), las reparaciones y el mantenimiento (cerca de US$175) y el internet, el correo y el teléfono (cerca de US$175) llevan el total a cerca de US$1.585 al mes."
@@ -62,6 +70,10 @@
  "22390ad11c32": {
   "en": "Paris",
   "t": "París"
+ },
+ "22ac5f1a709f": {
+  "en": "Travel in your FIRE number",
+  "t": "Los viajes en tu número FIRE"
  },
  "2313707a4e5c": {
   "en": "Comfortable",
@@ -78,6 +90,14 @@
  "26a8ec9cf623": {
   "en": "cost per day for your group",
   "t": "costo por día para tu grupo"
+ },
+ "26bef3842b81": {
+  "en": "Trips per year",
+  "t": "Viajes al año"
+ },
+ "26e4285b4075": {
+  "en": "FIRE number, before tax",
+  "t": "Número FIRE, antes de impuestos"
  },
  "2865bfb0acbf": {
   "en": "Moving {0} times a year (about {1} days per place) costs about <b>{2}</b> a year for everything, {3} a month. That replaces rent at home, so compare it with your home budget, not add it on.",
@@ -99,6 +119,10 @@
   "en": "HealthCare.gov: federal poverty level",
   "t": "HealthCare.gov: nivel federal de pobreza (en inglés)"
  },
+ "2dd4e71016ba": {
+  "en": "Round-trip flight, per person",
+  "t": "Vuelo de ida y vuelta, por persona"
+ },
  "2fb2dc0540a4": {
   "en": "US Midwest city",
   "t": "Ciudad del Medio Oeste de EE. UU."
@@ -114,6 +138,10 @@
  "317899741877": {
   "en": "Thailand has retirement visas from age 50 with income or savings rules.",
   "t": "Tailandia tiene visas de jubilación desde los 50 años, con requisitos de ingresos o ahorros."
+ },
+ "31eb3f8944c3": {
+  "en": "Trips from home",
+  "t": "Viajes desde casa"
  },
  "3254a77645c1": {
   "en": "<span class=\"wg-title grow\">Monthly cost of a home on wheels</span>{0}",
@@ -131,6 +159,10 @@
   "en": "Spain taxes residents on worldwide income, including dividends and gains, and the US 0% capital gains band does not cancel that. With $1.25 million invested they fall short once Spanish tax and a weak dollar are added, so they ask a cross-border adviser to add a tax line, plan a three-month trial stay and save one more year.",
   "t": "España cobra impuestos a sus residentes sobre los ingresos mundiales, incluidos dividendos y ganancias, y la franja del 0 % de ganancias de capital de EE. UU. no lo anula. Con US$1,25 millones invertidos se quedan cortos al sumar el impuesto español y un dólar débil, así que le piden a un asesor internacional que agregue una línea de impuestos, planean una estadía de prueba de tres meses y ahorran un año más."
  },
+ "38a4b2ff1cfd": {
+  "en": "Years you keep it",
+  "t": "Años que lo conservas"
+ },
  "3924da27bbb3": {
   "en": "The flight is spread over more days and monthly rentals are discounted",
   "t": "El vuelo se reparte entre más días y los arriendos mensuales tienen descuento"
@@ -138,6 +170,10 @@
  "397ad8e12e8e": {
   "en": "Rent first, for a few months, before you commit.",
   "t": "Arrienda primero, unos meses, antes de comprometerte."
+ },
+ "39e434390149": {
+  "en": "What really drives the bill",
+  "t": "Lo que de verdad mueve la cuenta"
  },
  "3a7814ea21b2": {
   "en": "Trips from home add to your budget; full-time travel replaces housing.",
@@ -150,6 +186,10 @@
  "3ec64f51a907": {
   "en": "{0} trip{1} of {2} days cost about <b>{3}</b> a year on top of your home costs, which adds <b>{4}</b> to your FIRE number. A day on a 5-day trip costs {5}; on a month-long stay it falls to {6}.",
   "t": "{0} viaje{1} de {2} días cuestan cerca de <b>{3}</b> al año además de los costos de tu casa, lo que suma <b>{4}</b> a tu número FIRE. Un día en un viaje de 5 días cuesta {5}; en una estadía de un mes baja a {6}."
+ },
+ "3ee63d54bf83": {
+  "en": "Travel per year",
+  "t": "Viajes al año"
  },
  "433836906ff1": {
   "en": "Same life, three places: about $3.4 million, $1.9 million or $1.1 million before tax. Housing, health cover and the host country’s taxes make most of the difference.",
@@ -167,6 +207,10 @@
   "en": "Expatistan: cost of living in San Francisco",
   "t": "Expatistan: costo de vida en San Francisco (en inglés)"
  },
+ "473ef543de7d": {
+  "en": "Four years in a used van",
+  "t": "Cuatro años en una van usada"
+ },
  "47b673f49a1f": {
   "en": "<b>Medellín</b>, Colombia: about $2,300 to $2,750.",
   "t": "<b>Medellín</b>, Colombia: entre US$2.300 y US$2.750, más o menos."
@@ -174,6 +218,18 @@
  "4b142ac83dac": {
   "en": "<b>Food, local transport and activities</b>, often the biggest line.",
   "t": "<b>Comida, transporte local y actividades</b>, a menudo la línea más grande."
+ },
+ "4b45bd052111": {
+  "en": "Full time",
+  "t": "Tiempo completo"
+ },
+ "4b4feea91e83": {
+  "en": "Where you sleep",
+  "t": "Dónde duermes"
+ },
+ "4c93e810183c": {
+  "en": "Rent or buy abroad?",
+  "t": "¿Arrendar o comprar en el exterior?"
  },
  "4cb18279acfe": {
   "en": "Budget for a life of travel",
@@ -215,6 +271,10 @@
   "en": "Europe",
   "t": "Europa"
  },
+ "57e96a00ecae": {
+  "en": "Fuel price per gallon",
+  "t": "Precio del combustible por galón"
+ },
  "58ae594b3de4": {
   "en": "Budgeting flights and hotels but not daily spending, which is often the biggest line.",
   "t": "Presupuestar vuelos y hoteles pero no el gasto diario, que a menudo es la línea más grande."
@@ -227,6 +287,18 @@
   "en": "<b>Bali</b>, Indonesia: about $1,750 to $2,150.",
   "t": "<b>Bali</b>, Indonesia: entre US$1.750 y US$2.150, más o menos."
  },
+ "5fb2d1d9b711": {
+  "en": "Per $1,000 a year",
+  "t": "Por cada US$1.000 al año"
+ },
+ "5fcc6a4af11a": {
+  "en": "Two ways to travel",
+  "t": "Dos formas de viajar"
+ },
+ "613b5b7c93a5": {
+  "en": "Three short trips or one long stay",
+  "t": "Tres viajes cortos o una estadía larga"
+ },
  "624719e4428d": {
   "en": "Travel costs fall fast the longer you stay in each place. Budget travel as a yearly line, then multiply it by 25.",
   "t": "Los costos de viaje bajan rápido entre más tiempo te quedes en cada lugar. Presupuesta los viajes como una línea anual y luego multiplícala por 25."
@@ -235,9 +307,21 @@
   "en": "<b>Flights home</b> for holidays, weddings and aging parents.",
   "t": "<b>Vuelos a casa</b> para festividades, matrimonios y padres que envejecen."
  },
+ "642d99b303e6": {
+  "en": "Fuel and miles",
+  "t": "Combustible y millas"
+ },
  "6459e854a241": {
   "en": "Valencia",
   "t": "Valencia"
+ },
+ "658c16bc5d53": {
+  "en": "At a 4% withdrawal rate, how much does cutting spending by $1,000 a month lower your FIRE number?",
+  "t": "Con una tasa de retiro del 4 %, ¿cuánto baja tu número FIRE si recortas el gasto en US$1.000 al mes?"
+ },
+ "668b76ac2b42": {
+  "en": "Rough couple budgets, October 2026",
+  "t": "Presupuestos aproximados de una pareja, octubre de 2026"
  },
  "68a5aefb2bb0": {
   "en": "Flights: 3 trips × 2 people × $700 = $4,200.",
@@ -271,6 +355,10 @@
   "en": "Every $1,000 a year of travel needs about $25,000 invested at a 4% withdrawal rate. Many retirees travel most in their first active years and less later, so some keep a separate travel fund for the early years instead of raising their spending forever. Pay with a card with no foreign transaction fee and always pay in local currency (<a href=\"#l-travel-money\">Travel money with no foreign fees</a>).",
   "t": "Cada US$1.000 al año de viajes necesita cerca de US$25.000 invertidos con una tasa de retiro del 4 %. Muchos jubilados viajan más en sus primeros años activos y menos después, así que algunos mantienen un fondo de viajes aparte para los primeros años en vez de subir su gasto para siempre. Paga con una tarjeta sin comisión por transacciones en el exterior y paga siempre en moneda local (<a href=\"#l-travel-money\">Dinero para viajar sin comisiones en el exterior</a>)."
  },
+ "7176bca0694c": {
+  "en": "% cheaper",
+  "t": "% más barato"
+ },
  "71c6c161f377": {
   "en": "Mexico City or Mérida",
   "t": "Ciudad de México o Mérida"
@@ -295,9 +383,17 @@
   "en": "The non-lucrative visa needs proof of passive income and Spanish private health insurance.",
   "t": "La visa no lucrativa exige demostrar ingresos pasivos y tener un seguro médico privado español."
  },
+ "79fc372dc790": {
+  "en": "Good to know",
+  "t": "Bueno saber"
+ },
  "7a0842456334": {
   "en": "Trailer + truck",
   "t": "Tráiler + camioneta"
+ },
+ "7a150facdc93": {
+  "en": "Taxes travel with you",
+  "t": "Los impuestos viajan contigo"
  },
  "7a6206bf83a7": {
   "en": "Van, RV, trailer or house?",
@@ -314,6 +410,10 @@
  "7eb634f5bce1": {
   "en": "Van life, US",
   "t": "Vida en van, EE. UU."
+ },
+ "7ee7222c4c81": {
+  "en": "Which cost do new van-lifers most often forget?",
+  "t": "¿Qué costo olvidan más a menudo quienes empiezan a vivir en una van?"
  },
  "7f17f9896d85": {
   "en": "<span class=\"wg-title grow\">Your travel year</span>{0}",
@@ -339,6 +439,10 @@
   "en": "The FIRE numbers here are before tax. Moving abroad does not end US taxes: as a citizen you file a US return wherever you live. Your new country will usually tax you as a resident too, often on worldwide dividends, interest and gains, and the US 0% capital gains band does nothing to reduce that foreign tax. Build a host-country tax line into your budget with a cross-border tax adviser, and read <a href=\"#l-us-tax-abroad\">US taxes follow you abroad</a> and <a href=\"#l-treaty-france\">the France example</a>. Inside the US, moving to a state with no income tax is a smaller but simpler win.",
   "t": "Los números FIRE de aquí son antes de impuestos. Mudarte al exterior no acaba con los impuestos de EE. UU.: como ciudadano, presentas una declaración en EE. UU. vivas donde vivas. Tu nuevo país por lo general también te cobrará impuestos como residente, a menudo sobre dividendos, intereses y ganancias mundiales, y la franja del 0 % de ganancias de capital de EE. UU. no reduce en nada ese impuesto extranjero. Incluye en tu presupuesto una línea de impuestos del país de destino con un asesor tributario internacional, y lee <a href=\"#l-us-tax-abroad\">Los impuestos de EE. UU. te siguen al exterior</a> y <a href=\"#l-treaty-france\">el ejemplo de Francia</a>. Dentro de EE. UU., mudarte a un estado sin impuesto de renta es una ganancia más pequeña pero más sencilla."
  },
+ "87dd063e149f": {
+  "en": "Why slow travel is cheaper",
+  "t": "Por qué viajar despacio sale más barato"
+ },
  "882cedc71a3f": {
   "en": "Mail-forwarding service",
   "t": "Servicio de reenvío de correo"
@@ -351,6 +455,14 @@
   "en": "Rough ranges reported by full-timers, not quotes: a used van about $30,000 to $70,000; a new professional van build about $80,000 to $200,000 or more; a travel trailer about $20,000 to $60,000, plus a truck big enough to tow it, which can cost as much again; large Class A motorhomes from about $100,000 to well over $500,000. Trailers and motorhomes often lose 20% to 30% of their value in the first few years, so a lightly used one can be the best buy.",
   "t": "Rangos aproximados que reportan quienes viven así de tiempo completo en EE. UU., no cotizaciones: una van usada, entre US$30.000 y US$70.000; una van nueva adaptada por profesionales, entre US$80.000 y US$200.000 o más; un tráiler de viaje, entre US$20.000 y US$60.000, más una camioneta capaz de remolcarlo, que puede costar otro tanto; las casas rodantes grandes Clase A, desde cerca de US$100.000 hasta mucho más de US$500.000. Los tráileres y las casas rodantes a menudo pierden entre el 20 % y el 30 % de su valor en los primeros años, así que una poco usada puede ser la mejor compra."
  },
+ "89e09ee393a3": {
+  "en": "One couple, three places",
+  "t": "Una pareja, tres lugares"
+ },
+ "8a2c80241fad": {
+  "en": "Days per trip",
+  "t": "Días por viaje"
+ },
  "8ad36d7fd505": {
   "en": "Trip insurance",
   "t": "Seguro de viaje"
@@ -359,9 +471,17 @@
   "en": "Staying weeks or months in each place instead of days, which lowers costs and stress.",
   "t": "Quedarse semanas o meses en cada lugar en vez de días, lo que baja los costos y el estrés."
  },
+ "8bd9be681a4c": {
+  "en": "Plan the exit",
+  "t": "Planea la salida"
+ },
  "8c364896178b": {
   "en": "Switch between trips from home and full-time travel, then drag the dot to change how long you stay in each place.",
   "t": "Cambia entre viajes desde casa y viajar de tiempo completo, y luego arrastra el punto para cambiar cuánto tiempo te quedas en cada lugar."
+ },
+ "8d23a9f0f784": {
+  "en": "FIRE number, 4%",
+  "t": "Número FIRE, 4 %"
  },
  "8e77f19f746f": {
   "en": "<span class=\"wg-title grow\">Same life, different place</span>\n        {0}\n        {1}",
@@ -370,6 +490,14 @@
  "8fe1ccb47ba1": {
   "en": "Staying longer in one place saves about $4,000 a year, or about $100,000 off the FIRE number, for the same number of days away.",
   "t": "Quedarse más tiempo en un lugar ahorra cerca de US$4.000 al año, o cerca de US$100.000 menos en el número FIRE, por el mismo número de días fuera."
+ },
+ "906a4e634fc9": {
+  "en": "Nomad health insurance, per person a month",
+  "t": "Seguro médico para nómadas, por persona al mes"
+ },
+ "908656d2d9a8": {
+  "en": "Subsidy, MAGI $42K",
+  "t": "Subsidio, MAGI de US$42.000"
  },
  "915f5554c20c": {
   "en": "Numbeo: cost of living in Valencia (October 2026)",
@@ -403,6 +531,14 @@
   "en": "Style",
   "t": "Estilo"
  },
+ "99d8aa45c448": {
+  "en": "Flight between places, per person",
+  "t": "Vuelo entre lugares, por persona"
+ },
+ "99e7a8df7bd2": {
+  "en": "Why does a day of travel cost less on a month-long stay than on a 5-day trip?",
+  "t": "¿Por qué un día de viaje cuesta menos en una estadía de un mes que en un viaje de 5 días?"
+ },
  "9a2837440c4b": {
   "en": "Housing and health cover decide most of the gap between places.",
   "t": "La vivienda y la cobertura de salud deciden la mayor parte de la diferencia entre lugares."
@@ -415,9 +551,25 @@
   "en": "About $12,000",
   "t": "Cerca de US$12.000"
  },
+ "9e6a714e001d": {
+  "en": "Monthly rent",
+  "t": "Arriendo mensual"
+ },
+ "9fc93acaa44f": {
+  "en": "Solo",
+  "t": "Solo"
+ },
  "9fcfac0c0309": {
   "en": "Before local tax: as a resident you will usually owe tax here on worldwide dividends, interest and gains, on top of filing in the US. See <a href=\"#l-us-tax-abroad\">US taxes follow you abroad</a>.",
   "t": "Antes de impuestos locales: como residente, por lo general deberás impuestos aquí sobre dividendos, intereses y ganancias mundiales, además de declarar en EE. UU. Mira <a href=\"#l-us-tax-abroad\">Los impuestos de EE. UU. te siguen al exterior</a>."
+ },
+ "a0d4b8dfc4ae": {
+  "en": "Miles per year",
+  "t": "Millas al año"
+ },
+ "a0dfed0fd189": {
+  "en": "Flight home, per person",
+  "t": "Vuelo a casa, por persona"
  },
  "a11622095572": {
   "en": "<b>Memberships</b> and friends’ driveways fill the gaps.",
@@ -426,6 +578,14 @@
  "a1669cd222ee": {
   "en": "Assuming Medicare or a US health plan covers you abroad. It usually does not, so you need travel or international health insurance.",
   "t": "Suponer que Medicare o un plan de salud de EE. UU. te cubre en el exterior. Por lo general no, así que necesitas un seguro de viaje o un seguro médico internacional."
+ },
+ "a173e725607d": {
+  "en": "Asia",
+  "t": "Asia"
+ },
+ "a17d40295555": {
+  "en": "Mid-range",
+  "t": "Gama media"
  },
  "a393f834a3d3": {
   "en": "No repair fund. A breakdown can cost thousands and leave you paying for a hotel while you wait.",
@@ -467,6 +627,10 @@
   "en": "<b>Housing</b> is the biggest line almost everywhere, and the one that changes most between places.",
   "t": "La <b>vivienda</b> es la línea más grande casi en todas partes, y la que más cambia de un lugar a otro."
  },
+ "addc1e6fce10": {
+  "en": "What geographic arbitrage means",
+  "t": "Qué significa el arbitraje geográfico"
+ },
  "ae593621312d": {
   "en": "Slow travel",
   "t": "Viajar despacio"
@@ -475,6 +639,14 @@
   "en": "Cost per day of travel by length of stay, and your yearly travel cost split into flights, lodging, daily costs and insurance",
   "t": "Costo por día de viaje según la duración de la estadía, y tu costo anual de viajes dividido en vuelos, alojamiento, gastos diarios y seguro"
  },
+ "afdc30c5e84e": {
+  "en": "The lines to budget",
+  "t": "Las líneas que hay que presupuestar"
+ },
+ "b21bc692732c": {
+  "en": "Purchase price",
+  "t": "Precio de compra"
+ },
  "b368e863f260": {
   "en": "A small-town rental with one car runs about <b>{0}</b> a month for housing and getting around. {1}",
   "t": "Un arriendo en un pueblo con un carro cuesta cerca de <b>{0}</b> al mes en vivienda y transporte. {1}"
@@ -482,6 +654,14 @@
  "b41a4f72836c": {
   "en": "Tap a bar to see the breakdown. Housing, food, transport and fun are rough October 2026 figures for a couple renting a one-bedroom (Numbeo; Expatistan for San Francisco); comfortable and fat lifestyles scale them up. Health cover abroad, flights home and visa costs are estimates. \"Full price\" US cover is an unsubsidized marketplace plan for two people in their 50s (estimate). The subsidy case assumes a couple’s MAGI (modified adjusted gross income) near $42,300, twice the poverty line, so under 2026 rules they pay about 6.6% of it, about $230 a month; at $80,000 of MAGI they would pay about $664. All figures are before income tax: abroad, residents usually owe local tax on worldwide dividends, interest and gains, and the US 0% capital gains band does not cancel it. Your costs will differ.",
   "t": "Toca una barra para ver el desglose. Vivienda, comida, transporte y diversión son cifras aproximadas de octubre de 2026 para una pareja que arrienda un apartamento de una habitación (Numbeo; Expatistan para San Francisco); los estilos de vida cómodo y holgado las escalan hacia arriba. La cobertura de salud en el exterior, los vuelos a casa y los costos de visa son estimados. La cobertura de EE. UU. a \"precio completo\" es un plan del mercado sin subsidio para dos personas de 50 y pico años (estimado). El caso con subsidio supone un MAGI (ingreso bruto ajustado modificado) de la pareja cerca de US$42.300, el doble de la línea de pobreza, así que con las reglas de 2026 pagan cerca del 6,6 % de eso, unos US$230 al mes; con US$80.000 de MAGI pagarían cerca de US$664. Todas las cifras son antes de impuesto de renta: en el exterior, los residentes por lo general deben impuesto local sobre dividendos, intereses y ganancias mundiales, y la franja del 0 % de ganancias de capital de EE. UU. no lo anula. Tus costos serán distintos."
+ },
+ "b725af9cb74c": {
+  "en": "Flights home per year",
+  "t": "Vuelos a casa al año"
+ },
+ "b780bc5db9d0": {
+  "en": "Health cover when you are away",
+  "t": "La cobertura de salud cuando estás fuera"
  },
  "bad1f0a1d0b4": {
   "en": "A home on wheels swaps rent for fuel, campsites, repairs and lost value. It is cheaper only if you buy used and drive slowly.",
@@ -495,9 +675,17 @@
   "en": "days in each place",
   "t": "días en cada lugar"
  },
+ "c0995340ad61": {
+  "en": "Adds to FIRE number",
+  "t": "Suma al número FIRE"
+ },
  "c182d17fa764": {
   "en": "<b>Chiang Mai</b>, Thailand: about $1,400 to $1,550.",
   "t": "<b>Chiang Mai</b>, Tailandia: entre US$1.400 y US$1.550, más o menos."
+ },
+ "c18994deeafa": {
+  "en": "Latin America",
+  "t": "América Latina"
  },
  "c2b9fc4f5466": {
   "en": "<b>Trips from a home base</b> come on top of your normal costs: rent or a mortgage keeps running while you are away. <b>Full-time travel</b> replaces housing, so compare it with your whole home budget instead of adding it on.",
@@ -551,6 +739,10 @@
   "en": "<b>Valencia</b>, Spain: about $2,700 to $3,050.",
   "t": "<b>Valencia</b>, España: entre US$2.700 y US$3.050, más o menos."
  },
+ "ccccfff305eb": {
+  "en": "Places per year",
+  "t": "Lugares al año"
+ },
  "ce02c701a4c7": {
   "en": "Motorhome",
   "t": "Casa rodante"
@@ -579,13 +771,29 @@
   "en": "Add a host-country tax line: the numbers here are before tax.",
   "t": "Agrega una línea de impuestos del país de destino: los números de aquí son antes de impuestos."
  },
+ "d5876dbe600b": {
+  "en": "Dollar vs local money",
+  "t": "Dólar frente a la moneda local"
+ },
  "d6e11a884cfa": {
   "en": "Food gets cheaper the longer you stay",
   "t": "La comida se vuelve más barata entre más tiempo te quedes"
  },
+ "d8853bf70306": {
+  "en": "Full-time travel",
+  "t": "Viajar de tiempo completo"
+ },
+ "dcf75191c585": {
+  "en": "Children",
+  "t": "Hijos"
+ },
  "de60d6da94b6": {
   "en": "Budget insurance and flights home as their own lines.",
   "t": "Presupuesta el seguro y los vuelos a casa como líneas propias."
+ },
+ "e0b7f0826b16": {
+  "en": "Per day, whole group",
+  "t": "Por día, todo el grupo"
  },
  "e23dec0fb3bc": {
   "en": "A couple in their early 50s compares the same comfortable life in three places, at a 4% withdrawal rate.",
@@ -602,6 +810,10 @@
  "e4f62d9b527b": {
   "en": "Moving costs money. At 17 miles per gallon and $3.30 a gallon, 10,000 miles a year is about $160 a month of fuel; a motorhome at 8 mpg burns more than twice that. The cheapest nomads move slowly and stay in one area for weeks.",
   "t": "Moverse cuesta dinero. A 17 millas por galón y US$3,30 el galón, 10.000 millas al año son cerca de US$160 al mes de combustible; una casa rodante a 8 millas por galón quema más del doble. Los nómadas más baratos se mueven despacio y se quedan semanas en una misma zona."
+ },
+ "e6ab7982fa5d": {
+  "en": "Baseline",
+  "t": "Punto de partida"
  },
  "e738415798e7": {
   "en": "Insurance is free after 30 days",
@@ -627,13 +839,33 @@
   "en": "<b>Costa Rica</b> (San José area): about $2,750 to $2,950.",
   "t": "<b>Costa Rica</b> (zona de San José): entre US$2.750 y US$2.950, más o menos."
  },
+ "ee25123c21f0": {
+  "en": "What the vehicle costs",
+  "t": "Lo que cuesta el vehículo"
+ },
  "ee3536163e03": {
   "en": "Escapees RV Club: choosing a domicile",
   "t": "Escapees RV Club: cómo escoger un domicilio (en inglés)"
  },
+ "ef3d0e842019": {
+  "en": "Try before you move",
+  "t": "Prueba antes de mudarte"
+ },
+ "ef46a0c6dc7e": {
+  "en": "Nights in paid campsites",
+  "t": "Noches en campings pagos"
+ },
  "f0cf08daaf2a": {
   "en": "A couple plans three two-week trips a year, mid-range, with $700 round-trip flights each.",
   "t": "Una pareja planea tres viajes de dos semanas al año, de gama media, con vuelos de ida y vuelta de US$700 cada uno."
+ },
+ "f16ce0591290": {
+  "en": "Health insurance on the road",
+  "t": "Seguro médico en la carretera"
+ },
+ "f194836ed97a": {
+  "en": "Number vs US big city",
+  "t": "Número frente a una gran ciudad de EE. UU."
  },
  "f2afe9686aa2": {
   "en": "What a home on wheels really costs, and where you legally live.",
@@ -647,6 +879,10 @@
   "en": "Bali",
   "t": "Bali"
  },
+ "f4cfc474fa56": {
+  "en": "Cheaper",
+  "t": "Más barato"
+ },
  "f5a24face70c": {
   "en": "Medellín",
   "t": "Medellín"
@@ -655,9 +891,17 @@
   "en": "Travellers",
   "t": "Viajeros"
  },
+ "f72d5fc628ba": {
+  "en": "Comfort",
+  "t": "Comodidad"
+ },
  "f8d4a2668520": {
   "en": "Your domicile state decides your taxes, license, insurance and health plan network.",
   "t": "Tu estado de domicilio decide tus impuestos, tu licencia, tu seguro y la red de tu plan de salud."
+ },
+ "f95345282f1c": {
+  "en": "The hidden rent: lost value",
+  "t": "El arriendo oculto: el valor perdido"
  },
  "f9939651907a": {
   "en": "Keep a repair fund and a plan for when you stop.",
@@ -666,6 +910,10 @@
  "f9e60b508698": {
   "en": "Travel mode",
   "t": "Forma de viajar"
+ },
+ "fda7418bd688": {
+  "en": "What cost-of-living sites miss",
+  "t": "Lo que se les escapa a los sitios de costo de vida"
  },
  "fea3290aa140": {
   "en": "Buying a new $150,000 build for a lifestyle you have not tried. Rent one for a few weeks first.",

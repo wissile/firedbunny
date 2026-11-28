@@ -3,6 +3,14 @@
   "en": "Costa Rica",
   "t": "Costa Rica"
  },
+ "20a8df9b7603": {
+  "en": "Spain",
+  "t": "España"
+ },
+ "4d8c039f257a": {
+  "en": "Risky",
+  "t": "Riesgosa"
+ },
  "52996fa554f2": {
   "en": "Household",
   "t": "Hogar"
@@ -10,6 +18,18 @@
  "550c3b0bd8d9": {
   "en": "Example household",
   "t": "Hogar de ejemplo"
+ },
+ "7504720b50f0": {
+  "en": "About even",
+  "t": "Más o menos igual"
+ },
+ "a2b7c120c93a": {
+  "en": "Thailand",
+  "t": "Tailandia"
+ },
+ "dd1186892a2f": {
+  "en": "Single",
+  "t": "Soltero"
  },
  "fd3246e8eba1": {
   "en": "Example person",

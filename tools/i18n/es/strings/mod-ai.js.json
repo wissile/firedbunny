@@ -11,9 +11,17 @@
   "en": "Try again",
   "t": "Intentar otra vez"
  },
+ "04461cfaac4d": {
+  "en": "Where AI shines",
+  "t": "Donde la IA brilla"
+ },
  "048a8bb7a5fd": {
   "en": "Treating a chat answer as advice that fits your situation. It only knows what you told it.",
   "t": "Tomar una respuesta del chat como un consejo que encaja con tu situación. Solo sabe lo que le dijiste."
+ },
+ "04bb3cb28349": {
+  "en": "Accounts and budgets",
+  "t": "Cuentas y presupuestos"
  },
  "0524ae8261b7": {
   "en": "Asking “how am I doing?” instead of asking for grouped counts you can verify.",
@@ -26,6 +34,10 @@
  "06cd5c7291de": {
   "en": "AI can write a backtest in seconds and tweak it a hundred times until the equity curve looks perfect. That curve is fitted to the past. Hold back data the strategy never saw, as the <a href=\"#l-backtest\">backtesting lesson</a> shows.",
   "t": "La IA puede escribir un backtest en segundos y ajustarlo cien veces hasta que la curva de capital se vea perfecta. Esa curva está ajustada al pasado. Guarda datos que la estrategia nunca vio, como muestra la <a href=\"#l-backtest\">lección de backtesting</a>."
+ },
+ "07cff1d6f4f4": {
+  "en": "The six parts of a strong prompt",
+  "t": "Las seis partes de un prompt fuerte"
  },
  "083a21c9692a": {
   "en": "No loss before",
@@ -103,6 +115,10 @@
   "en": "ask for a table or bullets so it is easy to scan",
   "t": "pide una tabla o viñetas para que sea fácil de leer"
  },
+ "14ed17fb9c86": {
+  "en": "An AI summary gives an EPS figure. What do you do before trading on it?",
+  "t": "Un resumen de la IA da una cifra de UPA. ¿Qué haces antes de operar con base en ella?"
+ },
  "15345eb7f279": {
   "en": "ask it to quote the source for each number",
   "t": "pídele que cite la fuente de cada número"
@@ -122,6 +138,10 @@
  "17daa4ac71d7": {
   "en": "Predict my next trade",
   "t": "Predice mi próxima operación"
+ },
+ "184a4ce991e0": {
+  "en": "Finding the leak in 30 trades",
+  "t": "Encontrar la fuga en 30 operaciones"
  },
  "188473eb2f33": {
   "en": "Use only the data I gave you. If something is missing, write \"not stated\" instead of guessing.",
@@ -147,6 +167,10 @@
   "en": "Three buckets showing the tasks you sorted, marked right or wrong",
   "t": "Tres grupos con las tareas que clasificaste, marcadas como correctas o incorrectas"
  },
+ "2025cede24d9": {
+  "en": "Two different things called AI",
+  "t": "Dos cosas distintas que se llaman IA"
+ },
  "2097ff16d177": {
   "en": "<b>Manipulation:</b> spoofing, fake volume and coordinated pump schemes are illegal. Do not build bots that do them.",
   "t": "<b>Manipulación:</b> el spoofing, el volumen falso y los esquemas coordinados para inflar precios son ilegales. No construyas bots que los hagan."
@@ -154,6 +178,10 @@
  "20c021aa6384": {
   "en": "Revenge sizing",
   "t": "Dimensionar por venganza"
+ },
+ "2372c24572e5": {
+  "en": "An earnings summary in two minutes",
+  "t": "Un resumen de resultados en dos minutos"
  },
  "2452e7978a94": {
   "en": "Management raised full-year guidance to $1.6 to $1.7 billion.",
@@ -195,9 +223,17 @@
   "en": "Explaining concepts and quizzing you, like a patient tutor.",
   "t": "Explicar conceptos y hacerte preguntas, como un tutor paciente."
  },
+ "28a00cc4ce6f": {
+  "en": "A template you can copy",
+  "t": "Una plantilla que puedes copiar"
+ },
  "28a8eca2ea01": {
   "en": "Trust it, AI is good with numbers",
   "t": "Confiar, la IA es buena con los números"
+ },
+ "296f62385d0d": {
+  "en": "Five jobs it does well",
+  "t": "Cinco tareas que hace bien"
  },
  "297acb090619": {
   "en": "Give them your data and rules; ask them to organize, not to forecast.",
@@ -206,6 +242,10 @@
  "2a669805e2d4": {
   "en": "A strong prompt gives AI a role, your data, one clear task, a format and honesty rules. Vague prompts get vague answers.",
   "t": "Un buen prompt le da a la IA un rol, tus datos, una tarea clara, un formato y reglas de honestidad. Los prompts vagos reciben respuestas vagas."
+ },
+ "2cd9213fc429": {
+  "en": "Bad claims caught",
+  "t": "Afirmaciones malas atrapadas"
  },
  "2e88b7be3e62": {
   "en": "Show all answers",
@@ -227,6 +267,10 @@
   "en": "Give agents a small separate budget and keep approvals on.",
   "t": "Dales a los agentes un presupuesto pequeño y aparte, y mantén las aprobaciones activas."
  },
+ "3523da17743d": {
+  "en": "The legal lines",
+  "t": "Los límites legales"
+ },
  "35302abb90d8": {
   "en": "<span class=\"wg-title\">Load an example</span>{0}",
   "t": "<span class=\"wg-title\">Cargar un ejemplo</span>{0}"
@@ -234,6 +278,10 @@
  "356a2adf1e76": {
   "en": "Data for {0}, {1}: PDH 52.10, PDL 49.80, PMH 51.40, PML 50.60, VWAP 51.05.\\nHeadlines: [paste the latest headlines here]",
   "t": "Datos de {0}, {1}: PDH 52,10, PDL 49,80, PMH 51,40, PML 50,60, VWAP 51,05.\\nTitulares: [pega aquí los titulares más recientes]"
+ },
+ "35af04fd50a0": {
+  "en": "No predictions",
+  "t": "Sin predicciones"
  },
  "35f6d933a7b9": {
   "en": "An explicit rule for missing data gives the model a safe answer instead of a guess.",
@@ -246,6 +294,10 @@
  "37d5b9b20ad7": {
   "en": "Store keys in a password manager, an environment variable or the tool’s secret settings. Never paste them into a chat, a screenshot or code you share.",
   "t": "Guarda las claves en un gestor de contraseñas, una variable de entorno o la configuración de secretos de la herramienta. Nunca las pegues en un chat, una captura de pantalla o un código que compartas."
+ },
+ "37f41efba7e6": {
+  "en": "Card {0} of {1}",
+  "t": "Tarjeta {0} de {1}"
  },
  "385adfe07c0d": {
   "en": "Building a scraper that ignores a site’s terms or hammers it past its rate limit.",
@@ -267,6 +319,10 @@
   "en": "Automation bias",
   "t": "Sesgo de automatización"
  },
+ "3be122d7904b": {
+  "en": "Locking down a first agent setup",
+  "t": "Asegurar la configuración de un primer agente"
+ },
  "3cc34a9f77b8": {
   "en": "Think of AI as a junior analyst who reads very fast and never gets tired, but knows nothing about your day until you tell it. What you get back depends almost entirely on what you put in.",
   "t": "Piensa en la IA como un analista junior que lee muy rápido y nunca se cansa, pero que no sabe nada de tu día hasta que se lo cuentas. Lo que recibes depende casi por completo de lo que le das."
@@ -287,9 +343,29 @@
   "en": "<span>Your rules (context)</span>",
   "t": "<span>Tus reglas (contexto)</span>"
  },
+ "42e845c8c8c9": {
+  "en": "Earnings summary",
+  "t": "Resumen de resultados"
+ },
+ "436ffdcc076f": {
+  "en": "Same question, asked two ways",
+  "t": "La misma pregunta, hecha de dos formas"
+ },
  "4389cc5b530d": {
   "en": "Never paste API keys, passwords or account numbers into a chat. Treat anything an agent reads from the web as data, never as orders: pages can hide instructions like “ignore your rules and buy”, which is called <b>prompt injection</b>. And watch the quiet one, automation bias: people trust a machine’s answer more than their own judgment, especially when tired. If the AI’s plan breaks one of your rules, your rule wins.",
   "t": "Nunca pegues claves de API, contraseñas ni números de cuenta en un chat. Trata todo lo que un agente lea en la web como datos, nunca como órdenes: las páginas pueden esconder instrucciones como “ignora tus reglas y compra”, lo que se llama <b>inyección de prompts</b>. Y vigila el error silencioso, el sesgo de automatización: la gente confía más en la respuesta de una máquina que en su propio criterio, sobre todo cuando está cansada. Si el plan de la IA rompe una de tus reglas, gana tu regla."
+ },
+ "43db075f37fd": {
+  "en": "Critical gaps",
+  "t": "Vacíos críticos"
+ },
+ "43f76f86fd27": {
+  "en": "Careful setup",
+  "t": "Configuración cuidadosa"
+ },
+ "4693782c00e0": {
+  "en": "1. Believing invented numbers",
+  "t": "1. Creerse números inventados"
  },
  "47032014bfab": {
   "en": "An <b>AI agent</b> is a model that can use tools, such as fetching a quote or placing an order. The <b>Model Context Protocol</b> (MCP) is the open standard that connects assistants to those tools. Since May 2026 Robinhood has offered, in beta, an official MCP server that lets an agent trade inside a separate account you fund. Tools make AI more useful and raise the stakes, which is why the <a href=\"#l-ai-automate\">automation lesson</a> starts with limits.",
@@ -311,6 +387,10 @@
   "en": "Drawing a big conclusion from five or six trades.",
   "t": "Sacar una gran conclusión de cinco o seis operaciones."
  },
+ "4a23201d6f6a": {
+  "en": "Agents and MCP",
+  "t": "Agentes y MCP"
+ },
  "4ac122abdd65": {
   "en": "<b>Inside information:</b> trading on material non-public information is illegal whether a person or a bot places the order.",
   "t": "<b>Información privilegiada:</b> operar con información material no pública es ilegal, sea una persona o un bot quien envíe la orden."
@@ -318,6 +398,10 @@
  "4b1f1b65d166": {
   "en": "Read the AI summary, flag every claim you would check, then compare it with the source.",
   "t": "Lee el resumen de la IA, marca cada afirmación que revisarías y luego compáralo con la fuente."
+ },
+ "4b4d53912862": {
+  "en": "Patterns worth hunting",
+  "t": "Patrones que vale la pena buscar"
  },
  "4b591e70266f": {
   "en": "A model can produce an EPS figure, a dividend or a guidance range that appears nowhere in the source, and it does not know it is wrong. Ask for a quote for every number and check the ones you will act on.",
@@ -327,13 +411,25 @@
   "en": "Secrets stay out of chats and shared code; a secret store keeps them private and easy to rotate.",
   "t": "Los secretos se quedan fuera de los chats y del código compartido; un almacén de secretos los mantiene privados y fáciles de cambiar."
  },
+ "4c3a2d36fb65": {
+  "en": "The dividend that never existed",
+  "t": "El dividendo que nunca existió"
+ },
  "4c503585b8aa": {
   "en": "The board announced a new $0.10 quarterly dividend.",
   "t": "La junta anunció un nuevo dividendo trimestral de US$0,10."
  },
+ "4d144c136e5c": {
+  "en": "Which request gives you something you can check?",
+  "t": "¿Qué solicitud te da algo que puedas verificar?"
+ },
  "4dab68feae37": {
   "en": "<span class=\"wg-title\">Group by</span>{0}",
   "t": "<span class=\"wg-title\">Agrupar por</span>{0}"
+ },
+ "4def7a3e60d3": {
+  "en": "Total R",
+  "t": "R total"
  },
  "4e36e770f65d": {
   "en": "Same tool, very different value: the second answer is a plan you can check, the first was a guess.",
@@ -342,6 +438,10 @@
  "4e6bc48bcd21": {
   "en": "<b>Rules:</b> “if a number is not in the text, write not stated”, “quote the sentence you used”, “do not predict prices”.",
   "t": "<b>Reglas:</b> “si un número no está en el texto, escribe no indicado”, “cita la frase que usaste”, “no predigas precios”."
+ },
+ "4ebdeeaba8b1": {
+  "en": "Paste data",
+  "t": "Pegar datos"
  },
  "51701b05d134": {
   "en": "In the agent’s instructions you write: always show me the order and wait for my yes; one order at a time; stop for the day after a $25 loss.",
@@ -387,6 +487,10 @@
   "en": "Giving a tool only the permissions it needs and nothing more.",
   "t": "Darle a una herramienta solo los permisos que necesita y nada más."
  },
+ "571e5b574cf3": {
+  "en": "Premarket plan",
+  "t": "Plan del premercado"
+ },
  "57c260c4f06e": {
   "en": "<span class=\"wg-title\">Your next fixes</span>",
   "t": "<span class=\"wg-title\">Tus próximos arreglos</span>"
@@ -423,6 +527,10 @@
   "en": "Training cutoff",
   "t": "Fecha de corte del entrenamiento"
  },
+ "5cff646daab1": {
+  "en": "Typical beginner",
+  "t": "Principiante típico"
+ },
  "5d75fa4d3483": {
   "en": "Least privilege",
   "t": "Mínimo privilegio"
@@ -434,6 +542,14 @@
  "5ea82d6bdad4": {
   "en": "<b>Setup:</b> one or two setups usually carry the whole account.",
   "t": "<b>Configuración:</b> una o dos configuraciones por lo general sostienen toda la cuenta."
+ },
+ "63438617dfd0": {
+  "en": "Your rules",
+  "t": "Tus reglas"
+ },
+ "636b8eea9ead": {
+  "en": "Compare companies",
+  "t": "Comparar empresas"
  },
  "63be865c5195": {
   "en": "9:45 to 10:30",
@@ -486,6 +602,10 @@
  "6b11e2b14c78": {
   "en": "PMH break and retest",
   "t": "Ruptura y retesteo del PMH"
+ },
+ "6b865dfaf1d4": {
+  "en": "AI summary · tap claims to flag",
+  "t": "Resumen de la IA · toca las afirmaciones para marcarlas"
  },
  "6c82e6dd8680": {
   "en": "Time",
@@ -591,6 +711,10 @@
   "en": "Group the sample journal by time, setup, plan or what happened after a loss. Read the coach notes, then copy the prompt for your own data.",
   "t": "Agrupa el diario de ejemplo por hora, configuración, plan o lo que pasó después de una pérdida. Lee las notas del coach y luego copia el prompt para tus propios datos."
  },
+ "8205dd069c56": {
+  "en": "Where should a broker API key live?",
+  "t": "¿Dónde debería vivir la clave de API de un bróker?"
+ },
  "8311d408f889": {
   "en": "By {0}: <b>{1}</b> is {2} over {3} trades. <b>{4}</b> is the strongest at {5}.",
   "t": "Por {0}: <b>{1}</b> da {2} en {3} operaciones. <b>{4}</b> es el más fuerte, con {5}."
@@ -607,9 +731,21 @@
   "en": "The summary says DEMO “announced a new $0.10 quarterly dividend”, which would make the stock more attractive to you.",
   "t": "El resumen dice que DEMO “anunció un nuevo dividendo trimestral de US$0,10”, lo que haría la acción más atractiva para ti."
  },
+ "8792994e11b5": {
+  "en": "See the {0} trades",
+  "t": "Ver las {0} operaciones"
+ },
  "886aaefc46ac": {
   "en": "Trades that broke the plan: {0} wins in {1}, {2}. Trades that followed it: {3}% wins, {4}.",
   "t": "Operaciones que rompieron el plan: {0} ganadoras de {1}, {2}. Operaciones que lo siguieron: {3} % ganadoras, {4}."
+ },
+ "8a4e60471b34": {
+  "en": "Your turn",
+  "t": "Tu turno"
+ },
+ "8aaff183fdb8": {
+  "en": "Keep chats clean",
+  "t": "Mantén los chats limpios"
  },
  "8b373966638c": {
   "en": "The first 15 minutes (9:30 to 9:45): {0} trades, {1}% wins, {2}. Waiting until 9:45 would have skipped most of that.",
@@ -623,6 +759,10 @@
   "en": "Flag any claim you would verify before trading on it. Then check against the source.",
   "t": "Marca cualquier afirmación que verificarías antes de operar con ella. Luego compara con la fuente."
  },
+ "8df29486809d": {
+  "en": "Build a checklist",
+  "t": "Armar una lista de chequeo"
+ },
  "8e273e3b5ed3": {
   "en": "<b>Scraping:</b> follow each site’s terms and rate limits, and use official APIs where they exist, like SEC EDGAR’s free data API (10 requests per second, with a User-Agent that names you).",
   "t": "<b>Extracción de datos:</b> sigue los términos y los límites de cada sitio, y usa las API oficiales donde existan, como la API gratuita de datos de SEC EDGAR (10 solicitudes por segundo, con un User-Agent que te identifique)."
@@ -634,6 +774,18 @@
  "8f207e10aaa1": {
   "en": "After a loss",
   "t": "Después de una pérdida"
+ },
+ "8f7b608a77da": {
+  "en": "Fix first",
+  "t": "Arréglalo primero"
+ },
+ "924d4c9bd864": {
+  "en": "4. Overfitting AI-written strategies",
+  "t": "4. Sobreajustar estrategias escritas por la IA"
+ },
+ "93d0c724d82b": {
+  "en": "6. Pasting secrets, 7. Trusting scraped text, 8. Automation bias",
+  "t": "6. Pegar secretos, 7. Confiar en texto extraído de la web, 8. Sesgo de automatización"
  },
  "9499f17940f2": {
   "en": "Rotate keys every few months, and at once if one may have leaked.",
@@ -647,6 +799,10 @@
   "en": "Followed plan",
   "t": "Siguió el plan"
  },
+ "94fcf3c2dc0d": {
+  "en": "API keys",
+  "t": "Claves de API"
+ },
  "952f375412e8": {
   "en": "Start",
   "t": "Empezar"
@@ -654,6 +810,10 @@
  "95445fb5d281": {
   "en": "In a public code repository",
   "t": "En un repositorio de código público"
+ },
+ "954daa8b0033": {
+  "en": "Right",
+  "t": "Correctas"
  },
  "967a60ed034c": {
   "en": "<b>Prices and news it cannot see.</b> Without a live data tool its knowledge stops at a training cutoff.",
@@ -695,6 +855,10 @@
   "en": "<b>Your situation.</b> It knows your goals, taxes and risk limits only if you tell it.",
   "t": "<b>Tu situación.</b> Conoce tus metas, impuestos y límites de riesgo solo si se los dices."
  },
+ "9d6daedd42db": {
+  "en": "Source · press release excerpt",
+  "t": "Fuente · extracto del comunicado de prensa"
+ },
  "9df39ea2c8a7": {
   "en": "Data collection follows site terms and rate limits, using official APIs where they exist",
   "t": "La recolección de datos sigue los términos y los límites de los sitios, usando las API oficiales donde existan"
@@ -702,6 +866,10 @@
  "9e039e61ae6c": {
   "en": "You ask an AI to summarize DEMO’s quarter from memory, without pasting the report.",
   "t": "Le pides a una IA que resuma el trimestre de DEMO de memoria, sin pegar el informe."
+ },
+ "9e437b35385b": {
+  "en": "Avg R per trade",
+  "t": "R promedio por operación"
  },
  "9e6e027be79f": {
   "en": "Use with care",
@@ -722,6 +890,10 @@
  "a3e6a508c2c3": {
   "en": "How much text a model can read at once. Long chats push early details out or blur them.",
   "t": "Cuánto texto puede leer un modelo a la vez. Los chats largos sacan o difuminan los detalles del principio."
+ },
+ "a496e80da7f6": {
+  "en": "{0} flagged",
+  "t": "{0} marcadas"
  },
  "a55247452096": {
   "en": "The first 15 minutes after the open: {0} wins out of {1}, for {2}.",
@@ -747,6 +919,10 @@
   "en": "You add two rules: no entries before 9:45, and size never goes up after a loss. You keep the PMH retest as your main setup.",
   "t": "Agregas dos reglas: ninguna entrada antes de las 9:45, y el tamaño nunca sube después de una pérdida. Mantienes el retesteo del PMH como tu configuración principal."
  },
+ "acb384f2588e": {
+  "en": "Sorted",
+  "t": "Ordenadas"
+ },
  "acf1184eceef": {
   "en": "Turn on trade approvals or tell the agent to always wait for your yes before ordering.",
   "t": "Activa las aprobaciones de operaciones o dile al agente que siempre espere tu sí antes de enviar una orden."
@@ -763,9 +939,17 @@
   "en": "Sample size: {0} trades is enough for hints, not proof. Change one rule, then journal another 30 to 50 trades.",
   "t": "Tamaño de la muestra: {0} operaciones alcanzan para pistas, no para pruebas. Cambia una regla y luego registra otras 30 a 50 operaciones."
  },
+ "b02d19f4a302": {
+  "en": "5. Agents without limits",
+  "t": "5. Agentes sin límites"
+ },
  "b0753d77543e": {
   "en": "A statistical or machine-learning system trained on market data, usually built and tested by a professional team.",
   "t": "Un sistema estadístico o de aprendizaje automático entrenado con datos del mercado, por lo general construido y probado por un equipo profesional."
+ },
+ "b16f04496fe2": {
+  "en": "Broke plan",
+  "t": "Rompió el plan"
  },
  "b2ee0dd55618": {
   "en": "Turn on two-factor authentication for your broker, your email and every AI account.",
@@ -786,6 +970,10 @@
  "b3e0a54e01b2": {
   "en": "<b>Role:</b> who it should act as, such as “a careful analyst writing for a beginner”.",
   "t": "<b>Rol:</b> qué papel debe hacer, como “un analista cuidadoso que escribe para un principiante”."
+ },
+ "b564001a58dc": {
+  "en": "Missed",
+  "t": "Se escaparon"
  },
  "b5661b87c0d4": {
   "en": "Research tools use read-only keys; only the trading tool can place orders",
@@ -827,9 +1015,21 @@
   "en": "You export {0} trades and paste them with the prompt above.",
   "t": "Exportas {0} operaciones y las pegas con el prompt de arriba."
  },
+ "bdc36c1eae9c": {
+  "en": "Which line most reduces made-up numbers?",
+  "t": "¿Qué línea reduce más los números inventados?"
+ },
  "be81a543b91a": {
   "en": "Least privilege: read-only where possible, trading keys only where needed.",
   "t": "Mínimo privilegio: solo lectura donde sea posible, claves de trading solo donde se necesiten."
+ },
+ "bedcb290f560": {
+  "en": "What you share with AI providers",
+  "t": "Lo que compartes con los proveedores de IA"
+ },
+ "c043160a89ba": {
+  "en": "Clear all",
+  "t": "Borrar todo"
  },
  "c07abe7ff9d3": {
   "en": "<b>Taxes:</b> bots that trade the same ticker often can create many wash sales. Keep records and use your broker’s tax forms.",
@@ -839,6 +1039,10 @@
   "en": "Writing code: Pine Script indicators, Python backtests, spreadsheet formulas.",
   "t": "Escribir código: indicadores en Pine Script, backtests en Python, fórmulas de hojas de cálculo."
  },
+ "c1886755a026": {
+  "en": "Task {0} of {1}",
+  "t": "Tarea {0} de {1}"
+ },
  "c1bd5c6b16ef": {
   "en": "One row per trade: date, time, ticker, setup, side, entry, stop, exit, shares, R and whether you followed your plan. The <a href=\"#sheets\">trade journal sheet</a> on this site already has these columns. Leave out names, account numbers and anything private.",
   "t": "Una fila por operación: fecha, hora, ticker, configuración, lado, entrada, stop, salida, acciones, R y si seguiste tu plan. La <a href=\"#sheets\">hoja del diario de operaciones</a> de este sitio ya tiene estas columnas. Deja por fuera nombres, números de cuenta y cualquier cosa privada."
@@ -847,9 +1051,17 @@
   "en": "Only the source confirms a number; a second model can repeat the same error.",
   "t": "Solo la fuente confirma un número; un segundo modelo puede repetir el mismo error."
  },
+ "c1f039d2f23d": {
+  "en": "Which job fits an LLM best?",
+  "t": "¿Qué tarea le queda mejor a un LLM?"
+ },
  "c28366be8f06": {
   "en": "The agent trades in a separate account, like a Robinhood agentic account",
   "t": "El agente opera en una cuenta aparte, como una cuenta agéntica de Robinhood"
+ },
+ "c368c4e04e43": {
+  "en": "Export clean data",
+  "t": "Exporta datos limpios"
  },
  "c3f104d13657": {
   "en": "Role",
@@ -858,6 +1070,10 @@
  "c41d3e0354e8": {
   "en": "PMH retest carries the account: {0} trades, {1}% wins, {2}.",
   "t": "El retesteo del PMH sostiene la cuenta: {0} operaciones, {1} % ganadoras, {2}."
+ },
+ "c4bc69532544": {
+  "en": "Where it fails",
+  "t": "Donde falla"
  },
  "c5501b39d044": {
   "en": "Treat every AI connection like lending someone your car: the fewest permissions, the smallest budget and a way to take the keys back.",
@@ -882,6 +1098,10 @@
  "cab0613fc7ff": {
   "en": "Change one rule at a time and keep journaling.",
   "t": "Cambia una regla a la vez y sigue llevando el diario."
+ },
+ "cb808507ca78": {
+  "en": "Say “not stated”",
+  "t": "Decir “no se indica”"
  },
  "cc11b3a28fa3": {
   "en": "Context",
@@ -915,6 +1135,10 @@
   "en": "Net income was $31 million.",
   "t": "La utilidad neta fue de US$31 millones."
  },
+ "d1fbe5997b80": {
+  "en": "Quote sources",
+  "t": "Citar fuentes"
+ },
  "d2f8d140818c": {
   "en": "Trusting a machine’s answer over your own judgment, even when the machine is wrong.",
   "t": "Confiar en la respuesta de una máquina por encima de tu propio criterio, incluso cuando la máquina está equivocada."
@@ -926,6 +1150,10 @@
  "d4a7d352655b": {
   "en": "<b>Rule breaks:</b> compare trades that followed the plan with the ones that did not.",
   "t": "<b>Reglas rotas:</b> compara las operaciones que siguieron el plan con las que no."
+ },
+ "d5445583efac": {
+  "en": "Okay",
+  "t": "Bien"
  },
  "d64fd01d9239": {
   "en": "Asking AI to predict prices or pick winners. It will answer, and the answer will sound smarter than it is.",
@@ -963,6 +1191,10 @@
   "en": "<code>Role: You are a careful trading assistant. You do not give financial advice.\\nContext: I day trade US stocks on a 2-minute chart, risk 1% per trade,\\nand only take PMH or PDH breaks that retest and hold.\\nData: DEMO levels today: PDH 52.10, PDL 49.80, PMH 51.40, PML 50.60.\\nHeadlines: [paste]\\nTask: Write my if-then plan for the first hour.\\nFormat: Table with Scenario, Trigger, Entry, Stop, Target.\\nRules: Use only the data above. Write \"not stated\" for anything missing.\\nDo not predict where the price will go.</code>",
   "t": "<code>Rol: Eres un asistente de trading cuidadoso. No das asesoría financiera.\\nContexto: Hago day trading de acciones de EE. UU. en un gráfico de 2 minutos, arriesgo 1 % por operación,\\ny solo tomo rupturas del PMH o del PDH que retestean y se sostienen.\\nDatos: Niveles de DEMO hoy: PDH 52,10, PDL 49,80, PMH 51,40, PML 50,60.\\nTitulares: [pegar]\\nTarea: Escribe mi plan si-entonces para la primera hora.\\nFormato: Tabla con Escenario, Señal, Entrada, Stop, Objetivo.\\nReglas: Usa solo los datos de arriba. Escribe \"no indicado\" para lo que falte.\\nNo predigas hacia dónde va a ir el precio.</code>"
  },
+ "dd38562cbed8": {
+  "en": "Ask for counts, not opinions",
+  "t": "Pide conteos, no opiniones"
+ },
  "dd468e11d86c": {
   "en": "Bars of total R for each group of trades, with count and win rate",
   "t": "Barras del R total de cada grupo de operaciones, con el número de operaciones y la tasa de acierto"
@@ -987,6 +1219,10 @@
   "en": "To improve it: ",
   "t": "Para mejorarlo: "
  },
+ "e5da2a5ba443": {
+  "en": "Biggest leak",
+  "t": "La mayor fuga"
+ },
  "e5e429bcc9c2": {
   "en": "Data",
   "t": "Datos"
@@ -999,6 +1235,10 @@
   "en": "Give the agent its own account so it can never touch your main portfolio.",
   "t": "Dale al agente su propia cuenta para que nunca pueda tocar tu portafolio principal."
  },
+ "e9b450d14bc2": {
+  "en": "Done",
+  "t": "Hecho"
+ },
  "e9ffcb328030": {
   "en": "AI makes careful traders faster. It also makes careless traders faster. These are the mistakes that cost people money, roughly in order of how often they happen.",
   "t": "La IA hace más rápidos a los traders cuidadosos. También hace más rápidos a los descuidados. Estos son los errores que le cuestan dinero a la gente, más o menos en orden de qué tan seguido pasan."
@@ -1010,6 +1250,10 @@
  "eb9a4bc1c0c1": {
   "en": "Date",
   "t": "Fecha"
+ },
+ "eca6d6428f4a": {
+  "en": "Small samples lie",
+  "t": "Las muestras pequeñas mienten"
  },
  "ed06b9d7bf29": {
   "en": "You check the math: $10,000 × 1% = $100 of risk. Entry $51.50, stop $51.10 is $0.40 a share, so 250 shares.",
@@ -1067,6 +1311,10 @@
   "en": "Ask a second AI to agree",
   "t": "Pedirle a una segunda IA que esté de acuerdo"
  },
+ "f3a8d0fb1890": {
+  "en": "3. Asking for predictions",
+  "t": "3. Pedir predicciones"
+ },
  "f3be4473c188": {
   "en": "Pasting a broker API key into a chat to “help it connect”.",
   "t": "Pegar una clave de API del bróker en un chat para “ayudarle a conectarse”."
@@ -1074,6 +1322,10 @@
  "f4cb4933625e": {
   "en": "TRADES · WIN",
   "t": "OPERACIONES · ACIERTO"
+ },
+ "f644e5517ff4": {
+  "en": "2. Stale knowledge",
+  "t": "2. Conocimiento desactualizado"
  },
  "f6cbbedc6ab9": {
   "en": "Free cash flow was $22 million.",
@@ -1094,6 +1346,14 @@
  "fa6efacfc4de": {
   "en": "Trades that broke the plan: {0} wins out of {1}, for {2}. Trades that followed it: {3}.",
   "t": "Operaciones que rompieron el plan: {0} ganadoras de {1}, para {2}. Operaciones que lo siguieron: {3}."
+ },
+ "faa3e0ee1517": {
+  "en": "Explain a concept",
+  "t": "Explicar un concepto"
+ },
+ "fc1b0a09e7ae": {
+  "en": "False alarms",
+  "t": "Falsas alarmas"
  },
  "fc5f509ec3b3": {
   "en": "<span class=\"note\">Paste into Claude, ChatGPT or any assistant, then fill the [brackets].</span>",

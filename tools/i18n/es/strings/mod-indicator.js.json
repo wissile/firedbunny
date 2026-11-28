@@ -1,4 +1,12 @@
 {
+ "03f32d8a435d": {
+  "en": "Every lesson, <em>on your chart</em>.",
+  "t": "Todas las lecciones, <em>en tu gráfico</em>."
+ },
+ "081d3e8e7c8c": {
+  "en": "VWAP",
+  "t": "VWAP"
+ },
  "0aed4a60a7dd": {
   "en": "Lost premarket low",
   "t": "Perdió el mínimo del premercado (Lost premarket low)"
@@ -14,6 +22,14 @@
  "0c08cb049196": {
   "en": "Breaks on volume",
   "t": "Rupturas con volumen"
+ },
+ "0fa70b4a8be7": {
+  "en": "Install in two minutes",
+  "t": "Instálalo en dos minutos"
+ },
+ "13092874021e": {
+  "en": "Is it a buy and sell system?",
+  "t": "¿Es un sistema de compra y venta?"
  },
  "1364b5019aa4": {
   "en": "Simulated 2-minute chart with the indicator drawn: key levels, VWAP, three EMAs, volume and signal markers",
@@ -39,6 +55,10 @@
   "en": "On, 1.5×",
   "t": "Activado, 1,5×"
  },
+ "2346a18ea300": {
+  "en": "Signals",
+  "t": "Señales"
+ },
  "23712f7bc4f4": {
   "en": "Paste and add",
   "t": "Pega y agrega"
@@ -50,6 +70,10 @@
  "27a01d477203": {
   "en": "Amber",
   "t": "Ámbar"
+ },
+ "2803828380a7": {
+  "en": "Moving averages",
+  "t": "Promedios móviles"
  },
  "2b72ddea9176": {
   "en": "{0}<span>FiredBunny is not affiliated with or endorsed by TradingView. TradingView is a trademark of its owner. The indicator is for education and is not financial advice.</span>",
@@ -74,6 +98,10 @@
  "36c0154f176d": {
   "en": "<span class=\"ip-sym\">DEMO · 2m</span><span class=\"pill acc\">SML Levels</span><span class=\"note\">simulated prices</span><span class=\"grow\"></span>",
   "t": "<span class=\"ip-sym\">DEMO · 2m</span><span class=\"pill acc\">SML Levels</span><span class=\"note\">precios simulados</span><span class=\"grow\"></span>"
+ },
+ "39dfe054fec3": {
+  "en": "Why are the premarket lines empty?",
+  "t": "¿Por qué están vacías las líneas del premercado?"
  },
  "3b4516c76810": {
   "en": "{0}<span>Fast EMA</span>",
@@ -163,6 +191,10 @@
   "en": "Lost previous day low",
   "t": "Perdió el mínimo del día anterior (Lost previous day low)"
  },
+ "71305faeb706": {
+  "en": "Which chart timeframe should I use?",
+  "t": "¿Qué marco temporal del gráfico debería usar?"
+ },
  "73c93ced6415": {
   "en": "<span class=\"tag\" style=\"align-self:flex-start\">Alert {0}</span><span class=\"tile-t\">{1}</span>",
   "t": "<span class=\"tag\" style=\"align-self:flex-start\">Alerta {0}</span><span class=\"tile-t\">{1}</span>"
@@ -191,6 +223,10 @@
   "en": "{0}<span>Medium EMA</span>",
   "t": "{0}<span>EMA media</span>"
  },
+ "905b00561ed5": {
+  "en": "What it draws",
+  "t": "Lo que dibuja"
+ },
  "90e3ef85d8db": {
   "en": "Open the Pine Editor",
   "t": "Abre el Pine Editor"
@@ -206,6 +242,14 @@
  "953de3df0fdf": {
   "en": "Six things from the lessons, in one indicator.",
   "t": "Seis cosas de las lecciones, en un solo indicador."
+ },
+ "96717a16a2c6": {
+  "en": "Alerts you can set",
+  "t": "Alertas que puedes configurar"
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "Preguntas"
  },
  "a17e8115012f": {
   "en": "Fast EMA length",
@@ -243,6 +287,10 @@
   "en": "Paste the script below, press Save, then Add to chart. The levels, VWAP and EMAs appear right away.",
   "t": "Pega el script de abajo, presiona Save y luego Add to chart. Los niveles, el VWAP y las EMA aparecen de inmediato."
  },
+ "b5ea6e814cb6": {
+  "en": "Break up",
+  "t": "Ruptura al alza"
+ },
  "ba451d29cdd1": {
   "en": "Click Pine Editor at the bottom of the chart. Start a new blank indicator and delete the sample code.",
   "t": "Haz clic en Pine Editor en la parte de abajo del gráfico. Empieza un indicador nuevo en blanco y borra el código de ejemplo."
@@ -267,6 +315,10 @@
   "en": "Broke the premarket high on {0}× volume",
   "t": "Rompió el máximo del premercado con {0}× el volumen"
  },
+ "ca032b5844df": {
+  "en": "What it does",
+  "t": "Qué hace"
+ },
  "ca2e729dadb4": {
   "en": "A simulated morning with the indicator on. Flip the settings, press Play the day and watch the alert log fill.",
   "t": "Una mañana simulada con el indicador activado. Cambia la configuración, presiona Reproducir el día y mira cómo se llena el registro de alertas."
@@ -279,6 +331,10 @@
   "en": "Name tags",
   "t": "Etiquetas con nombre"
  },
+ "cd6de0708bd4": {
+  "en": "The Pine Script",
+  "t": "El Pine Script"
+ },
  "ce1c9f8ad986": {
   "en": "Miniature of what the indicator draws",
   "t": "Miniatura de lo que dibuja el indicador"
@@ -290,6 +346,10 @@
  "cfa95629a693": {
   "en": "Broke PMH, 2.4× vol",
   "t": "Rompió el PMH, 2,4× vol."
+ },
+ "d615ebe8a1df": {
+  "en": "See it before you install it",
+  "t": "Míralo antes de instalarlo"
  },
  "d762062b668d": {
   "en": "Broke previous day high",
@@ -311,9 +371,17 @@
   "en": "Works in any browser or the TradingView desktop app.",
   "t": "Funciona en cualquier navegador o en la app de escritorio de TradingView."
  },
+ "e2f188801d2b": {
+  "en": "Strong volume",
+  "t": "Volumen fuerte"
+ },
  "e41b47e2db39": {
   "en": "ALERT · 9:52",
   "t": "ALERTA · 9:52"
+ },
+ "fb449f71834c": {
+  "en": "Setting",
+  "t": "Ajuste"
  },
  "fb5174873e1c": {
   "en": "Click Alert, choose SML Levels as the condition, pick one of the eight alerts and set it to fire once per bar close.",
@@ -322,6 +390,10 @@
  "fb5b04b8b019": {
   "en": "PDH and PDL from the regular session, plus the premarket high and low. Name tags sit on the right edge.",
   "t": "El PDH y el PDL de la sesión regular, más el máximo y el mínimo del premercado. Las etiquetas con nombre van en el borde derecho."
+ },
+ "fc4b91ddd2ab": {
+  "en": "Does it repaint?",
+  "t": "¿Se redibuja?"
  },
  "fcad4fc9754d": {
   "en": "The volume-weighted average price for the day, so you always know which side buyers and sellers are on.",

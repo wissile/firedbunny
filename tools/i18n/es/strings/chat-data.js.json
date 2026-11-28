@@ -3,6 +3,10 @@
   "en": "The basics FiredBunny uses to tailor your dashboard, goals and assessment.",
   "t": "Los datos básicos que FiredBunny usa para ajustar tu panel, tus metas y tu evaluación."
  },
+ "036b18f02ab5": {
+  "en": "Portfolio",
+  "t": "Portafolio"
+ },
  "04b0bcbf72e5": {
   "en": "4% rule",
   "t": "Regla del 4 %"
@@ -39,9 +43,17 @@
   "en": "Health",
   "t": "Salud"
  },
+ "3a7795feeff0": {
+  "en": "Editorial standards",
+  "t": "Estándares editoriales"
+ },
  "3d3c5a4ea57d": {
   "en": "Use FiredBunny without a connection: save lesson audio for offline listening and install the site as an app.",
   "t": "Usa FiredBunny sin conexión: guarda el audio de las lecciones para escucharlas sin internet e instala el sitio como una app."
+ },
+ "42186bd3b5d7": {
+  "en": "Bunny",
+  "t": "Conejo"
  },
  "4f06c96765c5": {
   "en": "Covered call",
@@ -62,6 +74,14 @@
  "64716e652483": {
   "en": "Expense ratio",
   "t": "Gasto total del fondo"
+ },
+ "660bf78961f4": {
+  "en": "Macro",
+  "t": "Macro"
+ },
+ "6abb1b41c4c7": {
+  "en": "Commodities",
+  "t": "Materias primas"
  },
  "6bf5da9c080b": {
   "en": "Options",
@@ -87,9 +107,17 @@
   "en": "Taxes",
   "t": "Impuestos"
  },
+ "84254d29e8a4": {
+  "en": "Support FiredBunny",
+  "t": "Apoya a FiredBunny"
+ },
  "87b363d25651": {
   "en": "Trade replay",
   "t": "Repetición de trading"
+ },
+ "927f40673764": {
+  "en": "Benefits",
+  "t": "Beneficios"
  },
  "9b5f04c56313": {
   "en": "Your FIRE number",
@@ -123,6 +151,10 @@
   "en": "All tools",
   "t": "Todas las herramientas"
  },
+ "b74e40ea10c9": {
+  "en": "Where to live",
+  "t": "Dónde vivir"
+ },
  "babb213b4e26": {
   "en": "Wheel simulator",
   "t": "Simulador de la rueda"
@@ -134,6 +166,10 @@
  "bd425e9ef11b": {
   "en": "All lessons",
   "t": "Todas las lecciones"
+ },
+ "cf2e5f26fef8": {
+  "en": "Plans",
+  "t": "Planes"
  },
  "cf6769617bdf": {
   "en": "Ask Bunny",
@@ -158,5 +194,9 @@
  "e98f2cc6db6e": {
   "en": "Trade notes",
   "t": "Notas de trading"
+ },
+ "fff5a7e212e9": {
+  "en": "Banking",
+  "t": "Bancos"
  }
 }

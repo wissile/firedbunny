@@ -27,6 +27,10 @@
   "en": "An option is a contract that gives its buyer the right, not the duty, to buy (a call) or sell (a put) 100 shares at a set price before a set date. The buyer pays a premium for that right and can lose no more than that premium. The seller collects the premium and takes on the obligation.",
   "t": "Una opción es un contrato que le da a su comprador el derecho, no la obligación, de comprar (un call) o vender (un put) 100 acciones a un precio fijo antes de una fecha fija. El comprador paga una prima por ese derecho y no puede perder más que esa prima. El vendedor recibe la prima y asume la obligación."
  },
+ "0261a69d7c4f": {
+  "en": "If assigned",
+  "t": "Si te asignan"
+ },
  "02942cecd86e": {
   "en": "none yet",
   "t": "todavía nada"
@@ -42,6 +46,10 @@
  "0370e86aa62b": {
   "en": "Selling calls below your cost basis and locking in a loss when the shares are called away.",
   "t": "Vender calls por debajo de tu costo base y asegurar una pérdida cuando te compran las acciones."
+ },
+ "03ce3a9d4905": {
+  "en": "A call has delta 0.40. The stock rises $2. About how much does one contract gain?",
+  "t": "Un call tiene delta 0,40. La acción sube US$2. ¿Más o menos cuánto gana un contrato?"
  },
  "0401729c31ea": {
   "en": "Investment",
@@ -71,6 +79,10 @@
   "en": "A year later, new 4-year bonds pay 6%. A buyer can now get $60 a year elsewhere.",
   "t": "Un año después, los bonos nuevos a 4 años pagan 6 %. Ahora un comprador puede conseguir US$60 al año en otra parte."
  },
+ "069a8261d6a6": {
+  "en": "At the money $100",
+  "t": "En el dinero US$100"
+ },
  "07a7ddccf94a": {
   "en": "Pick 1, 10 or 500 holdings, then crash one company and compare the damage.",
   "t": "Elige 1, 10 o 500 inversiones, luego hunde una empresa y compara el daño."
@@ -86,6 +98,10 @@
  "08d17709795f": {
   "en": "The yearly fee a fund charges, as a percent of the money you hold in it.",
   "t": "La comisión anual que cobra un fondo, como porcentaje del dinero que tienes en él."
+ },
+ "08ed5bf9de6a": {
+  "en": "Splitting an option’s price",
+  "t": "Descomponer el precio de una opción"
  },
  "08fd282a0b24": {
   "en": "Selling an index fund during a market drop. The whole market can fall together, and diversification does not prevent that.",
@@ -118,6 +134,10 @@
  "0c59c9bd77e2": {
   "en": "No. Most option buyers sell the option back before expiration to take a profit or cut a loss. Its price changes every day with the stock, time and volatility.",
   "t": "No. La mayoría de los compradores de opciones las venden antes del vencimiento para tomar una ganancia o cortar una pérdida. Su precio cambia cada día con la acción, el tiempo y la volatilidad."
+ },
+ "0cc75eb64881": {
+  "en": "Return on capital",
+  "t": "Rentabilidad sobre el capital"
  },
  "0d3a0a8f7387": {
   "en": "Index funds & ETFs",
@@ -155,6 +175,10 @@
   "en": "Ignoring a wide bid-ask spread. A $0.30 spread on a $1.00 option costs about 30% to get in and back out.",
   "t": "Ignorar un diferencial amplio entre la compra y la venta. Un diferencial de US$0,30 en una opción de US$1,00 cuesta cerca del 30 % entre entrar y salir."
  },
+ "1153c32b9501": {
+  "en": "Covered calls and cash-secured puts look alike",
+  "t": "Los calls cubiertos y los puts asegurados con efectivo se parecen"
+ },
  "11e6e84ece07": {
   "en": ", {0} below today's price.",
   "t": ", {0} por debajo del precio de hoy."
@@ -170,6 +194,10 @@
  "12dc8c7f427f": {
   "en": "Intrinsic value: $103 − $100 = $3.00. That part is real right now.",
   "t": "Valor intrínseco: US$103 − US$100 = US$3,00. Esa parte es real ahora mismo."
+ },
+ "12e24a7d8ac4": {
+  "en": "Loss",
+  "t": "Pérdida"
  },
  "12e827fb5479": {
   "en": "That is an index on 500 companies with no trading costs or taxes. A wheel on one stock is far less spread out, and one crash can undo years of premium. Read the record as evidence that put-selling smooths the ride, not that it beats owning the shares. In a strong rally the wheel falls behind, because the covered call caps your gain.",
@@ -187,9 +215,17 @@
   "en": "<b>The covered call’s strike</b> is the price you agree to sell your shares at. Keep it above your cost basis, or a rally locks in a loss.",
   "t": "<b>El strike del covered call</b> es el precio al que aceptas vender tus acciones. Mantenlo por encima de tu costo base, o una subida te deja una pérdida asegurada."
  },
+ "1551eb5a1b94": {
+  "en": "Which of these can lose 100% of what you put in?",
+  "t": "¿Cuál de estos puede perder el 100 % de lo que pusiste?"
+ },
  "158e67ca2620": {
   "en": "<b>Step two:</b> if the stock falls below the strike, you are <b>assigned</b> and buy 100 shares at the strike. Your real cost is lower because you kept the premium.",
   "t": "<b>Paso dos:</b> si la acción cae por debajo del strike, te <b>asignan</b> y compras 100 acciones al strike. Tu costo real es más bajo porque te quedaste con la prima."
+ },
+ "15ec6978503b": {
+  "en": "Your $38 put is assigned after you collected $1.00 per share. What is your cost per share?",
+  "t": "Te asignan tu put de US$38 después de recibir US$1,00 por acción. ¿Cuál es tu costo por acción?"
  },
  "15f17c24ab64": {
   "en": "<b>Bought options have positive gamma</b>: a winning call’s delta rises toward 1, so gains speed up, and a losing call’s delta falls toward 0, so losses slow down. <b>Sold options have negative gamma</b>, so the opposite happens: losses speed up as the stock moves against the seller. That is why short options near the strike in the final days of their life can swing hard.",
@@ -206,6 +242,10 @@
  "16e6e60ed16c": {
   "en": "YOUR SHARES",
   "t": "TUS ACCIONES"
+ },
+ "16e8f0e9a889": {
+  "en": "P/L today",
+  "t": "G/P hoy"
  },
  "17068c1de8fb": {
   "en": "You sell for a loss of about $1.25 per share, or $125 per contract, after guessing the direction right.",
@@ -227,9 +267,17 @@
   "en": "Selling options because they usually expire worthless, without planning for the big move.",
   "t": "Vender opciones porque por lo general vencen sin valor, sin planear para el movimiento grande."
  },
+ "192abde4f7f6": {
+  "en": "Delta ",
+  "t": "Delta "
+ },
  "19755499261c": {
   "en": "put assigned →",
   "t": "put asignado →"
+ },
+ "1a6fd0119c2e": {
+  "en": "Option after",
+  "t": "Opción después"
  },
  "1ad61a79c393": {
   "en": "Lend money, earn fixed interest, and why prices fall when rates rise.",
@@ -255,17 +303,37 @@
   "en": "Theta and gamma come as a pair. A bought option pays theta every day in exchange for positive gamma, the chance that a big move speeds up gains. A sold option collects theta in exchange for negative gamma, the risk that a big move speeds up losses. Neither side gets something for nothing.",
   "t": "La theta y la gamma vienen en pareja. Una opción comprada paga theta cada día a cambio de gamma positiva, la posibilidad de que un movimiento grande acelere las ganancias. Una opción vendida cobra theta a cambio de gamma negativa, el riesgo de que un movimiento grande acelere las pérdidas. Ningún lado recibe algo a cambio de nada."
  },
+ "1d0193a4e474": {
+  "en": "Put, 1 contract",
+  "t": "Put, 1 contrato"
+ },
  "1d2c17114314": {
   "en": "Putting all your cash into one wheel. One crash can tie up the whole account.",
   "t": "Meter todo tu efectivo en una sola rueda. Un desplome puede amarrar toda la cuenta."
+ },
+ "1d307e8a651b": {
+  "en": "Spreading $20,000 across the ladder",
+  "t": "Repartir US$20.000 a lo largo de la escalera"
  },
  "1d67b6a7841e": {
   "en": "Sell puts, maybe get shares, sell calls, repeat. Collect premium each turn.",
   "t": "Vende puts, quizás recibes acciones, vende calls, repite. Cobra prima en cada vuelta."
  },
+ "1df1955d61d8": {
+  "en": "Holding",
+  "t": "Con acciones"
+ },
  "1eab3ed4eefa": {
   "en": "At-the-money options have the most time value, so they lose the most dollars to decay. Deep in-the-money and far out-of-the-money options have little time value left, so they decay less in dollars, even though a cheap out-of-the-money option can lose a large share of its price.",
   "t": "Las opciones en el dinero tienen el mayor valor temporal, así que pierden más dólares por el desgaste. Las opciones muy dentro del dinero y muy fuera del dinero tienen poco valor temporal, así que se desgastan menos en dólares, aunque una opción barata fuera del dinero puede perder una parte grande de su precio."
+ },
+ "1ef591cc0e34": {
+  "en": "Put delta",
+  "t": "Delta del put"
+ },
+ "1f145dc4c5ac": {
+  "en": "10 companies",
+  "t": "10 empresas"
  },
  "1f70432857e9": {
   "en": "<b>Delta</b> runs from 0 to 1 for calls and from 0 to −1 for puts. A call with delta 0.50 gains about $0.50 per share ($50 per contract) when the stock rises $1. Traders also read delta as a rough chance the option finishes in the money.",
@@ -282,6 +350,10 @@
  "20b81c6c4a46": {
   "en": "fast decay",
   "t": "desgaste rápido"
+ },
+ "211c597c4fed": {
+  "en": "You own",
+  "t": "Eres dueño de"
  },
  "215dd698e503": {
   "en": "<b>Step one:</b> with enough cash to buy 100 shares, sell a <b>cash-secured put</b>. If the stock stays above the strike, you keep the premium and do it again.",
@@ -331,6 +403,14 @@
   "en": "The strike minus the premium, times 100 (the stock can fall to zero)",
   "t": "El strike menos la prima, por 100 (la acción puede caer a cero)"
  },
+ "2783acdbe917": {
+  "en": "You buy a $100 call for $3. Where is your breakeven at expiration?",
+  "t": "Compras un call de US$100 por US$3. ¿Dónde queda tu punto de equilibrio al vencimiento?"
+ },
+ "2797f72f7834": {
+  "en": "Crashed company",
+  "t": "Empresa que se desplomó"
+ },
  "27d5a240584c": {
   "en": "A bond is a loan you make. It pays fixed interest, and its price moves opposite to interest rates.",
   "t": "Un bono es un préstamo que tú haces. Paga un interés fijo, y su precio se mueve al contrario de las tasas de interés."
@@ -371,6 +451,10 @@
   "en": "SEC Investor.gov: Mutual funds and ETFs",
   "t": "SEC Investor.gov: Mutual funds and ETFs (en inglés)"
  },
+ "2bd2d1c7d24a": {
+  "en": "Strike, expiration and premium",
+  "t": "Strike, vencimiento y prima"
+ },
  "2bd80b2c826d": {
   "en": "Delta runs from 0 to 1 for calls and from 0 to −1 for puts (puts lose value when the stock rises). Typical values:",
   "t": "La delta va de 0 a 1 para los calls y de 0 a −1 para los puts (los puts pierden valor cuando la acción sube). Valores típicos:"
@@ -387,9 +471,17 @@
   "en": "Before you start",
   "t": "Antes de empezar"
  },
+ "2c9d470c1d77": {
+  "en": "ATM call, 1 contract",
+  "t": "Call en el dinero, 1 contrato"
+ },
  "2d098197485f": {
   "en": "Is high IV good or bad?",
   "t": "¿Una IV alta es buena o mala?"
+ },
+ "2d62e7b32f7b": {
+  "en": "Yield if bought now",
+  "t": "Rendimiento si lo compras ahora"
  },
  "2d95954d1736": {
   "en": "A fall of 20% or more from a recent high in a broad market index.",
@@ -402,6 +494,10 @@
  "2e8249484cb3": {
   "en": "Not better, different. It costs more, moves more like the stock and loses less to time, but you have more money at risk.",
   "t": "No es mejor, es distinta. Cuesta más, se mueve más parecido a la acción y pierde menos por el tiempo, pero tienes más dinero en riesgo."
+ },
+ "2e8f088a7d16": {
+  "en": "Option before",
+  "t": "Opción antes"
  },
  "2eee44e9ebc4": {
   "en": "A call and a put at the same strike. Its price shows roughly how big a move the market expects.",
@@ -419,17 +515,33 @@
   "en": "Weekends",
   "t": "Fines de semana"
  },
+ "30292f5fea8a": {
+  "en": "Worst case",
+  "t": "Peor caso"
+ },
  "30585e8c4378": {
   "en": "The risk ladder",
   "t": "La escalera de riesgo"
+ },
+ "3091a50a081d": {
+  "en": "How it moves",
+  "t": "Cómo se mueve"
  },
  "3167147548f1": {
   "en": "100 shares per contract, and what in, at and out of the money mean.",
   "t": "100 acciones por contrato, y qué significa dentro, en y fuera del dinero."
  },
+ "31acc66f453d": {
+  "en": "Years to maturity",
+  "t": "Años al vencimiento"
+ },
  "34176afebee0": {
   "en": "YOUR SLICE",
   "t": "TU PORCIÓN"
+ },
+ "344f7b6375c8": {
+  "en": "Account value",
+  "t": "Valor de la cuenta"
  },
  "3491c4b75324": {
   "en": "An index fund holds hundreds of companies, so one company’s disaster barely dents your money.",
@@ -459,6 +571,10 @@
   "en": "What a stock is",
   "t": "Qué es una acción"
  },
+ "368018ef763c": {
+  "en": "Selling a put on DEMO",
+  "t": "Vender un put sobre DEMO"
+ },
  "36dfcc01acea": {
   "en": "Loses time value slowly",
   "t": "Pierde valor temporal lentamente"
@@ -475,9 +591,17 @@
   "en": "Multiply by 100 for one contract.",
   "t": "Multiplica por 100 para un contrato."
  },
+ "38f06f9c8e38": {
+  "en": "Buying 10 shares of DEMO",
+  "t": "Comprar 10 acciones de DEMO"
+ },
  "399cc2fe8e88": {
   "en": "Strike − premium",
   "t": "Strike − prima"
+ },
+ "39d7be3eb450": {
+  "en": "Yearly dividend",
+  "t": "Dividendo anual"
  },
  "39dbf8332849": {
   "en": "Selling premium into earnings with too much size. A surprise gap can be several times the expected move.",
@@ -486,6 +610,10 @@
  "39e37f496e28": {
   "en": "Read any option trade in one chart: profit, loss and breakeven.",
   "t": "Lee cualquier operación con opciones en un solo gráfico: ganancia, pérdida y punto de equilibrio."
+ },
+ "3a02a387dc43": {
+  "en": "Call, per share",
+  "t": "Call, por acción"
  },
  "3b39fb990961": {
   "en": "Time value shrinks to zero by expiration. On the last day an option is worth only its intrinsic value, which is why an option bought with only time value needs the stock to move.",
@@ -515,6 +643,10 @@
   "en": "Four shapes",
   "t": "Cuatro formas"
  },
+ "3cc8de836aa1": {
+  "en": "Sell calls above my cost",
+  "t": "Vender calls por encima de mi costo"
+ },
  "3db765f629df": {
   "en": "Strike and expiration",
   "t": "Strike y vencimiento"
@@ -543,9 +675,17 @@
   "en": "one year ahead.",
   "t": "un año adelante."
  },
+ "3fe3630bb6bf": {
+  "en": "Amount invested",
+  "t": "Monto invertido"
+ },
  "3ff422f14a81": {
   "en": "PRICE, NEXT 12 MONTHS",
   "t": "PRECIO, PRÓXIMOS 12 MESES"
+ },
+ "403df0e40bd0": {
+  "en": "Max loss",
+  "t": "Pérdida máxima"
  },
  "40666320c5dc": {
   "en": "Must sell 100 shares at the strike if assigned. Wants the stock to stay below the strike.",
@@ -583,6 +723,26 @@
   "en": "In the money by $3",
   "t": "Dentro del dinero por US$3"
  },
+ "459af3876458": {
+  "en": "Market interest rate",
+  "t": "Tasa de interés del mercado"
+ },
+ "45ac1e7a6e22": {
+  "en": "What returns to expect",
+  "t": "Qué rentabilidades esperar"
+ },
+ "45c5a9cbbb8f": {
+  "en": "Bond price",
+  "t": "Precio del bono"
+ },
+ "45fe5bf7018e": {
+  "en": "Pays a dividend",
+  "t": "Paga un dividendo"
+ },
+ "4651e9201cc9": {
+  "en": "Vega: what one point of IV is worth",
+  "t": "Vega: lo que vale un punto de IV"
+ },
  "47346bb21fc0": {
   "en": "Quote × 100 = the cost of one contract.",
   "t": "Cotización × 100 = el costo de un contrato."
@@ -598,6 +758,14 @@
  "47d55d2a4bb0": {
   "en": "Option values shrinking as expiration nears. {0} days left.",
   "t": "Valores de opciones que se encogen a medida que se acerca el vencimiento. Quedan {0} días."
+ },
+ "47d956a9c2de": {
+  "en": "OTM call, 1 contract",
+  "t": "Call fuera del dinero, 1 contrato"
+ },
+ "48298abce79e": {
+  "en": "The stock is at $103. Which option is in the money?",
+  "t": "La acción está en US$103. ¿Qué opción está dentro del dinero?"
  },
  "48a19779c346": {
   "en": "Switch between buying and selling calls and puts. Hover, tap or drag across the chart to read the result at any price.",
@@ -643,9 +811,17 @@
   "en": "Each seller’s line is the buyer’s line flipped upside down: what one side makes, the other side loses.",
   "t": "La línea de cada vendedor es la línea del comprador volteada: lo que un lado gana, el otro lo pierde."
  },
+ "4b9ddab7edff": {
+  "en": "Shares you buy",
+  "t": "Acciones que compras"
+ },
  "4c1fd321030e": {
   "en": "Choosing a broker",
   "t": "Cómo escoger un bróker"
+ },
+ "4cbb8cbdaf05": {
+  "en": "Could become",
+  "t": "Podría volverse"
  },
  "4d4a349c7afc": {
   "en": "About 0.25",
@@ -655,9 +831,17 @@
   "en": "Why an option can lose money even when the stock moves your way.",
   "t": "Por qué una opción puede perder dinero aunque la acción se mueva a tu favor."
  },
+ "4d6191f971fa": {
+  "en": "Call delta",
+  "t": "Delta del call"
+ },
  "4dd4ce022b2b": {
   "en": "Losses: bonds $400, index fund $3,000, the stock $450 and the options $500. That is $4,350 in total.",
   "t": "Pérdidas: bonos US$400, fondo indexado US$3.000, la acción US$450 y las opciones US$500. Son US$4.350 en total."
+ },
+ "4df719856995": {
+  "en": "Chance ITM (model)",
+  "t": "Probabilidad dentro del dinero (modelo)"
  },
  "4e3a2a221c2c": {
   "en": "No trades yet. Your trade log appears here.",
@@ -679,9 +863,17 @@
   "en": "DEMO trades at $50. You sell one $47 put expiring in 30 days for $1.00 and collect $100.",
   "t": "DEMO está en US$50. Vendes un put de US$47 que vence en 30 días por US$1,00 y recibes US$100."
  },
+ "4fbfff1e0419": {
+  "en": "How decay speeds up",
+  "t": "Cómo se acelera el desgaste"
+ },
  "501d7f413707": {
   "en": "Profit: $400 − $150 = $250. Had DEMO finished below $52, the call would have expired worthless and you would have lost the $150.",
   "t": "Ganancia: US$400 − US$150 = US$250. Si DEMO hubiera terminado por debajo de US$52, el call habría vencido sin valor y habrías perdido los US$150."
+ },
+ "5039e7baf60b": {
+  "en": "Each holding",
+  "t": "Cada posición"
  },
  "50845ee9c1ea": {
   "en": "A bond is a loan with fixed interest payments.",
@@ -755,6 +947,10 @@
   "en": "Payoff diagram for {0} a {1} {2}. Breakeven {3}.",
   "t": "Diagrama de pago de {0} un {2} con strike {1}. Punto de equilibrio: {3}."
  },
+ "55b38c0c6871": {
+  "en": "What sets the time value",
+  "t": "Qué fija el valor temporal"
+ },
  "568919e57fb2": {
   "en": "The decay curve",
   "t": "La curva del desgaste"
@@ -807,6 +1003,10 @@
   "en": "Two trades, one shape",
   "t": "Dos operaciones, una forma"
  },
+ "5c66a886aa11": {
+  "en": "Best case",
+  "t": "Mejor caso"
+ },
  "5d2bb4f1dd73": {
   "en": "There is no correct one. A put near 0.15 delta is assigned less often and pays less. One near 0.35 pays more and hands you shares more often. Try all three styles in the simulator above.",
   "t": "No hay una correcta. A un put cerca de 0,15 de delta lo asignan menos seguido y paga menos. Uno cerca de 0,35 paga más y te entrega acciones más seguido. Prueba los tres estilos en el simulador de arriba."
@@ -818,6 +1018,10 @@
  "5da03415fc87": {
   "en": "E*TRADE: Options expiration process and risks",
   "t": "E*TRADE: Options expiration process and risks (en inglés)"
+ },
+ "5da5ca923878": {
+  "en": "What happens at expiration",
+  "t": "Qué pasa al vencimiento"
  },
  "5dac0eef09da": {
   "en": "Put: the right to sell. It profits when the stock falls.",
@@ -843,6 +1047,14 @@
   "en": "A payoff diagram plots your profit or loss on expiration day against every possible stock price. Where the line crosses zero is your breakeven. Reading one before you trade shows the most you can make, the most you can lose and how far the stock has to move.",
   "t": "Un diagrama de pago grafica tu ganancia o pérdida el día del vencimiento frente a cada precio posible de la acción. Donde la línea cruza el cero está tu punto de equilibrio. Leer uno antes de operar muestra lo máximo que puedes ganar, lo máximo que puedes perder y cuánto tiene que moverse la acción."
  },
+ "610d91ebf70a": {
+  "en": "Max profit",
+  "t": "Ganancia máxima"
+ },
+ "61afac4e071d": {
+  "en": "Price per share today",
+  "t": "Precio por acción hoy"
+ },
  "61d0c509cd1d": {
   "en": "Choosing strikes",
   "t": "Cómo escoger strikes"
@@ -863,6 +1075,18 @@
   "en": "Almost like 100 shares",
   "t": "Casi como 100 acciones"
  },
+ "63b00cebd913": {
+  "en": "Buy ",
+  "t": "Comprar "
+ },
+ "63d2db0aca05": {
+  "en": "Contract size, in dollars",
+  "t": "El tamaño del contrato, en dólares"
+ },
+ "640b071f6b15": {
+  "en": "A 5-year bond when rates rise",
+  "t": "Un bono a 5 años cuando suben las tasas"
+ },
  "6416c8c03f8c": {
   "en": "It falls",
   "t": "Baja"
@@ -879,6 +1103,10 @@
   "en": "Barely reacts",
   "t": "Casi no reacciona"
  },
+ "64fbd995d3b6": {
+  "en": "Change",
+  "t": "Cambio"
+ },
  "65b27d7daa93": {
   "en": "Thinking a $5 share is cheaper than a $500 share. What matters is the value of the whole company, not the price of one slice.",
   "t": "Pensar que una acción de US$5 es más barata que una de US$500. Lo que importa es el valor de toda la empresa, no el precio de una porción."
@@ -894,6 +1122,10 @@
  "66c4494c278a": {
   "en": "DEMO is at $100 the day before earnings, with IV at 90%. A $100 call expiring in 7 days costs about $5.00.",
   "t": "DEMO está en US$100 el día antes de sus resultados, con la IV en 90 %. Un call de US$100 que vence en 7 días cuesta unos US$5,00."
+ },
+ "66eacd8a583d": {
+  "en": "How to choose the strike and expiration",
+  "t": "Cómo escoger el strike y el vencimiento"
  },
  "6715610301e8": {
   "en": "Contracts & moneyness",
@@ -931,6 +1163,10 @@
   "en": "0.1% of the company",
   "t": "El 0,1 % de la empresa"
  },
+ "6a41e1a0080a": {
+  "en": "You buy a call before earnings. The stock rises 3% but IV falls from 90% to 35%. What is likely?",
+  "t": "Compras un call antes de los resultados. La acción sube un 3 %, pero la IV cae del 90 % al 35 %. ¿Qué es lo más probable?"
+ },
  "6a694fc2a52c": {
   "en": "Solid line: profit or loss for one contract at expiration. Dashed blue line: the same trade valued today. Hover, tap or drag the chart to move the marker. Premium comes from the Black-Scholes model; type a quote to override it.",
   "t": "Línea sólida: ganancia o pérdida de un contrato al vencimiento. Línea azul punteada: la misma operación valorada hoy. Pasa el cursor, toca o arrastra en el gráfico para mover el marcador. La prima sale del modelo Black-Scholes; escribe una cotización para reemplazarla."
@@ -955,6 +1191,18 @@
   "en": "The at-the-money call is worth {0} per contract and loses about {1} a day.",
   "t": "El call en el dinero vale {0} por contrato y pierde cerca de {1} al día."
  },
+ "6dd97c0ab76d": {
+  "en": "In the money $90",
+  "t": "Dentro del dinero US$90"
+ },
+ "6e7c5b1fb3d6": {
+  "en": "One turn of the wheel on DEMO",
+  "t": "Una vuelta de la rueda sobre DEMO"
+ },
+ "6e9ca5ca3dfb": {
+  "en": "Your shares are worth",
+  "t": "Tus acciones valen"
+ },
  "6f2b6f6c5f4e": {
   "en": "<b>Find the flat parts.</b> A flat line means the result stops changing there: a buyer’s worst case, or a seller’s best case.",
   "t": "<b>Busca las partes planas.</b> Una línea plana significa que el resultado deja de cambiar ahí: el peor caso de un comprador, o el mejor caso de un vendedor."
@@ -967,9 +1215,17 @@
   "en": "Number of holdings",
   "t": "Número de inversiones"
  },
+ "70890207bc9c": {
+  "en": "Before you trade your first option",
+  "t": "Antes de operar tu primera opción"
+ },
  "719f81fb5449": {
   "en": "No. The seller collects theta in exchange for the risk of a large move. A single bad gap can erase many months of collected decay.",
   "t": "No. El vendedor cobra la theta a cambio del riesgo de un movimiento grande. Un solo gap malo puede borrar muchos meses de desgaste cobrado."
+ },
+ "71b89a9cbaa5": {
+  "en": "What assignment actually involves",
+  "t": "Lo que implica de verdad una asignación"
  },
  "71d240e730f7": {
   "en": "Risk ladder: illustrative one-year ranges for cash, bonds, an index fund, one stock and options.",
@@ -991,6 +1247,10 @@
   "en": "{0}<span class=\"grow\"></span><span class=\"pill\">Strike $100</span>",
   "t": "{0}<span class=\"grow\"></span><span class=\"pill\">Strike US$100</span>"
  },
+ "73adb8c819c1": {
+  "en": "Portfolio value",
+  "t": "Valor del portafolio"
+ },
  "73db20af4360": {
   "en": "<b>Delta is the usual yardstick.</b> Delta estimates how much an option’s price moves when the stock moves $1, and some traders also read it as the rough chance that the option finishes in the money. Read that way, a put with a delta of 0.25 (shown as −0.25, because puts move against the stock) has about a one-in-four chance of being assigned at expiration. It is an estimate that changes all day, not a promise.",
   "t": "<b>La delta es la medida habitual.</b> La delta estima cuánto se mueve el precio de una opción cuando la acción se mueve US$1, y algunos traders también la leen como la probabilidad aproximada de que la opción termine dentro del dinero. Leído así, un put con delta de 0,25 (que aparece como −0,25, porque los puts se mueven en contra de la acción) tiene más o menos una probabilidad de una en cuatro de que lo asignen al vencimiento. Es una estimación que cambia todo el día, no una promesa."
@@ -998,6 +1258,10 @@
  "74bb14740d20": {
   "en": "Selling a call without owning the shares has unlimited risk.",
   "t": "Vender un call sin tener las acciones tiene riesgo ilimitado."
+ },
+ "74f06400e073": {
+  "en": "What a payoff diagram doesn’t show",
+  "t": "Lo que no muestra un diagrama de pagos"
  },
  "754b0d27ffff": {
   "en": "Every put you sell trades income against the chance of buying the shares. A strike close to the stock price pays more premium and is assigned more often. A strike further below pays less and is assigned less often.",
@@ -1023,6 +1287,14 @@
   "en": "So a fall in IV from 90% to 35%, as in the worked example above, is 55 points. Multiplied by the option’s vega, that is a large part of its price.",
   "t": "Así que una caída de la IV de 90 % a 35 %, como en el ejemplo de arriba, son 55 puntos. Multiplicado por la vega de la opción, eso es una parte grande de su precio."
  },
+ "76cdb9507216": {
+  "en": "Move",
+  "t": "Movimiento"
+ },
+ "784e0661a399": {
+  "en": "When does an at-the-money option lose value fastest?",
+  "t": "¿Cuándo pierde valor más rápido una opción en el dinero?"
+ },
  "785765f502af": {
   "en": "Your breakeven at expiration is $52 + $1.50 = $53.50.",
   "t": "Tu punto de equilibrio al vencimiento es US$52 + US$1,50 = US$53,50."
@@ -1035,6 +1307,18 @@
   "en": "Each step up the ladder offers more possible reward and asks you to accept bigger, faster losses.",
   "t": "Cada escalón que subes ofrece más ganancia posible y te pide aceptar pérdidas más grandes y más rápidas."
  },
+ "7a893425f0f0": {
+  "en": "500 companies",
+  "t": "500 empresas"
+ },
+ "7aab35671564": {
+  "en": "Theta, gamma and the trade-off",
+  "t": "Theta, gamma y el intercambio entre ellos"
+ },
+ "7ab293c3300b": {
+  "en": "Gain or loss",
+  "t": "Ganancia o pérdida"
+ },
  "7b02462422ce": {
   "en": "A <b>call</b> is the right to buy. It gains value when the stock climbs above the strike. A <b>put</b> is the right to sell. It gains value when the stock drops below the strike.",
   "t": "Un <b>call</b> es el derecho a comprar. Gana valor cuando la acción sube por encima del strike. Un <b>put</b> es el derecho a vender. Gana valor cuando la acción cae por debajo del strike."
@@ -1043,6 +1327,10 @@
   "en": "Assuming a correct direction guess means a profit.",
   "t": "Suponer que adivinar bien la dirección significa ganar."
  },
+ "7ce4eb8c9803": {
+  "en": "Vs $1,000 face",
+  "t": "Frente al valor nominal de US$1.000"
+ },
  "7ceca51fcafe": {
   "en": "Buy",
   "t": "Comprar"
@@ -1050,6 +1338,10 @@
  "7cf348fe8eb3": {
   "en": "About −0.50",
   "t": "Cerca de −0,50"
+ },
+ "7d0c94fa0c24": {
+  "en": "Capital tied up",
+  "t": "Capital comprometido"
  },
  "7d850af5b9c2": {
   "en": "The $105 call costs $1.10. It is out of the money, so all $1.10 is time value, and one contract costs $110.",
@@ -1155,13 +1447,25 @@
   "en": "Only wheel stocks you would hold for years.",
   "t": "Usa la rueda solo con acciones que tendrías por años."
  },
+ "8600d1e29a7a": {
+  "en": "Days to expiration",
+  "t": "Días al vencimiento"
+ },
  "8706c6156e0c": {
   "en": "About 0.35",
   "t": "Cerca de 0,35"
  },
+ "873e7970fb44": {
+  "en": "In, at and out of the money, side by side",
+  "t": "Dentro, en y fuera del dinero, lado a lado"
+ },
  "876f3e0202ca": {
   "en": "Strategies",
   "t": "Estrategias"
+ },
+ "87ac502c3e01": {
+  "en": "Buy & hold P/L",
+  "t": "G/P de comprar y mantener"
  },
  "88003b7a2cba": {
   "en": "Right to sell 100 shares at the strike. Wants the stock to fall.",
@@ -1171,6 +1475,10 @@
   "en": "Single stocks and bought options can go to zero.",
   "t": "Las acciones individuales y las opciones compradas pueden llegar a cero."
  },
+ "88ab2f69a8f4": {
+  "en": "Good year",
+  "t": "Buen año"
+ },
  "899c1c2de6ef": {
   "en": "Pick an investment, switch between a good and a bad year, and see what your money could become.",
   "t": "Elige una inversión, cambia entre un año bueno y uno malo, y mira en qué se podría convertir tu dinero."
@@ -1178,6 +1486,22 @@
  "89abcd94ffcc": {
   "en": "called away at ",
   "t": "te las compran a "
+ },
+ "89d277fc4460": {
+  "en": "Implied vol %",
+  "t": "Vol. implícita %"
+ },
+ "89f3918e30ab": {
+  "en": "P/L at expiry",
+  "t": "G/P al vencimiento"
+ },
+ "89ff31225c5f": {
+  "en": "Owner",
+  "t": "Dueño"
+ },
+ "8a4a68b86fea": {
+  "en": "How to read the chart in three steps",
+  "t": "Cómo leer el gráfico en tres pasos"
  },
  "8a6117de8c51": {
   "en": "Forgetting weekends. Time keeps passing while the market is closed.",
@@ -1235,6 +1559,14 @@
   "en": "The ${0} {1} is in the money by {2}. That is its intrinsic value; the other {3} is time value.",
   "t": "El {1} de US${0} está dentro del dinero por {2}. Ese es su valor intrínseco; los otros {3} son valor temporal."
  },
+ "8e7539f9fb7d": {
+  "en": "IV is not only about earnings",
+  "t": "La IV no se trata solo de los resultados"
+ },
+ "8f8de0a8bd9b": {
+  "en": "Put, per share",
+  "t": "Put, por acción"
+ },
  "8fcd24751db9": {
   "en": "Strike ladder with the stock at {0}. Green cells are in the money.",
   "t": "Escalera de strikes con la acción en {0}. Las celdas verdes están dentro del dinero."
@@ -1266,6 +1598,10 @@
  "916cf85f17ac": {
   "en": "MARKET RATE",
   "t": "TASA DEL MERCADO"
+ },
+ "91d18099eb7a": {
+  "en": "IV after earnings",
+  "t": "IV después de los resultados"
  },
  "9329ec4a3819": {
   "en": "An exit based on time: if the trade has not worked by a set date, you close it.",
@@ -1307,6 +1643,10 @@
   "en": "Decay picks up",
   "t": "El desgaste se acelera"
  },
+ "97913873807b": {
+  "en": "1 company",
+  "t": "1 empresa"
+ },
  "97aebe4be615": {
   "en": "An <b>index fund</b> buys every company on a list, such as the S&amp;P 500 (about 500 large US companies). An <b>ETF</b> is a fund that trades on the exchange like a stock, so you can buy the whole basket in one order.",
   "t": "Un <b>fondo indexado</b> compra todas las empresas de una lista, como el S&amp;P 500 (unas 500 empresas grandes de EE. UU.). Un <b>ETF</b> es un fondo que se negocia en la bolsa como una acción, así que puedes comprar toda la canasta en una sola orden."
@@ -1315,6 +1655,10 @@
   "en": "Multiply delta by 100 and by the number of contracts to see how many shares a position acts like. Two calls with delta 0.30 act like about 60 shares. A short put with delta −0.25 acts like owning about 25 shares, because it gains when the stock rises. Adding up these share-equivalents tells you how much a whole options account will move if the market moves $1.",
   "t": "Multiplica la delta por 100 y por el número de contratos para ver como cuántas acciones se comporta una posición. Dos calls con delta de 0,30 se comportan como unas 60 acciones. Un put vendido con delta de −0,25 se comporta como tener unas 25 acciones, porque gana cuando la acción sube. Sumar esos equivalentes te dice cuánto se moverá toda una cuenta de opciones si el mercado se mueve US$1."
  },
+ "97fe3c13ce40": {
+  "en": "Risk level",
+  "t": "Nivel de riesgo"
+ },
  "98d6c6717585": {
   "en": "0.40 × $2 = $0.80 per share, and × 100 shares = $80.",
   "t": "0,40 × US$2 = US$0,80 por acción, y × 100 acciones = US$80."
@@ -1322,6 +1666,14 @@
  "98e885808b57": {
   "en": "A 2-point rise in rates cut about 7% from a bond with 4 years left. Longer bonds fall further for the same rate rise.",
   "t": "Una subida de 2 puntos en las tasas le quitó cerca del 7 % a un bono al que le quedaban 4 años. Los bonos más largos caen más con la misma subida de tasas."
+ },
+ "991fdc18da2c": {
+  "en": "Your P/L",
+  "t": "Tu G/P"
+ },
+ "99fc6455644b": {
+  "en": "You bought a call",
+  "t": "Compraste un call"
  },
  "9b0aae5a4f50": {
   "en": "Theta and vega are shown per contract (100 shares). Drag across the chart to move the stock price.",
@@ -1379,6 +1731,10 @@
   "en": "Choosing stocks",
   "t": "Cómo escoger acciones"
  },
+ "9f00c19dd376": {
+  "en": "You own 500 equal holdings and one falls 50%. Roughly how much does your portfolio fall?",
+  "t": "Tienes 500 posiciones iguales y una cae un 50 %. ¿Más o menos cuánto cae tu portafolio?"
+ },
  "9fac825f927b": {
   "en": "One company in the fund loses half its value in a single day.",
   "t": "Una empresa del fondo pierde la mitad de su valor en un solo día."
@@ -1386,6 +1742,10 @@
  "9fb53b88819f": {
   "en": "COMPANY VALUE",
   "t": "VALOR DE LA EMPRESA"
+ },
+ "9fe90856a1aa": {
+  "en": "Coupon per year",
+  "t": "Cupón por año"
  },
  "a0053c66fdad": {
   "en": "Prices from the Black-Scholes model with 30 days left and 30% implied volatility. Tap a row to inspect that strike.",
@@ -1403,6 +1763,10 @@
   "en": "Brokers ask you to apply for options trading and give you the official risk booklet, “Characteristics and Risks of Standardized Options”, before your first trade. Read the parts on the strategy you plan to use. Start with one contract, and write down your breakeven and the most you can lose before you enter.",
   "t": "Los brókeres te piden solicitar permiso para operar opciones y te entregan el folleto oficial de riesgos, “Characteristics and Risks of Standardized Options”, antes de tu primera operación. Lee las partes sobre la estrategia que piensas usar. Empieza con un contrato, y anota tu punto de equilibrio y lo máximo que puedes perder antes de entrar."
  },
+ "a0c354f98bb2": {
+  "en": "Weekends count",
+  "t": "Los fines de semana cuentan"
+ },
  "a11b5c03a97e": {
   "en": "When you buy a <b>bond</b> you lend money to a government or a company. They pay you fixed interest every year, called the <b>coupon</b>, and hand back the face value (usually $1,000) at the end.",
   "t": "Cuando compras un <b>bono</b>, le prestas dinero a un gobierno o a una empresa. Te pagan un interés fijo cada año, llamado <b>cupón</b>, y al final te devuelven el valor nominal (por lo general US$1.000)."
@@ -1410,6 +1774,10 @@
  "a1b309ed13ff": {
   "en": "Why is a put’s delta negative?",
   "t": "¿Por qué la delta de un put es negativa?"
+ },
+ "a1ca226ac78c": {
+  "en": "Chance of buying the shares",
+  "t": "Probabilidad de comprar las acciones"
  },
  "a2132a1e0a93": {
   "en": "Same bad news, $5,000 lost versus about $10. Diversification removes single-company risk, not the risk of the whole market falling.",
@@ -1422,6 +1790,10 @@
  "a2d2e246630a": {
   "en": "Wheel simulation: month {0}, holding {1}, stock at {2}.",
   "t": "Simulación de la rueda: mes {0}, posición {1}, acción en {2}."
+ },
+ "a305a8f6a26f": {
+  "en": "Why people buy calls and puts",
+  "t": "Por qué la gente compra calls y puts"
  },
  "a322b56483e5": {
   "en": "What happens if I do nothing with an option I bought?",
@@ -1438,6 +1810,14 @@
  "a471f0506541": {
   "en": "IV fell from {0}% to {1}%",
   "t": "La IV cayó de {0} % a {1} %"
+ },
+ "a51b1aef88d9": {
+  "en": "Stock ",
+  "t": "Acción "
+ },
+ "a5dc3f28182b": {
+  "en": "Sell ",
+  "t": "Vender "
  },
  "a686465d4389": {
   "en": "Near 0",
@@ -1487,9 +1867,17 @@
   "en": "Profit and loss for {0} {1} {2} contract{3} at strike {4}.",
   "t": "Ganancia y pérdida de {0} {1} contrato{3} {2} con strike {4}."
  },
+ "a96309c9d693": {
+  "en": "Which options decay most",
+  "t": "Qué opciones se desgastan más"
+ },
  "a97b2e5da5d0": {
   "en": "Options Industry Council: What is an option?",
   "t": "Options Industry Council: What is an option? (en inglés)"
+ },
+ "aa788875cb4d": {
+  "en": "Buying a call on DEMO",
+  "t": "Comprar un call sobre DEMO"
  },
  "aa8904bd7abd": {
   "en": "Buying options with only days left and hoping, just when decay is fastest.",
@@ -1522,6 +1910,10 @@
  "adcef27cb07a": {
   "en": "Near 1.00",
   "t": "Cerca de 1,00"
+ },
+ "aea8615a9ca9": {
+  "en": "You sell a put and collect the premium. What is your best case?",
+  "t": "Vendes un put y recibes la prima. ¿Cuál es tu mejor caso?"
  },
  "aeb3de13f641": {
   "en": " Decay is still slow this far out.",
@@ -1559,6 +1951,10 @@
   "en": "Cboe: What options data may indicate about Mag 7 earnings (July 2025)",
   "t": "Cboe: What options data may indicate about Mag 7 earnings (julio de 2025, en inglés)"
  },
+ "b3cdc39898b6": {
+  "en": "Where the strike is",
+  "t": "Dónde está el strike"
+ },
  "b42cb2166304": {
   "en": "Rolling buys time. It does not remove the risk. Buying back an option that has moved against you costs more than you were paid for it, each roll adds trading costs, and if the stock keeps falling the new put keeps losing too. Decide before you sell what you will do if the stock reaches your strike: take the shares, roll once, or close for a loss. <a href=\\\"#l-rolling\\\">Rolling options</a> and the <a href=\\\"#tool-roll\\\">roll calculator</a> go further.",
   "t": "Renovar compra tiempo. No quita el riesgo. Recomprar una opción que se movió en tu contra cuesta más de lo que te pagaron por ella, cada renovación suma costos de negociación y, si la acción sigue cayendo, el put nuevo también sigue perdiendo. Decide antes de vender qué vas a hacer si la acción llega a tu strike: recibir las acciones, renovar una vez o cerrar con pérdida. <a href=\\\"#l-rolling\\\">Renovar opciones</a> y la <a href=\\\"#tool-roll\\\">calculadora de renovación</a> profundizan en esto."
@@ -1583,9 +1979,17 @@
   "en": "What you effectively paid per share after subtracting the premiums you collected.",
   "t": "Lo que en la práctica pagaste por acción después de restar las primas que cobraste."
  },
+ "b4bab755918b": {
+  "en": "You bought a put",
+  "t": "Compraste un put"
+ },
  "b4e393e6a4dd": {
   "en": "No. At best it is a rough chance of finishing in the money. To profit, a bought option must finish beyond its breakeven, which is further away than the strike.",
   "t": "No. En el mejor de los casos es una probabilidad aproximada de terminar dentro del dinero. Para ganar, una opción comprada tiene que terminar más allá de su punto de equilibrio, que está más lejos que el strike."
+ },
+ "b4e62bb5b0bf": {
+  "en": "The four basic shapes",
+  "t": "Las cuatro formas básicas"
  },
  "b505af623720": {
   "en": "Payoff diagrams",
@@ -1594,6 +1998,10 @@
  "b51bc4e02407": {
   "en": "Sample company with 100,000 shares. Each block is 1% of the business (1,000 shares). Scenarios are made-up examples one year out.",
   "t": "Empresa de ejemplo con 100.000 acciones. Cada bloque es el 1 % del negocio (1.000 acciones). Los escenarios son ejemplos inventados a un año."
+ },
+ "b524936d7aa1": {
+  "en": "Discount",
+  "t": "Descuento"
  },
  "b57084627028": {
   "en": "The Options Industry Council notes that implied volatility tends to rise with uncertainty or anticipated news and fall in calm times. Fed meetings, product events, court rulings and market sell-offs all move IV. The same crush can follow any scheduled event once the news is out.",
@@ -1655,6 +2063,10 @@
   "en": "The wheel sells options on a stock you would happily own, collecting premium at every turn.",
   "t": "La rueda vende opciones sobre una acción que tendrías con gusto, y cobra prima en cada vuelta."
  },
+ "b932c9e58fa4": {
+  "en": "Option price",
+  "t": "Precio de la opción"
+ },
  "ba0ef8b04035": {
   "en": "A loss, from IV crush",
   "t": "Una pérdida, por el desplome de la IV"
@@ -1662,6 +2074,10 @@
  "ba1b100124b9": {
   "en": "Buyers fight time; sellers collect it.",
   "t": "Los compradores pelean contra el tiempo; los vendedores lo cobran."
+ },
+ "ba361a27294c": {
+  "en": "Company struggles",
+  "t": "La empresa tiene problemas"
  },
  "ba4fb6a04226": {
   "en": "DEMO pays a $0.50 dividend per share each year, so you receive $5 a year in cash.",
@@ -1687,6 +2103,10 @@
   "en": "A payoff diagram shows your profit or loss at every possible stock price on expiration day.",
   "t": "Un diagrama de pago muestra tu ganancia o pérdida en cada precio posible de la acción el día del vencimiento."
  },
+ "bc449be7d1bf": {
+  "en": "Stock move on earnings",
+  "t": "Movimiento de la acción con los resultados"
+ },
  "bc93d848321c": {
   "en": "At-the-money options decay the most in dollars.",
   "t": "Las opciones en el dinero se desgastan más en dólares."
@@ -1695,13 +2115,25 @@
   "en": "S&P 500 fund",
   "t": "Fondo del S&P 500"
  },
+ "bcb920e56c2f": {
+  "en": "Theta / day",
+  "t": "Theta / día"
+ },
  "bcc19504a239": {
   "en": "Your {0} shares are {1} of the business and cost {2}. You now share in its profits and its risks.",
   "t": "Tus {0} acciones son el {1} del negocio y costaron {2}. Ahora participas en sus ganancias y en sus riesgos."
  },
+ "bd999b2198e7": {
+  "en": "Move needed to break even",
+  "t": "Movimiento necesario para el punto de equilibrio"
+ },
  "bdb0c5c165cf": {
   "en": "The stock moved {0} your way, yet the {1} lost {2} because {3}. You needed {4} just to break even.",
   "t": "La acción se movió {0} a tu favor, y aun así el {1} perdió {2} porque {3}. Necesitabas {4} solo para quedar tablas."
+ },
+ "be187e558f45": {
+  "en": "Watching a call melt",
+  "t": "Ver cómo se derrite un call"
  },
  "be1c53b99ce0": {
   "en": "The stock price at which an option trade neither makes nor loses money at expiration.",
@@ -1723,6 +2155,14 @@
   "en": "You have {0} and a {1} stock you would be happy to own. Sell a put to get paid while you wait for a lower price.",
   "t": "Tienes {0} y una acción de {1} que te gustaría tener. Vende un put para que te paguen mientras esperas un precio más bajo."
  },
+ "bf5ac09d6d35": {
+  "en": "Wheel P/L",
+  "t": "G/P de la rueda"
+ },
+ "c05ab11f0bc4": {
+  "en": "Vega / 1% IV",
+  "t": "Vega / 1 % de IV"
+ },
  "c0c04de5d044": {
   "en": "DEMO is at $40. You hold $3,800 cash and sell one $38 put for $0.90, collecting $90.",
   "t": "DEMO está en US$40. Tienes US$3.800 en efectivo y vendes un put de US$38 por US$0,90, y recibes US$90."
@@ -1734,6 +2174,14 @@
  "c13b75b51f0b": {
   "en": "<span class=\"ctl-lab\">Strike style</span>{0}<span class=\"grow\"></span>{1}",
   "t": "<span class=\"ctl-lab\">Estilo de strike</span>{0}<span class=\"grow\"></span>{1}"
+ },
+ "c16871d62994": {
+  "en": "A company has 1,000,000 shares and you own 10,000. What do you own?",
+  "t": "Una empresa tiene 1.000.000 de acciones y tú tienes 10.000. ¿De qué eres dueño?"
+ },
+ "c22df83b269c": {
+  "en": "Delta, share equivalent",
+  "t": "Delta, equivalente en acciones"
  },
  "c2682d84e9f4": {
   "en": "So do not turn a good month into a yearly figure. The worked example earned about 4.5% in two months, with the risk of being down about $630 instead.",
@@ -1763,6 +2211,14 @@
   "en": "Risk and reward rise together.",
   "t": "El riesgo y la ganancia suben juntos."
  },
+ "c48472520716": {
+  "en": "You own a 4% bond. New bonds now pay 6%. What happens to your bond’s price?",
+  "t": "Tienes un bono al 4 %. Los bonos nuevos ahora pagan el 6 %. ¿Qué le pasa al precio de tu bono?"
+ },
+ "c52413b5af1c": {
+  "en": "Delta and gamma in action",
+  "t": "El delta y el gamma en acción"
+ },
  "c53622d83912": {
   "en": "Cash in a savings account",
   "t": "El efectivo en una cuenta de ahorros"
@@ -1770,6 +2226,10 @@
  "c591c05766f8": {
   "en": "The whole market can still fall; diversification limits single-company risk.",
   "t": "Todo el mercado igual puede caer; la diversificación limita el riesgo de una sola empresa."
+ },
+ "c5f76475e88a": {
+  "en": "Delta by moneyness",
+  "t": "El delta según el moneyness"
  },
  "c666b2b381ff": {
   "en": "The wheel works best on steady companies you want to own. Its risks: a stock that crashes leaves you holding a loser, and a stock that rockets past your call strike caps your upside.",
@@ -1811,6 +2271,10 @@
   "en": "What happens if the stock falls after you are assigned?",
   "t": "¿Qué pasa si la acción cae después de que te asignan?"
  },
+ "c8ee7de7cdc0": {
+  "en": "Out of the money $110",
+  "t": "Fuera del dinero US$110"
+ },
  "c917c1aed2f6": {
   "en": "Stock $100 now, strike $100, 30 days, premium from the pricing model. The line shows profit or loss for one contract on expiration day. Hover, tap or drag the chart to move the marker.",
   "t": "Acción en US$100 hoy, strike de US$100, 30 días, prima según el modelo de precios. La línea muestra la ganancia o la pérdida de un contrato el día del vencimiento. Pasa el cursor, toca o arrastra en el gráfico para mover el marcador."
@@ -1843,6 +2307,10 @@
   "en": "Why does a cheap option cost so little?",
   "t": "¿Por qué una opción barata cuesta tan poco?"
  },
+ "cc4e7b613141": {
+  "en": "This bond's coupon",
+  "t": "Cupón de este bono"
+ },
  "cc5840fd2bf4": {
   "en": "If you hold to maturity you still collect every $40 coupon and get the $1,000 back, so the loss disappears unless you sell early.",
   "t": "Si lo mantienes hasta el vencimiento, igual cobras cada cupón de US$40 y te devuelven los US$1.000, así que la pérdida desaparece a menos que vendas antes."
@@ -1854,6 +2322,10 @@
  "cd69f98c1c2a": {
   "en": "Unlimited profit",
   "t": "Ganancia ilimitada"
+ },
+ "cda8678b553f": {
+  "en": "ITM time value left",
+  "t": "Valor temporal que le queda dentro del dinero"
  },
  "cddf5c38bf8a": {
   "en": "For puts, keep enough cash to buy the shares.",
@@ -1875,13 +2347,25 @@
   "en": "Unlimited as the stock rises",
   "t": "Ilimitada a medida que la acción sube"
  },
+ "cec40fcaaa02": {
+  "en": "Using delta to choose a strike",
+  "t": "Usar el delta para escoger un strike"
+ },
  "ced02810fc9e": {
   "en": "Middle",
   "t": "Intermedia"
  },
+ "cefe73d67c1e": {
+  "en": "Call, 1 contract",
+  "t": "Call, 1 contrato"
+ },
  "cf7cedcae208": {
   "en": "To give a new buyer a 6% yield, your bond’s price falls to about $931. That is a paper loss of about $69.",
   "t": "Para darle a un comprador nuevo un rendimiento del 6 %, el precio de tu bono cae a unos US$931. Es una pérdida en el papel de unos US$69."
+ },
+ "cf97f48997d8": {
+  "en": "IV before earnings",
+  "t": "IV antes de los resultados"
  },
  "cfdccd8f1fcd": {
   "en": "Rolling",
@@ -1915,6 +2399,10 @@
   "en": "Last 30",
   "t": "Últimos 30"
  },
+ "d2c4bbc47aa7": {
+  "en": "ATM theta / day",
+  "t": "Theta en el dinero / día"
+ },
  "d2e9dc9dbee1": {
   "en": "Getting 100 shares for free",
   "t": "Recibir 100 acciones gratis"
@@ -1938,6 +2426,10 @@
  "d46657f8c476": {
   "en": "100 shares",
   "t": "100 acciones"
+ },
+ "d4d7e83b7473": {
+  "en": "A call bought before earnings",
+  "t": "Un call comprado antes de los resultados"
  },
  "d5a3db046858": {
   "en": "DEMO closes at $36.50 on expiration. You are assigned 100 shares at $38. Your cost basis is $38 − $0.90 = $37.10.",
@@ -1975,6 +2467,10 @@
   "en": "Holding to the final day hoping for a miracle while the time value melts away.",
   "t": "Aguantar hasta el último día esperando un milagro mientras el valor temporal se derrite."
  },
+ "d9031ae9d5ea": {
+  "en": "One stock versus an index fund",
+  "t": "Una acción frente a un fondo indexado"
+ },
  "d903e6c2c160": {
   "en": "How much an option moves for each $1 in the stock, and how fast that changes.",
   "t": "Cuánto se mueve una opción por cada US$1 de la acción, y qué tan rápido cambia eso."
@@ -2007,6 +2503,10 @@
   "en": "<b>Insurance.</b> A put on shares you own gains value if they fall, which offsets part of the loss. Its premium is the cost of that insurance.",
   "t": "<b>Un seguro.</b> Un put sobre acciones que tienes gana valor si caen, lo que compensa parte de la pérdida. Su prima es el costo de ese seguro."
  },
+ "dbe11d46d8d8": {
+  "en": "Premium per share",
+  "t": "Prima por acción"
+ },
  "dbf2d4c98cdd": {
   "en": "Implied volatility (IV) is the size of move the market expects, built into an option’s price. Before earnings it rises because nobody knows the news; afterwards it usually falls sharply. That drop, IV crush, can make an option lose money even when the stock moves the way you guessed.",
   "t": "La volatilidad implícita (IV) es el tamaño del movimiento que espera el mercado, incluido en el precio de una opción. Antes de los resultados sube porque nadie conoce la noticia; después suele caer fuerte. Esa caída, el desplome de la IV (IV crush), puede hacer que una opción pierda dinero aunque la acción se mueva como adivinaste."
@@ -2019,6 +2519,10 @@
   "en": "Set the stock’s earnings move and see how much of it the drop in IV eats.",
   "t": "Fija el movimiento de la acción en sus resultados y mira cuánto de él se come la caída de la IV."
  },
+ "dccd102c4ffe": {
+  "en": "Bad year",
+  "t": "Mal año"
+ },
  "dd053dae2988": {
   "en": "Yes. A call bought for $4.20 at the $100 strike is in the money at $103, but worth only about $3.00 on expiration day, a $1.20 loss per share.",
   "t": "Sí. Un call con strike de US$100 comprado por US$4,20 está dentro del dinero en US$103, pero el día del vencimiento solo vale unos US$3,00: una pérdida de US$1,20 por acción."
@@ -2030,6 +2534,10 @@
  "df4d85da123e": {
   "en": "Profit and loss at different stock prices",
   "t": "Ganancia y pérdida a distintos precios de la acción"
+ },
+ "e0803ef5e6f0": {
+  "en": "Strike to inspect",
+  "t": "Strike para revisar"
  },
  "e0c55d955494": {
   "en": "{0} coupons",
@@ -2055,6 +2563,14 @@
   "en": "OTM options are cheap because they are all time value.",
   "t": "Las opciones OTM son baratas porque son todo valor temporal."
  },
+ "e2f5a92c88b8": {
+  "en": "Gamma: why delta changes",
+  "t": "Gamma: por qué cambia el delta"
+ },
+ "e323eaadedac": {
+  "en": "Rolling: closing one option and selling the next",
+  "t": "Hacer roll: cerrar una opción y vender la siguiente"
+ },
  "e333d16a7f81": {
   "en": "Options show how big a move the market is pricing in. A common shortcut is the price of the at-the-money straddle (a call plus a put at the same strike) for the first expiration after earnings, compared with the stock price. Cboe describes comparing that straddle price with the stock’s past earnings moves as the simplest way to judge whether the options look expensive or cheap.",
   "t": "Las opciones muestran qué tan grande es el movimiento que el mercado está descontando. Un atajo común es el precio del straddle en el dinero (un call más un put al mismo strike) para el primer vencimiento después de los resultados, comparado con el precio de la acción. Cboe describe comparar ese precio del straddle con los movimientos pasados de la acción en sus resultados como la forma más simple de juzgar si las opciones se ven caras o baratas."
@@ -2062,6 +2578,10 @@
  "e33dd34d8903": {
   "en": "Press play to watch time run out, or drag the days slider yourself.",
   "t": "Presiona reproducir para ver cómo se acaba el tiempo, o arrastra tú mismo el deslizador de los días."
+ },
+ "e381ac085f43": {
+  "en": "What a typical at-the-money option does",
+  "t": "Qué hace una opción típica en el dinero"
  },
  "e3c4b256364f": {
   "en": "It is out of the money, so all of its price is time value: you are paying only for the chance of a big move before it expires. Most such options expire worthless.",
@@ -2091,6 +2611,10 @@
   "en": "A big gain",
   "t": "Una ganancia grande"
  },
+ "e4aac837377d": {
+  "en": "P/L at marker",
+  "t": "G/P en el marcador"
+ },
  "e4bfde71f6f8": {
   "en": "<b>Find the sloped part.</b> A slope of one share per dollar means the position gains or loses $100 per contract for each $1 the stock moves past the strike.",
   "t": "<b>Busca la parte inclinada.</b> Una pendiente de una acción por dólar significa que la posición gana o pierde US$100 por contrato por cada US$1 que la acción se mueve más allá del strike."
@@ -2115,6 +2639,10 @@
   "en": "The amount a bond repays at the end, usually $1,000.",
   "t": "La cantidad que un bono devuelve al final, por lo general US$1.000."
  },
+ "e5caee58bc42": {
+  "en": "Which stocks suit the wheel",
+  "t": "Qué acciones le quedan bien a la rueda"
+ },
  "e5dc09a7f7b4": {
   "en": "<b>The strike is near the stock price</b>; at the money, the outcome is most uncertain.",
   "t": "<b>El strike está cerca del precio de la acción</b>; en el dinero, el resultado es más incierto."
@@ -2130,6 +2658,10 @@
  "e63e4c3f8135": {
   "en": "Who decays most",
   "t": "Quién se desgasta más"
+ },
+ "e6af6b07d378": {
+  "en": "Stock price $",
+  "t": "Precio de la acción US$"
  },
  "e6d07b2b3c16": {
   "en": "The premium is paid up front and is not refunded, whatever the stock does.",
@@ -2150,6 +2682,14 @@
  "e9d0c7b460b0": {
   "en": "<b>Choose expirations after the event carefully.</b> An option expiring weeks later loses less of its value to the IV drop than one expiring that week, but costs more.",
   "t": "<b>Escoge con cuidado los vencimientos posteriores al evento.</b> Una opción que vence semanas después pierde menos valor por la caída de la IV que una que vence esa misma semana, pero cuesta más."
+ },
+ "ea4e1f6f9c9b": {
+  "en": "How to read the expected move",
+  "t": "Cómo leer el movimiento esperado"
+ },
+ "ea6d8911821f": {
+  "en": "One-year range",
+  "t": "Rango a un año"
  },
  "ea9a804644af": {
   "en": "It loses the same amount every day",
@@ -2207,9 +2747,17 @@
   "en": "Ignoring the expense ratio. A fund that charges 1% a year costs ten times more than one that charges 0.1%.",
   "t": "Ignorar el costo anual del fondo. Un fondo que cobra 1 % al año cuesta diez veces más que uno que cobra 0,1 %."
  },
+ "efb89ac88815": {
+  "en": "Company grows",
+  "t": "La empresa crece"
+ },
  "efea2af72b01": {
   "en": "Judging risk by last year’s returns. A calm year says little about the next bad one.",
   "t": "Juzgar el riesgo por la rentabilidad del año pasado. Un año tranquilo dice poco sobre el próximo año malo."
+ },
+ "f02f0320a15a": {
+  "en": "Struggles",
+  "t": "Tiene problemas"
  },
  "f0953a43634d": {
   "en": "These are the three strike styles in the simulator at the top of this page, so you can feel the difference before risking money.",
@@ -2238,6 +2786,10 @@
  "f474a95b3f47": {
   "en": "About 4.5% in two months. Had DEMO kept falling to $30, you would be down about $630 even after both premiums.",
   "t": "Cerca del 4,5 % en dos meses. Si DEMO hubiera seguido cayendo hasta US$30, irías perdiendo unos US$630 incluso después de las dos primas."
+ },
+ "f4d5994f721c": {
+  "en": "Ways traders handle earnings",
+  "t": "Formas en que los traders manejan los resultados"
  },
  "f4eecf33640f": {
   "en": "Does delta stay the same?",
@@ -2271,6 +2823,10 @@
   "en": "Deep in-the-money options have delta near 1 and move almost like the stock. Far out-of-the-money options have delta near 0 and barely react.",
   "t": "Las opciones muy dentro del dinero tienen una delta cercana a 1 y se mueven casi como la acción. Las opciones muy fuera del dinero tienen una delta cercana a 0 y casi no reaccionan."
  },
+ "f8f60975ceb3": {
+  "en": "Delta as share-equivalents",
+  "t": "El delta como equivalente en acciones"
+ },
  "f98c7d0d26df": {
   "en": "Option bought",
   "t": "Opción comprada"
@@ -2282,6 +2838,10 @@
  "fa04048246e0": {
   "en": "Kind of year",
   "t": "Tipo de año"
+ },
+ "fa3cf2ad51e0": {
+  "en": "Sell",
+  "t": "Vender"
  },
  "fb19787e7afc": {
   "en": "Cash in a savings account barely moves. Bonds move a little. A broad index fund can fall by a third in a bad year. A single company can go to zero, and an option can lose everything in days.",
@@ -2314,5 +2874,13 @@
  "fefec3d8890d": {
   "en": "The price reflects what buyers expect the company to earn.",
   "t": "El precio refleja lo que los compradores esperan que gane la empresa."
+ },
+ "ff11d3d7e686": {
+  "en": "Buyer and seller: right versus obligation",
+  "t": "Comprador y vendedor: derecho frente a obligación"
+ },
+ "ff80e490bc62": {
+  "en": "Stock price at expiration",
+  "t": "Precio de la acción al vencimiento"
  }
 }

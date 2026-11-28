@@ -1,4 +1,12 @@
 {
+ "0056e788fca9": {
+  "en": "The rule",
+  "t": "La regla"
+ },
+ "009db9cf3621": {
+  "en": "Loan interest",
+  "t": "Intereses del préstamo"
+ },
  "0239ed055ed1": {
   "en": "Statement balance",
   "t": "Saldo del extracto"
@@ -47,6 +55,10 @@
   "en": "Vanguard: Share of fund income from US government obligations (2025)",
   "t": "Vanguard: parte de los ingresos del fondo que viene de obligaciones del gobierno de EE. UU. (2025) (en inglés)"
  },
+ "0e4e350d52d5": {
+  "en": "State income tax rate",
+  "t": "Tasa del impuesto de renta estatal"
+ },
  "103accbd57b7": {
   "en": "Bankrate: How much car can I afford",
   "t": "Bankrate: cuánto carro puedo pagar (en inglés)"
@@ -91,6 +103,10 @@
   "en": "Stop the interest: move the balance to a 0% card if you qualify (<a href=\"#l-balance-transfer\">next lesson</a>), or call the issuer and ask for a lower rate or a hardship plan.",
   "t": "Frena los intereses: pasa el saldo a una tarjeta al 0 % si calificas (<a href=\"#l-balance-transfer\">siguiente lección</a>), o llama al emisor y pide una tasa más baja o un plan por dificultades."
  },
+ "1a0cc723ec62": {
+  "en": "One big card",
+  "t": "Una tarjeta grande"
+ },
  "1a93043573de": {
   "en": "Example debts",
   "t": "Deudas de ejemplo"
@@ -98,6 +114,10 @@
  "201e5b001a62": {
   "en": "Minimum payment",
   "t": "Pago mínimo"
+ },
+ "20ccaf9ab061": {
+  "en": "Loan APR",
+  "t": "Tasa anual del préstamo"
  },
  "23f67afe03aa": {
   "en": "Use cards for convenience and rewards, then pay the full statement balance every month. Do that and you pay no interest at all. Carry a balance and the rate is brutal: in August 2026, card accounts that were charged interest paid 22.36% on average.",
@@ -147,6 +167,10 @@
   "en": "Build a small cushion, around $500 to $1,000, so a flat tire does not land on the card again (see <a href=\"#l-emergency\">the emergency fund lesson</a>).",
   "t": "Arma un colchón pequeño, de unos US$500 a US$1.000, para que una llanta pinchada no vuelva a caer en la tarjeta (mira <a href=\"#l-emergency\">la lección del fondo de emergencia</a>)."
  },
+ "3def6ec27da2": {
+  "en": "Shop the loan like a pro",
+  "t": "Compara préstamos como un profesional"
+ },
  "3f12b7428f7c": {
   "en": "Switch between avalanche and snowball, change the monthly amount, and compare both with minimum payments.",
   "t": "Cambia entre avalancha y bola de nieve, cambia el monto mensual y compara los dos con los pagos mínimos."
@@ -154,6 +178,14 @@
  "412a70c175fc": {
   "en": "Federal Reserve G.19: Consumer credit, card and auto rates (Aug 2026 data)",
   "t": "Reserva Federal G.19: crédito de consumo, tasas de tarjetas y de carros (datos de ago. de 2026) (en inglés)"
+ },
+ "45593e010353": {
+  "en": "Balance ($)",
+  "t": "Saldo (US$)"
+ },
+ "457fb919eda1": {
+  "en": "Money market yield (before tax)",
+  "t": "Rendimiento del fondo del mercado monetario (antes de impuestos)"
  },
  "49011a2a9016": {
   "en": "<b>Snowball:</b> put the extra on the smallest balance first. You clear a card sooner, and that win keeps many people going.",
@@ -166,6 +198,18 @@
  "4b120faf1d96": {
   "en": "your income is low enough: the deduction shrinks by $200 for each $1,000 of modified AGI above $100,000 (single) or $200,000 (married filing jointly).",
   "t": "tus ingresos son lo bastante bajos: la deducción se reduce en US$200 por cada US$1.000 de AGI modificado por encima de US$100.000 (soltero) o US$200.000 (casados que declaran juntos)."
+ },
+ "4c9a37564592": {
+  "en": "Taxes on your cash",
+  "t": "Los impuestos sobre tu efectivo"
+ },
+ "4d761932cdf8": {
+  "en": "Interest you pay",
+  "t": "Intereses que pagas"
+ },
+ "4e3adcfe37c3": {
+  "en": "Winner",
+  "t": "Ganador"
  },
  "504b36076172": {
   "en": "Travel card",
@@ -191,6 +235,14 @@
   "en": "Automate a fixed payment above the minimums and stop adding new charges.",
   "t": "Automatiza una cuota fija por encima de los mínimos y deja de sumar cargos nuevos."
  },
+ "57aa7269a937": {
+  "en": "Amount to pay or borrow",
+  "t": "Monto a pagar o a pedir prestado"
+ },
+ "5aa672038dc4": {
+  "en": "Snowball",
+  "t": "Bola de nieve"
+ },
  "5d817ce0e298": {
   "en": "<b>Insurance.</b> A lender requires full coverage (collision and comprehensive) for as long as you owe money. If you own the car outright, you choose your coverage, and on an older car you might drop collision. On a cheaper or older car, that difference can tilt the answer toward cash.",
   "t": "<b>Seguro.</b> Un prestamista exige cobertura total (choque y todo riesgo) mientras le debas dinero. Si el carro es completamente tuyo, tú escoges la cobertura, y en un carro más viejo podrías quitar la de choque. En un carro más barato o más viejo, esa diferencia puede inclinar la respuesta hacia el efectivo."
@@ -199,17 +251,49 @@
   "en": "Avalanche with $700 a month: pay the 29.99% card first, then the 24.24% card, then the 19.9% card. Debt-free in 30 months, about $5,410 of interest.",
   "t": "Avalancha con US$700 al mes: paga primero la tarjeta al 29,99 %, luego la del 24,24 % y luego la del 19,9 %. Sin deudas en 30 meses, cerca de US$5.410 de intereses."
  },
+ "610b718b1aff": {
+  "en": "Total you pay every month",
+  "t": "Total que pagas cada mes"
+ },
  "6139b028b186": {
   "en": "Why card interest is an emergency, the minimum-payment trap, and two payoff plans.",
   "t": "Por qué los intereses de la tarjeta son una emergencia, la trampa del pago mínimo y dos planes para pagar."
+ },
+ "61c95055f09a": {
+  "en": "Saved vs minimums",
+  "t": "Ahorro frente a los mínimos"
+ },
+ "61d1205cde50": {
+  "en": "The goal: never pay card interest",
+  "t": "La meta: no pagar nunca intereses de tarjeta"
+ },
+ "61d4874a7a4f": {
+  "en": "36 mo",
+  "t": "36 meses"
  },
  "69500fdbd39c": {
   "en": "Car: pay cash or take the loan?",
   "t": "Carro: ¿pagar en efectivo o tomar el préstamo?"
  },
+ "6a74a4603ec7": {
+  "en": "The minimum-payment trap",
+  "t": "La trampa del pago mínimo"
+ },
+ "6ccd7bc46320": {
+  "en": "Typical new car",
+  "t": "Carro nuevo típico"
+ },
  "6e80f88c9aa7": {
   "en": "The $6,000 card first, because it is bigger",
   "t": "Primero la tarjeta de US$6.000, porque es más grande"
+ },
+ "701aa57d7314": {
+  "en": "Keep the cushion, and mind depreciation",
+  "t": "Conserva el colchón y ten en cuenta la depreciación"
+ },
+ "726768d40d93": {
+  "en": "vs the other method",
+  "t": "frente al otro método"
  },
  "728b967c7ee9": {
   "en": "Minimums only: the debt takes about 24 and a half years to clear and costs about $29,200 in interest.",
@@ -219,6 +303,10 @@
   "en": "It is always better to borrow and invest",
   "t": "Siempre es mejor endeudarse e invertir"
  },
+ "72dddbbb2b65": {
+  "en": "$35,000 new car: cash or 6.35% loan",
+  "t": "Carro nuevo de US$35.000: efectivo o préstamo al 6,35 %"
+ },
  "7456d4aa464b": {
   "en": "The same order runs through this whole site:",
   "t": "El mismo orden recorre todo este sitio:"
@@ -227,9 +315,17 @@
   "en": "Credit freeze",
   "t": "Congelamiento del crédito"
  },
+ "76787d5d1ec9": {
+  "en": "The new car loan interest deduction (2025 to 2028)",
+  "t": "La nueva deducción de intereses de préstamos de carro (2025 a 2028)"
+ },
  "7786d89dcf9d": {
   "en": "the loan started after December 31, 2024, is for personal use and is secured by the car,",
   "t": "el préstamo empezó después del 31 de diciembre de 2024, es para uso personal y está garantizado con el carro,"
+ },
+ "781236dad038": {
+  "en": "Avalanche or snowball",
+  "t": "Avalancha o bola de nieve"
  },
  "7865103f125f": {
   "en": "The car loses value either way. New cars commonly lose 10% to 20% in the first year and roughly 35% to 60% over five years, depending on the model and miles. Long loans (72 months or more) can leave you owing more than the car is worth. Edmunds suggests keeping a new-car payment under about 15% of take-home pay.",
@@ -238,6 +334,10 @@
  "786aa5ff9817": {
   "en": "<span class=\"wg-title\">Plan</span>{0}<span class=\"grow\"></span>{1}",
   "t": "<span class=\"wg-title\">Plan</span>{0}<span class=\"grow\"></span>{1}"
+ },
+ "7911c8ca4f41": {
+  "en": "New US-built car: deduct interest",
+  "t": "Carro nuevo hecho en EE. UU.: deducir los intereses"
  },
  "7a16fc25d152": {
   "en": "Avalanche (highest APR first) saves the most; snowball (smallest balance first) gives faster wins.",
@@ -319,6 +419,10 @@
   "en": "minimums only: {0}",
   "t": "solo mínimos: {0}"
  },
+ "96aeea666f6b": {
+  "en": "Loan payment",
+  "t": "Cuota del préstamo"
+ },
  "9a5720e9e417": {
   "en": "Old card",
   "t": "Tarjeta vieja"
@@ -326,6 +430,10 @@
  "9b3da7624037": {
   "en": "Avalanche saves {0} of interest. Snowball clears your first debt in {1} instead of {2}, a quick win that keeps some people going. Either beats minimums by about {3}.",
   "t": "La avalancha ahorra {0} de intereses. La bola de nieve salda tu primera deuda en {1} en vez de {2}, una victoria rápida que a algunas personas las mantiene en pie. Cualquiera de los dos le gana a los mínimos por cerca de {3}."
+ },
+ "9ce61b730ec1": {
+  "en": "Cards + loan",
+  "t": "Tarjetas + préstamo"
  },
  "9d55cda3ca47": {
   "en": "The <a href=\"#l-ira\">savings order lesson</a> walks through each step.",
@@ -359,6 +467,22 @@
   "en": "cash path: invest the payment you skip",
   "t": "camino del efectivo: inviertes la cuota que no pagas"
  },
+ "aebced9320ea": {
+  "en": "Pay cash",
+  "t": "Pagar en efectivo"
+ },
+ "aedf73f3972c": {
+  "en": "Cash earns, after tax",
+  "t": "Lo que gana el efectivo, después de impuestos"
+ },
+ "b0767a8a3f49": {
+  "en": "Cash would drain my emergency fund",
+  "t": "Pagar en efectivo vaciaría mi fondo de emergencia"
+ },
+ "b22ffcb204cb": {
+  "en": "Avoid the traps on the way out",
+  "t": "Evita las trampas en la salida"
+ },
  "b69a92723c8f": {
   "en": "Pay cash only from money above your emergency fund of three to six months of expenses. A car paid in cash with no cushion left often ends with the next repair on a credit card.",
   "t": "Paga en efectivo solo con dinero que esté por encima de tu fondo de emergencia de tres a seis meses de gastos. Un carro pagado en efectivo sin colchón a menudo termina con el próximo arreglo en una tarjeta de crédito."
@@ -370,6 +494,10 @@
  "b7226471d8cf": {
   "en": "Debt balances paid down in {0} with the {1} method, against minimum payments only",
   "t": "Saldos de deuda pagados en {0} con el método {1}, frente a pagar solo los mínimos"
+ },
+ "b7b33d823b79": {
+  "en": "Avalanche",
+  "t": "Avalancha"
  },
  "b8973fc33b0c": {
   "en": "A starter cushion of $500 to $1,000.",
@@ -391,9 +519,17 @@
   "en": "A 2025 law lets you deduct up to $10,000 a year of interest on a car loan, whether or not you itemize, if:",
   "t": "Una ley de 2025 te deja deducir hasta US$10.000 al año de intereses de un préstamo de carro, detalles o no tus deducciones, si:"
  },
+ "bdaa4ae4a568": {
+  "en": "0% dealer promo",
+  "t": "Promoción del concesionario al 0 %"
+ },
  "be99659dd9f4": {
   "en": "You report the car’s VIN on your return. Used cars and leases do not qualify. The deduction lowers the loan’s cost by your tax bracket, but at normal rates it rarely flips the answer.",
   "t": "Reportas el VIN del carro en tu declaración. Los carros usados y los leasings no califican. La deducción baja el costo del préstamo en lo que marque tu franja de impuestos, pero con tasas normales rara vez voltea la respuesta."
+ },
+ "c47ec91e8b74": {
+  "en": "Typical used car",
+  "t": "Carro usado típico"
  },
  "c5dbe36d25e7": {
   "en": "Fund an IRA and, if you have one, an HSA.",
@@ -411,9 +547,17 @@
   "en": "Never pay cash with your emergency fund.",
   "t": "Nunca pagues en efectivo con tu fondo de emergencia."
  },
+ "d107da37e639": {
+  "en": "APR (%)",
+  "t": "Tasa anual (%)"
+ },
  "d30a3ac910a4": {
   "en": "Payoff method",
   "t": "Método de pago"
+ },
+ "d3f3bd89a85a": {
+  "en": "Three cards, $700 a month",
+  "t": "Tres tarjetas, US$700 al mes"
  },
  "d51751f2276b": {
   "en": "Pay cash: 4% after 30% tax is 2.8%, well below 5.5%",
@@ -438,6 +582,14 @@
  "dd0f322df2e7": {
   "en": "Card interest runs above 20%. Paying it off is a guaranteed return no investment can match.",
   "t": "Los intereses de la tarjeta pasan del 20 %. Pagarla es una rentabilidad garantizada que ninguna inversión puede igualar."
+ },
+ "defa273cd9bc": {
+  "en": "Two hidden costs to count",
+  "t": "Dos costos escondidos que hay que contar"
+ },
+ "df35689d1098": {
+  "en": "Where paying off debt fits",
+  "t": "Dónde encaja pagar las deudas"
  },
  "e0205e231153": {
   "en": "Federal bracket",
@@ -471,6 +623,14 @@
   "en": "Compare the loan rate with what your cash earns after tax, then add the new deduction.",
   "t": "Compara la tasa del préstamo con lo que gana tu efectivo después de impuestos, y luego suma la nueva deducción."
  },
+ "e6e3bb03f15d": {
+  "en": "A plan that sticks",
+  "t": "Un plan que se mantiene"
+ },
+ "e8f543287085": {
+  "en": "Three cards",
+  "t": "Tres tarjetas"
+ },
  "eb5d6b43824c": {
   "en": "Owing more on a car loan than the car is worth. Common with long loans and small down payments.",
   "t": "Deber más en un préstamo de carro de lo que vale el carro. Común con préstamos largos y cuotas iniciales pequeñas."
@@ -478,6 +638,10 @@
  "f183d19cef7d": {
   "en": "Now the dealer offers 0% for 60 months ($583.33 a month). Keeping your cash invested wins by about $2,930, unless a cash rebate for paying up front is worth more.",
   "t": "Ahora el concesionario ofrece 0 % a 60 meses (US$583,33 al mes). Mantener tu efectivo invertido gana por cerca de US$2.930, a menos que un descuento por pagar de contado valga más."
+ },
+ "f28840060476": {
+  "en": "Your loan offer is 5.5%. Your cash earns 4% in a money market and you pay 30% combined tax. Which is cheaper?",
+  "t": "Tu oferta de préstamo es al 5,5 %. Tu efectivo gana un 4 % en un fondo del mercado monetario y pagas un 30 % de impuestos combinados. ¿Qué sale más barato?"
  },
  "f5537bfbbd53": {
   "en": "The 2025-2028 deduction helps on new US-assembled cars, but rarely changes the answer.",
@@ -487,13 +651,29 @@
   "en": "Every extra dollar on the highest APR stops the most expensive interest first. That is the avalanche method.",
   "t": "Cada dólar extra en la tasa anual más alta frena primero los intereses más caros. Ese es el método de la avalancha."
  },
+ "f63c7b260587": {
+  "en": "Debt-free in",
+  "t": "Sin deudas en"
+ },
+ "f87b8b1c803d": {
+  "en": "Treasury fund: fully state-tax-free",
+  "t": "Fondo del Tesoro: totalmente libre de impuesto estatal"
+ },
  "fb7b0b03bedc": {
   "en": "Compare equal monthly budgets: pay cash and invest $682.36 a month instead, or take the loan and keep $35,000 invested. After 60 months, paying cash leaves you about $3,470 ahead.",
   "t": "Compara presupuestos mensuales iguales: pagar en efectivo e invertir US$682,36 al mes, o tomar el préstamo y dejar US$35.000 invertidos. Después de 60 meses, pagar en efectivo te deja cerca de US$3.470 adelante."
  },
+ "fc5464e651a0": {
+  "en": "When the loan wins",
+  "t": "Cuándo gana el préstamo"
+ },
  "fcd1b262a92d": {
   "en": "Both roll the payment of each paid-off card into the next one. The best plan is the one you will keep doing. On a single card with several balances, the law already sends any amount above the minimum to the highest-rate balance first.",
   "t": "Los dos pasan la cuota de cada tarjeta saldada a la siguiente. El mejor plan es el que vas a seguir haciendo. En una sola tarjeta con varios saldos, la ley de EE. UU. ya manda cualquier monto por encima del mínimo primero al saldo con la tasa más alta."
+ },
+ "fea4d589beae": {
+  "en": "You have $2,000 at 27% and $6,000 at 18%. Which payoff order saves the most interest?",
+  "t": "Tienes US$2.000 al 27 % y US$6.000 al 18 %. ¿Qué orden de pago ahorra más intereses?"
  },
  "ff5889753402": {
   "en": "If the car qualifies for the interest deduction and your income is under $100,000, the deduction saves about $1,310 of federal tax. Cash still wins by about $2,160.",

@@ -143,6 +143,10 @@
   "en": "Your home’s value minus what you still owe on it.",
   "t": "El valor de tu vivienda menos lo que todavía debes de ella."
  },
+ "3b932bc1bf97": {
+  "en": "Retirement planner",
+  "t": "Planificador de retiro"
+ },
  "3bcccb99d79e": {
   "en": "age 25",
   "t": "25 años"
@@ -387,6 +391,10 @@
   "en": "Renting a home by the night or week, as on Airbnb or Vrbo.",
   "t": "Arrendar una vivienda por noches o por semanas, como en Airbnb o Vrbo."
  },
+ "9205f45e8fa1": {
+  "en": "Wealth",
+  "t": "Riqueza"
+ },
  "928b0cc8866b": {
   "en": "Paying off debts from the highest interest rate down. It saves the most money.",
   "t": "Pagar las deudas empezando por la de tasa de interés más alta. Es el que más dinero ahorra."
@@ -462,6 +470,10 @@
  "b45a830f4b6d": {
   "en": "Home & Real Estate",
   "t": "Vivienda y finca raíz"
+ },
+ "b5cb9dac699d": {
+  "en": "Leverage",
+  "t": "Apalancamiento"
  },
  "be121eda4248": {
   "en": "Divide 72 by a yearly return to estimate how many years money takes to double.",

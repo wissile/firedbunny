@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 lang = sys.argv[1]
 L = json.load(open(os.path.join(ROOT, 'tools', 'i18n', 'langs.json'), encoding='utf-8'))[lang]
-KEY = re.compile(r'⟦([0-9a-f]{12})⟧')
+KEY = re.compile(r'⟦([0-9a-fA-F]{12})⟧')  # CSS text-transform can upper-case what innerText returns
 GRAB = r"""() => { const out = [document.title, document.body.innerText];
   for (const el of document.querySelectorAll('[title],[aria-label],[placeholder],[alt],[label],meta[content]'))
     for (const a of ['title','aria-label','placeholder','alt','label','content']) { const v = el.getAttribute(a); if (v) out.push(v); }
@@ -23,7 +23,7 @@ with sync_playwright() as p:
     toks = pg.evaluate("SML.routes.all().map(t => [t, SML.routes.path(t)])")
     for i, (tok, path) in enumerate(toks):
         pg.evaluate("(p) => { history.pushState({}, '', p); dispatchEvent(new PopStateEvent('popstate')); }", path); pg.wait_for_timeout(250)
-        seen |= set(KEY.findall(pg.evaluate(GRAB)))
+        seen |= set(k.lower() for k in KEY.findall(pg.evaluate(GRAB)))
         # one click on each segmented option, tab and quiz answer, to reveal text that appears after a click
         n = pg.evaluate("document.querySelectorAll('#view .seg button, #view [role=tab], #view .quiz button, #view .q-opt').length")
         for j in range(min(n, 60)):
@@ -32,7 +32,7 @@ with sync_playwright() as p:
             except Exception:
                 pass
         pg.wait_for_timeout(150)
-        seen |= set(KEY.findall(pg.evaluate(GRAB)))
+        seen |= set(k.lower() for k in KEY.findall(pg.evaluate(GRAB)))
     b.close()
 srv.shutdown()
 out = os.path.join(ROOT, 'tools', 'i18n', lang, 'seen.json')

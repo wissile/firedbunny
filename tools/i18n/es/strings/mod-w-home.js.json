@@ -127,6 +127,10 @@
   "en": "Prices are high compared with rents (a ratio above about 20).",
   "t": "Los precios están altos comparados con los arriendos (una relación por encima de cerca de 20)."
  },
+ "3ca24adff346": {
+  "en": "Rates drop to 5%",
+  "t": "Las tasas bajan al 5 %"
+ },
  "3cabc3f2bf6f": {
   "en": "Living in one unit of a 2–4 unit building, or renting out rooms, lets tenants cover part of your mortgage. FHA loans allow 1–4 units with 3.5% down (credit score 580+) if you live in one unit for at least a year; for 3–4 units the rents must pass a self-sufficiency test. Conventional loans allow 5% down on owner-occupied 2–4 unit homes. Buying without really moving in is occupancy fraud. Running numbers on a pure rental is in <a href=\"#l-rental\">Rental property: the real numbers</a>.",
   "t": "Vivir en una unidad de un edificio de 2–4 unidades, o arrendar habitaciones, deja que los inquilinos paguen parte de tu hipoteca. En EE. UU., los préstamos FHA permiten 1–4 unidades con un 3,5 % de cuota inicial (puntaje de crédito de 580 o más) si vives en una unidad por lo menos un año; para 3–4 unidades, los arriendos deben pasar una prueba de autosuficiencia. Los préstamos convencionales permiten un 5 % de cuota inicial en viviendas de 2–4 unidades ocupadas por el dueño. Comprar sin mudarte de verdad es fraude de ocupación. Cómo hacer los números de una propiedad solo para arrendar está en <a href=\"#l-rental\">Propiedad para arrendar: los números reales</a>."
@@ -247,6 +251,14 @@
   "en": "Leverage, the costs that eat price gains, house hacking and the risks of HELOCs.",
   "t": "El apalancamiento, los costos que se comen la valorización, el house hacking y los riesgos de las HELOC."
  },
+ "72ac9e748596": {
+  "en": "High-cost city",
+  "t": "Ciudad cara"
+ },
+ "735ad46c1761": {
+  "en": "Typical US home",
+  "t": "Vivienda típica de EE. UU."
+ },
  "741068e0f9c5": {
   "en": "Choosing the house first and the loan as an afterthought. Compare Loan Estimates from several lenders; a small rate gap costs thousands.",
   "t": "Escoger primero la casa y dejar el préstamo para después. Compara los Loan Estimates de varios prestamistas; una pequeña diferencia de tasa cuesta miles."
@@ -335,6 +347,10 @@
   "en": "Property tax",
   "t": "Impuesto predial"
  },
+ "99673e837672": {
+  "en": "Home price",
+  "t": "Precio de la vivienda"
+ },
  "9a3a56ec3f2d": {
   "en": "You expect to stay at least 5–7 years, long enough to earn back roughly 10% in buying and selling costs.",
   "t": "Esperas quedarte por lo menos 5–7 años, lo suficiente para recuperar más o menos el 10 % en costos de compra y venta."
@@ -350,6 +366,10 @@
  "9fe2fb093bab": {
   "en": "None in 30 yrs",
   "t": "Ninguno en 30 años"
+ },
+ "a217c5ed9194": {
+  "en": "Low-cost town",
+  "t": "Pueblo barato"
  },
  "a4b6bd739532": {
   "en": "Drag the handle under the chart (or tap the chart) to pick the year you sell. Both paths spend the same each month: whoever pays less invests the difference. Net worth is what you would walk away with after selling the home, paying selling costs and paying 15% tax on investment gains (home gains are tax-free up to the Section 121 exclusion). Simplified model, not advice.",
@@ -406,6 +426,10 @@
  "acd62a076e8e": {
   "en": "When owning beats renting, and how rates, prices and time change the answer.",
   "t": "Cuándo ser dueño le gana a arrendar, y cómo las tasas, los precios y el tiempo cambian la respuesta."
+ },
+ "b36b57c18f08": {
+  "en": "Rent for a similar home",
+  "t": "Arriendo de una vivienda parecida"
  },
  "b54add91d27f": {
   "en": "Closing costs of {0} come back after <b>{1}</b> of {2} monthly savings. Stay longer than that and you come out ahead.{3}",
@@ -590,6 +614,10 @@
  "f957191200fd": {
   "en": "<b>Forced saving:</b> the good side. Paying down principal builds wealth even for people who would never invest on their own, and a fixed payment gets easier as wages rise.",
   "t": "<b>Ahorro forzado:</b> el lado bueno. Abonar capital construye riqueza incluso para quienes nunca invertirían por su cuenta, y una cuota fija se vuelve más fácil a medida que suben los salarios."
+ },
+ "fb8cabeeef28": {
+  "en": "Mortgage rate",
+  "t": "Tasa hipotecaria"
  },
  "fbc140b99199": {
   "en": "<b>Price-to-rent ratio:</b> the home’s price divided by a year of rent for a similar place. Under about 15 tends to favor buying; over about 20 favors renting. At the national numbers for September 2026 it is roughly 16 to 18 depending on the data source: Zillow’s typical home value ($366,913) over its typical rent ($1,932 a month) gives about 15.8, while NAR’s median sale price ($417,500) gives about 18. Either way it is a close call that depends on your town.",

@@ -11,9 +11,17 @@
   "en": "Where is my stop, and is the target at least 2R away?",
   "t": "¿Dónde está mi stop, y el objetivo está al menos a 2R?"
  },
+ "02a651026c7c": {
+  "en": "Avg win",
+  "t": "Ganancia prom."
+ },
  "0321f38bb1d6": {
   "en": "After a bad day, start the next one at normal size.",
   "t": "Después de un mal día, empieza el siguiente con el tamaño normal."
+ },
+ "050a7be08fb5": {
+  "en": "In a cash account you buy and sell $3,000 of stock on Monday. When is that $3,000 settled again?",
+  "t": "En una cuenta de efectivo compras y vendes US$3.000 en acciones el lunes. ¿Cuándo vuelven a estar liquidados esos US$3.000?"
  },
  "05122ec8c71f": {
   "en": "Week view of equity and example buying power in a margin account, with the $2,000 minimum line",
@@ -27,6 +35,10 @@
   "en": "Growth: sales rose 12% to $2.0B, so customers are buying more.",
   "t": "Crecimiento: las ventas subieron 12 % hasta US$2.000 millones, así que los clientes están comprando más."
  },
+ "05efec7a9c3c": {
+  "en": "Size vs your normal",
+  "t": "Tamaño frente a tu normal"
+ },
  "0682e5770723": {
   "en": "DEMO is a made-up company. It trades at $60 and has 60 million shares.",
   "t": "DEMO es una empresa inventada. Se negocia a US$60 y tiene 60 millones de acciones."
@@ -38,6 +50,10 @@
  "076364d5cc24": {
   "en": "<b>P/E</b> is the share price divided by yearly earnings per share. It tells you how many years of today's profit you pay for: a P/E of 20 means $20 for each $1 of yearly profit.",
   "t": "El <b>P/U</b> (precio sobre utilidad, P/E en inglés) es el precio de la acción dividido entre la utilidad anual por acción. Te dice cuántos años de la utilidad de hoy estás pagando: un P/U de 20 significa US$20 por cada US$1 de utilidad anual."
+ },
+ "080e78c9ec36": {
+  "en": "Entry, stop and slippage",
+  "t": "Entrada, stop y deslizamiento"
  },
  "097921720570": {
   "en": "Log at least 20 to 30 trades before you trust these numbers.",
@@ -87,6 +103,10 @@
   "en": "under 20 fair, over 40 pricey",
   "t": "menos de 20 justo, más de 40 caro"
  },
+ "1249cc167276": {
+  "en": "Tilt: the cycle inside your day",
+  "t": "Tilt: el ciclo dentro de tu día"
+ },
  "128e39faa5d4": {
   "en": "Week view of settled and settling cash in a cash account",
   "t": "Vista semanal del efectivo liquidado y por liquidar en una cuenta de efectivo"
@@ -127,6 +147,10 @@
   "en": "Right after the fill you set a stop order at $24.60. Planned risk: ($25.02 − $24.60) × 200 = $84.",
   "t": "Justo después de la ejecución pones una orden stop en US$24,60. Riesgo planeado: (US$25,02 − US$24,60) × 200 = US$84."
  },
+ "17cd95aa2ed0": {
+  "en": "Avg loss",
+  "t": "Pérdida prom."
+ },
  "17cfbe126e6c": {
   "en": "Settling tomorrow (T+1)",
   "t": "Se liquida mañana (T+1)"
@@ -143,6 +167,10 @@
   "en": "Never move a stop further away, and stop for the day at your loss limit.",
   "t": "Nunca alejes un stop, y para por el día en tu límite de pérdida."
  },
+ "19e4aae16ff1": {
+  "en": "You place a limit buy at $49.50 while the ask is $50.02. When does it fill?",
+  "t": "Pones una compra limitada en US$49,50 mientras el precio de venta (ask) está en US$50,02. ¿Cuándo se llena?"
+ },
  "1a8a3f358028": {
   "en": "Read each situation, choose what you would do, and build your discipline score.",
   "t": "Lee cada situación, escoge lo que harías y construye tu puntaje de disciplina."
@@ -154,6 +182,10 @@
  "1afb61b06487": {
   "en": "A market buy would fill at the ask, $25.05. You place a limit buy at $25.02 instead, and a seller fills it.",
   "t": "Una compra a mercado se ejecutaría al ask, US$25,05. En cambio pones una compra límite en US$25,02, y un vendedor la ejecuta."
+ },
+ "1c89b1f2aaab": {
+  "en": "Income",
+  "t": "Resultados"
  },
  "1de42832e28c": {
   "en": "The $25,000 PDT rule was removed in 2026.",
@@ -170,6 +202,10 @@
  "2065f3f66ee5": {
   "en": "Peak risk feels like euphoria; peak opportunity feels like despair.",
   "t": "El máximo riesgo se siente como euforia; la máxima oportunidad se siente como desesperación."
+ },
+ "20c7c5522fc2": {
+  "en": "Ready",
+  "t": "Lista"
  },
  "21b60a9549da": {
   "en": "Immediately",
@@ -211,6 +247,10 @@
   "en": "Mon",
   "t": "Lun"
  },
+ "258d7fc019cb": {
+  "en": "Next-day move",
+  "t": "Movimiento del día siguiente"
+ },
  "25ebe680e47a": {
   "en": "Reset examples",
   "t": "Restaurar los ejemplos"
@@ -218,6 +258,18 @@
  "26436cc58ed5": {
   "en": "Earnings moves often happen as an overnight gap that jumps straight past your stop. Many short-term traders close positions before earnings or trade smaller.",
   "t": "Los movimientos por resultados a menudo llegan como un gap de la noche a la mañana que salta directo por encima de tu stop. Muchos traders de corto plazo cierran posiciones antes de los resultados u operan más pequeño."
+ },
+ "2721ec7075ee": {
+  "en": "Rules broken today",
+  "t": "Reglas rotas hoy"
+ },
+ "2745a2a7b9b1": {
+  "en": "Raised",
+  "t": "Subió"
+ },
+ "275948dcb0ba": {
+  "en": "Hot story",
+  "t": "Historia de moda"
  },
  "27a86c88218d": {
   "en": "Hitting the limit while tilted is when the next trade is most likely to be a bad one. Stop, write it down and start fresh tomorrow.",
@@ -239,6 +291,14 @@
   "en": "Name the urge: FOMO, revenge, overconfidence. Naming it slows you down.",
   "t": "Ponle nombre al impulso: FOMO, venganza, exceso de confianza. Nombrarlo te frena."
  },
+ "30d8a12838a3": {
+  "en": "Score {0} / {1}",
+  "t": "Puntaje {0} / {1}"
+ },
+ "31bf2b951d36": {
+  "en": "EPS the company reported",
+  "t": "UPA que reportó la empresa"
+ },
  "3207d8fe5639": {
   "en": "Treating the daily loss limit as a suggestion. One more \"last trade\" is how −3% days turn into −10% days.",
   "t": "Tomar el límite de pérdida diario como una sugerencia. Una \"última operación\" más es como los días de −3 % se vuelven días de −10 %."
@@ -251,9 +311,17 @@
   "en": "Management cuts its full-year guidance by 5%. Traders now expect lower profits next year.",
   "t": "La gerencia recorta sus proyecciones del año en 5 %. Ahora los traders esperan menos utilidades el próximo año."
  },
+ "32b9ce9b1c81": {
+  "en": "You just took a $300 loss. What is the best next step?",
+  "t": "Acabas de perder US$300. ¿Cuál es el mejor paso siguiente?"
+ },
  "32f509cdeb90": {
   "en": "How much you can buy right now: settled cash in a cash account, or cash plus available margin in a margin account.",
   "t": "Cuánto puedes comprar ahora mismo: el efectivo liquidado en una cuenta de efectivo, o el efectivo más el margen disponible en una cuenta de margen."
+ },
+ "33cbd3b24587": {
+  "en": "Earnings yield",
+  "t": "Rendimiento de las utilidades"
  },
  "344bc2be493a": {
   "en": "Expectancy above 0R per trade means a working method.",
@@ -262,6 +330,10 @@
  "347dce9283f4": {
   "en": "Price moves on the surprise, not on the number itself.",
   "t": "El precio se mueve con la sorpresa, no con el número en sí."
+ },
+ "3562777bc6a3": {
+  "en": "Ask",
+  "t": "Venta (ask)"
  },
  "3593ccd96f6c": {
   "en": "Thu",
@@ -319,9 +391,17 @@
   "en": "Place your stop as soon as you enter a trade.",
   "t": "Pon tu stop apenas entres a una operación."
  },
+ "3f77349a88b0": {
+  "en": "Revenue vs expected",
+  "t": "Ingresos frente a lo esperado"
+ },
  "3fb043c4f05f": {
   "en": "The point in a fall when many holders give up and sell at once, often on very high volume.",
   "t": "El punto de una caída en el que muchos tenedores se rinden y venden a la vez, a menudo con un volumen muy alto."
+ },
+ "40c6f8e9eb09": {
+  "en": "Rules do the hard part",
+  "t": "Las reglas hacen la parte difícil"
  },
  "410b8c22a39e": {
   "en": "The three statements",
@@ -330,6 +410,10 @@
  "419212002f1c": {
   "en": "Pick a sample company, then move the sliders and watch each gauge and verdict change.",
   "t": "Escoge una empresa de ejemplo, luego mueve los deslizadores y mira cómo cambia cada indicador y su veredicto."
+ },
+ "41b47ab1e5d5": {
+  "en": "A beat that still fell",
+  "t": "Superó lo esperado y aun así cayó"
  },
  "421038b4a860": {
   "en": "Euphoria",
@@ -351,6 +435,10 @@
   "en": "Analysts publish estimates ahead of time, so the price already reflects what people expect. A <b>beat</b> means results came in above the estimates; a <b>miss</b> means below.",
   "t": "Los analistas publican estimaciones por adelantado, así que el precio ya refleja lo que la gente espera. <b>Superar</b> significa que los resultados quedaron por encima de las estimaciones; <b>quedarse corto</b> significa por debajo."
  },
+ "44470e508a5d": {
+  "en": "Your move",
+  "t": "Tu jugada"
+ },
  "44755760e222": {
   "en": "Guidance about the future often outweighs the last quarter.",
   "t": "Las proyecciones sobre el futuro a menudo pesan más que el último trimestre."
@@ -362,6 +450,10 @@
  "45abb3e27cae": {
   "en": "In a cash account, buying with unsettled money and selling before that money settles. Repeat violations can restrict the account.",
   "t": "En una cuenta de efectivo, comprar con dinero sin liquidar y vender antes de que ese dinero se liquide. Las infracciones repetidas pueden restringir la cuenta."
+ },
+ "46d0748e3da5": {
+  "en": "Size of each day trade",
+  "t": "Tamaño de cada operación intradía"
  },
  "47d18e38db91": {
   "en": "In a <b>margin account</b> you now need at least $2,000 in equity, and your buying power is checked in real time during the day. Go over it and you get a margin call that you must cover.",
@@ -378,6 +470,10 @@
  "495bb193134c": {
   "en": "15% or more is strong",
   "t": "15 % o más es fuerte"
+ },
+ "49714e9dd474": {
+  "en": "EPS analysts expected",
+  "t": "UPA que esperaban los analistas"
  },
  "498ffd2406c1": {
   "en": "10:05: you ignore it, take a third trade and move the stop lower when it goes against you. It closes at −$350.",
@@ -406,6 +502,14 @@
  "504b984a1691": {
   "en": "Double the size on the next trade to win it back",
   "t": "Duplicar el tamaño en la próxima operación para recuperarla"
+ },
+ "50ace4b11554": {
+  "en": "Healthy checks",
+  "t": "Chequeos sanos"
+ },
+ "50db0dd057ea": {
+  "en": "Day trades this week",
+  "t": "Operaciones intradía esta semana"
  },
  "50f94286ba30": {
   "en": "Previous",
@@ -439,6 +543,10 @@
   "en": "You planned a $300 loss and took $700, about 2.3R, because the gap jumped your stop.",
   "t": "Planeaste una pérdida de US$300 y te llevaste una de US$700, cerca de 2,3R, porque el gap saltó tu stop."
  },
+ "54a066fc7330": {
+  "en": "Sleep, stress and size",
+  "t": "Sueño, estrés y tamaño"
+ },
  "55077b7dfe55": {
   "en": "Add trade",
   "t": "Agregar operación"
@@ -454,6 +562,18 @@
  "57a61d4fa519": {
   "en": "Until 2026, FINRA's pattern day trader rule required $25,000 in a margin account to make more than three day trades in five business days. In April 2026 the SEC approved FINRA's change that replaces it. The new rule took effect on June 4, 2026, and brokers have until October 2027 to finish switching over, so yours may still be moving.",
   "t": "Hasta 2026, la regla del pattern day trader de FINRA exigía US$25.000 en una cuenta de margen para hacer más de tres operaciones intradía en cinco días hábiles. En abril de 2026 la SEC aprobó el cambio de FINRA que la reemplaza. La regla nueva entró en vigor el 4 de junio de 2026, y los brókeres tienen hasta octubre de 2027 para terminar de cambiarse, así que el tuyo puede estar todavía en transición. Estas reglas aplican a brókeres de EE. UU."
+ },
+ "5843ea6dc292": {
+  "en": "A Monday in a $3,000 cash account",
+  "t": "Un lunes en una cuenta de efectivo de US$3.000"
+ },
+ "5930a1f31308": {
+  "en": "You buy at $20 with a stop at $19.50 and sell at $21. What is the R multiple?",
+  "t": "Compras en US$20 con un stop en US$19,50 y vendes en US$21. ¿Cuál es el múltiplo R?"
+ },
+ "5985e59af1f6": {
+  "en": "How a −$100 day becomes −$650",
+  "t": "Cómo un día de −US$100 se vuelve de −US$650"
  },
  "599edd89947b": {
   "en": "Depreciation",
@@ -471,9 +591,17 @@
   "en": "YOUR PRICE ",
   "t": "TU PRECIO "
  },
+ "5d307b8bf396": {
+  "en": "A company reports a profit every year, but its free cash flow is always negative. What should you look at first?",
+  "t": "Una empresa reporta utilidades todos los años, pero su flujo de caja libre siempre es negativo. ¿Qué deberías mirar primero?"
+ },
  "5dd3f632ca5c": {
   "en": "Profit margin",
   "t": "Margen de utilidad"
+ },
+ "5e5a26aa41af": {
+  "en": "Running the checklist on one trade",
+  "t": "Pasar la lista de chequeo en una operación"
  },
  "5e9d7ca10872": {
   "en": "Where the cash goes, such as heavy capex or customers paying late",
@@ -491,9 +619,17 @@
   "en": "Made-up sample companies and rules of thumb only. Fair values differ by industry, so compare a company with its peers and its own history.",
   "t": "Solo empresas de ejemplo inventadas y reglas prácticas. Los valores justos cambian según el sector, así que compara una empresa con sus pares y con su propia historia."
  },
+ "6166242767ef": {
+  "en": "Too few",
+  "t": "Muy pocas"
+ },
  "61aeb78b8077": {
   "en": "Debt: debt to equity is 0.6, well under the 2× warning line.",
   "t": "Deuda: la deuda sobre patrimonio es 0,6, muy por debajo de la línea de alerta de 2×."
+ },
+ "6422df236ca9": {
+  "en": "No profit",
+  "t": "Sin utilidades"
  },
  "64464215d06a": {
   "en": "Expected EPS {0}, reported {1}, guidance {2}; the illustrated stock gaps {3} the next day",
@@ -523,6 +659,10 @@
   "en": "At your daily loss limit, close the platform and write one paragraph in your <a href=\"#l-journal\">journal</a>.",
   "t": "En tu límite de pérdida diario, cierra la plataforma y escribe un párrafo en tu <a href=\"#l-journal\">diario</a>."
  },
+ "682f39f4db47": {
+  "en": "Share price",
+  "t": "Precio de la acción"
+ },
  "689e027c2657": {
   "en": "Fear",
   "t": "Miedo"
@@ -550,6 +690,14 @@
  "6a18caf3f5fd": {
   "en": "Earnings report",
   "t": "Informe de resultados"
+ },
+ "6a52b39c56aa": {
+  "en": "Your order price",
+  "t": "El precio de tu orden"
+ },
+ "6ab7d8349df9": {
+  "en": "In line",
+  "t": "En línea"
  },
  "6ac87f344682": {
   "en": "Expected",
@@ -607,6 +755,10 @@
   "en": "<b>The bottom:</b> capitulation and despair, then hope and relief. Once most people have given up, sellers run out and price can turn.",
   "t": "<b>El piso:</b> capitulación y desesperación, luego esperanza y alivio. Una vez la mayoría se rindió, se acaban los vendedores y el precio puede dar la vuelta."
  },
+ "773ba1b336a0": {
+  "en": "Settling",
+  "t": "Liquidándose"
+ },
  "782031bb3940": {
   "en": "Place order (100 shares)",
   "t": "Enviar orden (100 acciones)"
@@ -614,6 +766,10 @@
  "7930bf9fc20b": {
   "en": "Calm",
   "t": "Calma"
+ },
+ "795d9f5a8bad": {
+  "en": "Since last trade",
+  "t": "Desde la última operación"
  },
  "79c9e13ab7d5": {
   "en": "Flat",
@@ -675,6 +831,10 @@
   "en": "SEC: Beginners’ guide to financial statements",
   "t": "SEC: Beginners’ guide to financial statements (en inglés)"
  },
+ "8146a0d8029a": {
+  "en": "Fear and greed",
+  "t": "Miedo y codicia"
+ },
  "816c52fd2bdd": {
   "en": "No",
   "t": "No"
@@ -686,6 +846,10 @@
  "81e4b930ad82": {
   "en": "An <b>R multiple</b> measures a trade by the risk you took. If you risked $1 per share and made $2, that's +2R. If you hit your stop, that's −1R. R lets you compare trades of any size.",
   "t": "Un <b>múltiplo de R</b> mide una operación por el riesgo que tomaste. Si arriesgaste US$1 por acción y ganaste US$2, eso es +2R. Si tocaste tu stop, eso es −1R. El R te deja comparar operaciones de cualquier tamaño."
+ },
+ "82ebe6a7e793": {
+  "en": "Where is the cycle?",
+  "t": "¿En qué parte del ciclo vas?"
  },
  "845826d81f30": {
   "en": "Judging a company by profit alone. A business can report a profit for years while its free cash flow stays negative.",
@@ -699,9 +863,17 @@
   "en": "A fixed amount you can lose in one day before you stop trading, such as 3% of the account.",
   "t": "Una cantidad fija que puedes perder en un día antes de dejar de operar, como el 3 % de la cuenta."
  },
+ "87d90ded8cc5": {
+  "en": "A stock costs $50 and earned $2.50 per share last year. What is its P/E?",
+  "t": "Una acción cuesta US$50 y ganó US$2,50 por acción el año pasado. ¿Cuál es su P/U?"
+ },
  "87f0909840bf": {
   "en": "Your broker may still have its own limits.",
   "t": "Tu bróker puede tener todavía sus propios límites."
+ },
+ "88406d8e5663": {
+  "en": "Beat, then drop",
+  "t": "Supera y luego cae"
  },
  "88850f54bb02": {
   "en": "Your account is $10,000. You risk $100 per trade and your daily loss limit is 3%, or $300.",
@@ -735,6 +907,10 @@
   "en": "Earnings can gap a stock past your stop loss.",
   "t": "Los resultados pueden hacer que una acción salte tu stop loss con un gap."
  },
+ "8ae39453972f": {
+  "en": "Profit / loss",
+  "t": "Ganancia / pérdida"
+ },
  "8b27ab085a08": {
   "en": "Beat and raise",
   "t": "Supera y sube proyecciones"
@@ -746,6 +922,10 @@
  "8b403fa9dd5a": {
   "en": "Buying options right before the report. Implied volatility drops afterwards (IV crush), so options can lose value even when you guess the direction right.",
   "t": "Comprar opciones justo antes del informe. La volatilidad implícita cae después (el desplome de la IV), así que las opciones pueden perder valor aunque adivines bien la dirección."
+ },
+ "8c342034e722": {
+  "en": "Struggling",
+  "t": "En problemas"
  },
  "8cc032100a04": {
   "en": "The <b>cash flow statement</b> tracks real money moving in and out. Accounting choices can shape profit, but cash is much harder to fake. <b>Free cash flow</b> is the cash left after paying for new equipment and buildings, called capex.",
@@ -783,6 +963,10 @@
   "en": "Pause, check your daily loss limit, and wait for a real setup",
   "t": "Hacer una pausa, revisar tu límite de pérdida diario y esperar una configuración de verdad"
  },
+ "90f92b5b49bb": {
+  "en": "Revenue (sales)",
+  "t": "Ingresos (ventas)"
+ },
  "91899d061911": {
   "en": "<b>Recency bias.</b> The last few trades feel like the whole story. Three losses and you drop a strategy that works over 100 trades.",
   "t": "<b>Sesgo de lo reciente.</b> Las últimas operaciones se sienten como toda la historia. Tres pérdidas y abandonas una estrategia que funciona a lo largo de 100 operaciones."
@@ -795,6 +979,10 @@
   "en": "Debt to equity",
   "t": "Deuda sobre patrimonio"
  },
+ "921787fd24d1": {
+  "en": "Losses in a row",
+  "t": "Pérdidas seguidas"
+ },
  "9239ca78f292": {
   "en": "<b>Rising:</b> optimism, then excitement, then thrill. Each gain makes people more sure of themselves.",
   "t": "<b>Subiendo:</b> optimismo, luego entusiasmo, luego emoción. Cada ganancia hace que la gente esté más segura de sí misma."
@@ -806,6 +994,10 @@
  "931c4da6bab9": {
   "en": "One more trade at normal size to get back to even",
   "t": "Una operación más con el tamaño normal para quedar tablas"
+ },
+ "933f5e3506fb": {
+  "en": "Triggered",
+  "t": "Activada"
  },
  "939ab20750ea": {
   "en": "Next situation",
@@ -827,6 +1019,10 @@
   "en": "The wash sale rule",
   "t": "La regla de la venta ficticia (wash sale)"
  },
+ "95c7bd47a83f": {
+  "en": "Five numbers for DEMO",
+  "t": "Cinco números para DEMO"
+ },
  "96dce5c7e5ec": {
   "en": "Market emotion cycle drawn as a price wave. The marker is at {0}.",
   "t": "Ciclo de emociones del mercado dibujado como una ola de precios. El marcador está en {0}."
@@ -843,9 +1039,17 @@
   "en": "Skipping the notes. Your mood and the reason for each trade explain patterns the numbers cannot.",
   "t": "Saltarte las notas. Tu ánimo y la razón de cada operación explican patrones que los números no pueden."
  },
+ "98671619e0db": {
+  "en": "Capex: new equipment, buildings",
+  "t": "Capex: equipos nuevos, edificios"
+ },
  "98971971f69f": {
   "en": "Excitement",
   "t": "Entusiasmo"
+ },
+ "98dcb75a7cef": {
+  "en": "Account balance",
+  "t": "Saldo de la cuenta"
  },
  "9a2034b037b6": {
   "en": "Profit is an accounting number; free cash flow that stays negative means the business keeps needing more money than it brings in.",
@@ -867,6 +1071,10 @@
   "en": "Buying more as a trend gets exciting and everyone is talking about it. Euphoria is where risk is highest.",
   "t": "Comprar más a medida que una tendencia se pone emocionante y todo el mundo habla de ella. La euforia es donde el riesgo es más alto."
  },
+ "9c505eb51096": {
+  "en": "The cycle in four parts",
+  "t": "El ciclo en cuatro partes"
+ },
  "9c5e9f874faf": {
   "en": "Start the next day at normal size. Don't try to win yesterday back.",
   "t": "Empieza el día siguiente con el tamaño normal. No trates de recuperar lo de ayer."
@@ -887,9 +1095,21 @@
   "en": "Without those 5 trades the other 5 total +2.4R + 5R = +7.4R.",
   "t": "Sin esas 5 operaciones, las otras 5 suman +2,4R + 5R = +7,4R."
  },
+ "a0d1fd5bc35a": {
+  "en": "Market buy",
+  "t": "Compra a mercado"
+ },
  "a0fab09a8741": {
   "en": "The $25,000 pattern day trader rule is gone. Now it's about settled cash in a cash account or $2,000 of equity in a margin account.",
   "t": "Se acabó la regla del pattern day trader de US$25.000. Ahora todo depende del efectivo liquidado en una cuenta de efectivo o de US$2.000 de patrimonio en una cuenta de margen."
+ },
+ "a161213ba202": {
+  "en": "A pre-trade checklist",
+  "t": "Una lista de chequeo antes de operar"
+ },
+ "a18f50cc5721": {
+  "en": "Limit sell",
+  "t": "Venta limitada"
  },
  "a2875e8bed16": {
   "en": "In a <b>cash account</b> you can day trade without margin, but only with settled cash. Stock trades settle one business day later (T+1), so money from today's sale is ready to use again tomorrow.",
@@ -906,6 +1126,14 @@
  "a47104eedf72": {
   "en": "Bought and sold {0} today with settled cash. The {1} from the sale settles tomorrow (T+1).",
   "t": "Compraste y vendiste {0} hoy con efectivo liquidado. Los {1} de la venta se liquidan mañana (T+1)."
+ },
+ "a700f3c406a8": {
+  "en": "Profitable",
+  "t": "Rentable"
+ },
+ "a72502067518": {
+  "en": "State",
+  "t": "Estado"
  },
  "a72ca256dc49": {
   "en": "Statement",
@@ -927,6 +1155,10 @@
   "en": "Management also gives <b>guidance</b>, its forecast for the coming quarter or year. A stock's price is a bet on future profits, so a lower forecast can sink a stock even after a great quarter.",
   "t": "La gerencia también da <b>proyecciones</b> (guidance), su pronóstico para el próximo trimestre o año. El precio de una acción es una apuesta por las utilidades futuras, así que un pronóstico más bajo puede hundir una acción incluso después de un gran trimestre."
  },
+ "a94d50cfba78": {
+  "en": "Cash flow",
+  "t": "Flujo de caja"
+ },
  "a9f0cf18a85f": {
   "en": "Margin: $180M profit ÷ $2.0B sales = 9%. DEMO keeps 9 cents of each sales dollar.",
   "t": "Margen: US$180 millones de utilidad ÷ US$2.000 millones de ventas = 9 %. DEMO se queda con 9 centavos de cada dólar de ventas."
@@ -934,6 +1166,10 @@
  "abddff6003a6": {
   "en": "Buying power",
   "t": "Poder de compra"
+ },
+ "ac0b06e3f203": {
+  "en": "Free cash",
+  "t": "Efectivo libre"
  },
  "ac1b5c4af447": {
   "en": "Every stock has two prices at once. The <b>bid</b> is the highest price buyers offer; the <b>ask</b> is the lowest price sellers accept. The gap between them is the <b>spread</b>, a small cost you pay on every trade.",
@@ -946,6 +1182,14 @@
  "ae8a6ebb2c29": {
   "en": "Plan: entry $40.25 and stop $39.95 under the level, so you risk $0.30 a share. The target of $40.85 is $0.60 away, which is 2R.",
   "t": "Plan: entrada en US$40,25 y stop en US$39,95 debajo del nivel, así que arriesgas US$0,30 por acción. El objetivo de US$40,85 está a US$0,60, que es 2R."
+ },
+ "af510fe83806": {
+  "en": "Daily loss limit used",
+  "t": "Límite de pérdida diaria usado"
+ },
+ "af8d07353618": {
+  "en": "Revenue surprise",
+  "t": "Sorpresa en los ingresos"
  },
  "b0df71f1ec01": {
   "en": "Crowds swing from euphoria to panic and back, and so can you inside a single day. Spot the swing early and let rules decide.",
@@ -962,6 +1206,10 @@
  "b25928c69902": {
   "en": "Total",
   "t": "Total"
+ },
+ "b3012de005fd": {
+  "en": "Steady",
+  "t": "Estable"
  },
  "b354ebd40e09": {
   "en": "Placing stops at obvious round numbers like $25.00, where many other stops sit. Price often dips there and then reverses.",
@@ -1010,6 +1258,10 @@
  "b87f07599e1c": {
   "en": "Reading only the headline beat or miss. Guidance and revenue often decide which way the stock moves.",
   "t": "Leer solo si superó o se quedó corto en el titular. Las proyecciones y los ingresos a menudo deciden hacia dónde se mueve la acción."
+ },
+ "b95b9cc2491f": {
+  "en": "Reset routines",
+  "t": "Rutinas para reiniciar"
  },
  "bab799ac4e01": {
   "en": "\"I am a genius. This never ends.\"",
@@ -1095,9 +1347,17 @@
   "en": "Day trading rules in 2026",
   "t": "Las reglas del day trading en 2026"
  },
+ "c30d33a13cb5": {
+  "en": "Costs and expenses",
+  "t": "Costos y gastos"
+ },
  "c3646ad92940": {
   "en": "<b>Falling:</b> anxiety, denial, fear and panic. People hold too long, then sell all at once.",
   "t": "<b>Cayendo:</b> ansiedad, negación, miedo y pánico. La gente aguanta demasiado y luego vende toda al mismo tiempo."
+ },
+ "c36f720db76f": {
+  "en": "Limit buy",
+  "t": "Compra limitada"
  },
  "c3f505a7960a": {
   "en": "Limit: price guaranteed, fill not guaranteed.",
@@ -1139,6 +1399,10 @@
   "en": "Edit the example trades or add your own. The stats and the R curve update as you type.",
   "t": "Edita las operaciones de ejemplo o agrega las tuyas. Las estadísticas y la curva de R se actualizan mientras escribes."
  },
+ "c870d6bb2be2": {
+  "en": "Sales growth per year",
+  "t": "Crecimiento de las ventas por año"
+ },
  "c88e4a067b60": {
   "en": "Next tick",
   "t": "Siguiente movimiento"
@@ -1146,6 +1410,10 @@
  "c8a17e44a748": {
   "en": "Your <b>win rate</b> is the share of trades that made money. <b>Expectancy</b> is the average R per trade: above zero means your method makes money over time, below zero means it loses.",
   "t": "Tu <b>tasa de acierto</b> es la parte de las operaciones que ganó dinero. La <b>esperanza matemática</b> es el R promedio por operación: por encima de cero significa que tu método gana dinero con el tiempo, por debajo de cero que pierde."
+ },
+ "c8a5d89ef3e3": {
+  "en": "What 10 trades revealed",
+  "t": "Lo que revelaron 10 operaciones"
  },
  "c8f626b99b79": {
   "en": "Income statement: sales minus costs equals profit.",
@@ -1167,6 +1435,10 @@
   "en": "After 30 days",
   "t": "Después de 30 días"
  },
+ "cad4f3aaf71c": {
+  "en": "The thinking traps",
+  "t": "Las trampas mentales"
+ },
  "cb5c70da513e": {
   "en": "<b>FOMO.</b> Fear of missing out. A stock is flying, everyone is talking about it, and you buy late, far from any level, with no sensible place for a stop.",
   "t": "<b>FOMO.</b> El miedo a quedarse por fuera. Una acción va volando, todo el mundo habla de ella y compras tarde, lejos de cualquier nivel, sin un lugar sensato para el stop."
@@ -1183,6 +1455,10 @@
   "en": "Why stocks jump or drop when a company reports its results.",
   "t": "Por qué las acciones saltan o caen cuando una empresa reporta sus resultados."
  },
+ "cc3bc5cbea51": {
+  "en": "Free cash flow per share, yearly",
+  "t": "Flujo de caja libre por acción, anual"
+ },
  "cc4519d6770c": {
   "en": "<span class=\"wg-title\">Guidance</span>{0}",
   "t": "<span class=\"wg-title\">Proyecciones</span>{0}"
@@ -1191,6 +1467,10 @@
   "en": "By then the best bid is $24.55, so that is where you fill. Actual loss: ($25.02 − $24.55) × 200 = $94.",
   "t": "Para ese momento el mejor bid es US$24,55, así que ahí se ejecuta. Pérdida real: (US$25,02 − US$24,55) × 200 = US$94."
  },
+ "cd0783680a5c": {
+  "en": "You have lost two trades in a row, doubled your size on the second one, and just hit your daily loss limit. What should you do?",
+  "t": "Perdiste dos operaciones seguidas, duplicaste el tamaño en la segunda y acabas de llegar a tu límite de pérdida diaria. ¿Qué deberías hacer?"
+ },
  "cded6b4c6763": {
   "en": "Moving the stop \"just a little\" to give the trade room. A small planned loss becomes a large unplanned one.",
   "t": "Mover el stop \"solo un poquito\" para darle espacio a la operación. Una pérdida pequeña planeada se vuelve una grande no planeada."
@@ -1198,6 +1478,10 @@
  "ce67fc1d0ecf": {
   "en": "At $40.70 with the same stop you would risk $0.75 to make $0.15. The checklist fails, so you cancel and wait for the next retest.",
   "t": "En US$40,70 con el mismo stop arriesgarías US$0,75 para ganar US$0,15. La lista de chequeo falla, así que cancelas y esperas el próximo retesteo."
+ },
+ "ce75bff82d79": {
+  "en": "Bid",
+  "t": "Compra (bid)"
  },
  "cece1ca90854": {
   "en": "Trade a size you can sleep with.",
@@ -1211,6 +1495,10 @@
   "en": "It can fall because the future now looks weaker",
   "t": "Puede caer porque ahora el futuro se ve más débil"
  },
+ "cf8da34c4c30": {
+  "en": "Non-cash costs (depreciation)",
+  "t": "Costos que no son efectivo (depreciación)"
+ },
  "cfcc57f8eb2c": {
   "en": "Reset week",
   "t": "Reiniciar la semana"
@@ -1218,6 +1506,10 @@
  "d15dcb875a60": {
   "en": "Shares",
   "t": "Acciones"
+ },
+ "d2faa2c6fa68": {
+  "en": "Earnings per share, yearly (EPS)",
+  "t": "Utilidad por acción, anual (UPA)"
  },
  "d42d1d54d63c": {
   "en": "Does my size risk 1% of the account or less?",
@@ -1259,6 +1551,10 @@
   "en": "No day-trade counting anymore. Buying power is checked in real time while you trade.",
   "t": "Ya no se cuentan las operaciones intradía. El poder de compra se revisa en tiempo real mientras operas."
  },
+ "dd1d5f4f843a": {
+  "en": "Reading DEMO Corp in four steps",
+  "t": "Leer a DEMO Corp en cuatro pasos"
+ },
  "dda7b2060cf8": {
   "en": "The next morning the stock opens at $73, a gap of −8.75% that skips right past your $77 stop.",
   "t": "A la mañana siguiente la acción abre en US$73, un gap de −8,75 % que salta directo tu stop de US$77."
@@ -1271,6 +1567,10 @@
   "en": "Fidelity: The P/E ratio, how it is calculated and its limits",
   "t": "Fidelity: The P/E ratio, how it is calculated and its limits (en inglés)"
  },
+ "df9608927e17": {
+  "en": "Tilt score",
+  "t": "Puntaje de tilt"
+ },
  "dff7f2050744": {
   "en": "Stock trades settle T+1, one business day after the trade.",
   "t": "Las operaciones con acciones se liquidan en T+1, un día hábil después de la operación."
@@ -1279,9 +1579,21 @@
   "en": "Giving your last few results too much weight compared with the long-run record.",
   "t": "Darles demasiado peso a tus últimos resultados comparados con el registro de largo plazo."
  },
+ "e140c1841a03": {
+  "en": "Situation {0} of {1}: {2}",
+  "t": "Situación {0} de {1}: {2}"
+ },
  "e15472b7dbf4": {
   "en": "MOST OPPORTUNITY",
   "t": "MAYOR OPORTUNIDAD"
+ },
+ "e3bd415eb0e0": {
+  "en": "EPS surprise",
+  "t": "Sorpresa en la UPA"
+ },
+ "e4742091a0e7": {
+  "en": "A company beats its EPS estimate but cuts its full-year guidance. What often happens to the stock?",
+  "t": "Una empresa supera su estimado de UPA pero recorta sus proyecciones para el año completo. ¿Qué suele pasarle a la acción?"
  },
  "e5833b28c3d4": {
   "en": "Skipping the balance sheet. A company with debt far above its equity can get into trouble fast when sales slow or rates rise.",
@@ -1366,6 +1678,10 @@
  "f14daa62ce38": {
   "en": "The stock's RSI",
   "t": "El RSI de la acción"
+ },
+ "f3b0d0d117cd": {
+  "en": "Positive edge",
+  "t": "Ventaja positiva"
  },
  "f3efb79a607f": {
   "en": "Only if the ask drops to $49.50 or lower",
@@ -1454,5 +1770,9 @@
  "ffc84ded9c81": {
   "en": "Dropping a tested strategy after three losses. Judge a method over 30 or more trades.",
   "t": "Abandonar una estrategia probada después de tres pérdidas. Juzga un método a lo largo de 30 operaciones o más."
+ },
+ "ffc8d003bf3b": {
+  "en": "Next trade size",
+  "t": "Tamaño de la próxima operación"
  }
 }

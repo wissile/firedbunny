@@ -55,6 +55,10 @@
   "en": "Placing the stop far below the level, which turns a small loss into a big one.",
   "t": "Poner el stop muy por debajo del nivel, lo que convierte una pérdida pequeña en una grande."
  },
+ "07d0a4af08d5": {
+  "en": "Acting as",
+  "t": "Funciona como"
+ },
  "08326c6294d1": {
   "en": "VWAP is now $40.60. Price pulls back to $40.65 on light volume.",
   "t": "El VWAP ahora está en US$40,60. El precio retrocede a US$40,65 con poco volumen."
@@ -71,13 +75,25 @@
   "en": "Your target is $30.72, the next level above.",
   "t": "Tu objetivo es US$30,72, el siguiente nivel por encima."
  },
+ "0a87d95c6e88": {
+  "en": "Why funds and day traders both watch it",
+  "t": "Por qué lo miran tanto los fondos como los day traders"
+ },
  "0a97bfb1a1d6": {
   "en": "Treating a level as one exact penny. Price often overshoots by a few cents before it reacts.",
   "t": "Tratar un nivel como un centavo exacto. El precio a menudo se pasa unos centavos antes de reaccionar."
  },
+ "0b2aa44dea3c": {
+  "en": "Next level down",
+  "t": "Siguiente nivel abajo"
+ },
  "0b2d7ced0b69": {
   "en": "Lower timeframe = entry timing and stop placement.",
   "t": "Temporalidad menor = momento de entrada y ubicación del stop."
+ },
+ "0b50c8d659b7": {
+  "en": "13 EMA",
+  "t": "EMA de 13"
  },
  "0b66b1a98d2a": {
   "en": "A bounce off VWAP to buy",
@@ -143,6 +159,10 @@
   "en": "Set a price, an implied volatility and a number of days. The cone shows the expected range.",
   "t": "Fija un precio, una volatilidad implícita y un número de días. El cono muestra el rango esperado."
  },
+ "10ff9b56d254": {
+  "en": "Overbought is not a sell signal",
+  "t": "Sobrecompra no es una señal de venta"
+ },
  "120776b6a414": {
   "en": "A clean break plus a retest is stronger than a first touch.",
   "t": "Una ruptura limpia más un retesteo pesa más que un primer toque."
@@ -182,6 +202,14 @@
  "14fda6ea29b5": {
   "en": "Why 13, 48, 200",
   "t": "Por qué 13, 48 y 200"
+ },
+ "15ad4875cfb3": {
+  "en": "Chart 2",
+  "t": "Gráfico 2"
+ },
+ "160518c7d28a": {
+  "en": "Map on the 15, trigger on the 2",
+  "t": "El mapa en el de 15, el disparador en el de 2"
  },
  "1634d6a4b258": {
   "en": "<b>Relative volume</b> compares today with normal. 2× means twice the usual activity for this time of day. Stocks that are “in play” often trade at 2× or more.",
@@ -247,6 +275,14 @@
   "en": "Premarket risks",
   "t": "Riesgos del premercado"
  },
+ "1d5016c9d576": {
+  "en": "Your call",
+  "t": "Tu decisión"
+ },
+ "1d75774c0f96": {
+  "en": "Order",
+  "t": "Orden"
+ },
  "1d7992ae675d": {
   "en": "DEMO opens at $40 and climbs to $41.20 by 10:30, staying above VWAP the whole time.",
   "t": "DEMO abre en US$40 y sube a US$41,20 para las 10:30, siempre por encima del VWAP."
@@ -275,6 +311,10 @@
   "en": "Lag",
   "t": "Retraso"
  },
+ "21761a75448b": {
+  "en": "Buying the VWAP pullback",
+  "t": "Comprar el retroceso al VWAP"
+ },
  "2184f5a1ff22": {
   "en": "Short periods react fast and give more false signals.",
   "t": "Los periodos cortos reaccionan rápido y dan más señales falsas."
@@ -302,6 +342,10 @@
  "249cb92a7501": {
   "en": "Your target stays the 15-minute high at $43.20.",
   "t": "Tu objetivo sigue siendo el máximo de 15 minutos, US$43,20."
+ },
+ "2585750629bc": {
+  "en": "Overbought line",
+  "t": "Línea de sobrecompra"
  },
  "25a80676cd15": {
   "en": "Plan B: if price loses $25.40, stand aside or look for a short toward $24.90.",
@@ -347,6 +391,10 @@
   "en": "Sometimes you miss the move, which costs nothing. Chasing a fakeout costs a full loss.",
   "t": "A veces te pierdes el movimiento, y eso no cuesta nada. Perseguir una ruptura falsa cuesta una pérdida completa."
  },
+ "2afd7078c291": {
+  "en": "The averages everyone watches",
+  "t": "Los promedios que todo el mundo mira"
+ },
  "2caf8e61f938": {
   "en": "You add to the trade on the quiet pullback and keep your stop under $12.40.",
   "t": "Le sumas a la operación en el retroceso tranquilo y mantienes tu stop debajo de US$12,40."
@@ -383,6 +431,10 @@
   "en": "Pick a chart, press Next candle, and make the call when the game asks: Enter or Wait?",
   "t": "Elige un gráfico, presiona Vela siguiente y decide cuando el juego te pregunte: ¿Entrar o Esperar?"
  },
+ "323fdd1ae31e": {
+  "en": "Price × volume",
+  "t": "Precio × volumen"
+ },
  "326211c3d7c2": {
   "en": "Volatility measures how much price swings. Options turn it into an expected move: the range price lands in about two times out of three.",
   "t": "La volatilidad mide cuánto oscila el precio. Las opciones la convierten en un movimiento esperado: el rango donde el precio termina más o menos dos de cada tres veces."
@@ -391,9 +443,17 @@
   "en": "Ignoring volume. A break on below-average volume fails far more often.",
   "t": "Ignorar el volumen. Una ruptura con volumen por debajo del promedio falla con mucha más frecuencia."
  },
+ "32a5bc87ee1c": {
+  "en": "Stacked up",
+  "t": "Apiladas al alza"
+ },
  "32e6ed56c4c0": {
   "en": "DEMO closes at $10, $10, $10 and $10, then jumps to $12.",
   "t": "DEMO cierra en US$10, US$10, US$10 y US$10, y luego salta a US$12."
+ },
+ "339d939d0980": {
+  "en": "Price opens just below the premarket high. What is that level likely to act as first?",
+  "t": "El precio abre justo por debajo del máximo del premercado. ¿Cómo es probable que funcione primero ese nivel?"
  },
  "33e85b4c6c83": {
   "en": "You risk $0.35 to make $0.40 to the high, a bit over 1R, with room for more if the trend holds.",
@@ -419,17 +479,41 @@
   "en": "Stacked averages mean the trend is clean.",
   "t": "Medias alineadas significan que la tendencia está limpia."
  },
+ "3761c590b937": {
+  "en": "Price has stayed above VWAP all morning and pulls back to it. What do many traders watch for?",
+  "t": "El precio se ha mantenido por encima del VWAP toda la mañana y retrocede hasta él. ¿Qué buscan muchos traders?"
+ },
+ "37d989de768e": {
+  "en": "Next level up",
+  "t": "Siguiente nivel arriba"
+ },
  "37e54ed24185": {
   "en": "ATR set the stop and the size. IV told you how big a month could be.",
   "t": "El ATR fijó el stop y el tamaño. La IV te dijo qué tan grande podría ser un mes."
+ },
+ "380ff47c7334": {
+  "en": "Same data, two averages",
+  "t": "Los mismos datos, dos promedios"
+ },
+ "38292b2109b9": {
+  "en": "Using the stack on more than one timeframe",
+  "t": "Usar el apilamiento en más de un marco temporal"
  },
  "3958a43e871c": {
   "en": "grey line = price",
   "t": "línea gris = precio"
  },
+ "39fb0990d6d9": {
+  "en": "Implied volatility (IV)",
+  "t": "Volatilidad implícita (IV)"
+ },
  "3a247db8140a": {
   "en": "<b>PMH and PML</b>: the highest and lowest prices traded this morning before 9:30 a.m. ET. Mark them just before the open, once the premarket range is set.",
   "t": "<b>PMH y PML</b>: los precios más alto y más bajo negociados esta mañana antes de las 9:30 a. m., hora de Nueva York. Márcalos justo antes de la apertura, cuando ya está definido el rango del premercado."
+ },
+ "3a300612c5cb": {
+  "en": "VWAP so far",
+  "t": "VWAP hasta ahora"
  },
  "3a75ddaeede6": {
   "en": "Volume is how many shares trade in each candle; it shows how many people took part in a move. Relative volume compares it with what is normal for that time of day: 2× means twice the usual activity. Moves on rising volume are more trustworthy than moves on fading volume.",
@@ -451,6 +535,10 @@
   "en": "SEC Investor.gov: Extended-hours trading, investor bulletin (June 2022)",
   "t": "SEC Investor.gov: Extended-hours trading, boletín para inversionistas (junio de 2022, en inglés)"
  },
+ "3c810dcd3b67": {
+  "en": "Line price",
+  "t": "Precio de la línea"
+ },
  "3cd212d31d18": {
   "en": "<b>VWAP</b> stands for volume-weighted average price. Each candle’s typical price is multiplied by its volume, the results are added up, and the total is divided by all the volume so far. It resets every morning.",
   "t": "<b>VWAP</b> significa precio promedio ponderado por volumen (por sus siglas en inglés). El precio típico de cada vela se multiplica por su volumen, los resultados se suman y el total se divide entre todo el volumen hasta ahora. Se reinicia cada mañana."
@@ -463,9 +551,17 @@
   "en": "Few buyers took part, so there is little fuel to carry the break.",
   "t": "Participaron pocos compradores, así que hay poco combustible para sostener la ruptura."
  },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "Precio"
+ },
  "3e918cf7953a": {
   "en": "You buy at $18.20 with a stop at $17.85, just under the zone.",
   "t": "Compras en US$18,20 con un stop en US$17,85, justo debajo de la zona."
+ },
+ "3fcb3c73c9e3": {
+  "en": "Warning, not a signal",
+  "t": "Advertencia, no señal"
  },
  "41c618826eec": {
   "en": "One that fits how long you plan to hold. Day traders often watch 2- and 15-minute candles; swing traders use daily candles.",
@@ -482,6 +578,14 @@
  "4217a93cb321": {
   "en": "One that fits your timeframe. Day traders use short averages on intraday charts; investors watch the 50- and 200-day.",
   "t": "Uno que vaya con tu temporalidad. Los day traders usan medias cortas en gráficos intradía; los inversionistas miran las de 50 y 200 días."
+ },
+ "424a9b34277a": {
+  "en": "As a percent",
+  "t": "Como porcentaje"
+ },
+ "425f0468aba0": {
+  "en": "The 15-minute chart shows a clean uptrend. What is the 2-minute chart best used for?",
+  "t": "El gráfico de 15 minutos muestra una tendencia alcista limpia. ¿Para qué sirve mejor el gráfico de 2 minutos?"
  },
  "427ef7023420": {
   "en": "Heavier weight on the newest closes makes the EMA respond sooner.",
@@ -555,6 +659,10 @@
   "en": "The 15-minute chart sets the direction; the 2-minute chart helps you enter at a good price with a tight stop.",
   "t": "El gráfico de 15 minutos fija la dirección; el de 2 minutos te ayuda a entrar a buen precio con un stop ajustado."
  },
+ "4a6b96dfebbe": {
+  "en": "Weak trend",
+  "t": "Tendencia débil"
+ },
  "4aa7c6d11461": {
   "en": "A strong uptrend",
   "t": "Una tendencia alcista fuerte"
@@ -567,6 +675,10 @@
   "en": "The 15-minute chart filters out noise. Use it to find the trend and the levels that matter today.",
   "t": "El gráfico de 15 minutos filtra el ruido. Úsalo para encontrar la tendencia y los niveles que importan hoy."
  },
+ "4baa9b341297": {
+  "en": "Hammer at support",
+  "t": "Martillo en el soporte"
+ },
  "4bd291394543": {
   "en": "Neutral",
   "t": "Neutral"
@@ -574,6 +686,10 @@
  "4be5ed1ddd38": {
   "en": "A strong, lasting move",
   "t": "Un movimiento fuerte y duradero"
+ },
+ "4d330699aa4d": {
+  "en": "Stock price",
+  "t": "Precio de la acción"
  },
  "4d9b84d332e6": {
   "en": "<span class=\"note\">Each candle adds its price × volume to the running total.</span>",
@@ -595,6 +711,14 @@
   "en": "When a faster average crosses above or below a slower one.",
   "t": "Cuando una media más rápida cruza por encima o por debajo de una más lenta."
  },
+ "50f88da05c8e": {
+  "en": "Breaks",
+  "t": "Rupturas"
+ },
+ "51133b4050ab": {
+  "en": "Why premarket levels need care",
+  "t": "Por qué los niveles del premercado necesitan cuidado"
+ },
  "516a808260d7": {
   "en": "Standard VWAP resets every session, so it is meant for intraday charts. Anchored VWAP, started from a chosen date, is a separate tool for longer views.",
   "t": "El VWAP estándar se reinicia en cada sesión, así que es para gráficos intradía. El VWAP anclado, que arranca desde una fecha que tú escoges, es una herramienta aparte para miradas más largas."
@@ -615,9 +739,17 @@
   "en": "Next candle ▶",
   "t": "Vela siguiente ▶"
  },
+ "53677966927c": {
+  "en": "How to work out relative volume",
+  "t": "Cómo calcular el volumen relativo"
+ },
  "53705ea9088d": {
   "en": "It gives recent prices more weight",
   "t": "Les da más peso a los precios recientes"
+ },
+ "53798835e43b": {
+  "en": "How to draw a level well",
+  "t": "Cómo dibujar bien un nivel"
  },
  "545fe73d87d8": {
   "en": "<span class=\"wg-title\">Presets</span>{0}",
@@ -651,6 +783,10 @@
   "en": "Scenario",
   "t": "Escenario"
  },
+ "56a7d789a81e": {
+  "en": "RSI period",
+  "t": "Periodo del RSI"
+ },
  "56ad75128288": {
   "en": "Price pulls back to $50 on the 15-minute chart.",
   "t": "El precio retrocede a US$50 en el gráfico de 15 minutos."
@@ -658,6 +794,10 @@
  "56e92e6e837a": {
   "en": "VWAP, the volume-weighted average price, is the average price paid so far today with busy candles counting more than quiet ones. It starts fresh at each open. Price above VWAP suggests buyers are in control; below it, sellers.",
   "t": "El VWAP, el precio promedio ponderado por volumen, es el precio promedio pagado hasta ahora en el día, donde las velas con mucho movimiento cuentan más que las tranquilas. Empieza de cero en cada apertura. El precio por encima del VWAP sugiere que los compradores tienen el control; por debajo, los vendedores."
+ },
+ "56f8be12a483": {
+  "en": "Role flip",
+  "t": "Cambio de rol"
  },
  "571b0901bdcc": {
   "en": "<b>RSI</b> (relative strength index) looks at the last 14 candles by default. If most of them closed up, RSI is high. If most closed down, it is low.",
@@ -670,6 +810,10 @@
  "577030a29e88": {
   "en": "During the rally RSI stayed above {0} for {1} bars in a row while price kept climbing. Overbought warns you not to chase. It does not mean sell. {2}",
   "t": "Durante el rally, el RSI se quedó por encima de {0} durante {1} barras seguidas mientras el precio seguía subiendo. La sobrecompra te advierte que no persigas el precio. No significa vender. {2}"
+ },
+ "57e2a7ce058d": {
+  "en": "What it means",
+  "t": "Qué significa"
  },
  "583b33361e49": {
   "en": "Ignoring the timeframe. A hammer on a 1-minute chart means far less than one on a 15-minute chart.",
@@ -690,6 +834,10 @@
  "58cd1242f1be": {
   "en": "Why does my VWAP differ from someone else’s?",
   "t": "¿Por qué mi VWAP es distinto al de otra persona?"
+ },
+ "58dbcb76d58a": {
+  "en": "Thin stocks and the spread",
+  "t": "Acciones poco negociadas y el spread"
  },
  "592b7afc7bf9": {
   "en": "Options price DEMO at 30% IV. Over 30 days the expected move is $80 × 0.30 × √(30 ÷ 365) ≈ $6.88.",
@@ -735,6 +883,10 @@
   "en": "SMA or EMA: which is better?",
   "t": "SMA o EMA: ¿cuál es mejor?"
  },
+ "5c8765c27b7e": {
+  "en": "Old ceiling, new floor",
+  "t": "Viejo techo, nuevo piso"
+ },
  "5cdc91ad00a6": {
   "en": "The space between the lines matters too. Lines fanning apart show a strengthening trend; lines squeezing together show it losing steam.",
   "t": "El espacio entre las líneas también importa. Líneas que se abren muestran una tendencia que se fortalece; líneas que se juntan muestran que pierde fuerza."
@@ -751,6 +903,14 @@
   "en": "<span class=\"wg-title\">Levels</span>{0}",
   "t": "<span class=\"wg-title\">Niveles</span>{0}"
  },
+ "5ec4f31988d5": {
+  "en": "The map",
+  "t": "El mapa"
+ },
+ "5eebe73b8987": {
+  "en": "Why these three numbers",
+  "t": "Por qué estos tres números"
+ },
  "5f53aaedc1cc": {
   "en": "Gap days",
   "t": "Días con gap"
@@ -766,6 +926,14 @@
  "5fa7f11414fe": {
   "en": "Intraday candles with the VWAP line; green shading above VWAP, red below",
   "t": "Velas del día con la línea del VWAP; sombreado verde por encima del VWAP, rojo por debajo"
+ },
+ "5faa59d4bc37": {
+  "en": "Result",
+  "t": "Resultado"
+ },
+ "5fdfae12055d": {
+  "en": "Planning the morning with four levels",
+  "t": "Planear la mañana con cuatro niveles"
  },
  "5ffa854d35c9": {
   "en": "The 15-min chart hides the noise. Use it for the trend and the day's key levels. This candle moved {0} in 15 minutes.",
@@ -787,6 +955,10 @@
   "en": "A <b>simple moving average (SMA)</b> adds up the last N closing prices and divides by N. Every close counts the same.",
   "t": "Una <b>media móvil simple (SMA)</b> suma los últimos N precios de cierre y divide entre N. Cada cierre cuenta lo mismo."
  },
+ "62381efc5586": {
+  "en": "Where the stop and target go",
+  "t": "Dónde van el stop y el objetivo"
+ },
  "6275712ba66d": {
   "en": "EMA +{0}",
   "t": "EMA +{0}"
@@ -794,6 +966,10 @@
  "627dba248110": {
   "en": "DEMO stalls at $30.00 three times this morning. Average 2-minute volume is 40,000 shares.",
   "t": "DEMO se frena en US$30,00 tres veces esta mañana. El volumen promedio por vela de 2 minutos es de 40.000 acciones."
+ },
+ "62ee5193f5e4": {
+  "en": "Why does a 20-period EMA turn up before a 20-period SMA?",
+  "t": "¿Por qué una EMA de 20 periodos gira al alza antes que una SMA de 20 periodos?"
  },
  "63c70ab38ed1": {
   "en": "Both lag, because both are built from past prices. The EMA lags less.",
@@ -815,6 +991,10 @@
   "en": "Floors, ceilings, and why they swap roles.",
   "t": "Pisos, techos y por qué cambian de papel."
  },
+ "66a4b845b3d7": {
+  "en": "The trigger",
+  "t": "El disparador"
+ },
  "6733b8c18272": {
   "en": "It ignores volume",
   "t": "Ignora el volumen"
@@ -822,6 +1002,10 @@
  "67783cd2b1d6": {
   "en": "DEMO trades at $80. Its 14-day ATR is $2.40, so a normal day covers about $2.40 from high to low.",
   "t": "DEMO está en US$80. Su ATR de 14 días es US$2,40, así que un día normal cubre unos US$2,40 del máximo al mínimo."
+ },
+ "682989a8e4d6": {
+  "en": "A candle opens at $50, drops to $47, and closes at $49.90. What is it?",
+  "t": "Una vela abre en US$50, baja a US$47 y cierra en US$49,90. ¿Qué es?"
  },
  "682ecc05af90": {
   "en": "A long lower wick shows buyers stepping in. A long upper wick shows sellers.",
@@ -883,6 +1067,10 @@
   "en": "J. Welles Wilder introduced RSI in his 1978 book <i>New Concepts in Technical Trading Systems</i>, with 14 periods as the default and 70 and 30 as overbought and oversold. It is calculated from the average gain and average loss over those periods, so it rises when up moves dominate and falls when down moves do.",
   "t": "J. Welles Wilder presentó el RSI en su libro de 1978 <i>New Concepts in Technical Trading Systems</i>, con 14 periodos por defecto y 70 y 30 como sobrecompra y sobreventa. Se calcula a partir de la ganancia promedio y la pérdida promedio en esos periodos, así que sube cuando dominan los movimientos al alza y baja cuando dominan los movimientos a la baja."
  },
+ "706d73292f74": {
+  "en": "Lag and length",
+  "t": "Retraso y longitud"
+ },
  "7100e781b74f": {
   "en": "On Wednesday it pulls back to $18.05 and a 15-minute candle closes at $18.20. The old ceiling holds as a floor.",
   "t": "El miércoles retrocede a US$18,05 y una vela de 15 minutos cierra en US$18,20. El techo viejo se sostiene como piso."
@@ -919,6 +1107,10 @@
   "en": "overbought ▲",
   "t": "sobrecompra ▲"
  },
+ "74374204b0ba": {
+  "en": "Days ahead",
+  "t": "Días hacia adelante"
+ },
  "755df7c13f4f": {
   "en": "DEMO turns down at $18.00 three times in two weeks. That is resistance.",
   "t": "DEMO gira hacia abajo en US$18,00 tres veces en dos semanas. Eso es una resistencia."
@@ -947,6 +1139,10 @@
   "en": "Latest candle: typical price (H+L+C)/3 = <b>{0}</b> × volume <b>{1}</b>. VWAP = <b>{2}</b> ÷ <b>{3}</b> = <b>{4}</b>",
   "t": "Última vela: precio típico (M+m+C)/3 = <b>{0}</b> × volumen <b>{1}</b>. VWAP = <b>{2}</b> ÷ <b>{3}</b> = <b>{4}</b>"
  },
+ "7a35b3c13d4a": {
+  "en": "Big body",
+  "t": "Cuerpo grande"
+ },
  "7a49ad3ac31f": {
   "en": "Drag the time slider or press Play. Watch the running math build the VWAP line candle by candle.",
   "t": "Arrastra el deslizador de la hora o presiona Reproducir. Mira cómo la cuenta acumulada construye la línea del VWAP vela por vela."
@@ -955,9 +1151,17 @@
   "en": "The tighter stop risks $0.45 instead of $0.90, so the same $0.90 move to the target pays 2R instead of 1R.",
   "t": "El stop más ajustado arriesga US$0,45 en vez de US$0,90, así que el mismo movimiento de US$0,90 hasta el objetivo paga 2R en vez de 1R."
  },
+ "7b38776aeafe": {
+  "en": "Role reversal and the retest",
+  "t": "Cambio de rol y el retesteo"
+ },
  "7baff8610f67": {
   "en": "With a {0}-bar period the EMA turned up {1} bars after the bottom and the SMA {2}. {3}",
   "t": "Con un periodo de {0} barras, la EMA giró hacia arriba {1} barras después del piso y la SMA {2}. {3}"
+ },
+ "7c01254b573f": {
+  "en": "Period (bars averaged)",
+  "t": "Periodo (velas promediadas)"
  },
  "7c7f5d049fad": {
   "en": "Level",
@@ -979,6 +1183,10 @@
   "en": "On the 15-minute chart DEMO trades at $64. The 13 EMA is $63.50, the 48 EMA $62.80 and the 200 EMA $60.10: stacked up.",
   "t": "En el gráfico de 15 minutos DEMO está en US$64. La EMA de 13 está en US$63,50, la de 48 en US$62,80 y la de 200 en US$60,10: alineadas al alza."
  },
+ "7f6e5a6efab1": {
+  "en": "Verdict",
+  "t": "Veredicto"
+ },
  "7fe321cc1c49": {
   "en": "Retest of the level holds",
   "t": "El retesteo del nivel se sostiene"
@@ -986,6 +1194,10 @@
  "80506e0b6bb6": {
   "en": "Stops and targets",
   "t": "Stops y objetivos"
+ },
+ "80f3992c7b4e": {
+  "en": "A confirmation checklist",
+  "t": "Una lista de chequeo de confirmación"
  },
  "8101dd4d6b64": {
   "en": "Buying the first wick above the level before the candle closes.",
@@ -1011,9 +1223,17 @@
   "en": "Change the period and the two lines. Hover the chart to read RSI at any bar.",
   "t": "Cambia el periodo y las dos líneas. Pasa el cursor por el gráfico para leer el RSI en cualquier barra."
  },
+ "844ab6fee4c1": {
+  "en": "Chart 3",
+  "t": "Gráfico 3"
+ },
  "844c15d3315d": {
   "en": "Reading it",
   "t": "Cómo leerlas"
+ },
+ "84c1b2233be2": {
+  "en": "Breakout shares",
+  "t": "Acciones de la ruptura"
  },
  "84c7527bc239": {
   "en": "<b>A retest that holds</b>: price comes back to the old level and bounces.",
@@ -1091,6 +1311,10 @@
   "en": "Strong trends can stay overbought for a long time.",
   "t": "Las tendencias fuertes pueden quedarse en sobrecompra mucho tiempo."
  },
+ "8b3d0c129c01": {
+  "en": "What it suggests",
+  "t": "Qué sugiere"
+ },
  "8b8fc5a672c0": {
   "en": "Price pulls back to $63.45, touching the 13 EMA, while the 48 and 200 keep rising.",
   "t": "El precio retrocede a US$63,45 y toca la EMA de 13, mientras la de 48 y la de 200 siguen subiendo."
@@ -1103,9 +1327,21 @@
   "en": "Popular lengths",
   "t": "Largos populares"
  },
+ "8d770a8f6f2b": {
+  "en": "Σ price × volume",
+  "t": "Σ precio × volumen"
+ },
+ "8dd7a937ad75": {
+  "en": "Volume change",
+  "t": "Cambio de volumen"
+ },
  "8e77b11694d2": {
   "en": "At 10:06 a candle closes at $30.18 on 92,000 shares, 2.3 times average: a close above the level on strong volume.",
   "t": "A las 10:06 una vela cierra en US$30,18 con 92.000 acciones, 2,3 veces el promedio: un cierre por encima del nivel con volumen fuerte."
+ },
+ "8ee6eb23f2ba": {
+  "en": "Where RSI comes from",
+  "t": "De dónde sale el RSI"
  },
  "8f06757cf13f": {
   "en": "If the stock opens above PDH, yesterday’s high becomes the first support to watch, and the premarket high becomes the level to break. If it opens below PDL, the roles reverse. The bigger the gap, the more likely the first minutes are wild; many traders wait for the first 5 or 15 minutes to set a range before acting.",
@@ -1147,6 +1383,10 @@
   "en": "Draw each as a zone a few cents wide, not one exact penny.",
   "t": "Dibuja cada uno como una zona de unos cuantos centavos de ancho, no como un precio exacto."
  },
+ "916c03c2bfa4": {
+  "en": "Four candle shapes worth knowing",
+  "t": "Cuatro formas de vela que vale la pena conocer"
+ },
  "91f23298a6ac": {
   "en": "A big green body",
   "t": "Un cuerpo verde grande"
@@ -1170,6 +1410,10 @@
  "9302045de41b": {
   "en": "Long wicks mean rejection: price went there, and the other side pushed it back. One candle is only a hint. It matters most when it forms at a level you already marked.",
   "t": "Las mechas largas significan rechazo: el precio llegó ahí y el otro lado lo devolvió. Una vela es solo una pista. Importa más cuando se forma en un nivel que ya marcaste."
+ },
+ "933c966aa5e1": {
+  "en": "Trading with the stack",
+  "t": "Operar con el apilamiento"
  },
  "93423ee413a3": {
   "en": "No. It tilts the odds toward longs in a trending day but whips back and forth on choppy days.",
@@ -1198,6 +1442,10 @@
  "948c28fe8f5e": {
   "en": "A 2-minute candle wicks to $40.58 and closes at $40.80, back above VWAP.",
   "t": "Una vela de 2 minutos deja una mecha hasta US$40,58 y cierra en US$40,80, otra vez por encima del VWAP."
+ },
+ "94fed59f6cf5": {
+  "en": "Oversold line",
+  "t": "Línea de sobreventa"
  },
  "95c4a5f199e1": {
   "en": "Above 70 is called <b>overbought</b> and below 30 is <b>oversold</b>. Those words sound like signals, but they only mean the move is stretched.",
@@ -1267,6 +1515,10 @@
   "en": "The next candle trades above the hammer’s high of $50.45. That is your confirmation.",
   "t": "La vela siguiente negocia por encima del máximo del martillo, US$50,45. Esa es tu confirmación."
  },
+ "9f947467d4a3": {
+  "en": "95% range",
+  "t": "Rango del 95 %"
+ },
  "a019d7642c7a": {
   "en": "Changing the periods every week to fit the latest chart.",
   "t": "Cambiar los periodos cada semana para que encajen con el último gráfico."
@@ -1287,6 +1539,14 @@
   "en": "The EMA reacted $0.27 more to the new price, so it turns sooner.",
   "t": "La EMA reaccionó US$0,27 más al precio nuevo, así que gira antes."
  },
+ "a223abd93d54": {
+  "en": "Upper wick",
+  "t": "Mecha superior"
+ },
+ "a23cd875d3c9": {
+  "en": "Chart 1",
+  "t": "Gráfico 1"
+ },
  "a2cdb9319847": {
   "en": "Divide the current volume by the average volume for the same time of day over recent sessions. If DEMO usually trades 50,000 shares in the 10:00 2-minute candle and today trades 140,000, relative volume is 140,000 ÷ 50,000 = 2.8×. Comparing by time of day matters because the open and close are always busier than midday.",
   "t": "Divide el volumen actual entre el volumen promedio a la misma hora del día en las sesiones recientes. Si DEMO suele negociar 50.000 acciones en la vela de 2 minutos de las 10:00 y hoy negocia 140.000, el volumen relativo es 140.000 ÷ 50.000 = 2,8×. Comparar por hora del día importa porque la apertura y el cierre siempre tienen más movimiento que el mediodía."
@@ -1298,6 +1558,10 @@
  "a45606cded89": {
   "en": "Strong breakouts usually come with 1.5× to 3× normal volume.",
   "t": "Las rupturas fuertes suelen venir con 1,5× a 3× el volumen normal."
+ },
+ "a474f0975398": {
+  "en": "Time (ET)",
+  "t": "Hora (Nueva York)"
  },
  "a49a4a472253": {
   "en": "What is a trailing stop with the 13 EMA?",
@@ -1318,6 +1582,10 @@
  "a5f0ee764256": {
   "en": "Drawing a level through every wiggle. A useful level has at least two clear turns.",
   "t": "Dibujar un nivel por cada movimiento pequeño. Un nivel útil tiene al menos dos giros claros."
+ },
+ "a684c8539fc8": {
+  "en": "Healthy trend",
+  "t": "Tendencia sana"
  },
  "a7c1e145057b": {
   "en": "Breakout on {0} times normal volume and the follow-through that comes after",
@@ -1407,6 +1675,10 @@
   "en": "Use prices where the market turned at least twice, ideally with a clear reaction each time.",
   "t": "Usa precios donde el mercado giró al menos dos veces, idealmente con una reacción clara cada vez."
  },
+ "b0c8d793b124": {
+  "en": "A common plan",
+  "t": "Un plan común"
+ },
  "b0e328539d66": {
   "en": "You buy at $50.50 with a stop at $49.30, just under the wick, and a target at the next resistance, $52.",
   "t": "Compras en US$50,50 con un stop en US$49,30, justo debajo de la mecha, y un objetivo en la siguiente resistencia, US$52."
@@ -1426,6 +1698,10 @@
  "b1d664f840b7": {
   "en": "ribbon: green = stacked up · red = stacked down · grey = mixed",
   "t": "cinta: verde = alineadas al alza · rojo = alineadas a la baja · gris = mixtas"
+ },
+ "b1e6e190f644": {
+  "en": "Price breaks above $50 resistance, falls back to $50, and bounces. What happened?",
+  "t": "El precio rompe por encima de la resistencia de US$50, vuelve a US$50 y rebota. ¿Qué pasó?"
  },
  "b21eed262069": {
   "en": "A failed breakout",
@@ -1447,9 +1723,21 @@
   "en": "Hammer at the morning low. Sellers pushed to $98.40, buyers pushed it all the way back. Watch for follow-through.",
   "t": "Martillo en el mínimo de la mañana. Los vendedores lo empujaron a US$98,40 y los compradores lo devolvieron hasta arriba. Espera la continuación."
  },
+ "b4261d900051": {
+  "en": "Reading the stack",
+  "t": "Leer el apilamiento"
+ },
+ "b4286eac0868": {
+  "en": "Show the 15-min candle",
+  "t": "Mostrar la vela de 15 min"
+ },
  "b49cf5097d39": {
   "en": "SMA vs EMA",
   "t": "SMA frente a EMA"
+ },
+ "b51b8ffbd65f": {
+  "en": "The two formulas",
+  "t": "Las dos fórmulas"
  },
  "b55950613c79": {
   "en": "Crossover",
@@ -1483,9 +1771,17 @@
   "en": "Put the stop just on the other side of the level: if price returns there, the breakout has failed. Put the first target at the next level, such as the next swing high or yesterday’s high. Measure the trade in R: if the stop is $0.20 away and the target $0.80, the trade risks 1R to make 4R, and the <a href=\\\"#l-risk-reward\\\">win rate and R</a> lesson shows why that ratio matters.",
   "t": "Pon el stop justo al otro lado del nivel: si el precio vuelve ahí, la ruptura falló. Pon el primer objetivo en el siguiente nivel, como el siguiente máximo de swing o el máximo de ayer. Mide la operación en R: si el stop está a US$0,20 y el objetivo a US$0,80, la operación arriesga 1R para ganar 4R, y la lección <a href=\\\"#l-risk-reward\\\">Tasa de acierto y R</a> muestra por qué importa esa relación."
  },
+ "b804907d8fa5": {
+  "en": "One candle, many timeframes",
+  "t": "Una vela, muchos marcos temporales"
+ },
  "b815877a248c": {
   "en": "7 to 8",
   "t": "7 a 8"
+ },
+ "b83b98f6f069": {
+  "en": "Up vs down volume",
+  "t": "Volumen al alza frente a la baja"
  },
  "b86e28f166d1": {
   "en": "Yesterday’s high was $26.40 (PDH) and yesterday’s low was $24.90 (PDL).",
@@ -1498,6 +1794,10 @@
  "b921f5b3a6aa": {
   "en": "Just beyond the zone, where the idea is clearly wrong, not on the line where many other stops sit.",
   "t": "Un poco más allá de la zona, donde la idea claramente está equivocada, no sobre la línea donde están muchos otros stops."
+ },
+ "ba0c7a8145fd": {
+  "en": "Longest overbought run",
+  "t": "Racha de sobrecompra más larga"
  },
  "ba7fdb037a1f": {
   "en": "A stacked downtrend",
@@ -1575,6 +1875,10 @@
   "en": "Mixed",
   "t": "Mixtas"
  },
+ "c11380405c28": {
+  "en": "68% range",
+  "t": "Rango del 68 %"
+ },
  "c14b4fd63d0b": {
   "en": "Deciding the trend",
   "t": "Decidir la tendencia"
@@ -1639,6 +1943,10 @@
   "en": "There is nothing magic about them. The 200 is used because so many traders watch it (StockCharts calls the 200-day the most widely followed long-term average). The 48 behaves almost exactly like the popular 50. The 13 is short enough to hug momentum. What matters is using the same three every day, so the chart looks familiar and your rules stay the same.",
   "t": "No tienen nada de mágico. La de 200 se usa porque muchísimos traders la miran (StockCharts llama a la de 200 días la media de largo plazo más seguida). La de 48 se comporta casi exactamente como la popular de 50. La de 13 es lo bastante corta para pegarse al impulso. Lo que importa es usar las mismas tres todos los días, para que el gráfico se te haga familiar y tus reglas no cambien."
  },
+ "c6c877b3f79b": {
+  "en": "A $100 stock has an IV of 36%. Roughly how big is the expected move over one year?",
+  "t": "Una acción de US$100 tiene una IV del 36 %. ¿Más o menos qué tan grande es el movimiento esperado en un año?"
+ },
  "c6ff0a4f4187": {
   "en": "Look for a close beyond the level, not just a wick.",
   "t": "Busca un cierre más allá del nivel, no solo una mecha."
@@ -1651,6 +1959,10 @@
   "en": "When the two disagree, the higher timeframe usually wins.",
   "t": "Cuando las dos no coinciden, por lo general gana la temporalidad mayor."
  },
+ "c813c86041d0": {
+  "en": "How to mark the four levels each morning",
+  "t": "Cómo marcar los cuatro niveles cada mañana"
+ },
  "c876c4abe1a6": {
   "en": "The 200-day average is the most widely watched long-term trend line and the 50-day the usual medium-term one. When a shorter average crosses above a longer one, it is called a golden cross; below, a death cross. Because so many traders watch them, these averages can act as support in an uptrend and resistance in a downtrend, as zones rather than exact prices.",
   "t": "La media de 200 días es la línea de tendencia de largo plazo más vigilada y la de 50 días la habitual para el mediano plazo. Cuando una media más corta cruza por encima de una más larga se llama cruce dorado; por debajo, cruce de la muerte. Como tantos traders las miran, estas medias pueden actuar como soporte en una tendencia alcista y como resistencia en una bajista, como zonas más que como precios exactos."
@@ -1662,6 +1974,14 @@
  "c9448fa58b85": {
   "en": "How far a stock tends to move, in dollars.",
   "t": "Cuánto tiende a moverse una acción, en dólares."
+ },
+ "c9e7efd761f7": {
+  "en": "Price breaks resistance on half its normal volume. What should you expect?",
+  "t": "El precio rompe la resistencia con la mitad de su volumen normal. ¿Qué deberías esperar?"
+ },
+ "ca2b7ee3aeff": {
+  "en": "Σ volume",
+  "t": "Σ volumen"
  },
  "cacbb2989063": {
   "en": "<b>IV</b> (implied volatility) is the yearly move that option prices imply. The <b>expected move</b> is price × IV × √(days ÷ 365). Price ends inside that range roughly 68% of the time, so about one time in three it ends outside.",
@@ -1715,9 +2035,17 @@
   "en": "Ignoring a breakout that happens on fading volume.",
   "t": "Ignorar que una ruptura ocurre con volumen que se apaga."
  },
+ "cfe927ccef21": {
+  "en": "Why levels form",
+  "t": "Por qué se forman los niveles"
+ },
  "cffa899d43f8": {
   "en": "VWAP to reset at noon",
   "t": "Que el VWAP se reinicie al mediodía"
+ },
+ "d1714148f4d3": {
+  "en": "Range (high − low)",
+  "t": "Rango (máximo − mínimo)"
  },
  "d174c7b2cd3c": {
   "en": "Every average lags because it is built from past prices. A shorter period lags less but flips back and forth more when the market is choppy.",
@@ -1727,9 +2055,21 @@
   "en": "High relative to the stock’s own normal. Two to three times usual volume for the time of day is a common sign that a stock is in play.",
   "t": "Alto en relación con lo normal de la propia acción. De dos a tres veces el volumen habitual para la hora del día es una señal común de que una acción está en juego."
  },
+ "d1e1c0fe1562": {
+  "en": "Gap days: when price opens beyond a level",
+  "t": "Días con gap: cuando el precio abre más allá de un nivel"
+ },
  "d1ea348e6505": {
   "en": "Pick a preset or drag the sliders. Watch the candle change shape and name.",
   "t": "Elige un ejemplo o arrastra los deslizadores. Mira cómo la vela cambia de forma y de nombre."
+ },
+ "d2a5db83a933": {
+  "en": "200 EMA",
+  "t": "EMA de 200"
+ },
+ "d310a3c53412": {
+  "en": "Sizing a stop with ATR and IV",
+  "t": "Calcular un stop con el ATR y la IV"
  },
  "d34fea19aa0f": {
   "en": "Forgetting that PMH and PML only show when extended-hours data is turned on in your charting app.",
@@ -1747,6 +2087,10 @@
   "en": "What if price chops around a level?",
   "t": "¿Y si el precio va y viene alrededor de un nivel?"
  },
+ "d428f756d2d3": {
+  "en": "{0}% IV",
+  "t": "IV del {0} %"
+ },
  "d46fc8885a0d": {
   "en": "A candlestick shows four prices for one period: the open, high, low and close. The body runs from the open to the close; the thin wicks reach the high and the low. Green means it closed higher than it opened, red lower. A single candle is a hint; it means most at a level you already marked.",
   "t": "Una vela muestra cuatro precios de un periodo: la apertura, el máximo, el mínimo y el cierre. El cuerpo va de la apertura al cierre; las mechas delgadas llegan al máximo y al mínimo. Verde significa que cerró más alto de lo que abrió, rojo más bajo. Una sola vela es una pista; significa más en un nivel que ya marcaste."
@@ -1754,6 +2098,14 @@
  "d53df254c03f": {
   "en": "<span class=\"wg-title\">Show</span>{0}",
   "t": "<span class=\"wg-title\">Mostrar</span>{0}"
+ },
+ "d551eac07323": {
+  "en": "EMA faster by",
+  "t": "La EMA fue más rápida por"
+ },
+ "d5744c67664f": {
+  "en": "SMA turned up",
+  "t": "La SMA giró al alza"
  },
  "d6a3a30b245a": {
   "en": "You tighten the stop on your long to $25.60 instead of shorting.",
@@ -1767,9 +2119,21 @@
   "en": "Why is volume highest at the open and close?",
   "t": "¿Por qué el volumen es más alto en la apertura y el cierre?"
  },
+ "d784e65feff2": {
+  "en": "EMA turned up",
+  "t": "La EMA giró al alza"
+ },
+ "d7ec1a4198b2": {
+  "en": "Scrub through time",
+  "t": "Recorre el tiempo"
+ },
  "d8c725321f02": {
   "en": "Four prices to mark before the opening bell.",
   "t": "Cuatro precios para marcar antes de la campana de apertura."
+ },
+ "d91ebf5887cf": {
+  "en": "Watch",
+  "t": "Vigilar"
  },
  "d94d31a8d831": {
   "en": "VWAP is the average price everyone paid today, weighted by volume. Above it, buyers are in control. Below it, sellers are.",
@@ -1782,6 +2146,10 @@
  "da38ac48d670": {
   "en": "<b>Volatility</b> is the size of a stock’s typical swings. Calm stocks move in small ranges. Volatile stocks can move several percent in a single day.",
   "t": "La <b>volatilidad</b> es el tamaño de las oscilaciones típicas de una acción. Las acciones tranquilas se mueven en rangos pequeños. Las volátiles pueden moverse varios puntos porcentuales en un solo día."
+ },
+ "dbb5a1f89220": {
+  "en": "Reading wicks: where the fight happened",
+  "t": "Leer las mechas: dónde fue la pelea"
  },
  "dbe42d964717": {
   "en": "Volume at least 1.5× average",
@@ -1807,6 +2175,10 @@
   "en": "A 5-period EMA gives the newest close a weight of 2 ÷ (5 + 1) = 0.33. It moves from $10 to 10 + 0.33 × (12 - 10) = $10.67.",
   "t": "Una EMA de 5 periodos le da al cierre más nuevo un peso de 2 ÷ (5 + 1) = 0,33. Pasa de US$10 a 10 + 0,33 × (12 - 10) = US$10,67."
  },
+ "df0cbe6c813b": {
+  "en": "How VWAP is calculated",
+  "t": "Cómo se calcula el VWAP"
+ },
  "df4d19aed3b7": {
   "en": "Waiting means you sometimes miss a move. That costs nothing. Chasing a fakeout costs a full loss. Results here are counted in <b>R</b>: 1R is the amount you planned to risk.",
   "t": "Esperar significa que a veces te pierdes un movimiento. Eso no cuesta nada. Perseguir una ruptura falsa cuesta una pérdida completa. Aquí los resultados se cuentan en <b>R</b>: 1R es la cantidad que planeaste arriesgar."
@@ -1818,6 +2190,10 @@
  "dfba78bb7d3e": {
   "en": "Divergence",
   "t": "Divergencia"
+ },
+ "e08b12e4f584": {
+  "en": "Reading relative volume",
+  "t": "Leer el volumen relativo"
  },
  "e0d282c08814": {
   "en": "Volume at levels",
@@ -1843,6 +2219,14 @@
   "en": "Long periods are slow but show the big trend.",
   "t": "Los periodos largos son lentos pero muestran la tendencia grande."
  },
+ "e200a6c4fba2": {
+  "en": "Price vs VWAP",
+  "t": "Precio frente al VWAP"
+ },
+ "e24400b4b7d1": {
+  "en": "A candle wicks above resistance on low volume and closes back below. What is it most likely?",
+  "t": "Una vela hace una mecha por encima de la resistencia con poco volumen y cierra de nuevo por debajo. ¿Qué es lo más probable?"
+ },
  "e2aa5e1a4c45": {
   "en": "pushed back down",
   "t": "lo devolvieron hacia abajo"
@@ -1850,6 +2234,14 @@
  "e303590721b4": {
   "en": "Prefer recent levels and those visible on a higher timeframe.",
   "t": "Prefiere los niveles recientes y los que se ven en una temporalidad mayor."
+ },
+ "e390238b4db1": {
+  "en": "Open → close",
+  "t": "Apertura → cierre"
+ },
+ "e496fd20136d": {
+  "en": "Bar",
+  "t": "Vela"
  },
  "e56e668c7a65": {
   "en": "Support is a price where buyers keep showing up. Resistance is where sellers do. Once broken, they often switch jobs.",
@@ -1891,6 +2283,10 @@
   "en": "<b>A close beyond the level</b>, not just a wick.",
   "t": "<b>Un cierre más allá del nivel</b>, no solo una mecha."
  },
+ "ea5c1a20b7cf": {
+  "en": "Shape",
+  "t": "Forma"
+ },
  "ea8775dbe5e4": {
   "en": "Buying every touch of VWAP on a choppy day when price keeps crossing back and forth.",
   "t": "Comprar cada toque del VWAP en un día picado cuando el precio cruza de un lado al otro una y otra vez."
@@ -1898,6 +2294,10 @@
  "eb7db86598eb": {
   "en": "A <b>reclaim</b>, when price drops below VWAP and then closes back above it, is a common long setup. Losing VWAP after a strong run is a warning sign.",
   "t": "Una <b>recuperación</b>, cuando el precio cae por debajo del VWAP y luego vuelve a cerrar por encima, es una configuración de compra común. Perder el VWAP después de una subida fuerte es una señal de advertencia."
+ },
+ "eb8eeefe0de7": {
+  "en": "What it looks like",
+  "t": "Cómo se ve"
  },
  "ec32cf42b972": {
   "en": "RSI compares recent gains with recent losses on a 0 to 100 scale. High means stretched up; low means stretched down.",
@@ -1935,6 +2335,10 @@
   "en": "Price is still rising, but each push comes on less volume. Fewer buyers are joining, so the trend is running out of fuel.",
   "t": "El precio sigue subiendo, pero cada empuje llega con menos volumen. Se suman menos compradores, así que a la tendencia se le está acabando el combustible."
  },
+ "ef4dffa020ca": {
+  "en": "What a fakeout looks like",
+  "t": "Cómo se ve una ruptura falsa"
+ },
  "f0f2615ca6c6": {
   "en": "Clean uptrend",
   "t": "Tendencia alcista limpia"
@@ -1947,9 +2351,17 @@
   "en": "A simple moving average (SMA) is the plain average of the last N closes; an exponential moving average (EMA) gives the newest closes more weight, so it turns sooner. Both lag price: they show the trend after it has started, not before.",
   "t": "Una media móvil simple (SMA) es el promedio llano de los últimos N cierres; una media móvil exponencial (EMA) les da más peso a los cierres más nuevos, así que gira antes. Las dos van con retraso respecto al precio: muestran la tendencia después de que empezó, no antes."
  },
+ "f365c8c5b375": {
+  "en": "Target (2R)",
+  "t": "Objetivo (2R)"
+ },
  "f38773049e7d": {
   "en": "14 is the standard. Shorter settings make RSI jumpier and more often extreme; longer ones smooth it.",
   "t": "14 es lo estándar. Configuraciones más cortas hacen que el RSI salte más y llegue a los extremos más seguido; las más largas lo suavizan."
+ },
+ "f39b091b8f95": {
+  "en": "RSI hits 78 during a powerful uptrend. What is the most sensible reading?",
+  "t": "El RSI llega a 78 durante una tendencia alcista poderosa. ¿Cuál es la lectura más sensata?"
  },
  "f3ca7870114e": {
   "en": "Plan A: if price closes above $25.95 and a retest holds, buy with a stop at $25.75 and a target at $26.40.",
@@ -1975,6 +2387,10 @@
   "en": "Broken resistance often becomes support on the retest.",
   "t": "Una resistencia rota a menudo se vuelve soporte en el retesteo."
  },
+ "f87514da6877": {
+  "en": "The 13 EMA is below the 48, and both are below the 200. What does that tell you?",
+  "t": "La EMA de 13 está por debajo de la de 48, y las dos están por debajo de la de 200. ¿Qué te dice eso?"
+ },
  "f8e512a75a85": {
   "en": "<b>PDH</b> and <b>PDL</b> are the previous day’s high and low. <b>PMH</b> and <b>PML</b> are the high and low of the <b>premarket</b>, the trading that happens before the 9:30 a.m. ET open.",
   "t": "<b>PDH</b> y <b>PDL</b> son el máximo y el mínimo del día anterior. <b>PMH</b> y <b>PML</b> son el máximo y el mínimo del <b>premercado</b>, la negociación que ocurre antes de la apertura de las 9:30 a. m., hora de Nueva York."
@@ -1995,6 +2411,10 @@
   "en": "Support is a price where buying has been strong enough to stop a fall; resistance is a price where selling has stopped a rise. Draw them where price turned more than once, treat them as zones, and watch for an old ceiling to act as a new floor after a break.",
   "t": "El soporte es un precio donde las compras han sido lo bastante fuertes para frenar una caída; la resistencia es un precio donde las ventas han frenado una subida. Dibújalos donde el precio giró más de una vez, trátalos como zonas y vigila si un techo viejo actúa como piso nuevo después de una ruptura."
  },
+ "fa41b18ace66": {
+  "en": "Touches",
+  "t": "Toques"
+ },
  "fa5ccfb96b89": {
   "en": "You risk $0.25 to make $0.40, a 1.6R trade framed entirely by levels you marked before the bell.",
   "t": "Arriesgas US$0,25 para ganar US$0,40, una operación de 1,6R enmarcada por completo con niveles que marcaste antes de la campana."
@@ -2007,9 +2427,17 @@
   "en": "Slide the breakout volume and watch the follow-through change. Then compare a healthy and a weak trend.",
   "t": "Mueve el volumen de la ruptura y mira cómo cambia la continuación. Luego compara una tendencia sana con una débil."
  },
+ "fac3afc60931": {
+  "en": "Typical price",
+  "t": "Precio típico"
+ },
  "fb5284965ef8": {
   "en": "RSI in trends",
   "t": "El RSI en tendencias"
+ },
+ "fbf3bd9a4b99": {
+  "en": "48 EMA",
+  "t": "EMA de 48"
  },
  "fcac9a72d25c": {
   "en": "A stack on the daily chart shows the big picture; the same stack on a 15-minute chart shows today’s trend. Trades taken in the direction of both are easier than trades against the bigger one.",
@@ -2027,8 +2455,16 @@
   "en": "<b>Confirmation</b> means waiting for proof: a candle that closes beyond the level, volume well above average, a retest that holds, and price on the right side of VWAP.",
   "t": "La <b>confirmación</b> significa esperar pruebas: una vela que cierra más allá del nivel, volumen muy por encima del promedio, un retesteo que se sostiene y el precio en el lado correcto del VWAP."
  },
+ "fe4c00abef80": {
+  "en": "Breakout volume (× average)",
+  "t": "Volumen de la ruptura (× promedio)"
+ },
  "feb0609cb518": {
   "en": "Mixed averages mean wait, or trade smaller.",
   "t": "Medias mixtas significan esperar, u operar más pequeño."
+ },
+ "fffb1ac23479": {
+  "en": "Bounces",
+  "t": "Rebotes"
  }
 }

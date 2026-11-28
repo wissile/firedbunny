@@ -1,4 +1,8 @@
 {
+ "012ea6f046f8": {
+  "en": "Same returns, six years apart",
+  "t": "Las mismas rentabilidades, con seis años de diferencia"
+ },
  "03e6f5e38e56": {
   "en": "This year’s spending from the portfolio divided by its balance today.",
   "t": "El gasto de este año desde el portafolio dividido entre su saldo de hoy."
@@ -6,6 +10,10 @@
  "045812e34084": {
   "en": "Nothing: stay at $50,000",
   "t": "Nada: quedarse en US$50.000"
+ },
+ "04c972c17e2f": {
+  "en": "Under the 4% rule, a retiree with $1M withdraws $40,000 in year one. Inflation is 3%. What do they withdraw in year two?",
+  "t": "Con la regla del 4 %, un jubilado con US$1 millón retira US$40.000 el primer año. La inflación es del 3 %. ¿Cuánto retira el segundo año?"
  },
  "0576936639f7": {
   "en": "Bad years last",
@@ -19,6 +27,10 @@
   "en": "$50,000 ÷ $780,000 = 6.4%, more than 20% above the 5% start, so the rule cuts spending by 10%.",
   "t": "US$50.000 ÷ US$780.000 = 6,4 %, más de un 20 % por encima del 5 % inicial, así que la regla recorta el gasto un 10 %."
  },
+ "08e9fdacf07c": {
+  "en": "Success rate for every withdrawal rate",
+  "t": "Tasa de éxito para cada tasa de retiro"
+ },
  "0a1366ec7143": {
   "en": "Working “one more year” again and again out of fear, instead of building a flexible plan.",
   "t": "Trabajar “un año más” una y otra vez por miedo, en vez de construir un plan flexible."
@@ -31,6 +43,10 @@
   "en": "By length",
   "t": "Según la duración"
  },
+ "0d3860f29bad": {
+  "en": "Rough start",
+  "t": "Comienzo difícil"
+ },
  "0e63643555e7": {
   "en": "Early losses force them to sell more shares at low prices, leaving less to recover",
   "t": "Las pérdidas tempranas los obligan a vender más acciones a precios bajos, y les queda menos para recuperarse"
@@ -38,6 +54,10 @@
  "0ead6fc1566c": {
   "en": "Stop withdrawals until the market recovers",
   "t": "Detener los retiros hasta que el mercado se recupere"
+ },
+ "0f3505c35eee": {
+  "en": "50 yrs",
+  "t": "50 años"
  },
  "0fb2c79bb45c": {
   "en": "90% line",
@@ -63,6 +83,10 @@
   "en": "Using a 30-year rule for a 50- or 60-year retirement without lowering the rate or adding flexibility.",
   "t": "Usar una regla de 30 años para una jubilación de 50 o 60 años sin bajar la tasa ni agregar flexibilidad."
  },
+ "15c9b2bd0c0f": {
+  "en": "Multiple of spending",
+  "t": "Múltiplo del gasto"
+ },
  "176d559e3a36": {
   "en": "No. They come out of the same withdrawal, so count them in your spending.",
   "t": "No. Salen del mismo retiro, así que cuéntalos en tu gasto."
@@ -83,6 +107,10 @@
   "en": "Flip the order",
   "t": "Invertir el orden"
  },
+ "1b310efa6887": {
+  "en": "Worst 10% left",
+  "t": "Lo que queda en el peor 10 %"
+ },
  "1b5d91acfcdb": {
   "en": "Portfolio balance for your order and the reversed order over {0} years",
   "t": "Saldo del portafolio con tu orden y con el orden invertido durante {0} años"
@@ -102,6 +130,10 @@
  "1d27a7ea2d26": {
   "en": "Variable %",
   "t": "% variable"
+ },
+ "1d30ac774ba6": {
+  "en": "Gap from order alone",
+  "t": "Diferencia solo por el orden"
  },
  "1d31fc2c1adb": {
   "en": "A 40-year-old may need money for 50 or 60 years. The research blog <b>Early Retirement Now</b> found that 4% with a 50/50 mix succeeded about 95% of the time over 30 years, but only about <b>65%</b> of the time over 60 years. Its summary for 40 to 60 year retirements: about <b>3.25% to 3.5%</b>. Looking forward instead of back, <b>Morningstar</b> puts the safe starting rate for 2026 at <b>3.9%</b> for 30 years with 30% to 50% in stocks. Bengen himself raised his figure to <b>4.7%</b> in a 2025 book by adding small-company and international stocks.",
@@ -131,6 +163,10 @@
   "en": "In the last 15 years of the plan the cut rule no longer applies, so spending only rises with good years.",
   "t": "En los últimos 15 años del plan la regla del recorte ya no aplica, así que el gasto solo sube con los años buenos."
  },
+ "26f93269bda5": {
+  "en": "Failures ran out around",
+  "t": "Los fracasos se acabaron hacia"
+ },
  "2834e54a2ad7": {
   "en": "They also agree to trim travel after a bad year, which gives them a cushion if the first decade goes badly.",
   "t": "También acuerdan recortar los viajes después de un año malo, lo que les da un colchón si la primera década sale mal."
@@ -147,6 +183,10 @@
   "en": "Why bad years at the start of retirement hurt far more than the same years later.",
   "t": "Por qué los años malos al principio de la jubilación duelen mucho más que los mismos años más adelante."
  },
+ "2a326d342c2a": {
+  "en": "Guyton-Klinger guardrails",
+  "t": "Las barandas de Guyton-Klinger"
+ },
  "2b0757bececf": {
   "en": "Where the 4% rule comes from, and why early retirees often use less.",
   "t": "De dónde viene la regla del 4 %, y por qué quienes se retiran temprano a menudo usan menos."
@@ -154,6 +194,14 @@
  "2bb7abab4110": {
   "en": "A cash and bond buffer, flexible spending and early part-time income are the main defenses.",
   "t": "Un colchón de efectivo y bonos, el gasto flexible y un ingreso de medio tiempo al principio son las principales defensas."
+ },
+ "2bf4e8af8662": {
+  "en": "$15K for 5 years",
+  "t": "US$15.000 durante 5 años"
+ },
+ "2caefd86fd1a": {
+  "en": "Turn a rate into your number",
+  "t": "Convierte una tasa en tu número"
  },
  "2ceb79130cfd": {
   "en": "A 1998 study by three Trinity University professors that tested withdrawal rates on historical US returns.",
@@ -167,9 +215,17 @@
   "en": "Do I withdraw 4% every year?",
   "t": "¿Retiro el 4 % cada año?"
  },
+ "2ea825fe75ad": {
+  "en": "Reversed ends with",
+  "t": "Al revés termina con"
+ },
  "2f50265334ec": {
   "en": "Reading the rule as 4% of each year’s balance. That is a different method, and its spending swings up and down with the market.",
   "t": "Leer la regla como el 4 % del saldo de cada año. Ese es otro método, y su gasto sube y baja con el mercado."
+ },
+ "2ff0621eb56a": {
+  "en": "Your order ends with",
+  "t": "Tu orden termina con"
  },
  "31efd079f5a1": {
   "en": "<b>Rebalance.</b> Selling bonds to buy stocks after a crash keeps your mix steady and spends the safer money first.",
@@ -199,9 +255,29 @@
   "en": "Is sequence risk worse for early retirees?",
   "t": "¿El riesgo de secuencia es peor para quienes se retiran temprano?"
  },
+ "3cf853e0a6aa": {
+  "en": "Yearly returns in your order (drag a bar to move that year)",
+  "t": "Rentabilidades anuales en tu orden (arrastra una barra para mover ese año)"
+ },
  "3fb6d997a5da": {
   "en": " runs out, yr ",
   "t": " se acaba, año "
+ },
+ "3fc1c0d2461d": {
+  "en": "What the Trinity study tested",
+  "t": "Qué probó el estudio Trinity"
+ },
+ "42c1e0a723e0": {
+  "en": "Flexibility wins",
+  "t": "Gana la flexibilidad"
+ },
+ "42f690a092cc": {
+  "en": "<span><i class=\"ln\" style=\"border-color:var(--accent)\"></i>Your order</span><span><i class=\"ln\" style=\"border-color:var(--info)\"></i>Same returns reversed</span><span><i style=\"background:var(--down)\"></i>Out of money</span>",
+  "t": "<span><i class=\"ln\" style=\"border-color:var(--accent)\"></i>Tu orden</span><span><i class=\"ln\" style=\"border-color:var(--info)\"></i>Las mismas rentabilidades al revés</span><span><i style=\"background:var(--down)\"></i>Sin dinero</span>"
+ },
+ "434fde8e2c54": {
+  "en": "Bad luck early",
+  "t": "Mala suerte al principio"
  },
  "43d9a6aca53e": {
   "en": "<b>i</b><span>Marks 1, 2 and 4 are 30-year findings from history or forecasts. Set 30 years to compare like with like.</span>",
@@ -231,6 +307,26 @@
   "en": "<b>Start</b> around 5.2% to 5.6% with at least 65% in stocks, using all the rules.",
   "t": "<b>Empieza</b> entre el 5,2 % y el 5,6 % con al menos el 65 % en acciones, usando todas las reglas."
  },
+ "4af3177e371f": {
+  "en": "How much can flexibility buy?",
+  "t": "¿Cuánto puede comprar la flexibilidad?"
+ },
+ "4b1a218867d9": {
+  "en": "How to defend yourself",
+  "t": "Cómo defenderte"
+ },
+ "4b44f3d0de87": {
+  "en": "A 50-year plan for $60,000 a year",
+  "t": "Un plan de 50 años para US$60.000 al año"
+ },
+ "4ccc6653255b": {
+  "en": "Yearly fees",
+  "t": "Comisiones anuales"
+ },
+ "4d07e74870ee": {
+  "en": "Guardrails through a bear market",
+  "t": "Las barandas durante un mercado bajista"
+ },
  "4d1edb9cbdb2": {
   "en": "Guyton-Klinger: cut 10% if your rate rises 20% above the start, raise 10% if it falls 20% below.",
   "t": "Guyton-Klinger: recorta un 10 % si tu tasa sube un 20 % por encima del inicio, sube un 10 % si cae un 20 % por debajo."
@@ -242,6 +338,10 @@
  "55c47e0397e1": {
   "en": "Kitces calls the final decade before retirement and the first half of retirement the “retirement red zone”. The reason is the <b>portfolio size effect</b>: your portfolio is at its largest then, so a bear market costs the most dollars exactly when you start depending on it.",
   "t": "Kitces llama a la última década antes del retiro y a la primera mitad de la jubilación la “zona roja del retiro”. La razón es el <b>efecto del tamaño del portafolio</b>: en ese momento tu portafolio está en su punto más grande, así que un mercado bajista cuesta más dólares justo cuando empiezas a depender de él."
+ },
+ "560376af5aec": {
+  "en": "First-year withdrawal",
+  "t": "Retiro del primer año"
  },
  "565068807000": {
   "en": "The 4% rule says you can withdraw 4% of your savings in the first year of retirement, then the same amount plus inflation every year, and historically have money left after 30 years. It came from Bill Bengen’s 1994 study and the 1998 Trinity study. Longer retirements and higher costs call for a lower start.",
@@ -299,6 +399,22 @@
   "en": "Keep a few years of part-time or <a href=\"#l-coast-fire\">Barista FIRE</a> income as a buffer for a bad start.",
   "t": "Mantén unos años de ingreso de medio tiempo o de <a href=\"#l-coast-fire\">Barista FIRE</a> como colchón para un mal comienzo."
  },
+ "5e0541026e9e": {
+  "en": "Order only matters when money moves",
+  "t": "El orden solo importa cuando el dinero se mueve"
+ },
+ "5f947fb1d5d2": {
+  "en": "Why early retirees use less",
+  "t": "Por qué quienes se retiran temprano usan menos"
+ },
+ "5fb1389a833e": {
+  "en": "Withdrawing",
+  "t": "Retirando"
+ },
+ "5fcc9412ed39": {
+  "en": "Likely to fail",
+  "t": "Probablemente falle"
+ },
  "60c4812aa909": {
   "en": "Putting off retirement again and again, even after you have enough, out of fear.",
   "t": "Aplazar el retiro una y otra vez, incluso después de tener suficiente, por miedo."
@@ -315,9 +431,17 @@
   "en": "Starting at a guardrail rate when almost all of your spending is essential and nothing can be cut.",
   "t": "Empezar con una tasa de barandas cuando casi todo tu gasto es esencial y no se puede recortar nada."
  },
+ "65562096bda3": {
+  "en": "Lucky start",
+  "t": "Comienzo con suerte"
+ },
  "65e6afa5b597": {
   "en": "4% of whatever the balance is now",
   "t": "El 4 % de lo que sea el saldo ahora"
+ },
+ "68fa3db7d4b9": {
+  "en": "Yearly withdrawal (of $1M)",
+  "t": "Retiro anual (de US$1 millón)"
  },
  "693435f9673d": {
   "en": "Sequence of returns risk is the danger of bad returns early in retirement, while you are withdrawing. Selling shares at low prices to pay the bills leaves fewer shares to recover, so the same average return can end very differently. The decade around your retirement date matters most.",
@@ -343,6 +467,14 @@
   "en": "Flexible spending with guardrails",
   "t": "Gasto flexible con barandas"
  },
+ "6d7f41889892": {
+  "en": "Two retirees get exactly the same yearly returns in a different order and withdraw the same amounts. Why can one run out of money?",
+  "t": "Dos jubilados reciben exactamente las mismas rentabilidades anuales en distinto orden y retiran los mismos montos. ¿Por qué a uno se le puede acabar el dinero?"
+ },
+ "6dce38809303": {
+  "en": "The danger zone",
+  "t": "La zona de peligro"
+ },
  "6f573cf5b5f3": {
   "en": "Bond tent",
   "t": "Carpa de bonos"
@@ -358,6 +490,10 @@
  "703cc806dc32": {
   "en": "<span class=\"wg-title grow\">Same 30 returns, two orders</span>{0}",
   "t": "<span class=\"wg-title grow\">Las mismas 30 rentabilidades, dos órdenes</span>{0}"
+ },
+ "7059f249edec": {
+  "en": "Ways to safely spend more",
+  "t": "Formas de gastar más con seguridad"
  },
  "707eed41b194": {
   "en": "Does the order of returns matter while I am still saving?",
@@ -375,9 +511,21 @@
   "en": "They pick 3.5%. Year one they withdraw $60,000. Inflation runs 3%, so year two they withdraw $61,800, whatever the market did.",
   "t": "Escogen el 3,5 %. El primer año retiran US$60.000. La inflación es del 3 %, así que el segundo año retiran US$61.800, haya hecho lo que haya hecho el mercado."
  },
+ "75a115ddf0f9": {
+  "en": "Where 4% comes from",
+  "t": "De dónde sale el 4 %"
+ },
  "760bd631562f": {
   "en": "Track this year’s spending as a share of today’s balance to spot trouble early.",
   "t": "Lleva la cuenta del gasto de este año como parte del saldo de hoy para detectar problemas temprano."
+ },
+ "767d7174e5c2": {
+  "en": "You started at 5% ($50,000 of $1M) with ±20% guardrails. Your portfolio falls to $780,000. What does the rule say?",
+  "t": "Empezaste al 5 % (US$50.000 de US$1 millón) con barandas de ±20 %. Tu portafolio cae a US$780.000. ¿Qué dice la regla?"
+ },
+ "76f889c2832c": {
+  "en": "60 yrs",
+  "t": "60 años"
  },
  "77c9fd00d959": {
   "en": "At 4% they would need $60,000 × 25 = <b>$1.5M</b>. Over 60-year periods, 4% held up only about 65% of the time in Early Retirement Now’s tests.",
@@ -403,6 +551,10 @@
   "en": "Schwab suggests about a year of spending in cash plus two to four years in short-term high-quality bonds. Treat it as a starting point, not a rule.",
   "t": "Schwab sugiere cerca de un año de gasto en efectivo más dos a cuatro años en bonos de corto plazo y alta calidad. Tómalo como un punto de partida, no como una regla."
  },
+ "7ca41bce3929": {
+  "en": "Average yearly return",
+  "t": "Rentabilidad anual promedio"
+ },
  "7df7bd106017": {
   "en": "red bands: down years · ▼ cut · ▲ raise",
   "t": "franjas rojas: años a la baja · ▼ recorte · ▲ aumento"
@@ -427,6 +579,10 @@
   "en": "Bengen’s research assumed tax-deferred accounts. Taxes, fund fees and advice fees come out of the same 4%, so count them in your spending.",
   "t": "La investigación de Bengen supuso cuentas con impuestos diferidos. Los impuestos, las comisiones de los fondos y las comisiones de asesoría salen del mismo 4 %, así que cuéntalos en tu gasto."
  },
+ "843e226de0ec": {
+  "en": "30 yrs",
+  "t": "30 años"
+ },
  "86a8b9e487c8": {
   "en": "Variable percentage withdrawal",
   "t": "Retiro de porcentaje variable"
@@ -435,9 +591,17 @@
   "en": "The rule sets a dollar amount in year one and raises it with inflation each year, whatever the market does.",
   "t": "La regla fija un monto en dólares el primer año y lo sube con la inflación cada año, haga lo que haga el mercado."
  },
+ "896a8a77149b": {
+  "en": "40 yrs",
+  "t": "40 años"
+ },
  "89f600306983": {
   "en": "The averages are identical. Withdrawing during early losses sells shares cheaply, so less money is left to benefit from the recovery.",
   "t": "Los promedios son idénticos. Retirar durante las pérdidas tempranas vende acciones baratas, así que queda menos dinero para aprovechar la recuperación."
+ },
+ "8a20ff89cf48": {
+  "en": "Starting rates by retirement length",
+  "t": "Tasas iniciales según la duración del retiro"
  },
  "8b4ab5be1881": {
   "en": "<b>Success</b> means money was left at the end of the period. It says nothing about how much.",
@@ -523,6 +687,10 @@
   "en": "One $5,000 cut during a bad stretch kept the plan on track, instead of locking in a much lower fixed rate for life.",
   "t": "Un solo recorte de US$5.000 durante una mala racha mantuvo el plan en camino, en vez de asegurar una tasa fija mucho más baja de por vida."
  },
+ "959cfadbeb6b": {
+  "en": "Size of each cut or raise",
+  "t": "Tamaño de cada recorte o aumento"
+ },
  "97eb7356619d": {
   "en": "Schwab: Timing matters, understanding sequence-of-returns risk",
   "t": "Schwab: el momento importa, entender el riesgo de secuencia de rentabilidades (en inglés)"
@@ -555,6 +723,14 @@
   "en": "If you can cut spending after bad years, flexible methods such as guardrails can support higher starting rates.",
   "t": "Si puedes recortar el gasto después de los años malos, los métodos flexibles como las barandas pueden sostener tasas iniciales más altas."
  },
+ "a1401570e6bb": {
+  "en": "Watch the right number",
+  "t": "Vigila el número correcto"
+ },
+ "a2bb9d34b8a1": {
+  "en": "End",
+  "t": "Fin"
+ },
  "a4c6f81de59b": {
   "en": "In 1994 a financial planner named Bill Bengen tested every 30-year retirement in US history since 1926. He asked: what is the most you could withdraw in year one, then raise with inflation every year, without running out? For a mix of 60% US stocks and 40% Treasury bonds, the worst period still allowed about <b>4.15%</b>. That got rounded to the <b>4% rule</b>. In 1998 three professors at Trinity University ran a similar test (the <b>Trinity study</b>) and found 3% to 4% held up well for stock-heavy portfolios.",
   "t": "En 1994 un planificador financiero llamado Bill Bengen probó cada jubilación de 30 años de la historia de EE. UU. desde 1926. Se preguntó: ¿qué es lo máximo que podrías retirar el primer año, y luego subir con la inflación cada año, sin quedarte sin dinero? Para una mezcla de 60 % acciones de EE. UU. y 40 % bonos del Tesoro, el peor periodo igual permitió cerca del <b>4,15 %</b>. Eso se redondeó a la <b>regla del 4 %</b>. En 1998 tres profesores de la Universidad Trinity hicieron una prueba parecida (el <b>estudio Trinity</b>) y encontraron que del 3 % al 4 % aguantaba bien para portafolios cargados en acciones."
@@ -562,6 +738,10 @@
  "a57aa1c812d1": {
   "en": "Rules that cut spending a little after bad years let you start higher and still last.",
   "t": "Las reglas que recortan un poco el gasto después de los años malos te dejan empezar más alto y que igual alcance."
+ },
+ "a63ab47b86be": {
+  "en": "Median left at the end",
+  "t": "Mediana que queda al final"
  },
  "a8a91df31b56": {
   "en": "Roll 1,000 new futures",
@@ -583,9 +763,17 @@
   "en": "Taxes are always higher for the one who runs out",
   "t": "Los impuestos siempre son más altos para el que se queda sin dinero"
  },
+ "abaaa44e156e": {
+  "en": "The bond tent",
+  "t": "La carpa de bonos"
+ },
  "abb490f65dea": {
   "en": "Lowest",
   "t": "La más baja"
+ },
+ "abfd1e1893d3": {
+  "en": "<span><i class=\"ln\" style=\"border-color:var(--info)\"></i>Median future</span><span><i style=\"background:color-mix(in srgb,var(--info) 35%,transparent)\"></i>Middle half</span><span><i style=\"background:var(--info-t)\"></i>8 in 10 futures</span><span><i class=\"dsh\" style=\"border-color:var(--down)\"></i>Worst 10%</span><span><i style=\"background:var(--down)\"></i>Ran out that year</span>",
+  "t": "<span><i class=\"ln\" style=\"border-color:var(--info)\"></i>Futuro mediano</span><span><i style=\"background:color-mix(in srgb,var(--info) 35%,transparent)\"></i>Mitad central</span><span><i style=\"background:var(--info-t)\"></i>8 de cada 10 futuros</span><span><i class=\"dsh\" style=\"border-color:var(--down)\"></i>Peor 10 %</span><span><i style=\"background:var(--down)\"></i>Se acabó ese año</span>"
  },
  "ac1d735cd77b": {
   "en": "Switch between Rough start, Average and Lucky start, then add part-time income and see how each spending method copes.",
@@ -606,6 +794,10 @@
  "b3fd86a0357b": {
   "en": "Cut spending 10% to $45,000, because 6.4% is above the 6% rail",
   "t": "Recortar el gasto un 10 % a US$45.000, porque 6,4 % está por encima de la baranda del 6 %"
+ },
+ "b86258e681fe": {
+  "en": "Starting portfolio",
+  "t": "Portafolio inicial"
  },
  "b87313b1dc85": {
   "en": "The 4% rule and its limits",
@@ -631,6 +823,10 @@
   "en": "Two retirees each start with $1M and withdraw $50,000 in year one, raising it 2% a year. Every year earns +6% except two years that lose 15%.",
   "t": "Dos jubilados empiezan cada uno con US$1 M y retiran US$50.000 el primer año, subiéndolo 2 % al año. Cada año gana +6 % salvo dos años que pierden 15 %."
  },
+ "c36d9b695cfd": {
+  "en": "First-year spending",
+  "t": "Gasto del primer año"
+ },
  "c5917598bcfa": {
   "en": "$40,000 again, whatever happens",
   "t": "US$40.000 otra vez, pase lo que pase"
@@ -647,6 +843,10 @@
   "en": "Per $1M saved, in today’s dollars, with made-up yearly returns for a 60/40 portfolio. Guardrails follow the Guyton-Klinger idea, simplified: if spending grows past the upper rail as a share of the portfolio, cut it; if it falls below the lower rail, give yourself a raise; no cuts in the last 15 years. Variable % works like the Bogleheads VPW method: spend a share of whatever is left, a share that rises as the years run out (here assuming a 4% return after inflation over 30 years), so it ends at zero by design. Part-time income is spent first and the portfolio covers the rest.",
   "t": "Por cada US$1 M ahorrado, en dólares de hoy, con rentabilidades anuales inventadas para un portafolio 60/40. Las barandas siguen la idea de Guyton-Klinger, simplificada: si el gasto crece por encima de la baranda superior como parte del portafolio, lo recortas; si cae por debajo de la baranda inferior, te das un aumento; sin recortes en los últimos 15 años. El % variable funciona como el método VPW de Bogleheads: gastas una parte de lo que quede, una parte que sube a medida que se acaban los años (aquí suponiendo una rentabilidad del 4 % después de inflación en 30 años), así que termina en cero por diseño. El ingreso de medio tiempo se gasta primero y el portafolio cubre el resto."
  },
+ "c7093e5f5538": {
+  "en": "Watch your current withdrawal rate",
+  "t": "Vigila tu tasa de retiro actual"
+ },
  "c7b5a88bd407": {
   "en": "For 40 to 60 years, research points to roughly 3.25% to 3.5%, or about 29 to 31 times spending. Even that held up in most long periods, not all.",
   "t": "Para 40 a 60 años, los estudios apuntan más o menos al 3,25 % al 3,5 %, o unas 29 a 31 veces el gasto. Incluso eso aguantó en la mayoría de los periodos largos, no en todos."
@@ -658,6 +858,14 @@
  "c7ddc8ee7813": {
   "en": "3.25% = 30.8 times",
   "t": "3,25 % = 30,8 veces"
+ },
+ "cab0bdae232e": {
+  "en": "Guardrails: starting rate",
+  "t": "Barandas: tasa inicial"
+ },
+ "cac68985103e": {
+  "en": "All three last",
+  "t": "Las tres aguantan"
  },
  "cacbaa3c3109": {
   "en": "About {0} in 10 futures ran out before year {1}. Lower the rate, plan part-time income, or use guardrails.",
@@ -687,6 +895,10 @@
   "en": "Bengen (2025 book): 4.7% for 30 years, after adding small, mid-size and international stocks.",
   "t": "Bengen (libro de 2025): 4,7 % para 30 años, después de agregar acciones pequeñas, medianas e internacionales."
  },
+ "d16684502a94": {
+  "en": "The retirement red zone",
+  "t": "La zona roja del retiro"
+ },
  "d35735d57d13": {
   "en": "Withdrawals on or off",
   "t": "Retiros activados o desactivados"
@@ -694,6 +906,10 @@
  "d488afe76177": {
   "en": "A couple aged 45 spends $60,000 a year and wants the money to last to 95.",
   "t": "Una pareja de 45 años gasta US$60.000 al año y quiere que el dinero dure hasta los 95."
+ },
+ "d4c78beeb1d3": {
+  "en": "Retirement length",
+  "t": "Duración del retiro"
  },
  "d7f003825565": {
   "en": "Having no cash or short-term bond buffer, so a crash forces you to sell stocks at low prices to pay the bills.",
@@ -706,6 +922,14 @@
  "d84306cb41c1": {
   "en": "Are taxes and fees included?",
   "t": "¿Incluye los impuestos y las comisiones?"
+ },
+ "d9f0e83941d1": {
+  "en": "Fixed: withdrawal rate",
+  "t": "Fija: tasa de retiro"
+ },
+ "da50ea598274": {
+  "en": "$20K for 10 years",
+  "t": "US$20.000 durante 10 años"
  },
  "dba18f2925ff": {
   "en": "The rates above assume you never change your spending. Real people do. Morningstar finds flexible methods can support starting rates approaching 6% if your spending can move with markets. Other levers: a few years of part-time income, a later and bigger Social Security check, and low fees. See <a href=\"#l-sequence\">sequence risk</a> and <a href=\"#l-guardrails\">guardrails</a> next.",
@@ -743,9 +967,17 @@
   "en": "One defense is a <b>bond tent</b>: build up extra bonds in the last years before retirement, spend them first in the early years, and let the stock share rise again afterwards. On a chart the bond share looks like an upside-down V. The bonds pay the bills through a crash, so you are not forced to sell stocks at the bottom.",
   "t": "Una defensa es una <b>carpa de bonos</b>: acumula bonos extra en los últimos años antes del retiro, gástalos primero en los primeros años, y deja que la parte en acciones vuelva a subir después. En un gráfico, la parte en bonos parece una V al revés. Los bonos pagan las cuentas durante un desplome, así no te ves obligado a vender acciones en el piso."
  },
+ "e1702ef9a45e": {
+  "en": "Common starting rate",
+  "t": "Tasa inicial común"
+ },
  "e181825d3d89": {
   "en": "Many people hit their number and keep working “just one more year”, then another, out of fear of a crash. Each extra year buys a little safety and costs a year of freedom. Flexible rules, a cash buffer and part-time income are cheaper insurance than years of your life. Set a date and test it in <a href=\"#l-fire-planner\">Your full FIRE plan</a>.",
   "t": "Mucha gente llega a su número y sigue trabajando “solo un año más”, y luego otro, por miedo a un desplome. Cada año extra compra un poco de seguridad y cuesta un año de libertad. Las reglas flexibles, un colchón de efectivo y un ingreso de medio tiempo son un seguro más barato que años de tu vida. Fija una fecha y ponla a prueba en <a href=\"#l-fire-planner\">Tu plan FIRE completo</a>."
+ },
+ "e3e2a98c369b": {
+  "en": "Guardrail width",
+  "t": "Ancho de las barandas"
  },
  "e55a6fa865e8": {
   "en": "Trinity study",
@@ -759,6 +991,10 @@
   "en": "Cut spending 10%: $50,000 × 0.9 = <b>$45,000</b>. New rate: $45,000 ÷ $800,000 = 5.6%, back inside the rails.",
   "t": "Recorta el gasto un 10 %: US$50.000 × 0,9 = <b>US$45.000</b>. Nueva tasa: US$45.000 ÷ US$800.000 = 5,6 %, otra vez dentro de las barandas."
  },
+ "e7e10127cd89": {
+  "en": "Fixed spending is rigid",
+  "t": "El gasto fijo es rígido"
+ },
  "ea9eb2c476b5": {
   "en": "3.25% to 3.5%",
   "t": "3,25 % a 3,5 %"
@@ -770,6 +1006,10 @@
  "eb7b8a93710c": {
   "en": "Current withdrawal rate",
   "t": "Tasa de retiro actual"
+ },
+ "ee872bf63bbc": {
+  "en": "No withdrawals",
+  "t": "Sin retiros"
  },
  "f1748e92b134": {
   "en": "Setting guardrails and then ignoring them when the cut arrives.",
@@ -791,9 +1031,17 @@
   "en": "A bear market drops the portfolio to $800,000. $50,000 ÷ $800,000 = <b>6.25%</b>, above the 6% rail.",
   "t": "Un mercado bajista baja el portafolio a US$800.000. US$50.000 ÷ US$800.000 = <b>6,25 %</b>, por encima de la baranda del 6 %."
  },
+ "f6d12e4bbd4d": {
+  "en": "What “safe” means",
+  "t": "Qué significa “segura”"
+ },
  "f8877c28d0c0": {
   "en": "Spend a bit more in good years and cut a little in bad ones so the money lasts.",
   "t": "Gasta un poco más en los años buenos y recorta un poco en los malos para que el dinero alcance."
+ },
+ "f91c8777c429": {
+  "en": "Stocks in the mix",
+  "t": "Acciones en la mezcla"
  },
  "f9720add60af": {
   "en": "Success rate falls as the withdrawal rate rises; at {0}% about {1} of futures last {2} years",
@@ -811,6 +1059,10 @@
   "en": "Early Retirement Now: The ultimate guide to safe withdrawal rates, part 1",
   "t": "Early Retirement Now: la guía definitiva de las tasas de retiro seguras, parte 1 (en inglés)"
  },
+ "fcd72faa6696": {
+  "en": "Lasted the whole time",
+  "t": "Aguantó todo el tiempo"
+ },
  "fe7acdd329fb": {
   "en": "In February 1998, Carl Hubbard and two Trinity University colleagues published their tests in the AAII Journal. They tried withdrawal rates from 3% to 12% over 15, 20, 25 and 30 years, for portfolios from 100% stocks to 100% bonds, using returns from 1926 to 1995. They found that 3% and 4% were extremely unlikely to exhaust a stock-heavy portfolio over those periods, while inflation-adjusted withdrawals above 7% did poorly. The tests ignored taxes and fees.",
   "t": "En febrero de 1998, Carl Hubbard y dos colegas de la Universidad Trinity publicaron sus pruebas en el AAII Journal. Probaron tasas de retiro del 3 % al 12 % durante 15, 20, 25 y 30 años, para portafolios desde 100 % acciones hasta 100 % bonos, usando rentabilidades de 1926 a 1995. Encontraron que con el 3 % y el 4 % era muy poco probable agotar un portafolio cargado en acciones en esos periodos, mientras que los retiros ajustados por inflación por encima del 7 % salieron mal. Las pruebas ignoraron los impuestos y las comisiones."
@@ -818,5 +1070,9 @@
  "feb5e20bf1be": {
   "en": "Taking {0} a year while the market is down sells shares at low prices, and they are not there for the recovery. Your order runs out in year {1}; the reversed order ends with {2}.",
   "t": "Sacar {0} al año mientras el mercado está abajo vende acciones a precios bajos, y ya no están para la recuperación. Tu orden se queda sin dinero en el año {1}; el orden invertido termina con {2}."
+ },
+ "febf4e019a90": {
+  "en": "Make your spending bendable",
+  "t": "Haz que tu gasto se pueda doblar"
  }
 }

@@ -3,6 +3,18 @@
   "en": "A 40% win rate is a winning strategy when the average win is big enough.",
   "t": "Una tasa de acierto del 40 % es una estrategia ganadora cuando la ganancia promedio es lo bastante grande."
  },
+ "011c2c2562c0": {
+  "en": "Risk per trade",
+  "t": "Riesgo por operación"
+ },
+ "0163ce6bc358": {
+  "en": "Not cheap enough",
+  "t": "No está lo bastante barata"
+ },
+ "02ccc021524a": {
+  "en": "One morning, by the plan",
+  "t": "Una mañana, según el plan"
+ },
  "03232516a47c": {
   "en": "Letting the trading buckets quietly grow bigger than the core.",
   "t": "Dejar que los grupos de trading crezcan en silencio hasta ser más grandes que el núcleo."
@@ -10,6 +22,14 @@
  "0340e440aeb5": {
   "en": "10:40: Price reaches $52.30 just under PDH and you sell. Profit is $1.00 × 400 = $400.",
   "t": "10:40: El precio llega a US$52,30, justo debajo del PDH, y vendes. La ganancia es US$1,00 × 400 = US$400."
+ },
+ "036156a8714a": {
+  "en": "Where the stop goes decides everything",
+  "t": "Dónde va el stop lo decide todo"
+ },
+ "03a2b6501787": {
+  "en": "In play",
+  "t": "En juego"
  },
  "051ded06e5a8": {
   "en": "Put the stop where the trade idea is clearly wrong, such as just past the support level you bought at, not at a round number or a fixed percentage. Then let the size follow from it. Moving the stop to fit a size you want is the most common way a planned small loss becomes a large one.",
@@ -35,6 +55,10 @@
   "en": "Gain needed = loss ÷ (1 − loss).",
   "t": "Ganancia necesaria = pérdida ÷ (1 − pérdida)."
  },
+ "08549b9eaa83": {
+  "en": "You have a full-time job and can check the market once in the evening. Which style fits best?",
+  "t": "Tienes un trabajo de tiempo completo y puedes mirar el mercado una vez en la noche. ¿Qué estilo te queda mejor?"
+ },
  "0954e162f2ec": {
   "en": "Keep the buckets separate. Never sell the core to cover a losing trade. If a bucket hits its loss limit, pause it and review before adding money.",
   "t": "Mantén los grupos separados. Nunca vendas el núcleo para cubrir una operación perdedora. Si un grupo llega a su límite de pérdida, ponlo en pausa y revisa antes de meterle más dinero."
@@ -54,6 +78,14 @@
  "0a97004d6e94": {
   "en": "Switching styles after every losing week, so you never get enough trades to learn any one style.",
   "t": "Cambiar de estilo después de cada semana perdedora, así nunca tienes suficientes operaciones para aprender ninguno."
+ },
+ "0b5aa8f45505": {
+  "en": "Holding time",
+  "t": "Tiempo de tenencia"
+ },
+ "0c828007b02d": {
+  "en": "Which stock fits a day trader's watchlist best?",
+  "t": "¿Qué acción le queda mejor a la lista de seguimiento de un day trader?"
  },
  "0ce284ef2616": {
   "en": "Almost none",
@@ -103,17 +135,33 @@
   "en": "Prep in the premarket: news, levels, 2–4 stocks.",
   "t": "Prepárate en el premercado: noticias, niveles, 2–4 acciones."
  },
+ "1259af16254a": {
+  "en": "Buy zone",
+  "t": "Zona de compra"
+ },
  "133277e02f4f": {
   "en": "<b>Check the position</b>: 200 × $30 = $6,000. Make sure it fits your buying power and any limit you set on a single position.",
   "t": "<b>Revisa la posición</b>: 200 × US$30 = US$6.000. Asegúrate de que quepa en tu poder de compra y en cualquier límite que te hayas puesto para una sola posición."
+ },
+ "137dc806c5ab": {
+  "en": "Trades a year",
+  "t": "Operaciones al año"
  },
  "1461f7d61c1b": {
   "en": "You have a full-time job, $12,000 and about 30 minutes each evening.",
   "t": "Tienes un trabajo de tiempo completo, US$12.000 y unos 30 minutos cada noche."
  },
+ "148dd9a2faba": {
+  "en": "1% risk per day trade",
+  "t": "1 % de riesgo por operación intradía"
+ },
  "14ed5521e9a0": {
   "en": "After a {0}% loss you need +{1}%. At a good 10% a year that's about {2} years of growth just to get back.",
   "t": "Después de una pérdida del {0} % necesitas +{1} %. A un buen 10 % al año, son unos {2} años de crecimiento solo para volver a donde estabas."
+ },
+ "14fac2d84765": {
+  "en": "Reward : risk",
+  "t": "Recompensa : riesgo"
  },
  "153d5471cf6f": {
   "en": "A <b>drawdown</b> is how far your account has fallen from its high. If $10,000 drops 50% you have $5,000 left. A 50% gain on $5,000 only gets you to $7,500. You need +100% to get back to $10,000.",
@@ -143,6 +191,10 @@
   "en": "9:30 to 9:45: You wait. The first candles swing between $50.40 and $51.60.",
   "t": "9:30 a 9:45: Esperas. Las primeras velas oscilan entre US$50,40 y US$51,60."
  },
+ "1ba71ff8218b": {
+  "en": "RVOL",
+  "t": "RVOL"
+ },
  "1baca3836c23": {
   "en": "It feels small, but at 1% risk a trade that makes 3R adds 3% to the account. The limit is on losses, not on gains.",
   "t": "Se siente poco, pero con un riesgo del 1 % una operación que gana 3R le suma un 3 % a la cuenta. El límite está en las pérdidas, no en las ganancias."
@@ -158,6 +210,10 @@
  "1cb20bdaa27f": {
   "en": "If the stop is hit you lose 200 × $1.25 = $250, exactly 1%. A fast drop can fill a little lower, so a bit of slippage is normal.",
   "t": "Si se activa el stop pierdes 200 × US$1,25 = US$250, exactamente el 1 %. Una caída rápida puede ejecutarse un poco más abajo, así que un poco de deslizamiento es normal."
+ },
+ "1d318166daa6": {
+  "en": "Median ending",
+  "t": "Final mediano"
  },
  "1d98275b8f41": {
   "en": "Every loss needs a bigger gain to recover, and the gap grows fast as losses get deeper.",
@@ -178,6 +234,10 @@
  "209798fe8487": {
   "en": "Day trading needs you at the screen from 9:30 to about 11:00 ET. You are at work then, so it is out.",
   "t": "El day trading te necesita frente a la pantalla de 9:30 a más o menos 11:00, hora de Nueva York. A esa hora estás en el trabajo, así que queda descartado."
+ },
+ "20a89915f18c": {
+  "en": "Hard",
+  "t": "Difícil"
  },
  "212f8fb7c3a7": {
   "en": "8:45 ET: DEMO has earnings news and 3× its usual premarket volume. PMH is $51.20, PML $49.80 and PDH $52.40.",
@@ -207,6 +267,10 @@
   "en": "Bigger risk per trade makes the bad futures much worse.",
   "t": "Más riesgo por operación hace mucho peores los futuros malos."
  },
+ "248c46b543b4": {
+  "en": "Gain to get back",
+  "t": "Ganancia para recuperar"
+ },
  "2512df535c81": {
   "en": "Trade plan chart with entry, stop and profit targets",
   "t": "Gráfico del plan de operación con entrada, stop y objetivos de ganancia"
@@ -214,6 +278,10 @@
  "25673b77c4ce": {
   "en": "How many trades do I need to trust the numbers?",
   "t": "¿Cuántas operaciones necesito para confiar en los números?"
+ },
+ "26d0f02e20df": {
+  "en": "Step {0}",
+  "t": "Paso {0}"
  },
  "276a33182619": {
   "en": "Then you buy fewer shares, so the dollar risk stays at 1%. If that makes the position too small to bother with, skip the trade.",
@@ -227,9 +295,17 @@
   "en": "Not in the same way. It is built for trades with a defined stop. Long-term investors manage risk with diversification and position limits instead.",
   "t": "No de la misma forma. Está hecha para operaciones con un stop definido. Los inversionistas de largo plazo manejan el riesgo con diversificación y límites por posición."
  },
+ "291297b97dea": {
+  "en": "Years at 10% a year",
+  "t": "Años al 10 % anual"
+ },
  "291f5a5b58ec": {
   "en": "{0} You can start with {1}.",
   "t": "{0} Puedes empezar con {1}."
+ },
+ "296f63bcc49d": {
+  "en": "Gain needed to get back to even",
+  "t": "Ganancia necesaria para volver a cero"
  },
  "2a262484ef74": {
   "en": "Whether a strategy makes money depends on its win rate and the size of its wins compared with its losses, together. Expectancy = win rate × average win − loss rate × average loss, in R. A strategy that wins 40% of the time can be profitable if its winners are much bigger than its losers.",
@@ -315,6 +391,10 @@
   "en": "Taxes differ too. Gains on anything held a year or less are taxed like your salary. Holding longer than a year usually gets a lower rate.",
   "t": "Los impuestos también cambian. En EE. UU., las ganancias de cualquier cosa mantenida un año o menos pagan impuesto como tu salario, y mantener más de un año por lo general tiene una tarifa más baja. En Colombia las reglas son distintas."
  },
+ "34c808d0a63f": {
+  "en": "News",
+  "t": "Noticias"
+ },
  "34e1186bc0ef": {
   "en": "The deeper the hole, the faster the climb gets steep. A trader at −50% has to double the account just to start again.",
   "t": "Mientras más hondo el hueco, más rápido se empina la subida. Un trader en −50 % tiene que duplicar la cuenta solo para volver a empezar."
@@ -399,6 +479,10 @@
   "en": "Your journal shows 50 trades: 20 winners and 30 losers. The win rate is 40%.",
   "t": "Tu diario muestra 50 operaciones: 20 ganadoras y 30 perdedoras. La tasa de acierto es 40 %."
  },
+ "4233f738b39a": {
+  "en": "What a losing streak costs at each risk level",
+  "t": "Lo que cuesta una racha perdedora en cada nivel de riesgo"
+ },
  "43eccb30e65b": {
   "en": "Value investing: years, little screen time, lower taxes.",
   "t": "Inversión en valor: años, poco tiempo de pantalla, en EE. UU. menos impuestos."
@@ -419,9 +503,17 @@
   "en": "Setting the stop so tight that normal wiggles hit it. A tiny stop also inflates the share count and the position.",
   "t": "Poner el stop tan ajustado que los movimientos normales lo tocan. Un stop diminuto también infla el número de acciones y la posición."
  },
+ "458ffd8619f9": {
+  "en": "Is this strategy worth trading?",
+  "t": "¿Vale la pena operar esta estrategia?"
+ },
  "45a40f40276f": {
   "en": "Made-up tickers and numbers. Click any row to see why it passes or fails.",
   "t": "Tickers y números inventados. Haz clic en cualquier fila para ver por qué pasa o no pasa."
+ },
+ "45c1a695a691": {
+  "en": "Fair P/E",
+  "t": "P/U justo"
  },
  "472825de6f27": {
   "en": "Placing the stop",
@@ -438,6 +530,10 @@
  "4982b37802af": {
   "en": "Spread $0.03 or less",
   "t": "Diferencial de US$0,03 o menos"
+ },
+ "4ad3e2141b2a": {
+  "en": "Liquid",
+  "t": "Líquida"
  },
  "4aeec19478f2": {
   "en": "Climb back",
@@ -463,6 +559,10 @@
   "en": "Drop anything with a spread wider than $0.03: 9 are left.",
   "t": "Descarta todo lo que tenga un diferencial de más de US$0,03: quedan 9."
  },
+ "4ea0f3721133": {
+  "en": "Tight spread",
+  "t": "Spread estrecho"
+ },
  "4f89f6d21f8e": {
   "en": "Compounding does the heavy lifting",
   "t": "El interés compuesto hace el trabajo pesado"
@@ -486,6 +586,10 @@
  "5185004fa2a0": {
   "en": "+$400, or 2.5R. You journal it the same way you would journal a loss.",
   "t": "+US$400, o 2,5R. La registras en el diario igual que registrarías una pérdida."
+ },
+ "51e447896a38": {
+  "en": "Climbing out of a hole",
+  "t": "Salir del hueco"
  },
  "5296d372e5f7": {
   "en": "Ignoring taxes. Frequent short-term gains are taxed at your income rate, which can cut returns a lot.",
@@ -511,6 +615,10 @@
   "en": "Margin of safety = ($48 − $36) ÷ $48 = 25%.",
   "t": "Margen de seguridad = (US$48 − US$36) ÷ US$48 = 25 %."
  },
+ "56cc3447a531": {
+  "en": "Why a high win rate can still lose",
+  "t": "Por qué una tasa de acierto alta igual puede perder"
+ },
  "57160134302f": {
   "en": "Breakeven win rate at 2.5 : 1 is 1 ÷ 3.5, about 29%. You are about 11 points above it.",
   "t": "La tasa de acierto de equilibrio con 2,5 a 1 es 1 ÷ 3,5, cerca del 29 %. Estás unos 11 puntos por encima."
@@ -531,9 +639,21 @@
   "en": "More is better. A few dozen gives a rough idea; results from 10 trades are mostly luck.",
   "t": "Mientras más, mejor. Unas cuantas docenas dan una idea aproximada; los resultados de 10 operaciones son sobre todo suerte."
  },
+ "58ece582a612": {
+  "en": "Long-term core",
+  "t": "Núcleo de largo plazo"
+ },
+ "591ab1cd2dbd": {
+  "en": "Concentrated",
+  "t": "Concentrado"
+ },
  "59ae6f638638": {
   "en": "Tight spread: a few cents or less.",
   "t": "Diferencial estrecho: unos cuantos centavos o menos."
+ },
+ "59d65d98cc52": {
+  "en": "Takes work",
+  "t": "Requiere trabajo"
  },
  "5a48479e7e21": {
   "en": "you {0}%",
@@ -566,6 +686,10 @@
  "5ca0481debd9": {
   "en": "Replay the drop and climb",
   "t": "Repetir la caída y la subida"
+ },
+ "5d600cd058ad": {
+  "en": "Shares to buy",
+  "t": "Acciones a comprar"
  },
  "5d7173f09121": {
   "en": "Why does a 50% loss need a 100% gain?",
@@ -611,6 +735,10 @@
   "en": "Swing, the wheel and value all fit your week. Day trading does not, and that is fine.",
   "t": "El swing, la rueda y el valor encajan en tu semana. El day trading no, y está bien."
  },
+ "61dedcf053ff": {
+  "en": "Good",
+  "t": "Bien"
+ },
  "638e19fa4ced": {
   "en": "In play: RVOL 2×+",
   "t": "En juego: volumen relativo de 2× o más"
@@ -627,9 +755,17 @@
   "en": "Contract win",
   "t": "Contrato ganado"
  },
+ "64ae1581b2e4": {
+  "en": "The formula, step by step",
+  "t": "La fórmula, paso a paso"
+ },
  "64c81e6e7cce": {
   "en": "Getting back to $20,000 takes $6,000 on a $14,000 base: $6,000 ÷ $14,000 is about 43%.",
   "t": "Volver a US$20.000 requiere US$6.000 sobre una base de US$14.000: US$6.000 ÷ US$14.000 es cerca del 43 %."
+ },
+ "6537133009fc": {
+  "en": "Sizing a $15,000 account",
+  "t": "Calcular el tamaño en una cuenta de US$15.000"
  },
  "65a3a490fa31": {
   "en": "Does the 1% rule apply to long-term investing?",
@@ -663,6 +799,14 @@
   "en": "Small, fixed risk per trade, a daily loss limit and stepping back after a losing run.",
   "t": "Riesgo pequeño y fijo por operación, un límite de pérdida diario y alejarte después de una racha perdedora."
  },
+ "6cbd500d6401": {
+  "en": "Buy below",
+  "t": "Comprar por debajo de"
+ },
+ "6dacd2bf66e5": {
+  "en": "Building a morning watchlist",
+  "t": "Armar una lista de seguimiento por la mañana"
+ },
  "6e26e6a6e242": {
   "en": "High win rates",
   "t": "Tasas de acierto altas"
@@ -682,6 +826,10 @@
  "72cc6a98fd44": {
   "en": "Illustration: value grows about 6% a year and the price swings around it. Value = EPS × fair P/E is a rough first estimate.",
   "t": "Ilustración: el valor crece cerca de 6 % al año y el precio oscila a su alrededor. Valor = UPA × P/U justo es una primera estimación aproximada."
+ },
+ "7332c4eea57b": {
+  "en": "Estimated value",
+  "t": "Valor estimado"
  },
  "737a80e23253": {
   "en": "8:45–9:25 AM",
@@ -727,6 +875,10 @@
   "en": "Treating the value estimate as exact. It is a range, which is why you want a margin of safety.",
   "t": "Tomar la estimación del valor como exacta. Es un rango, por eso quieres un margen de seguridad."
  },
+ "7a2c0dddd9d6": {
+  "en": "Money lost",
+  "t": "Dinero perdido"
+ },
  "7a48a7359174": {
   "en": "Trading thin, low-priced stocks because they move a lot. Wide spreads and slippage eat the profits.",
   "t": "Operar acciones baratas y con poca liquidez porque se mueven mucho. Los diferenciales amplios y el deslizamiento se comen las ganancias."
@@ -738,6 +890,10 @@
  "7bc28e777217": {
   "en": "Position size is the number of shares that makes a stopped-out trade lose exactly what you planned to risk. Shares = dollars at risk ÷ (entry price − stop price). A tight stop gives more shares and a wide stop fewer, but the planned dollar loss stays the same.",
   "t": "El tamaño de la posición es el número de acciones que hace que una operación que toca el stop pierda exactamente lo que planeaste arriesgar. Acciones = dólares en riesgo ÷ (precio de entrada − precio del stop). Un stop ajustado da más acciones y uno amplio da menos, pero la pérdida planeada en dólares es la misma."
+ },
+ "7bec5f82020f": {
+  "en": "Profit target",
+  "t": "Objetivo de ganancia"
  },
  "7da627846cc6": {
   "en": "A $25,000 example account risking 1% per trade.",
@@ -783,9 +939,17 @@
   "en": "8:00–8:45 AM",
   "t": "8:00–8:45 a. m."
  },
+ "819d174f27cf": {
+  "en": "Your account falls 20%. What gain gets you back to even?",
+  "t": "Tu cuenta cae un 20 %. ¿Qué ganancia te devuelve a cero?"
+ },
  "81b761e2f89d": {
   "en": "Every strategy has losing streaks. Here is what ten losses in a row do to an account at different risk levels, with each loss taken from what is left:",
   "t": "Toda estrategia tiene rachas perdedoras. Esto es lo que diez pérdidas seguidas le hacen a una cuenta con distintos niveles de riesgo, tomando cada pérdida de lo que queda:"
+ },
+ "82104714b9fc": {
+  "en": "Same streak at 1%",
+  "t": "La misma racha al 1 %"
  },
  "82576029c37d": {
   "en": "breakeven {0}%",
@@ -795,6 +959,10 @@
   "en": "If every win is R times the size of every loss, you break even (before costs) at a win rate of 1 ÷ (1 + R):",
   "t": "Si cada ganancia es R veces el tamaño de cada pérdida, quedas tablas (antes de costos) con una tasa de acierto de 1 ÷ (1 + R):"
  },
+ "8297ff42611c": {
+  "en": "How to measure your own",
+  "t": "Cómo medir la tuya"
+ },
  "86be95277145": {
   "en": "Entry {0}",
   "t": "Entrada {0}"
@@ -802,6 +970,10 @@
  "8700893511e2": {
   "en": "The math is one line: <b>shares = money you're willing to lose ÷ distance from entry to stop</b>. $250 of risk with a $1.50 stop distance means 166 shares.",
   "t": "La cuenta es de una línea: <b>acciones = dinero que estás dispuesto a perder ÷ distancia de la entrada al stop</b>. US$250 de riesgo con un stop a US$1,50 significa 166 acciones."
+ },
+ "870202a31a8d": {
+  "en": "Avg volume",
+  "t": "Volumen prom."
  },
  "883fb588b892": {
   "en": "Choosing the number of shares first, then placing the stop wherever the loss feels small enough.",
@@ -838,6 +1010,10 @@
  "8fac8198f2f9": {
   "en": "$300 stock, 200K shares a day, $0.40 spread",
   "t": "Acción de US$300, 200.000 acciones al día, diferencial de US$0,40"
+ },
+ "90606df6c997": {
+  "en": "Average win vs average loss",
+  "t": "Ganancia promedio frente a pérdida promedio"
  },
  "919f92d84cab": {
   "en": "After a market sell-off, the stock trades at $36.",
@@ -879,9 +1055,17 @@
   "en": "Move money from the core into it",
   "t": "Pasarle dinero del núcleo"
  },
+ "960d0a774903": {
+  "en": "Your risk budget is $100. Entry $20.00, stop $19.50. How many shares?",
+  "t": "Tu presupuesto de riesgo es US$100. Entrada US$20,00, stop US$19,50. ¿Cuántas acciones?"
+ },
  "967b370741b4": {
   "en": "10 years ago",
   "t": "Hace 10 años"
+ },
+ "96f997bcecb3": {
+  "en": "Years",
+  "t": "Años"
  },
  "971e7a723632": {
   "en": "Let the open settle before your first trade.",
@@ -935,6 +1119,10 @@
   "en": "{0} of your account in one stock. The stop limits the planned loss to {1}, but a gap through the stop could cost more.",
   "t": "El {0} de tu cuenta en una sola acción. El stop limita la pérdida planeada a {1}, pero un gap que salte el stop podría costar más."
  },
+ "9d3c025b2946": {
+  "en": "Worst drawdown",
+  "t": "Peor caída desde el máximo"
+ },
  "9da8af6d7c11": {
   "en": "Keeping no cash, so you cannot act when prices drop.",
   "t": "No mantener efectivo, así no puedes actuar cuando los precios bajan."
@@ -959,6 +1147,10 @@
   "en": "Price $10 to $500",
   "t": "Precio de US$10 a US$500"
  },
+ "9fafb0bd4cc3": {
+  "en": "Your targets are 3R and your stops are 1R. What win rate do you need to break even?",
+  "t": "Tus objetivos son de 3R y tus stops de 1R. ¿Qué tasa de acierto necesitas para quedar tablas?"
+ },
  "a02da5f9ea0b": {
   "en": "9:45–11:30 AM",
   "t": "9:45–11:30 a. m."
@@ -971,6 +1163,10 @@
   "en": "Your account is $15,000. At 1% risk, the most you plan to lose on one trade is $150.",
   "t": "Tu cuenta tiene US$15.000. Con un riesgo del 1 %, lo máximo que planeas perder en una operación son US$150."
  },
+ "a16b7f023edb": {
+  "en": "You have $20,000 and follow the 1% rule. What is the most you plan to lose on one trade?",
+  "t": "Tienes US$20.000 y sigues la regla del 1 %. ¿Cuánto es lo máximo que planeas perder en una operación?"
+ },
  "a1cee70715a5": {
   "en": "Price is what you pay and value is what the business is worth. Buy with a cushion between them.",
   "t": "El precio es lo que pagas y el valor es lo que vale el negocio. Compra con un colchón entre los dos."
@@ -982,6 +1178,10 @@
  "a24839d369a8": {
   "en": "What is a good expectancy?",
   "t": "¿Qué es una buena esperanza?"
+ },
+ "a2a032bdbcd2": {
+  "en": "Fitting styles to a 9-to-5 week",
+  "t": "Ajustar los estilos a una semana de oficina"
  },
  "a2af3f6e7aba": {
   "en": "−10% needs +11%. −50% needs +100%.",
@@ -1023,9 +1223,17 @@
   "en": "Losing streaks will happen. Size so you survive them.",
   "t": "Las rachas perdedoras van a llegar. Dimensiona para sobrevivirlas."
  },
+ "a7d937d64858": {
+  "en": "When is volume usually lowest during the regular session?",
+  "t": "¿Cuándo suele estar más bajo el volumen durante la sesión regular?"
+ },
  "a8322d0fffd7": {
   "en": "The last hour",
   "t": "La última hora"
+ },
+ "a892afcc2962": {
+  "en": "Sizing a retest entry",
+  "t": "Calcular el tamaño de una entrada en retesteo"
  },
  "a895454ef2e7": {
   "en": "The deeper the hole, the harder the climb back.",
@@ -1043,6 +1251,10 @@
   "en": "Expect to hold for years.",
   "t": "Espera mantener por años."
  },
+ "ac13ac4b264a": {
+  "en": "Risk / share",
+  "t": "Riesgo / acción"
+ },
  "ac606401f1a7": {
   "en": "The <b>premarket</b> runs from 4:00 to 9:30 AM Eastern. Use it to find what is moving and why, and to mark the key levels: yesterday's high and low (PDH, PDL) and the premarket high and low (PMH, PML).",
   "t": "El <b>premercado</b> va de 4:00 a 9:30 a. m., hora de Nueva York. Úsalo para encontrar qué se está moviendo y por qué, y para marcar los niveles clave: el máximo y el mínimo de ayer (PDH, PDL) y el máximo y el mínimo del premercado (PMH, PML)."
@@ -1054,6 +1266,10 @@
  "ace643cf920b": {
   "en": "Forgetting that a gap through the stop can lose more than planned. Keep any single position small enough to survive a gap.",
   "t": "Olvidar que un gap que salte el stop puede perder más de lo planeado. Mantén cualquier posición individual lo bastante pequeña para sobrevivir a un gap."
+ },
+ "ad03ef202e3c": {
+  "en": "The recovery table",
+  "t": "La tabla de recuperación"
  },
  "adb80d13dd3e": {
   "en": "Raising risk after a loss to win it back faster. That is how a normal streak turns into a deep hole.",
@@ -1070,6 +1286,10 @@
  "afc6c5f1daa3": {
   "en": "An example account with made-up prices.",
   "t": "Una cuenta de ejemplo con precios inventados."
+ },
+ "afcfcf0b8ee2": {
+  "en": "Number of trades",
+  "t": "Número de operaciones"
  },
  "b049a0b71d7a": {
   "en": "Penny pump",
@@ -1103,9 +1323,21 @@
   "en": "Split one account into buckets, each with its own rules.",
   "t": "Divide una cuenta en grupos, cada uno con sus propias reglas."
  },
+ "b6e2e9a40398": {
+  "en": "Of account",
+  "t": "De la cuenta"
+ },
+ "b7e29879ea69": {
+  "en": "Set a drawdown limit before you need it",
+  "t": "Fija un límite de caída antes de necesitarlo"
+ },
  "b7f06acd51c3": {
   "en": "Spreads, commissions and slippage add to the real loss. A stop order turns into a market order when hit and may fill at a worse price in a fast market. Some traders add a few cents to the risk per share to allow for this, which slightly reduces the share count.",
   "t": "Los diferenciales, las comisiones y el deslizamiento se suman a la pérdida real. Una orden stop se vuelve orden de mercado cuando se activa y puede ejecutarse a un peor precio en un mercado rápido. Algunos traders le suman unos centavos al riesgo por acción para cubrir esto, lo que baja un poco el número de acciones."
+ },
+ "b962334ba532": {
+  "en": "Dangerous",
+  "t": "Peligroso"
  },
  "ba37b1aa394c": {
   "en": "Stops can slip",
@@ -1159,6 +1391,14 @@
   "en": "Watching 15 tickers at once and missing the setup on all of them.",
   "t": "Mirar 15 tickers a la vez y perderte la configuración en todos."
  },
+ "c546e82f64c4": {
+  "en": "Your value estimate is $50 and the price is $35. What is the margin of safety?",
+  "t": "Tu estimado de valor es US$50 y el precio es US$35. ¿Cuál es el margen de seguridad?"
+ },
+ "c589d763b703": {
+  "en": "Valuing a steady company",
+  "t": "Valorar una empresa estable"
+ },
  "c6a627d11f6d": {
   "en": "<b>Risk per share</b>: entry − stop. $30.00 − $28.75 = $1.25.",
   "t": "<b>Riesgo por acción</b>: entrada − stop. US$30,00 − US$28,75 = US$1,25."
@@ -1199,6 +1439,10 @@
   "en": "Your <b>expectancy</b> is the average R per trade: win rate × average win − loss rate × average loss. At 40% wins and 2R targets that is 0.4 × 2 − 0.6 × 1 = +0.2R per trade.",
   "t": "Tu <b>esperanza matemática</b> es el R promedio por operación: tasa de acierto × ganancia promedio − tasa de pérdida × pérdida promedio. Con 40 % de aciertos y objetivos de 2R eso es 0,4 × 2 − 0,6 × 1 = +0,2R por operación."
  },
+ "c81f3c3643b8": {
+  "en": "Screen time",
+  "t": "Tiempo frente a la pantalla"
+ },
  "c86aa5634471": {
   "en": "Risk $250 to make $500 at the 2R target.",
   "t": "Arriesgas US$250 para ganar US$500 en el objetivo de 2R."
@@ -1207,9 +1451,17 @@
   "en": "A common blend: a large <b>core</b> of index funds or value stocks you hold for years, a middle bucket for swing trades and the wheel, a small bucket for day trading while you learn, and some cash.",
   "t": "Una combinación común: un <b>núcleo</b> grande de fondos indexados o acciones de valor que mantienes por años, un grupo intermedio para operaciones swing y la rueda, un grupo pequeño para day trading mientras aprendes, y algo de efectivo."
  },
+ "c906d9b4a30b": {
+  "en": "Added every month",
+  "t": "Sumado cada mes"
+ },
  "c95b2720b22a": {
   "en": "Core, 60%: $18,000 in index funds that you add to and do not trade.",
   "t": "Núcleo, 60 %: US$18.000 en fondos indexados a los que les sumas y que no operas."
+ },
+ "c97b5355029c": {
+  "en": "Account size",
+  "t": "Tamaño de la cuenta"
  },
  "ca5fd00a9c87": {
   "en": "Risk about 1% of your account per trade, so a losing streak hurts but never knocks you out.",
@@ -1246,6 +1498,10 @@
  "cff5a67c74d4": {
   "en": "Taxes: swing gains held a year or less are taxed like salary. Value holdings kept more than a year get the lower long-term rates.",
   "t": "Impuestos (en EE. UU.): las ganancias swing mantenidas un año o menos pagan como salario. Las inversiones de valor mantenidas más de un año tienen las tarifas más bajas de largo plazo."
+ },
+ "d0cadf25065e": {
+  "en": "Account after 10 straight losses",
+  "t": "La cuenta después de 10 pérdidas seguidas"
  },
  "d13d00b7572f": {
   "en": "30 to 60 minutes",
@@ -1294,6 +1550,14 @@
  "d5df28a2c883": {
   "en": "No style is best for everyone. The right one fits your schedule, your temperament and your account. Most people do better with less screen time, not more.",
   "t": "Ningún estilo es el mejor para todo el mundo. El correcto se acomoda a tu horario, a tu temperamento y a tu cuenta. A la mayoría de la gente le va mejor con menos tiempo de pantalla, no con más."
+ },
+ "d65d88fd4266": {
+  "en": "Money left",
+  "t": "Dinero que queda"
+ },
+ "d6d0138d5995": {
+  "en": "Account lost",
+  "t": "Cuenta perdida"
  },
  "d80eb4ffe36a": {
   "en": "<b>Risk</b> is the money you lose if the trade hits your stop loss. It is not the size of the position. With a $10,000 account, 1% risk means you plan to lose at most $100 on that trade.",
@@ -1359,6 +1623,10 @@
   "en": "Nasdaq: system hours (pre-market from 4:00 a.m. ET)",
   "t": "Nasdaq: horario del sistema (premercado desde las 4:00 a. m., hora de Nueva York; en inglés)"
  },
+ "de9930ab6f9d": {
+  "en": "Splitting a $30,000 account",
+  "t": "Dividir una cuenta de US$30.000"
+ },
  "dea59ebc2c49": {
   "en": "Pick the stop first, then buy only as many shares as your risk budget allows.",
   "t": "Escoge primero el stop y luego compra solo las acciones que permita tu presupuesto de riesgo."
@@ -1367,6 +1635,10 @@
   "en": "The 1% rule means planning to lose no more than 1% of your account on any one trade if the stop is hit. It limits the risk, not the position size: with $10,000, a trade can be a $4,000 position as long as the stop caps the loss at $100.",
   "t": "La regla del 1 % significa planear no perder más del 1 % de tu cuenta en ninguna operación si se activa el stop. Limita el riesgo, no el tamaño de la posición: con US$10.000, una operación puede ser una posición de US$4.000 siempre que el stop limite la pérdida a US$100."
  },
+ "df6f4d231c4c": {
+  "en": "Account falls by",
+  "t": "La cuenta cae"
+ },
  "e14101d3d2bd": {
   "en": "Stop at your daily loss limit. Journal every trade.",
   "t": "Para en tu límite de pérdida diario. Registra cada operación en el diario."
@@ -1374,6 +1646,14 @@
  "e1882b143bb5": {
   "en": "A tighter stop means more shares with the same dollar risk.",
   "t": "Un stop más ajustado significa más acciones con el mismo riesgo en dólares."
+ },
+ "e1eabec3d802": {
+  "en": "The breakeven win rate for each reward-to-risk ratio",
+  "t": "La tasa de acierto de equilibrio para cada relación recompensa-riesgo"
+ },
+ "e268e3292985": {
+  "en": "1% of what?",
+  "t": "¿El 1 % de qué?"
  },
  "e2a4af78661e": {
   "en": "Small, while you learn",
@@ -1391,6 +1671,10 @@
   "en": "DEMO Foods earns $3.00 per share (EPS) and has grown slowly and steadily for years.",
   "t": "DEMO Foods gana US$3,00 por acción (UPA) y ha crecido lenta y constantemente durante años."
  },
+ "e4c6a69dd6e9": {
+  "en": "Edge per trade",
+  "t": "Ventaja por operación"
+ },
  "e51994ee261c": {
   "en": "Index funds and value stocks",
   "t": "Fondos indexados y acciones de valor"
@@ -1407,9 +1691,17 @@
   "en": "Fifty example trades from a journal.",
   "t": "Cincuenta operaciones de ejemplo de un diario."
  },
+ "e8238f1b1113": {
+  "en": "You have left",
+  "t": "Te queda"
+ },
  "e8ef09f8ead2": {
   "en": "Turn your stop and your risk budget into an exact share count.",
   "t": "Convierte tu stop y tu presupuesto de riesgo en un número exacto de acciones."
+ },
+ "e96f7490adb5": {
+  "en": "Your day-trading bucket keeps losing. What does a blend plan say to do?",
+  "t": "Tu balde de day trading sigue perdiendo. ¿Qué dice un plan combinado que hagas?"
  },
  "eadb20f37421": {
   "en": "Push the risk per trade up to 10% and see what ten losses in a row do to the account.",
@@ -1447,6 +1739,14 @@
   "en": "Should every trade be the same size?",
   "t": "¿Todas las operaciones deben ser del mismo tamaño?"
  },
+ "f07cfab754a5": {
+  "en": "Why the stop isn’t a guarantee",
+  "t": "Por qué el stop no es una garantía"
+ },
+ "f112a858b4eb": {
+  "en": "Earnings per share (EPS)",
+  "t": "Utilidad por acción (UPA)"
+ },
  "f1df1f0a2c68": {
   "en": "Earnings beat",
   "t": "Resultados mejores de lo esperado"
@@ -1467,6 +1767,10 @@
   "en": "Size trades from their bucket, not the whole account.",
   "t": "Dimensiona las operaciones con su grupo, no con toda la cuenta."
  },
+ "f60aec8a98a2": {
+  "en": "$10 to $500",
+  "t": "De US$10 a US$500"
+ },
  "f667506beb1b": {
   "en": "$150 ÷ $1.50 = 100 shares, a $4,200 position. The position is far bigger than the risk, and that is fine.",
   "t": "US$150 ÷ US$1,50 = 100 acciones, una posición de US$4.200. La posición es mucho más grande que el riesgo, y eso está bien."
@@ -1474,6 +1778,10 @@
  "f752d4b2097c": {
   "en": "<b>Day trading</b> opens and closes trades the same day. <b>Swing trading</b> holds for days to weeks to catch a bigger move. <b>The wheel</b> sells options on stocks you would happily own to collect income. <b>Value investing</b> buys good businesses below what they are worth and holds for years.",
   "t": "El <b>day trading</b> abre y cierra operaciones el mismo día. El <b>swing trading</b> mantiene de días a semanas para capturar un movimiento más grande. <b>La rueda</b> vende opciones sobre acciones que tendrías con gusto para cobrar ingresos. La <b>inversión en valor</b> compra buenos negocios por debajo de lo que valen y los mantiene por años."
+ },
+ "f78fdff10f83": {
+  "en": "Price today",
+  "t": "Precio hoy"
  },
  "f94273c2bede": {
   "en": "Why a 50% loss needs a 100% gain to get back to even.",
@@ -1490,6 +1798,10 @@
  "fa72639cacb8": {
   "en": "YOUR $10,000 ACCOUNT",
   "t": "TU CUENTA DE US$10.000"
+ },
+ "fa89c982039f": {
+  "en": "Futures that lost",
+  "t": "Futuros que perdieron"
  },
  "fb9b19a7a371": {
   "en": "Moving or removing the stop to avoid taking a loss, which turns a small drawdown into a deep one.",
@@ -1510,6 +1822,10 @@
  "fe9fee6aff49": {
   "en": "Most beginners pick a share count first (“I'll buy 100”) and hope. Pros work the other way. They decide where the trade is proven wrong, which is the <b>stop</b>, then size the position so being wrong costs a fixed amount.",
   "t": "La mayoría de los principiantes escogen primero un número de acciones (“voy a comprar 100”) y esperan que salga bien. Los profesionales lo hacen al revés. Deciden dónde queda demostrado que la operación está equivocada, que es el <b>stop</b>, y luego dimensionan la posición para que equivocarse cueste una cantidad fija."
+ },
+ "febde5b7476a": {
+  "en": "The same math in investing",
+  "t": "Las mismas cuentas al invertir"
  },
  "fec1c1fd9b9b": {
   "en": "Drop anything that trades under 1 million shares a day on average: 14 are left.",

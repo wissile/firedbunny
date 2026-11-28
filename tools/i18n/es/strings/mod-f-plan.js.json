@@ -19,9 +19,29 @@
   "en": "Market path",
   "t": "Camino del mercado"
  },
+ "0d9142948ba6": {
+  "en": "Plan stops work at age",
+  "t": "El plan deja de trabajar a los"
+ },
+ "11434b0bce36": {
+  "en": "The stresses in this tool",
+  "t": "Los golpes de esta herramienta"
+ },
  "1490aced9704": {
   "en": "Write down the fix in advance, so a bad year triggers a plan instead of panic.",
   "t": "Escribe el arreglo de antemano, para que un mal año active un plan en vez del pánico."
+ },
+ "15f86c051ecf": {
+  "en": "Average",
+  "t": "Promedio"
+ },
+ "1c6d1e1bfbb6": {
+  "en": "<span><i style=\"height:0;border-top:2px dashed var(--muted);background:none\"></i>Plain plan</span><span><i style=\"height:3px;background:var(--accent)\"></i>With your changes (red if it runs out)</span>",
+  "t": "<span><i style=\"height:0;border-top:2px dashed var(--muted);background:none\"></i>Plan sin cambios</span><span><i style=\"height:3px;background:var(--accent)\"></i>Con tus cambios (en rojo si se acaba)</span>"
+ },
+ "1e412fdbfd62": {
+  "en": "$40K medical bill",
+  "t": "Cuenta médica de US$40.000"
  },
  "1f57e3f5ef6a": {
   "en": "<b>A crash in year one.</b> The worst time for a big loss is right after you stop, because you sell shares at low prices to live (<a href=\"#l-sequence\">sequence risk</a>).",
@@ -39,6 +59,10 @@
   "en": "Crashes, inflation, big bills and a Social Security cut: see what breaks and what fixes it.",
   "t": "Desplomes, inflación, cuentas grandes y un recorte del Seguro Social: mira qué se rompe y qué lo arregla."
  },
+ "2c147466f6c0": {
+  "en": "Social Security cut to 78% (2033)",
+  "t": "Seguro Social recortado al 78 % (2033)"
+ },
  "2ee6737a1870": {
   "en": "<b>A cash buffer.</b> A year or two of spending in cash or bonds lets you avoid selling stocks in a crash.",
   "t": "<b>Un colchón de efectivo.</b> Uno o dos años de gasto en efectivo o bonos te dejan evitar vender acciones en un desplome."
@@ -51,13 +75,37 @@
   "en": "<b>A cheaper place.</b> Moving abroad or to a low-cost town shrinks the number (<a href=\"#l-geo-arbitrage\">where your money goes furthest</a>).",
   "t": "<b>Un lugar más barato.</b> Mudarte al exterior o a un pueblo barato achica el número (<a href=\"#l-geo-arbitrage\">dónde rinde más tu dinero</a>)."
  },
+ "3c27b905c022": {
+  "en": "Social Security’s trust fund",
+  "t": "El fondo fiduciario del Seguro Social"
+ },
+ "408aeea0641b": {
+  "en": "Cheapest fixes (any one is enough)",
+  "t": "Los arreglos más baratos (cualquiera basta)"
+ },
  "418ef61a59f1": {
   "en": "Every FIRE plan rests on guesses about markets, prices, health and law. Stress-testing means changing one guess at a time to its bad version and watching what happens. If the plan only works on the average path, you know how much slack to add before you quit.",
   "t": "Todo plan FIRE descansa sobre suposiciones sobre los mercados, los precios, la salud y la ley. Ponerlo a prueba significa cambiar una suposición a la vez por su versión mala y mirar qué pasa. Si el plan solo funciona en el camino promedio, sabes cuánta holgura agregar antes de renunciar."
  },
+ "43127ed332c5": {
+  "en": "Lean nomad",
+  "t": "Nómada austero"
+ },
  "4d1685f32b81": {
   "en": "<b>Underestimating home costs.</b> Maintenance, insurance and property tax rise over time.",
   "t": "<b>Subestimar los costos de la vivienda.</b> El mantenimiento, el seguro y el impuesto predial suben con el tiempo."
+ },
+ "4d922c35e1f3": {
+  "en": "Earliest stop now",
+  "t": "Retiro más temprano ahora"
+ },
+ "503a67d5ebd5": {
+  "en": "With your changes",
+  "t": "Con tus cambios"
+ },
+ "51b1de6f5e48": {
+  "en": "Family of 4, Midwest",
+  "t": "Familia de 4, Medio Oeste"
  },
  "55267a45a411": {
   "en": "<span class=\"wg-title grow\">Break the plan on purpose</span>{0}",
@@ -99,9 +147,21 @@
   "en": "The 2026 Trustees Report projects that the retirement trust fund runs out late in 2032. After that, incoming payroll taxes would still pay about 78% of scheduled benefits (about 83% if the retirement and disability funds are combined, in 2034). Congress has acted before, so a cut is a risk to plan for, not a certainty. Planning on 0% is as wrong as planning on 100% forever.",
   "t": "El Informe de los Fideicomisarios de 2026 proyecta que el fondo fiduciario de jubilación del Seguro Social de EE. UU. se agota a finales de 2032. Después de eso, los impuestos de nómina que entran todavía pagarían cerca del 78 % de los beneficios programados (cerca del 83 % si se combinan los fondos de jubilación y de discapacidad, en 2034). El Congreso ya ha actuado antes, así que un recorte es un riesgo para el que hay que planear, no una certeza. Planear con 0 % es tan equivocado como planear con 100 % para siempre."
  },
+ "6f7728b8fd31": {
+  "en": "In the example, which single change lowered the withdrawal rate most after the crash?",
+  "t": "En el ejemplo, ¿qué cambio por sí solo bajó más la tasa de retiro después del desplome?"
+ },
  "7099d29f6edb": {
   "en": "Flexible spending and a little income are usually the cheapest fixes.",
   "t": "El gasto flexible y un poco de ingreso suelen ser los arreglos más baratos."
+ },
+ "74fbe2ba6fc8": {
+  "en": "Plain plan",
+  "t": "Plan sin cambios"
+ },
+ "764dc5f21d27": {
+  "en": "One more year of work",
+  "t": "Un año más de trabajo"
  },
  "783f5e5e3adc": {
   "en": "Spend {0}% less on living and travel, about {1} a year.",
@@ -127,9 +187,17 @@
   "en": "SSA: 2026 Trustees Report, conclusion",
   "t": "SSA: Informe de los Fideicomisarios de 2026, conclusión (en inglés)"
  },
+ "81986b410f57": {
+  "en": "High-inflation decade",
+  "t": "Década de inflación alta"
+ },
  "86e7ddd5e877": {
   "en": "Earn {0} a year part-time for the first ten years.",
   "t": "Gana {0} al año a medio tiempo durante los primeros diez años."
+ },
+ "880fc211ef04": {
+  "en": "A child",
+  "t": "Un hijo"
  },
  "881d3b78cf8c": {
   "en": "<b>A high-inflation decade.</b> Prices rise faster than your investments for years, so your returns after inflation shrink.",
@@ -147,6 +215,10 @@
   "en": "A little income does more than a 10% spending cut, and stacking both brings the withdrawal rate back under 3.5%.",
   "t": "Un poco de ingreso hace más que un recorte del 10 % en el gasto, y sumar los dos devuelve la tasa de retiro por debajo del 3,5 %."
  },
+ "8de95fd5b412": {
+  "en": "Not yet",
+  "t": "Todavía no"
+ },
  "8f169c63c808": {
   "en": "<b>Forgetting health insurance</b> before 65, and the 2026 subsidy cliff at 400% of the poverty line.",
   "t": "<b>Olvidar el seguro médico</b> antes de los 65, y el precipicio de subsidios de 2026 en el 400 % de la línea de pobreza."
@@ -155,9 +227,21 @@
   "en": "A plan has $1.5M invested at 50 and spends $60,000 a year, a 4% withdrawal rate. In year one stocks fall 30%.",
   "t": "Un plan tiene US$1,5 millones invertidos a los 50 y gasta US$60.000 al año, una tasa de retiro del 4 %. En el primer año las acciones caen un 30 %."
  },
+ "93b773cb3e28": {
+  "en": "The cheapest fixes",
+  "t": "Los arreglos más baratos"
+ },
+ "98b2169d6cee": {
+  "en": "Today's dollars",
+  "t": "Dólares de hoy"
+ },
  "9b518e47b00a": {
   "en": "HealthCare.gov: federal poverty level (FPL)",
   "t": "HealthCare.gov: nivel federal de pobreza (FPL) (en inglés)"
+ },
+ "9e98051db8a8": {
+  "en": "Left at 95",
+  "t": "Queda a los 95"
  },
  "a1e5b331381b": {
   "en": "<b>Ignoring lumpy costs</b>: a car every 8-10 years, home repairs, a new roof, help for family.",
@@ -203,6 +287,10 @@
   "en": "Earning $20,000 a year part-time",
   "t": "Ganar US$20.000 al año a medio tiempo"
  },
+ "c6e639451e22": {
+  "en": "FIRE mistakes to avoid",
+  "t": "Errores FIRE que debes evitar"
+ },
  "cd231e64162e": {
   "en": "<b>A partner who is not on board</b> with the budget, the place or the date.",
   "t": "<b>Una pareja que no está de acuerdo</b> con el presupuesto, el lugar o la fecha."
@@ -223,6 +311,10 @@
   "en": "Off",
   "t": "Apagado"
  },
+ "e6334c457d19": {
+  "en": "One crash, three fixes",
+  "t": "Un desplome, tres arreglos"
+ },
  "e851bbdedc99": {
   "en": "Keeping no cash buffer, so a crash forces you to sell stocks near the bottom.",
   "t": "No tener colchón de efectivo, de modo que un desplome te obliga a vender acciones cerca del fondo."
@@ -231,9 +323,21 @@
   "en": "Spending 10% less",
   "t": "Gastar un 10 % menos"
  },
+ "ec313c0ee29b": {
+  "en": "Part-time $20K a year",
+  "t": "Medio tiempo, US$20.000 al año"
+ },
+ "f080110839ed": {
+  "en": "Couple in Lisbon",
+  "t": "Pareja en Lisboa"
+ },
  "f21088df9b47": {
   "en": "Plan to test",
   "t": "Plan para probar"
+ },
+ "f2bcf51ada81": {
+  "en": "Move somewhere 30% cheaper",
+  "t": "Mudarse a un lugar un 30 % más barato"
  },
  "f4bf3f6665c7": {
   "en": "Work {0} more year{1} and stop at {2}.",

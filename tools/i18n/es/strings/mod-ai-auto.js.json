@@ -3,6 +3,10 @@
   "en": "Letting an AI model decide entries freely instead of following fixed, testable rules.",
   "t": "Dejar que un modelo de IA decida las entradas libremente en vez de seguir reglas fijas y comprobables."
  },
+ "05fa7c728743": {
+  "en": "From alert to order",
+  "t": "De la alerta a la orden"
+ },
  "065dda2e7204": {
   "en": "Automating a setup you have never traded by hand or backtested.",
   "t": "Automatizar una configuración que nunca has operado a mano ni probado con backtest."
@@ -55,6 +59,10 @@
   "en": "1 a month",
   "t": "1 al mes"
  },
+ "1e754d0ae0dc": {
+  "en": "Outage in a drop",
+  "t": "Caída del servicio en plena baja"
+ },
  "1e7bcb2e2e83": {
   "en": "8 to 15 a month",
   "t": "De 8 a 15 al mes"
@@ -66,6 +74,10 @@
  "2121f5af8a85": {
   "en": "Running a bot with no daily loss limit, no order cap and no kill switch.",
   "t": "Correr un bot sin límite de pérdida diaria, sin tope de órdenes y sin botón de apagado."
+ },
+ "224e17000791": {
+  "en": "What bots do well",
+  "t": "Lo que los bots hacen bien"
  },
  "26aa85749099": {
   "en": "<span class=\"stat-l\">Orders placed</span><span class=\"stat-v\">{0}</span>",
@@ -79,6 +91,10 @@
   "en": "Example numbers for a made-up stock, DEMO, with $50 of risk per trade.",
   "t": "Números de ejemplo para una acción inventada, DEMO, con US$50 de riesgo por operación."
  },
+ "2fe08ff4e2b1": {
+  "en": "Opening range breakout, written for a bot",
+  "t": "Ruptura del rango de apertura, escrita para un bot"
+ },
  "3112ebc64e79": {
   "en": "<span class=\"stat-l\">Halted</span><span class=\"stat-v\">{0}</span>",
   "t": "<span class=\"stat-l\">Detenido</span><span class=\"stat-v\">{0}</span>"
@@ -90,6 +106,10 @@
  "34e8239d9d86": {
   "en": "The first two doubled trades both lose: −$200, which is 2% of the account.",
   "t": "Las dos primeras operaciones duplicadas pierden: −US$200, el 2 % de la cuenta."
+ },
+ "361185a8904a": {
+  "en": "Stops at the broker",
+  "t": "Stops en el bróker"
  },
  "36418896d15c": {
   "en": "<span>Guardrails</span>{0}",
@@ -115,6 +135,10 @@
   "en": "No judgment at all",
   "t": "Nada de criterio"
  },
+ "3c6bf40a3a2a": {
+  "en": "RSI(2) dip",
+  "t": "Caída del RSI(2)"
+ },
  "3ceae9985f89": {
   "en": "What you can save every month, e.g. $500",
   "t": "Lo que puedas ahorrar cada mes, p. ej. US$500"
@@ -134,6 +158,14 @@
  "4077d0075a3e": {
   "en": "<b>A record.</b> Every decision is logged, and rules written as code can be <a href=\"#l-backtest\">backtested</a>.",
   "t": "<b>Un registro.</b> Cada decisión queda registrada, y las reglas escritas como código se pueden <a href=\"#l-backtest\">probar con backtest</a>."
+ },
+ "41dfc0a6c927": {
+  "en": "Window",
+  "t": "Ventana"
+ },
+ "4290b8ae2c12": {
+  "en": "How bots break",
+  "t": "Cómo se rompen los bots"
  },
  "42c82788b941": {
   "en": "A bot can only follow rules a computer can check, so “looks strong” has to become a number.",
@@ -183,6 +215,10 @@
   "en": "<span class=\"stat-l\">Ideal bot</span><span class=\"stat-v\">{0}</span>",
   "t": "<span class=\"stat-l\">Bot ideal</span><span class=\"stat-v\">{0}</span>"
  },
+ "4e5d24955c73": {
+  "en": "PMH retest",
+  "t": "Retesteo del PMH"
+ },
  "4e8a131bcf05": {
   "en": "<b>Different answers.</b> An AI model can respond differently to the same request. Keep entries and exits as fixed rules; use the AI for research and checks.",
   "t": "<b>Respuestas distintas.</b> Un modelo de IA puede responder distinto a la misma solicitud. Mantén las entradas y salidas como reglas fijas; usa la IA para investigar y revisar."
@@ -195,9 +231,21 @@
   "en": "Next step",
   "t": "Siguiente paso"
  },
+ "552ee93ef15d": {
+  "en": "Max 6 orders a day",
+  "t": "Máximo 6 órdenes al día"
+ },
  "55e1586379fc": {
   "en": "The bug costs $200. Without guardrails, four doubled losing trades would have cost $400, and the bug might have run for days.",
   "t": "El error cuesta US$200. Sin barreras, cuatro operaciones perdedoras duplicadas habrían costado US$400, y el error podría haber seguido durante días."
+ },
+ "569bbd757e1b": {
+  "en": "Market",
+  "t": "Mercado"
+ },
+ "574ff82519b8": {
+  "en": "Kill switch at −8%",
+  "t": "Botón de apagado en −8 %"
  },
  "582f6e53b90f": {
   "en": "After the regime change the strategy stopped working, but the bot keeps firing every signal. Only a drawdown rule or a human review stops this.",
@@ -219,6 +267,10 @@
   "en": "Max daily loss, after which the bot stops until tomorrow.",
   "t": "Pérdida máxima diaria, después de la cual el bot se detiene hasta mañana."
  },
+ "5bb0e189ea0e": {
+  "en": "Test before you trust",
+  "t": "Prueba antes de confiar"
+ },
  "5bdcb64905fd": {
   "en": "SEC Investor.gov: Types of orders",
   "t": "SEC Investor.gov: Types of orders (en inglés)"
@@ -234,6 +286,10 @@
  "5e3ecb0d6534": {
   "en": "<b>Bugs.</b> A retry that sends an order twice doubles your risk without warning.",
   "t": "<b>Errores.</b> Un reintento que manda una orden dos veces duplica tu riesgo sin avisar."
+ },
+ "61ad50a9b918": {
+  "en": "Target",
+  "t": "Objetivo"
  },
  "63016c546dc3": {
   "en": "Using words a computer cannot check, like “strong”, “clean” or “looks ready”.",
@@ -295,6 +351,10 @@
   "en": "Range midpoint",
   "t": "Punto medio del rango"
  },
+ "75fea8525570": {
+  "en": "EMA pullback",
+  "t": "Retroceso a la EMA"
+ },
  "788f398e1cf3": {
   "en": "SEC, NASAA and FINRA: Artificial intelligence and investment fraud (investor alert, Jan. 2024)",
   "t": "SEC, NASAA y FINRA: inteligencia artificial y fraude de inversión (alerta para inversionistas, enero de 2024, en inglés)"
@@ -307,6 +367,10 @@
   "en": "On Tuesday a retry bug sends every order twice, so each signal now risks $100.",
   "t": "El martes un error de reintento manda cada orden dos veces, así que ahora cada señal arriesga US$100."
  },
+ "7b0e4acee318": {
+  "en": "Why rules must be exact",
+  "t": "Por qué las reglas deben ser exactas"
+ },
  "7db9e48d5e5c": {
   "en": "Running fast intraday setups without counting slippage at the open.",
   "t": "Correr configuraciones intradía rápidas sin contar el deslizamiento en la apertura."
@@ -318,6 +382,10 @@
  "80c3052d33cc": {
   "en": "Never",
   "t": "Nunca"
+ },
+ "81942c333db9": {
+  "en": "Guardrails that keep a failure small",
+  "t": "Barreras que mantienen pequeña una falla"
  },
  "875041d291ef": {
   "en": "Forgetting exit rules: the time stop, the end-of-day close and what happens on a gap.",
@@ -387,9 +455,17 @@
   "en": "Low",
   "t": "Mínimo"
  },
+ "a16c5bbe4bf9": {
+  "en": "Range",
+  "t": "Rango"
+ },
  "a3338fec54cc": {
   "en": "A separate, small account as the hard budget.",
   "t": "Una cuenta aparte y pequeña como presupuesto fijo."
+ },
+ "a355e5135f0b": {
+  "en": "The six setups",
+  "t": "Las seis configuraciones"
  },
  "a4859a2a638a": {
   "en": "<b>Taxes.</b> Buying back the same ticker within 30 days of a loss creates <a href=\"#l-wash-sale\">wash sales</a>, and bots do this constantly.",
@@ -443,6 +519,10 @@
   "en": "Back",
   "t": "Atrás"
  },
+ "b7152342a267": {
+  "en": "Size",
+  "t": "Tamaño"
+ },
  "bb11a8e3f871": {
   "en": "Rules",
   "t": "Reglas"
@@ -467,6 +547,10 @@
   "en": "<span class=\"stat-l\">Signals</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>",
   "t": "<span class=\"stat-l\">Señales</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>"
  },
+ "bdb124a6eeb1": {
+  "en": "Still trading",
+  "t": "Sigue operando"
+ },
  "befd0bcd0c93": {
   "en": "Breakouts & fakeouts",
   "t": "Rupturas y rupturas falsas"
@@ -474,6 +558,10 @@
  "c0e11202bcac": {
   "en": "Simulation: a $10,000 account, 4 signals a day for 30 trading days, 0.5% risk per order, 47% winners at +1.8R. Bug: days 8 to 10. Outage: day 21. Regime change: from day 16 the win rate falls to 30%.",
   "t": "Simulación: una cuenta de US$10.000, 4 señales al día durante 30 días de mercado, 0,5 % de riesgo por orden, 47 % de ganadoras a +1,8R. Error: días 8 a 10. Caída del servicio: día 21. Cambio de régimen: desde el día 16 la tasa de acierto cae al 30 %."
+ },
+ "c170c14980a7": {
+  "en": "A duplicate-order bug, caught",
+  "t": "Un error de órdenes duplicadas, atrapado a tiempo"
  },
  "c1f6746c9008": {
   "en": "Only the second rule is made of numbers a computer can check on every bar.",
@@ -519,6 +607,14 @@
   "en": "Buy a fixed dollar amount on the same day each month",
   "t": "Compra un monto fijo en dólares el mismo día cada mes"
  },
+ "d31edb7b8a94": {
+  "en": "Monthly",
+  "t": "Mensual"
+ },
+ "d404968ea90b": {
+  "en": "Medium",
+  "t": "Medio"
+ },
  "d41e105db92c": {
   "en": "Turn on every guardrail",
   "t": "Activar todas las barreras"
@@ -526,6 +622,14 @@
  "d58c924e2946": {
   "en": "<b>Outages.</b> Your internet, the broker or the AI service can drop while you hold a position.",
   "t": "<b>Caídas del servicio.</b> Tu internet, el bróker o el servicio de IA se pueden caer mientras tienes una posición abierta."
+ },
+ "d5b057f26ccb": {
+  "en": "Which rule can a bot actually follow?",
+  "t": "¿Qué regla puede seguir de verdad un bot?"
+ },
+ "d8281ba8aa6c": {
+  "en": "Regime change",
+  "t": "Cambio de régimen"
  },
  "d8b7c55f1d86": {
   "en": "Blending styles",
@@ -567,6 +671,10 @@
   "en": "Assigned",
   "t": "Asignado"
  },
+ "e3d5ffa2c193": {
+  "en": "Day ",
+  "t": "Día "
+ },
  "e4c13c8a6e44": {
   "en": "<b>Discipline.</b> Every signal gets the same rules, the same size and the same stop.",
   "t": "<b>Disciplina.</b> Cada señal recibe las mismas reglas, el mismo tamaño y el mismo stop."
@@ -578,6 +686,10 @@
  "e622d6d01b83": {
   "en": "The wheel",
   "t": "La rueda"
+ },
+ "e779a88001c6": {
+  "en": "Your bot hits its max daily loss. What should happen?",
+  "t": "Tu bot llega a su pérdida máxima diaria. ¿Qué debería pasar?"
  },
  "e9f7ee92bde6": {
   "en": "Robinhood Support: Agentic Trading overview",
@@ -595,6 +707,10 @@
   "en": "Run every bot on paper first, then at tiny size. Scale up only after its live results match its backtest for a few months.",
   "t": "Corre cada bot primero en papel, luego con un tamaño diminuto. Súbelo solo cuando sus resultados en vivo coincidan con su backtest durante unos meses."
  },
+ "f46a39af261e": {
+  "en": "Daily loss stop 2%",
+  "t": "Tope de pérdida diaria del 2 %"
+ },
  "f5f5583ecc3e": {
   "en": "opening range",
   "t": "rango de apertura"
@@ -603,8 +719,16 @@
   "en": "Exit",
   "t": "Salida"
  },
+ "fa4b9cf4c756": {
+  "en": "Bug doubles orders",
+  "t": "Un error duplica las órdenes"
+ },
  "fb5b206be88e": {
   "en": "Daily, end-of-day setups such as RSI(2) and DCA are the easiest to automate.",
   "t": "Las configuraciones diarias, de fin de día, como el RSI(2) y el promedio de costo, son las más fáciles de automatizar."
+ },
+ "ff9628120886": {
+  "en": "Fit ",
+  "t": "Aptitud "
  }
 }

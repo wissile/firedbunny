@@ -31,6 +31,10 @@
   "en": "Marketable securities (current)",
   "t": "Valores negociables (corrientes)"
  },
+ "092687ba7951": {
+  "en": "Jun 2026",
+  "t": "Jun. 2026"
+ },
  "0a86903d0a2e": {
   "en": "SpaceX: Third Quarter 2026 results release (SEC filing)",
   "t": "SpaceX: comunicado de resultados del tercer trimestre de 2026 (documento ante la SEC) (en inglés)"
@@ -102,6 +106,10 @@
  "19633817b04f": {
   "en": "Nasdaq / Zacks: SpaceX beats Q2 estimates, shares fall",
   "t": "Nasdaq / Zacks: SpaceX supera las estimaciones del Q2, la acción cae (en inglés)"
+ },
+ "19a978a47a6e": {
+  "en": "Jun 2026 qtr",
+  "t": "Trim. jun. 2026"
  },
  "1d4bc96a9055": {
   "en": "Research and development",
@@ -322,6 +330,10 @@
  "5b62f56ee81a": {
   "en": "Investing.com: Earnings call transcript, Apple tops Q4 2026 estimates but shares fall after hours",
   "t": "Investing.com: transcripción de la llamada de resultados, Apple supera las estimaciones del Q4 2026 pero la acción cae después del cierre (en inglés)"
+ },
+ "5d8a02e856f2": {
+  "en": "Dec 31, 2025",
+  "t": "31 de dic. de 2025"
  },
  "5e67a1a66c59": {
   "en": "Accumulated other comprehensive loss",
@@ -675,6 +687,10 @@
   "en": "Capital expenditures",
   "t": "Gastos de capital"
  },
+ "bf13c7a84222": {
+  "en": "Fiscal 2026",
+  "t": "Año fiscal 2026"
+ },
  "bfc06b98caac": {
   "en": "Marketable securities (non-current)",
   "t": "Valores negociables (no corrientes)"
@@ -683,6 +699,10 @@
   "en": "Net loss",
   "t": "Pérdida neta"
  },
+ "c608f55a9d6b": {
+  "en": "Jun 30, 2026",
+  "t": "30 de jun. de 2026"
+ },
  "c6a272c37b87": {
   "en": "Earnings call player",
   "t": "Reproductor de llamadas de resultados"
@@ -690,6 +710,10 @@
  "c7e20d42ad42": {
   "en": "Money spent on long-lasting things: buildings, machines, satellites, data centers.",
   "t": "El dinero gastado en cosas que duran: edificios, máquinas, satélites, centros de datos."
+ },
+ "c8817bb31eb6": {
+  "en": "Sep 2025",
+  "t": "Sep. 2025"
  },
  "c8ed3c8a0059": {
   "en": "Accounts receivable",
@@ -778,6 +802,10 @@
  "e05d9e310bd9": {
   "en": "All the profit a company has earned since it started, minus the dividends it paid (and, at companies like Apple that retire the shares, buybacks). Big buybacks can push it below zero.",
   "t": "Toda la utilidad que ha ganado una empresa desde que empezó, menos los dividendos que pagó (y, en empresas como Apple que retiran las acciones, las recompras). Las recompras grandes pueden llevarla por debajo de cero."
+ },
+ "e14eca38e1d9": {
+  "en": "Fiscal 2025",
+  "t": "Año fiscal 2025"
  },
  "e27256a258a9": {
   "en": "Cash and cash equivalents",
@@ -878,6 +906,10 @@
  "f899af40035b": {
   "en": "Earnings and the stock price",
   "t": "Los resultados y el precio de la acción"
+ },
+ "fc047d1ec8d4": {
+  "en": "Sep 30, 2026",
+  "t": "30 de sep. de 2026"
  },
  "fc33f40f326b": {
   "en": "Money customers owe for things already delivered.",

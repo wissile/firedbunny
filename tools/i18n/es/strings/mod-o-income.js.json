@@ -7,9 +7,17 @@
   "en": "A rule-of-thumb check, not a prediction: any short US stock option can be assigned on any trading day, in or out of the money. At expiration, options 1 cent or more in the money are exercised automatically unless the owner says otherwise. Time value = option price − the amount it is in the money.",
   "t": "Una revisión práctica, no una predicción: cualquier opción vendida sobre acciones de EE. UU. se puede asignar cualquier día de negociación, dentro o fuera del dinero. Al vencimiento, las opciones dentro del dinero por 1 centavo o más se ejercen automáticamente a menos que el tenedor diga otra cosa. Valor temporal = precio de la opción − lo que está dentro del dinero."
  },
+ "01b9484511fa": {
+  "en": "Picking the strike with delta",
+  "t": "Escoger el strike con el delta"
+ },
  "01bcae95e187": {
   "en": "When to roll",
   "t": "Cuándo renovar"
+ },
+ "01ebab5eb139": {
+  "en": "Days left on it",
+  "t": "Días que le quedan"
  },
  "0212d5dd7dfe": {
   "en": "The roll bought 35 days and $95. DEMO still has to recover above $55.60 by then for you to come out ahead.",
@@ -18,6 +26,10 @@
  "0231f6d34e03": {
   "en": "You keep the downside and give up the upside above the strike.",
   "t": "Te quedas con la caída y renuncias a la subida por encima del strike."
+ },
+ "02b0a3a67ae5": {
+  "en": "The dividend check for covered calls",
+  "t": "La revisión del dividendo en los calls cubiertos"
  },
  "03a6a5f84c07": {
   "en": "Likely: dividend > time value",
@@ -55,6 +67,14 @@
   "en": "Schwab puts it plainly: short options can be assigned “at any time up to expiration regardless of the in-the-money (ITM) amount.” In practice, an owner rarely exercises early, because an option’s price includes <b>time value</b> that is lost by exercising. Selling the option usually gets the owner more.",
   "t": "Schwab lo dice claro: las opciones vendidas se pueden asignar “en cualquier momento hasta el vencimiento, sin importar cuánto estén dentro del dinero (ITM)”. En la práctica, un tenedor rara vez ejerce antes, porque el precio de una opción incluye <b>valor temporal</b> que se pierde al ejercer. Vender la opción por lo general le deja más al tenedor."
  },
+ "0cb1eee6f758": {
+  "en": "Annualized if called",
+  "t": "Anualizada si te ejercen"
+ },
+ "0e833cee1576": {
+  "en": "Return if called away",
+  "t": "Rentabilidad si te ejercen"
+ },
  "0f55a1a64ecd": {
   "en": "Time value left",
   "t": "Valor temporal restante"
@@ -75,9 +95,17 @@
   "en": "Close, with two differences. You are paid the premium whether or not you buy, and you might not get the shares even if the stock dips below the strike before expiry and recovers.",
   "t": "Casi, con dos diferencias. Te pagan la prima compres o no, y puede que no recibas las acciones aunque la acción baje del strike antes del vencimiento y luego se recupere."
  },
+ "1229a12284d1": {
+  "en": "A cash-secured put on DEMO",
+  "t": "Un put asegurado con efectivo sobre DEMO"
+ },
  "1230fb67952b": {
   "en": "Rolling options",
   "t": "Renovar opciones"
+ },
+ "12b00e835f83": {
+  "en": "Rolling covered calls",
+  "t": "Hacer roll de calls cubiertos"
  },
  "12e69301547d": {
   "en": "Can I roll as often as I like?",
@@ -90,6 +118,10 @@
  "15a9f7a47008": {
   "en": "These are rules of thumb, not facts. Rolling can make sense when you still like the stock at the strike, the roll is for a credit, and the new expiration does not cross an earnings date you want to avoid. It makes less sense when you are rolling to avoid admitting a mistake, paying debits again and again, or tying up your cash for months to save a small loss.",
   "t": "Son reglas prácticas, no hechos. Renovar puede tener sentido cuando todavía te gusta la acción al strike, la renovación es con crédito y el vencimiento nuevo no cruza una fecha de resultados que quieres evitar. Tiene menos sentido cuando renuevas para no admitir un error, pagas débitos una y otra vez o amarras tu efectivo por meses para ahorrarte una pérdida pequeña."
+ },
+ "16e9493094a3": {
+  "en": "Put strike $",
+  "t": "Strike del put US$"
  },
  "173e6d8101cb": {
   "en": "An owner who exercises the day before collects $0.50 and gives up $0.05 of time value, so exercise is likely.",
@@ -119,6 +151,10 @@
   "en": "Total premium kept: $0.95 − $3.60 + $4.55 = $1.90. If assigned at $57.50 later, your cost is $55.60.",
   "t": "Prima total conservada: US$0,95 − US$3,60 + US$4,55 = US$1,90. Si te asignan a US$57,50 más adelante, tu costo es US$55,60."
  },
+ "1cb75c141569": {
+  "en": "Interest on the cash %",
+  "t": "Interés sobre el efectivo %"
+ },
  "1f58cbc604b6": {
   "en": "and miss {0}",
   "t": "y te pierdes {0}"
@@ -130,6 +166,10 @@
  "1fbba71bfe50": {
   "en": "How much money do I need?",
   "t": "¿Cuánto dinero necesito?"
+ },
+ "1fc90aa6bc5b": {
+  "en": "New strike $",
+  "t": "Strike nuevo US$"
  },
  "1fe31b6bd1cc": {
   "en": "The strike is the price you are agreeing to sell at. Here is the trade-off on the calculator’s default stock, $50 with 30 days to expiry and 30% volatility (model prices):",
@@ -163,6 +203,10 @@
   "en": "When you <b>sell a put</b>, the buyer pays you a premium for the right to sell you 100 shares at the strike price until expiration. If you keep the full cost of those shares in cash, the put is <b>cash-secured</b>. Schwab’s example: a $50 put means setting aside at least $5,000.",
   "t": "Cuando <b>vendes un put</b>, el comprador te paga una prima por el derecho a venderte 100 acciones al strike hasta el vencimiento. Si mantienes en efectivo todo el costo de esas acciones, el put está <b>asegurado con efectivo</b> (cash-secured). El ejemplo de Schwab: un put de US$50 significa separar al menos US$5.000."
  },
+ "251e00209450": {
+  "en": "Assignment risk",
+  "t": "Riesgo de asignación"
+ },
  "253c500501ac": {
   "en": "After rolling the covered call to {0}, selling at the strike brings {1} a share.",
   "t": "Después de renovar el covered call a {0}, vender al strike deja {1} por acción."
@@ -170,6 +214,10 @@
  "271e1e1013b2": {
   "en": "cash-secured put at expiration",
   "t": "put asegurado con efectivo al vencimiento"
+ },
+ "28d71028e4b6": {
+  "en": "Early assignment and dividends",
+  "t": "La asignación anticipada y los dividendos"
  },
  "297242600b18": {
   "en": "You were paid $95 to wait for a price 5.75% below today. The risk below $56.55 is the same as owning the stock.",
@@ -179,9 +227,17 @@
   "en": "A covered call turns some of a stock’s future upside into cash today. You keep the downside.",
   "t": "Un covered call convierte parte de la subida futura de una acción en efectivo hoy. Te quedas con la caída."
  },
+ "2b4238aecda3": {
+  "en": "Cost to buy it back $",
+  "t": "Costo de recomprarlo US$"
+ },
  "2b64b177ffbb": {
   "en": "about $0.33",
   "t": "unos US$0,33"
+ },
+ "2b653c6620d7": {
+  "en": "Premium collected",
+  "t": "Prima recibida"
  },
  "2c99f327e661": {
   "en": "The most you can make is the premium.",
@@ -219,6 +275,14 @@
   "en": "<b>Down and out</b> (puts): lower strike, later date. You would buy cheaper if assigned, but the new put pays less.",
   "t": "<b>Hacia abajo y hacia adelante</b> (puts): strike más bajo, fecha posterior. Comprarías más barato si te asignan, pero el put nuevo paga menos."
  },
+ "354d54c1a372": {
+  "en": "Amount involved",
+  "t": "Monto en juego"
+ },
+ "36d119e98487": {
+  "en": "Days to new expiry",
+  "t": "Días al nuevo vencimiento"
+ },
  "375583f7f72f": {
   "en": "You must still buy at the strike. You can take the shares and sell covered calls (the <a href=\"#l-wheel\">wheel</a>), close the put for a loss, or roll it (see <a href=\"#l-rolling\">Rolling options</a>).",
   "t": "Igual tienes que comprar al strike. Puedes recibir las acciones y vender covered calls (la <a href=\"#l-wheel\">rueda</a>), cerrar el put con pérdida o renovarlo (mira <a href=\"#l-rolling\">Renovar opciones</a>)."
@@ -227,17 +291,33 @@
   "en": "Counting only the latest premium and forgetting what the buy-backs cost.",
   "t": "Contar solo la última prima y olvidar lo que costaron las recompras."
  },
+ "38d74d89ee83": {
+  "en": "Keep score with total premium",
+  "t": "Lleva la cuenta con la prima total"
+ },
  "3945b4f8601e": {
   "en": "Rolling does not make a losing trade a winner. If the stock keeps falling, the new put keeps losing value too. Schwab notes that rolling adds transaction costs, including the fees on both contracts. A useful test: would you sell the new option today if you had no position? If not, rolling is just postponing a decision.",
   "t": "Renovar no convierte una operación perdedora en ganadora. Si la acción sigue cayendo, el put nuevo también sigue perdiendo valor. Schwab señala que renovar suma costos de transacción, incluidas las comisiones de los dos contratos. Una prueba útil: ¿venderías hoy la opción nueva si no tuvieras ninguna posición? Si no, renovar es solo aplazar una decisión."
+ },
+ "3b043fad308d": {
+  "en": "Premium you got $",
+  "t": "Prima que recibiste US$"
  },
  "3c555a70af00": {
   "en": "Yes, if the stock is above the strike, the shares can be called away at the strike. You keep the premium. If you want to keep the shares, you can buy the call back, often at a loss, or roll it (see <a href=\"#l-rolling\">Rolling options</a>).",
   "t": "Sí, si la acción está por encima del strike, te pueden comprar las acciones al strike. Te quedas con la prima. Si quieres conservar las acciones, puedes recomprar el call, a menudo con pérdida, o renovarlo (mira <a href=\"#l-rolling\">Renovar opciones</a>)."
  },
+ "3db7da41a4e0": {
+  "en": "If assigned you",
+  "t": "Si te asignan"
+ },
  "3debf72757fc": {
   "en": "Buying the put back costs $3.60: closing now would lose $265.",
   "t": "Recomprar el put cuesta US$3,60: cerrar ahora perdería US$265."
+ },
+ "3e78c6f55b0d": {
+  "en": "Strike you sold $",
+  "t": "Strike que vendiste US$"
  },
  "3ff8ef448eb6": {
   "en": "Rolling {0} costs {1} more than the new option pays. You are paying to keep the trade alive for {2} more days, and the risk is still there. Ask whether you would open this new trade today on its own merits.",
@@ -267,6 +347,10 @@
   "en": "Premium, return if called away, breakeven and the chance your shares are called.",
   "t": "Prima, rentabilidad si te compran las acciones, punto de equilibrio y la probabilidad de que te las compren."
  },
+ "4759f8a8e9e6": {
+  "en": "Next dividend / share $",
+  "t": "Próximo dividendo / acción US$"
+ },
  "47cf3f3caa34": {
   "en": "Exercise by exception",
   "t": "Ejercicio por excepción"
@@ -274,6 +358,10 @@
  "4822624f3e98": {
   "en": "Change the new strike: rolling down and out lowers the strike you might buy at, but usually brings in less, or even costs money.",
   "t": "Cambia el strike nuevo: renovar hacia abajo y hacia adelante baja el strike al que podrías comprar, pero por lo general trae menos, o incluso cuesta dinero."
+ },
+ "49458302c79e": {
+  "en": "Early exercise?",
+  "t": "¿Ejercicio anticipado?"
  },
  "4bac5cea191d": {
   "en": "It replaces the old option with a new one, so the old one can no longer be assigned. The new one can be, on any trading day.",
@@ -286,6 +374,10 @@
  "4c2d04dd7ffb": {
   "en": "The call is $1.00 in the money, so its time value is only $0.05.",
   "t": "El call está US$1,00 dentro del dinero, así que su valor temporal es solo de US$0,05."
+ },
+ "4e447c6564c5": {
+  "en": "Rolling a put on DEMO out",
+  "t": "Hacer roll de un put sobre DEMO hacia más adelante"
  },
  "4fec6a63fd2a": {
   "en": "DEMO goes ex-dividend in 3 days with a $0.50 dividend.",
@@ -306,6 +398,10 @@
  "52c39c87b173": {
   "en": "Move the strike further below the price: the premium shrinks, and so does the chance of buying the shares.",
   "t": "Aleja el strike por debajo del precio: la prima se encoge, y también la probabilidad de comprar las acciones."
+ },
+ "546a08f3a23a": {
+  "en": "Debit roll",
+  "t": "Roll con débito"
  },
  "561f8f4fe9f7": {
   "en": "Get paid now for agreeing to buy a stock you want at a lower price.",
@@ -335,9 +431,17 @@
   "en": "At expiry, options 1 cent or more in the money are exercised automatically.",
   "t": "Al vencimiento, las opciones dentro del dinero por 1 centavo o más se ejercen automáticamente."
  },
+ "57bcff33f974": {
+  "en": "Short put",
+  "t": "Put vendido"
+ },
  "57fe6706cd80": {
   "en": "The Options Industry Council calls the cash-secured put “primarily a stock acquisition strategy for a price-sensitive investor”. It suits a stock you would be glad to own at the strike. Being assigned a little below the strike is usually fine, because the premium brings your cost under it. Being assigned after a crash leaves you owning shares worth less than you paid.",
   "t": "El Options Industry Council llama al put asegurado con efectivo “principalmente una estrategia de adquisición de acciones para un inversionista sensible al precio”. Le sirve a una acción que tendrías con gusto al strike. Que te asignen un poco por debajo del strike por lo general está bien, porque la prima deja tu costo por debajo. Que te asignen después de un desplome te deja con acciones que valen menos de lo que pagaste."
+ },
+ "587d3cbf976b": {
+  "en": "Credit roll",
+  "t": "Roll con crédito"
  },
  "5a9d318c0c4a": {
   "en": "You can buy the put back before expiration. Schwab’s example: a $50 put sold for $2.00 falls to $0.50 after the stock rises, and buying it back locks in $1.50, or $150 a contract. Buying back an in-the-money put to stop further losses usually means taking a loss, and there may not always be a good price to trade at.",
@@ -346,6 +450,10 @@
  "5b4ed6c557c2": {
   "en": "Option you sold",
   "t": "Opción que vendiste"
+ },
+ "5db7bd8a8981": {
+  "en": "Implied volatility %",
+  "t": "Volatilidad implícita %"
  },
  "5f3b68b84245": {
   "en": "Keeping score",
@@ -371,6 +479,10 @@
   "en": "shares alone",
   "t": "solo las acciones"
  },
+ "6865e75bfdf0": {
+  "en": "Return on the cash",
+  "t": "Rentabilidad sobre el efectivo"
+ },
  "695a8ae0b861": {
   "en": "<b>Up and out</b> (covered calls): higher strike, later date. More room for the stock to rise, but less premium.",
   "t": "<b>Hacia arriba y hacia adelante</b> (covered calls): strike más alto, fecha posterior. Más espacio para que suba la acción, pero menos prima."
@@ -382,6 +494,10 @@
  "6d538e73c722": {
   "en": "Best case = strike − cost + premium; breakeven = cost − premium.",
   "t": "Mejor caso = strike − costo + prima; punto de equilibrio = costo − prima."
+ },
+ "6fa9f8455eef": {
+  "en": "Return if called",
+  "t": "Rentabilidad si te ejercen"
  },
  "6fc06511b0f8": {
   "en": "A roll = buy back the old option + sell a later one.",
@@ -398,6 +514,14 @@
  "703c33d9eae4": {
   "en": "Option roll",
   "t": "Renovación de opciones"
+ },
+ "730f2ae998a3": {
+  "en": "What to do about it",
+  "t": "Qué hacer al respecto"
+ },
+ "73220914b71c": {
+  "en": "You sell a $57.50 put for $0.95 and are assigned. What do the shares really cost you?",
+  "t": "Vendes un put de US$57,50 por US$0,95 y te asignan. ¿Cuánto te cuestan de verdad las acciones?"
  },
  "73504ab8ad60": {
   "en": "Selling puts without the cash to take the shares.",
@@ -431,13 +555,33 @@
   "en": "In the US, buying back the old option closes it, usually as a short-term gain or loss, in that tax year. The new option is a new trade. See <a href=\"#l-wheel-tax\">How the wheel is taxed</a>.",
   "t": "En EE. UU., recomprar la opción vieja la cierra, por lo general como ganancia o pérdida de corto plazo, en ese año tributario. La opción nueva es una operación nueva. Mira <a href=\"#l-wheel-tax\">Cómo pagan impuestos las operaciones de la rueda</a>."
  },
+ "7b9fe27715a4": {
+  "en": "Contracts (100 shares each)",
+  "t": "Contratos (100 acciones cada uno)"
+ },
  "7cac830d4fe0": {
   "en": "Quoting the annualized return as if every month will repeat.",
   "t": "Citar la rentabilidad anualizada como si cada mes se fuera a repetir."
  },
+ "7cda3b3e0ca0": {
+  "en": "Credit per extra day, yearly",
+  "t": "Crédito por día extra, anual"
+ },
+ "7d598c63aeee": {
+  "en": "Choosing the strike",
+  "t": "Escoger el strike"
+ },
  "7dacbb1fb94e": {
   "en": "When the dividend is bigger than the time value left, expect assignment before the ex-date.",
   "t": "Cuando el dividendo es más grande que el valor temporal restante, espera la asignación antes de la fecha ex."
+ },
+ "7fbf5836e999": {
+  "en": "Days to ex-dividend date",
+  "t": "Días a la fecha ex-dividendo"
+ },
+ "800c07f9b252": {
+  "en": "Option price now $",
+  "t": "Precio actual de la opción US$"
  },
  "802b62b3d262": {
   "en": "DEMO trades at $60. You set aside $5,750 and sell one $57.50 put expiring in 30 days for $0.95, collecting $95.",
@@ -446,6 +590,10 @@
  "8245df712528": {
   "en": "A cash-secured put means selling a put option while keeping enough cash to buy the 100 shares if you are assigned. You collect the premium now. If the stock is below the strike at expiration you buy the shares at the strike, and your real cost is the strike minus the premium. The most you can make is the premium.",
   "t": "Un put asegurado con efectivo significa vender una opción put mientras mantienes suficiente efectivo para comprar las 100 acciones si te asignan. Cobras la prima ahora. Si la acción está por debajo del strike al vencimiento, compras las acciones al strike, y tu costo real es el strike menos la prima. Lo máximo que puedes ganar es la prima."
+ },
+ "846d8a2558f4": {
+  "en": "A covered call on DEMO",
+  "t": "Un call cubierto sobre DEMO"
  },
  "886afca49a17": {
   "en": "If DEMO ends above $52.50, your shares are sold at $52.50. Profit: $2.50 + $0.80 = $3.30 a share, $330, or 6.6%.",
@@ -463,6 +611,10 @@
   "en": "Ignoring the ex-dividend date on an in-the-money covered call.",
   "t": "Ignorar la fecha ex-dividendo en un covered call dentro del dinero."
  },
+ "8ca1963671a4": {
+  "en": "Loss if you just close",
+  "t": "Pérdida si solo cierras"
+ },
  "8ccae8280365": {
   "en": "A covered call is 100 shares plus one short call.",
   "t": "Un covered call son 100 acciones más un call vendido."
@@ -470,6 +622,10 @@
  "8e277f030af3": {
   "en": "Annualized",
   "t": "Anualizado"
+ },
+ "9021c298b027": {
+  "en": "Premium (model)",
+  "t": "Prima (modelo)"
  },
  "918772454ee6": {
   "en": "The common versions:",
@@ -515,9 +671,17 @@
   "en": "buying the shares now",
   "t": "comprar las acciones ahora"
  },
+ "9c03db893d55": {
+  "en": "Return if unchanged",
+  "t": "Rentabilidad si no cambia"
+ },
  "9d5a7caa1e22": {
   "en": " For puts, early assignment is most likely when the put is deep in the money with almost no time value left.",
   "t": " En los puts, la asignación anticipada es más probable cuando el put está muy dentro del dinero y casi sin valor temporal."
+ },
+ "9eaa5c0cec84": {
+  "en": "Dividend vs time value",
+  "t": "Dividendo frente a valor temporal"
  },
  "9eba92b8bb85": {
   "en": "Less likely: time value > dividend",
@@ -530,6 +694,14 @@
  "a240bbf73a9c": {
   "en": "Your real cost if assigned is the <b>strike − the premium</b>, which is also the breakeven. The worst case is the stock going to zero: you lose the strike minus the premium. That is the same risk as buying the shares, but at a lower price, and in exchange you give up any rally beyond the premium.",
   "t": "Tu costo real si te asignan es el <b>strike − la prima</b>, que también es el punto de equilibrio. El peor caso es que la acción llegue a cero: pierdes el strike menos la prima. Es el mismo riesgo que comprar las acciones, pero a un precio más bajo, y a cambio renuncias a cualquier subida más allá de la prima."
+ },
+ "a30670e2ce2e": {
+  "en": "Stock price now $",
+  "t": "Precio actual de la acción US$"
+ },
+ "a3136dd38859": {
+  "en": "Price you pay if assigned",
+  "t": "Precio que pagas si te asignan"
  },
  "a7ba8ea1415c": {
   "en": "Not by itself: you get the strike price you agreed to. On a covered call before an ex-dividend date, you miss the dividend. On a put, you must have the cash.",
@@ -547,6 +719,10 @@
   "en": "Check time value and the next dividend to see how likely early assignment is.",
   "t": "Revisa el valor temporal y el próximo dividendo para ver qué tan probable es la asignación anticipada."
  },
+ "ab188ab3cf5d": {
+  "en": "Call price",
+  "t": "Precio del call"
+ },
  "ab9c2cfdabb5": {
   "en": "A closer strike pays more now but caps you sooner. Keep the strike above what you paid for the shares, or being called away locks in a loss.",
   "t": "Un strike más cercano paga más ahora pero te pone tope antes. Mantén el strike por encima de lo que pagaste por las acciones, o que te las compren te deja una pérdida asegurada."
@@ -559,6 +735,10 @@
   "en": "Breakeven and your cost if assigned = strike − premium.",
   "t": "Punto de equilibrio y tu costo si te asignan = strike − prima."
  },
+ "aee77c96e378": {
+  "en": "Call in the money by",
+  "t": "Call dentro del dinero por"
+ },
  "af88511ee88b": {
   "en": "Does early assignment hurt me?",
   "t": "¿La asignación anticipada me perjudica?"
@@ -570,6 +750,10 @@
  "b178892ec309": {
   "en": "Rolling means buying back an option you sold and selling a new one on the same stock with a later expiration, often at a different strike. Rolling for a credit brings in more premium; rolling for a debit costs money. Either way the stock’s risk stays with you, and each roll adds trading costs.",
   "t": "Renovar (rolling) significa recomprar una opción que vendiste y vender una nueva sobre la misma acción con un vencimiento posterior, a menudo con otro strike. Renovar con crédito trae más prima; renovar con débito cuesta dinero. De cualquier forma el riesgo de la acción se queda contigo, y cada renovación suma costos de negociación."
+ },
+ "b225f09b632f": {
+  "en": "Chance of being called (est.)",
+  "t": "Probabilidad de que te ejerzan (est.)"
  },
  "b30234824bb9": {
   "en": "The premium is pay for giving up the stock’s upside above the strike. On the default example, if the stock jumps 10% to $55, you still sell at $52.50: about $250 of gain goes to the call buyer, against the $80 you were paid. Over many months the covered call wins in flat markets and lags in strong rallies.",
@@ -595,6 +779,10 @@
   "en": "Time decay works for you: each day the call is worth a little less, so it gets cheaper to buy back. Rising volatility works against you if you want to buy the call back, because it makes the call more expensive.",
   "t": "El desgaste por el tiempo juega a tu favor: cada día el call vale un poco menos, así que se vuelve más barato recomprarlo. Una volatilidad que sube juega en tu contra si quieres recomprar el call, porque lo encarece."
  },
+ "bc7b5f1608cd": {
+  "en": "Chance of assignment (est.)",
+  "t": "Probabilidad de asignación (est.)"
+ },
  "bca495456c18": {
   "en": "The cash stays yours while it waits, so it can also earn interest in a money market fund or T-bills if your broker allows. Annualized assumes you could repeat the same trade all year, which rarely happens exactly. The chance is a model estimate. No commissions or taxes.",
   "t": "El efectivo sigue siendo tuyo mientras espera, así que también puede ganar intereses en un fondo del mercado monetario o en letras del Tesoro si tu bróker lo permite. El anualizado supone que podrías repetir la misma operación todo el año, lo que casi nunca pasa exactamente así. La probabilidad es una estimación del modelo. Sin comisiones ni impuestos."
@@ -602,6 +790,14 @@
  "be565da524a6": {
   "en": "If DEMO ends below $52.50, the call expires. You keep the shares and the $80: 1.6% in a month.",
   "t": "Si DEMO termina por debajo de US$52,50, el call vence. Te quedas con las acciones y los US$80: 1,6 % en un mes."
+ },
+ "bf33d62c8337": {
+  "en": "Net credit or debit",
+  "t": "Crédito o débito neto"
+ },
+ "bf8624e4297a": {
+  "en": "You received $0.95, pay $3.60 to buy back and sell a new put for $4.55. How much premium have you kept in total?",
+  "t": "Recibiste US$0,95, pagas US$3,60 para recomprar y vendes un put nuevo por US$4,55. ¿Cuánta prima has conservado en total?"
  },
  "c0ec9dd32ce6": {
   "en": "Early assignment risk",
@@ -618,6 +814,10 @@
  "c1c9fbb9cce0": {
   "en": "The downside is the stock’s, from a lower starting price.",
   "t": "La caída es la de la acción, desde un precio de partida más bajo."
+ },
+ "c2fd31e91870": {
+  "en": "Days to expiry",
+  "t": "Días al vencimiento"
  },
  "c4091a6877e9": {
   "en": "Selling puts right before earnings without accepting that a gap can blow through the strike.",
@@ -643,9 +843,17 @@
   "en": "So a covered call fits a <b>neutral to moderately bullish</b> view: you expect the stock to drift or rise slowly. It is a poor fit if you expect a big rally, because the gain above the strike goes to the buyer, or a big fall, because the premium is a small cushion.",
   "t": "Así que un covered call encaja con una visión <b>neutral a moderadamente alcista</b>: esperas que la acción se mueva poco o suba despacio. No encaja si esperas una gran subida, porque la ganancia por encima del strike se la lleva el comprador, ni una gran caída, porque la prima es un colchón pequeño."
  },
+ "cddb015d9599": {
+  "en": "A covered call before the dividend",
+  "t": "Un call cubierto antes del dividendo"
+ },
  "ceeffe950afe": {
   "en": "Selling calls on a stock you would hate to sell, then paying up to buy them back after a rally.",
   "t": "Vender calls sobre una acción que odiarías vender, y luego pagar caro para recomprarlos después de una subida."
+ },
+ "d12e572618ed": {
+  "en": "Call strike $",
+  "t": "Strike del call US$"
  },
  "d21fb216ab77": {
   "en": "After assignment",
@@ -666,6 +874,10 @@
  "d432bb823ed6": {
   "en": "In the US it is taxed when the call expires, is bought back or is assigned, not when you receive it. <a href=\"#l-wheel-tax\">How the wheel is taxed</a> covers each case.",
   "t": "En EE. UU. paga impuesto cuando el call vence, se recompra o se asigna, no cuando la recibes. <a href=\"#l-wheel-tax\">Cómo pagan impuestos las operaciones de la rueda</a> explica cada caso."
+ },
+ "d4e8a1e9b10e": {
+  "en": "New breakeven",
+  "t": "Nuevo punto de equilibrio"
  },
  "d53083256fed": {
   "en": "no roll: assigned or kept now",
@@ -743,6 +955,10 @@
   "en": "A roll is two trades: buying back the option you sold and selling a new one. Each has its own spread and fees, not included here. “Premium kept in total” adds both premiums you received and subtracts what you paid to buy back.",
   "t": "Una renovación son dos operaciones: recomprar la opción que vendiste y vender una nueva. Cada una tiene su propio diferencial y sus comisiones, que no se incluyen aquí. “Prima conservada en total” suma las dos primas que recibiste y resta lo que pagaste para recomprar."
  },
+ "e7930d76eaf7": {
+  "en": "Premium / share $",
+  "t": "Prima / acción US$"
+ },
  "e79de7b72682": {
   "en": "about 28%",
   "t": "cerca del 28 %"
@@ -754,6 +970,10 @@
  "e7ec0afce435": {
   "en": "Net credit or debit, total premium kept and the new breakeven when you roll.",
   "t": "Crédito o débito neto, prima total conservada y el nuevo punto de equilibrio cuando renuevas."
+ },
+ "e899616a4ecd": {
+  "en": "Premium kept in total",
+  "t": "Prima conservada en total"
  },
  "e8be1e783a2d": {
   "en": "Cash needed, return on it, the price you pay if assigned and the chance of assignment.",
@@ -767,6 +987,10 @@
   "en": "You sell one $52.50 call expiring in 30 days for $0.80 and collect $80.",
   "t": "Vendes un call de US$52,50 que vence en 30 días por US$0,80 y recibes US$80."
  },
+ "ea092766a2d5": {
+  "en": "New premium $",
+  "t": "Prima nueva US$"
+ },
  "eaafe5ea5501": {
   "en": "Debit ",
   "t": "Débito "
@@ -775,9 +999,21 @@
   "en": "Breakeven",
   "t": "Punto de equilibrio"
  },
+ "eba8bcaeca7a": {
+  "en": "Cash to set aside",
+  "t": "Efectivo que hay que separar"
+ },
  "ebeae4877c80": {
   "en": "You would sell 100 shares at $30, $3,000, and not receive the $50 dividend.",
   "t": "Venderías 100 acciones a US$30, US$3.000, y no recibirías el dividendo de US$50."
+ },
+ "ecc34f47da7d": {
+  "en": "Short call",
+  "t": "Call vendido"
+ },
+ "edeac84c959b": {
+  "en": "You bought shares at $50 and sell a $52.50 call for $0.80. What is your best possible profit per share?",
+  "t": "Compraste acciones a US$50 y vendes un call de US$52,50 por US$0,80. ¿Cuál es tu mejor ganancia posible por acción?"
  },
  "ee9fb5fa3903": {
   "en": "Selling puts on a stock you would not want to own, just for the premium.",
@@ -791,6 +1027,18 @@
   "en": "The shares can rise to the $52.50 strike ($2.50 of gain) and you keep the $0.80 premium: $3.30.",
   "t": "Las acciones pueden subir hasta el strike de US$52,50 (US$2,50 de ganancia) y te quedas con la prima de US$0,80: US$3,30."
  },
+ "f0e784f2341c": {
+  "en": "Your cost / share $",
+  "t": "Tu costo / acción US$"
+ },
+ "f16050864b2b": {
+  "en": "When rolling makes sense",
+  "t": "Cuándo tiene sentido hacer roll"
+ },
+ "f3b839bb5e28": {
+  "en": "Returns on the cash",
+  "t": "Rentabilidad sobre el efectivo"
+ },
  "f4f4074a8a2c": {
   "en": "The strike × 100 for each contract: $5,750 for a $57.50 strike. In an IRA, brokers require the full amount in cash.",
   "t": "El strike × 100 por cada contrato: US$5.750 para un strike de US$57,50. En una IRA, los brókeres exigen todo el monto en efectivo."
@@ -799,9 +1047,17 @@
   "en": ", dividend ",
   "t": ", dividendo "
  },
+ "f5b442a75e2e": {
+  "en": "Strike $",
+  "t": "Strike US$"
+ },
  "f6c979593d4a": {
   "en": "You own 100 shares of DEMO, bought at $50, and it trades at $50.",
   "t": "Tienes 100 acciones de DEMO, compradas a US$50, y se negocia a US$50."
+ },
+ "f7265ca5abd4": {
+  "en": "Your $30 call is $1.00 in the money and costs $1.05. A $0.50 dividend goes ex before expiry. Is early assignment likely?",
+  "t": "Tu call de US$30 está US$1,00 dentro del dinero y cuesta US$1,05. Un dividendo de US$0,50 pasa la fecha ex-dividendo antes del vencimiento. ¿Es probable una asignación anticipada?"
  },
  "f891054356e7": {
   "en": "Many sellers read a put’s delta as a rough chance of finishing in the money. A put near 0.25 delta is assigned about one time in four, a 0.15 put less often. The calculator shows a model estimate from the volatility you enter. See <a href=\"#l-delta-gamma\">Delta and gamma</a>.",
@@ -810,6 +1066,10 @@
  "f962b4d02167": {
   "en": "Buy back the option you sold and sell a later one. It buys time; it does not erase risk.",
   "t": "Recompra la opción que vendiste y vende una posterior. Compra tiempo; no borra el riesgo."
+ },
+ "f980b7a68eaf": {
+  "en": "Extra time bought",
+  "t": "Tiempo extra comprado"
  },
  "f9b7ff502772": {
   "en": "cost after premiums ",
