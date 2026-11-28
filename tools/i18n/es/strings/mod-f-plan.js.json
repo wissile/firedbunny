@@ -1,14 +1,246 @@
 {
+ "06fbba60bae7": {
+  "en": "Pick a plan, switch on things that go wrong, then switch on the levers that rescue it. The plan starts at its earliest stop age, with no slack.",
+  "t": "Escoge un plan, activa las cosas que salen mal y luego activa las palancas que lo rescatan. El plan empieza en su edad de retiro más temprana, sin holgura."
+ },
+ "0771bbc71089": {
+  "en": "<b>A child.</b> USDA’s middle-income estimate is about $285,000 to raise a child to 17, before college.",
+  "t": "<b>Un hijo.</b> El estimado de ingresos medios del USDA es de cerca de US$285.000 para criar a un hijo hasta los 17 años, antes de la universidad."
+ },
  "0790e89a5167": {
   "en": "USDA: the cost of raising a child",
   "t": "USDA: el costo de criar a un hijo (en inglés)"
+ },
+ "07bc165319b6": {
+  "en": "Fix 2, earn $20,000 a year part-time: the portfolio only pays $40,000, or $40,000 ÷ $1,008,000 = <b>3.97%</b>.",
+  "t": "Arreglo 2, ganar US$20.000 al año a medio tiempo: el portafolio solo paga US$40.000, o US$40.000 ÷ US$1.008.000 = <b>3,97 %</b>."
  },
  "0bbff17afa1d": {
   "en": "Market path",
   "t": "Camino del mercado"
  },
+ "1490aced9704": {
+  "en": "Write down the fix in advance, so a bad year triggers a plan instead of panic.",
+  "t": "Escribe el arreglo de antemano, para que un mal año active un plan en vez del pánico."
+ },
+ "1f57e3f5ef6a": {
+  "en": "<b>A crash in year one.</b> The worst time for a big loss is right after you stop, because you sell shares at low prices to live (<a href=\"#l-sequence\">sequence risk</a>).",
+  "t": "<b>Un desplome en el primer año.</b> El peor momento para una gran pérdida es justo después de que paras, porque vendes acciones a precios bajos para vivir (<a href=\"#l-sequence\">riesgo de secuencia</a>)."
+ },
+ "2226cd7d0efb": {
+  "en": "Testing only the average case, then quitting on a plan with no slack.",
+  "t": "Probar solo el caso promedio y luego renunciar con un plan sin holgura."
+ },
+ "2269dc0b96c4": {
+  "en": "Part-time pay cut the portfolio’s draw from $60,000 to $40,000 (3.97%), while a 10% spending cut only reached 5.36%.",
+  "t": "El sueldo de medio tiempo recortó lo que se saca del portafolio de US$60.000 a US$40.000 (3,97 %), mientras que un recorte del 10 % en el gasto solo llegó al 5,36 %."
+ },
+ "251f03e4ea05": {
+  "en": "Crashes, inflation, big bills and a Social Security cut: see what breaks and what fixes it.",
+  "t": "Desplomes, inflación, cuentas grandes y un recorte del Seguro Social: mira qué se rompe y qué lo arregla."
+ },
+ "2ee6737a1870": {
+  "en": "<b>A cash buffer.</b> A year or two of spending in cash or bonds lets you avoid selling stocks in a crash.",
+  "t": "<b>Un colchón de efectivo.</b> Uno o dos años de gasto en efectivo o bonos te dejan evitar vender acciones en un desplome."
+ },
+ "36974657ccae": {
+  "en": "<b>Identity and boredom.</b> Work gives structure and friends. Plan what you are retiring <i>to</i>, not only what you are leaving.",
+  "t": "<b>Identidad y aburrimiento.</b> El trabajo da estructura y amigos. Planea hacia <i>qué</i> te retiras, no solo de qué te vas."
+ },
+ "39cf3e2e2430": {
+  "en": "<b>A cheaper place.</b> Moving abroad or to a low-cost town shrinks the number (<a href=\"#l-geo-arbitrage\">where your money goes furthest</a>).",
+  "t": "<b>Un lugar más barato.</b> Mudarte al exterior o a un pueblo barato achica el número (<a href=\"#l-geo-arbitrage\">dónde rinde más tu dinero</a>)."
+ },
+ "418ef61a59f1": {
+  "en": "Every FIRE plan rests on guesses about markets, prices, health and law. Stress-testing means changing one guess at a time to its bad version and watching what happens. If the plan only works on the average path, you know how much slack to add before you quit.",
+  "t": "Todo plan FIRE descansa sobre suposiciones sobre los mercados, los precios, la salud y la ley. Ponerlo a prueba significa cambiar una suposición a la vez por su versión mala y mirar qué pasa. Si el plan solo funciona en el camino promedio, sabes cuánta holgura agregar antes de renunciar."
+ },
+ "4d1685f32b81": {
+  "en": "<b>Underestimating home costs.</b> Maintenance, insurance and property tax rise over time.",
+  "t": "<b>Subestimar los costos de la vivienda.</b> El mantenimiento, el seguro y el impuesto predial suben con el tiempo."
+ },
+ "55267a45a411": {
+  "en": "<span class=\"wg-title grow\">Break the plan on purpose</span>{0}",
+  "t": "<span class=\"wg-title grow\">Rompe el plan a propósito</span>{0}"
+ },
+ "589772865975": {
+  "en": "<span class=\"lab\">What goes wrong</span>{0}\n        <span class=\"lab\">What you can do</span>{1}",
+  "t": "<span class=\"lab\">Lo que sale mal</span>{0}\n        <span class=\"lab\">Lo que puedes hacer</span>{1}"
+ },
+ "59d8b56f3751": {
+  "en": "Invested money with and without your changes, stopping at {0}{1}",
+  "t": "Dinero invertido con y sin tus cambios, parando a los {0}{1}"
+ },
+ "5a4841752a10": {
+  "en": "A plan that only works if nothing goes wrong is a hope. Break it on purpose, then find the cheapest fix.",
+  "t": "Un plan que solo funciona si nada sale mal es una esperanza. Rómpelo a propósito y luego busca el arreglo más barato."
+ },
+ "5ae68e235daf": {
+  "en": "<b>A Social Security cut.</b> See below.",
+  "t": "<b>Un recorte del Seguro Social.</b> Mira abajo."
+ },
+ "5b0ae69717ef": {
+  "en": "The earliest safe stop age moves to <b>{0}</b>.",
+  "t": "La edad de retiro segura más temprana pasa a <b>{0}</b>."
+ },
+ "6240d0508ce0": {
+  "en": "<b>Sequence risk</b>: a 100% stock portfolio with no cash buffer the year you quit.",
+  "t": "<b>Riesgo de secuencia</b>: un portafolio 100 % en acciones sin colchón de efectivo el año en que renuncias."
+ },
+ "63e6cda2f029": {
+  "en": "<b>Flexible spending.</b> Trimming travel and extras after a bad year does more than you would think (<a href=\"#l-guardrails\">guardrails</a>).",
+  "t": "<b>Gasto flexible.</b> Recortar viajes y extras después de un mal año hace más de lo que crees (<a href=\"#l-guardrails\">barandas</a>)."
+ },
+ "67378e51ee17": {
+  "en": "Same simplified model as the planner, in today's dollars, with the plan's own market path (Cautious for the examples). The plan starts at its earliest safe stop age, so there is no slack. Assumptions: a crash is a 30% loss after inflation in the first year of retirement; the high-inflation decade cuts returns after inflation by 3 points for ten years; the medical bill lands three years in; a child costs about $16,000 a year for 18 years (USDA's middle-income estimate, before college); Social Security falls to 78% from 2033 (the 2026 Trustees project the retirement trust fund runs dry late in 2032); part-time pay is $20,000 a year for the first ten years, less payroll tax; moving abroad cuts living costs 30% and adds $6,000 a year of flights home. Not advice.",
+  "t": "El mismo modelo simplificado del planificador, en dólares de hoy, con la propia trayectoria de mercado del plan (Prudente para los ejemplos). El plan empieza en su edad de retiro segura más temprana, así que no hay holgura. Supuestos: un desplome es una pérdida del 30 % por encima de la inflación en el primer año de retiro; la década de inflación alta recorta las rentabilidades por encima de la inflación en 3 puntos durante diez años; la cuenta médica llega en el tercer año; un hijo cuesta cerca de US$16.000 al año durante 18 años (el estimado de ingresos medios del USDA, antes de la universidad); el Seguro Social baja al 78 % desde 2033 (los Fideicomisarios de 2026 proyectan que el fondo fiduciario de jubilación se agota a finales de 2032); el sueldo de medio tiempo es de US$20.000 al año durante los primeros diez años, menos los impuestos de nómina; mudarse al exterior recorta el costo de vida un 30 % y suma US$6.000 al año de vuelos a casa. No es asesoría."
+ },
+ "6e516046a5c5": {
+  "en": "The 2026 Trustees Report projects that the retirement trust fund runs out late in 2032. After that, incoming payroll taxes would still pay about 78% of scheduled benefits (about 83% if the retirement and disability funds are combined, in 2034). Congress has acted before, so a cut is a risk to plan for, not a certainty. Planning on 0% is as wrong as planning on 100% forever.",
+  "t": "El Informe de los Fideicomisarios de 2026 proyecta que el fondo fiduciario de jubilación del Seguro Social de EE. UU. se agota a finales de 2032. Después de eso, los impuestos de nómina que entran todavía pagarían cerca del 78 % de los beneficios programados (cerca del 83 % si se combinan los fondos de jubilación y de discapacidad, en 2034). El Congreso ya ha actuado antes, así que un recorte es un riesgo para el que hay que planear, no una certeza. Planear con 0 % es tan equivocado como planear con 100 % para siempre."
+ },
+ "7099d29f6edb": {
+  "en": "Flexible spending and a little income are usually the cheapest fixes.",
+  "t": "El gasto flexible y un poco de ingreso suelen ser los arreglos más baratos."
+ },
+ "783f5e5e3adc": {
+  "en": "Spend {0}% less on living and travel, about {1} a year.",
+  "t": "Gasta un {0} % menos en vida y viajes, cerca de {1} al año."
+ },
+ "797fa319f7c1": {
+  "en": "Plan for a Social Security cut of about a fifth as a stress case, not as the base case.",
+  "t": "Planea un recorte del Seguro Social de cerca de una quinta parte como caso de estrés, no como caso base."
+ },
+ "7df323bc5f03": {
+  "en": "Out at ",
+  "t": "Se acaba a los "
+ },
+ "7e7f2bc19093": {
+  "en": "What if? Stress-test the plan",
+  "t": "¿Y si...? Pon a prueba el plan"
+ },
+ "7fb57bbc2f84": {
+  "en": "<b>Forgetting taxes</b>, or paying far more than needed by drawing from the wrong account first.",
+  "t": "<b>Olvidar los impuestos</b>, o pagar mucho más de lo necesario por sacar primero de la cuenta equivocada."
+ },
+ "80e25fba7168": {
+  "en": "SSA: 2026 Trustees Report, conclusion",
+  "t": "SSA: Informe de los Fideicomisarios de 2026, conclusión (en inglés)"
+ },
+ "86e7ddd5e877": {
+  "en": "Earn {0} a year part-time for the first ten years.",
+  "t": "Gana {0} al año a medio tiempo durante los primeros diez años."
+ },
+ "881d3b78cf8c": {
+  "en": "<b>A high-inflation decade.</b> Prices rise faster than your investments for years, so your returns after inflation shrink.",
+  "t": "<b>Una década de inflación alta.</b> Los precios suben más rápido que tus inversiones durante años, así que tus rentabilidades por encima de la inflación se achican."
+ },
+ "89ad75456c5e": {
+  "en": "<b>A little income.</b> Part-time or seasonal work in the first ten years covers spending exactly when sequence risk is highest. Even modest pay can replace a lot of savings (<a href=\"#l-coast-fire\">Barista FIRE</a>).",
+  "t": "<b>Un poco de ingreso.</b> El trabajo de medio tiempo o de temporada en los primeros diez años cubre el gasto justo cuando el riesgo de secuencia es más alto. Incluso un sueldo modesto puede reemplazar muchos ahorros (<a href=\"#l-coast-fire\">Barista FIRE</a>)."
+ },
+ "8b3e456974e8": {
+  "en": "Fix 1, spend 10% less for a few years: $54,000 ÷ $1,008,000 = <b>5.36%</b>. Better, but still high.",
+  "t": "Arreglo 1, gastar un 10 % menos durante unos años: US$54.000 ÷ US$1.008.000 = <b>5,36 %</b>. Mejor, pero todavía alto."
+ },
+ "8d47f38c1a2c": {
+  "en": "A little income does more than a 10% spending cut, and stacking both brings the withdrawal rate back under 3.5%.",
+  "t": "Un poco de ingreso hace más que un recorte del 10 % en el gasto, y sumar los dos devuelve la tasa de retiro por debajo del 3,5 %."
+ },
+ "8f169c63c808": {
+  "en": "<b>Forgetting health insurance</b> before 65, and the 2026 subsidy cliff at 400% of the poverty line.",
+  "t": "<b>Olvidar el seguro médico</b> antes de los 65, y el precipicio de subsidios de 2026 en el 400 % de la línea de pobreza."
+ },
+ "90913496b297": {
+  "en": "A plan has $1.5M invested at 50 and spends $60,000 a year, a 4% withdrawal rate. In year one stocks fall 30%.",
+  "t": "Un plan tiene US$1,5 millones invertidos a los 50 y gasta US$60.000 al año, una tasa de retiro del 4 %. En el primer año las acciones caen un 30 %."
+ },
+ "9b518e47b00a": {
+  "en": "HealthCare.gov: federal poverty level (FPL)",
+  "t": "HealthCare.gov: nivel federal de pobreza (FPL) (en inglés)"
+ },
+ "a1e5b331381b": {
+  "en": "<b>Ignoring lumpy costs</b>: a car every 8-10 years, home repairs, a new roof, help for family.",
+  "t": "<b>Ignorar los costos grandes y esporádicos</b>: un carro cada 8 a 10 años, arreglos de la casa, un techo nuevo, ayuda a la familia."
+ },
+ "a21ed0058352": {
+  "en": "Stress-test the first ten years of retirement hardest: that is where crashes and inflation do the most damage.",
+  "t": "Pon a prueba con más dureza los primeros diez años del retiro: ahí es donde los desplomes y la inflación hacen más daño."
+ },
+ "a2cc2a48a95f": {
+  "en": "Assuming Social Security pays 100% forever, or nothing at all. The projected gap is about a fifth.",
+  "t": "Suponer que el Seguro Social paga el 100 % para siempre, o nada en absoluto. La brecha proyectada es de cerca de una quinta parte."
+ },
+ "a322f48924ff": {
+  "en": "They take $60,000 at the start of the year, leaving $1,440,000. The crash cuts it by 30%: $1,440,000 × 0.70 = <b>$1,008,000</b>.",
+  "t": "Sacan US$60.000 al principio del año, y quedan US$1.440.000. El desplome lo recorta un 30 %: US$1.440.000 × 0,70 = <b>US$1.008.000</b>."
+ },
+ "a370950eb0ae": {
+  "en": "Waiting for the market to recover before deciding",
+  "t": "Esperar a que el mercado se recupere antes de decidir"
+ },
  "ab98f5b85764": {
   "en": "Fixed",
   "t": "Fijo"
+ },
+ "acd543416d12": {
+  "en": "Fix 3, both: $54,000 − $20,000 = $34,000, or $34,000 ÷ $1,008,000 = <b>3.37%</b>.",
+  "t": "Arreglo 3, los dos: US$54.000 − US$20.000 = US$34.000, o US$34.000 ÷ US$1.008.000 = <b>3,37 %</b>."
+ },
+ "b22c8833d40e": {
+  "en": "Past 95",
+  "t": "Más de 95"
+ },
+ "b63bc6bb0778": {
+  "en": "With {0}, the money runs out at <b>{1}</b>. {2}",
+  "t": "Con {0}, el dinero se acaba a los <b>{1}</b>. {2}"
+ },
+ "b77ef5f977ac": {
+  "en": "<b>A big medical bill.</b> One-off costs are easy to forget: cars, roofs, weddings, surgery.",
+  "t": "<b>Una cuenta médica grande.</b> Los costos de una sola vez son fáciles de olvidar: carros, techos, matrimonios, cirugías."
+ },
+ "b92628752347": {
+  "en": "Earning $20,000 a year part-time",
+  "t": "Ganar US$20.000 al año a medio tiempo"
+ },
+ "cd231e64162e": {
+  "en": "<b>A partner who is not on board</b> with the budget, the place or the date.",
+  "t": "<b>Una pareja que no está de acuerdo</b> con el presupuesto, el lugar o la fecha."
+ },
+ "d20a05aa2dd6": {
+  "en": "<b>One more year.</b> It works, but it is the most expensive fix: you pay for it with a year of your life. Decide your finish line in advance so “one more year” does not repeat forever.",
+  "t": "<b>Un año más.</b> Funciona, pero es el arreglo más caro: lo pagas con un año de tu vida. Decide tu meta de antemano para que “un año más” no se repita para siempre."
+ },
+ "d58381f7dc9e": {
+  "en": "Stocks fall 30% in year one",
+  "t": "Las acciones caen un 30 % el primer año"
+ },
+ "dd1f4abe6dc4": {
+  "en": "Keeping the same $60,000 is now $60,000 ÷ $1,008,000 = <b>5.95%</b> of the portfolio, well above a safe rate.",
+  "t": "Mantener los mismos US$60.000 ahora es US$60.000 ÷ US$1.008.000 = <b>5,95 %</b> del portafolio, muy por encima de una tasa segura."
+ },
+ "e3de5ab0ca4c": {
+  "en": "Off",
+  "t": "Apagado"
+ },
+ "e851bbdedc99": {
+  "en": "Keeping no cash buffer, so a crash forces you to sell stocks near the bottom.",
+  "t": "No tener colchón de efectivo, de modo que un desplome te obliga a vender acciones cerca del fondo."
+ },
+ "e88ae0519da6": {
+  "en": "Spending 10% less",
+  "t": "Gastar un 10 % menos"
+ },
+ "f21088df9b47": {
+  "en": "Plan to test",
+  "t": "Plan para probar"
+ },
+ "f4bf3f6665c7": {
+  "en": "Work {0} more year{1} and stop at {2}.",
+  "t": "Trabaja {0} año{1} más y para a los {2}."
+ },
+ "f94610968a9f": {
+  "en": "Treating one more year as free. It costs a year of your life; set a finish line before you start.",
+  "t": "Tratar un año más como algo gratis. Cuesta un año de tu vida; fija una meta antes de empezar."
  }
 }
