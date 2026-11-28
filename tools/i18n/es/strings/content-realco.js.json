@@ -11,6 +11,10 @@
   "en": "Gross profit minus operating expenses: the profit from the core business before interest and taxes.",
   "t": "La utilidad bruta menos los gastos operativos: la ganancia del negocio principal antes de intereses e impuestos."
  },
+ "11e28226218a": {
+  "en": "Working capital",
+  "t": "Capital de trabajo"
+ },
  "13e9a9ce086f": {
   "en": "Operating cash flow",
   "t": "Flujo de caja operativo"
@@ -38,6 +42,10 @@
  "20e338624cee": {
   "en": "Assets",
   "t": "Activos"
+ },
+ "21599891164b": {
+  "en": "Jun 27, 2026",
+  "t": "27 de jun. de 2026"
  },
  "2b1ab3e857d8": {
   "en": "Lockup",
@@ -83,6 +91,10 @@
   "en": "Operating income",
   "t": "Utilidad operativa"
  },
+ "3b13dbf43949": {
+  "en": "Sep 27, 2025",
+  "t": "27 de sep. de 2025"
+ },
  "3fab8b868a92": {
   "en": "9 months to Sep 2026",
   "t": "9 meses hasta sep. 2026"
@@ -102,6 +114,10 @@
  "476432a3e85a": {
   "en": "Apple",
   "t": "Apple"
+ },
+ "49bfe69b776d": {
+  "en": "Accumulated other comprehensive income",
+  "t": "Otro resultado integral acumulado"
  },
  "4a9afffc374b": {
   "en": "Other current liabilities",
@@ -191,6 +207,10 @@
   "en": "Operating margin",
   "t": "Margen operativo"
  },
+ "9bbcad9bec5c": {
+  "en": "Price to book",
+  "t": "Precio sobre valor en libros"
+ },
  "9be28f69804f": {
   "en": "Price to sales",
   "t": "Precio sobre ventas"
@@ -267,6 +287,10 @@
   "en": "Forward P/E",
   "t": "P/U futuro"
  },
+ "d13ac332f615": {
+  "en": "Sep 26, 2026",
+  "t": "26 de sep. de 2026"
+ },
  "d3a5d50dac3d": {
   "en": "Other assets",
   "t": "Otros activos"
@@ -310,6 +334,10 @@
  "e763d92c95b5": {
   "en": "Miss",
   "t": "Se queda corto"
+ },
+ "e7a3fdb2dc51": {
+  "en": "Buyback",
+  "t": "Recompra"
  },
  "e8571b18e52b": {
   "en": "Net cash",
