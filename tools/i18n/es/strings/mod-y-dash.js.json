@@ -1,18 +1,178 @@
 {
+ "01b911e61df4": {
+  "en": "Add cash, retirement and brokerage accounts, your home, a car. Rough values are fine.",
+  "t": "Agrega cuentas de efectivo, de retiro y de corretaje, tu vivienda, un carro. Los valores aproximados sirven."
+ },
+ "12961369d7c4": {
+  "en": "<span class=\"n\">03</span><b>Set your first goal</b><small>Emergency fund, FIRE number, a house.</small>",
+  "t": "<span class=\"n\">03</span><b>Fija tu primera meta</b><small>Fondo de emergencia, número FIRE, una vivienda.</small>"
+ },
  "12b3634cc802": {
   "en": "Educational rule of thumb, not personal advice.",
   "t": "Regla práctica educativa, no asesoría personal."
+ },
+ "18689969fb28": {
+  "en": "Tick a lesson done at the bottom of each page. Progress is {0}.",
+  "t": "Marca una lección como hecha al final de cada página. El progreso está {0}."
+ },
+ "1948bf2dfa8f": {
+  "en": "Tomorrow",
+  "t": "Mañana"
+ },
+ "20134dbeab42": {
+  "en": "This page tracks the things that buy your freedom: what you own, what you owe, the goals you are chasing and how you grow as an investor.{0}",
+  "t": "Esta página sigue las cosas que compran tu libertad: lo que tienes, lo que debes, las metas que persigues y cómo creces como inversionista.{0}"
+ },
+ "20f7a04763e3": {
+  "en": "Goals, net worth, household, investor profile and lessons in one place. Numbers change when you change them, never on their own.",
+  "t": "Metas, patrimonio neto, hogar, perfil de inversionista y lecciones en un solo lugar. Los números cambian cuando tú los cambias, nunca solos."
+ },
+ "2ce71fa4b79e": {
+  "en": " · estimate",
+  "t": " · estimado"
  },
  "2e02623966f9": {
   "en": "Continue",
   "t": "Seguir"
  },
+ "355723c86732": {
+  "en": "{0}<b>FIRE</b><i class=\"f\"></i><i></i><i class=\"g\"></i><i></i>",
+  "t": "{0}<b>FIRE</b><i class=\"f\"></i><i></i><i class=\"g\"></i><i></i>"
+ },
+ "3833bafa27fe": {
+  "en": "<a class=\"more\" href=\"#learn\">All lessons{0}</a>",
+  "t": "<a class=\"more\" href=\"#learn\">Todas las lecciones{0}</a>"
+ },
+ "4e1e3448f73a": {
+  "en": "The FiredBunny: a white bunny in orange sunglasses lounging beside rising candles",
+  "t": "El FiredBunny: un conejo blanco con gafas de sol naranjas descansando junto a velas que suben"
+ },
+ "527bfa261c7d": {
+  "en": "<a class=\"btn btn-p sm\" href=\"#assessment\">Take the self-assessment</a>{0}",
+  "t": "<a class=\"btn btn-p sm\" href=\"#assessment\">Haz la autoevaluación</a>{0}"
+ },
+ "55eb4547b857": {
+  "en": "<span class=\"n\">02</span><b>Add what you own</b><small>Accounts, home, cash. Debts too.</small>",
+  "t": "<span class=\"n\">02</span><b>Agrega lo que tienes</b><small>Cuentas, vivienda, efectivo. También las deudas.</small>"
+ },
+ "5dd157265168": {
+  "en": "Assumed yearly return after inflation for long-term goals",
+  "t": "Rentabilidad anual supuesta por encima de la inflación para las metas de largo plazo"
+ },
+ "5fa698569436": {
+  "en": "Key numbers",
+  "t": "Números clave"
+ },
+ "68022260f9f6": {
+  "en": "Start with the self-assessment. About 7 minutes of sliders gives you an investor profile, a FIRE number and goals you can track right here.",
+  "t": "Empieza con la autoevaluación. Cerca de 7 minutos de controles te dan un perfil de inversionista, un número FIRE y metas que puedes seguir aquí mismo."
+ },
+ "7181f139adc6": {
+  "en": "Each goal shows the monthly amount you need to hit it on time, in today's dollars. Long-term goals assume the yearly return after inflation you pick here.",
+  "t": "Cada meta muestra el monto mensual que necesitas para cumplirla a tiempo, en dólares de hoy. Las metas de largo plazo suponen la rentabilidad anual por encima de la inflación que escojas aquí."
+ },
+ "7cc02f0c4e25": {
+  "en": "No debts listed. If you have a card balance, student loan, car loan or mortgage, add it here.",
+  "t": "No hay deudas en la lista. Si tienes un saldo de tarjeta, un crédito estudiantil, un crédito de carro o una hipoteca, agrégalo aquí."
+ },
+ "82c62d7258b4": {
+  "en": "saved in this browser only",
+  "t": "guardado solo en este navegador"
+ },
+ "86a63d42ad16": {
+  "en": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Assumed return after inflation</span>",
+  "t": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Rentabilidad supuesta por encima de la inflación</span>"
+ },
+ "9b36dcc84f75": {
+  "en": "<a class=\"more\" href=\"#profile\">Edit on your profile{0}</a>",
+  "t": "<a class=\"more\" href=\"#profile\">Editar en tu perfil{0}</a>"
+ },
  "9ef61159cf5a": {
   "en": "FIRE planning",
   "t": "Planeación FIRE"
  },
+ "ad279b199f4f": {
+  "en": "<a class=\"btn btn-g sm\" href=\"#apps\">About the apps</a><a class=\"btn btn-g sm\" href=\"#settings\">Export my data</a>",
+  "t": "<a class=\"btn btn-g sm\" href=\"#apps\">Sobre las apps</a><a class=\"btn btn-g sm\" href=\"#settings\">Exportar mis datos</a>"
+ },
+ "adde77393f75": {
+  "en": "{0}Add {1}",
+  "t": "{0}Agregar {1}"
+ },
+ "b0571f133089": {
+  "en": "<a class=\"more\" href=\"#calendar\">Open the calendar{0}</a>",
+  "t": "<a class=\"more\" href=\"#calendar\">Abrir el calendario{0}</a>"
+ },
+ "b0753db37c51": {
+  "en": "{0}% / yr",
+  "t": "{0} % / año"
+ },
+ "b70fd5f5efb3": {
+  "en": "Take the self-assessment to meet your investor type: Steady, Detective, Surfer, Sprinter, Farmer or Freedom Bunny. Retake it every year and this panel shows how your risk and style shift as you learn.",
+  "t": "Haz la autoevaluación para conocer tu tipo de inversionista: Constante, Detective, Surfista, Velocista, Granjero o Conejo Libre. Vuelve a hacerla cada año y este panel muestra cómo cambian tu riesgo y tu estilo a medida que aprendes."
+ },
+ "b8b7a8f06827": {
+  "en": "<span>Start with</span>{0}",
+  "t": "<span>Empieza con</span>{0}"
+ },
+ "c3d8fe425115": {
+  "en": "Pay off card debt",
+  "t": "Pagar la deuda de tarjetas"
+ },
+ "c52401e341e4": {
+  "en": "Max a Roth IRA",
+  "t": "Llenar una Roth IRA"
+ },
  "c737d4187d81": {
   "en": "Mobile apps",
   "t": "Apps móviles"
+ },
+ "ca33ff1558a4": {
+  "en": "Portfolio (sample)",
+  "t": "Portafolio (ejemplo)"
+ },
+ "cf39d539ac0c": {
+  "en": "No goals yet. A goal with a date and a monthly amount tells you, every time you look, if you are on pace.",
+  "t": "Todavía no hay metas. Una meta con fecha y monto mensual te dice, cada vez que la miras, si vas a buen ritmo."
+ },
+ "d13118e22717": {
+  "en": "House down payment",
+  "t": "Cuota inicial de vivienda"
+ },
+ "d6d17687aca6": {
+  "en": "The FiredBunny apps for iPhone and Android are in development and will use this same profile: goals, net worth, lessons and your investor type. Until they land, export your data from Settings.",
+  "t": "Las apps de FiredBunny para iPhone y Android están en desarrollo y usarán este mismo perfil: metas, patrimonio neto, lecciones y tu tipo de inversionista. Mientras llegan, exporta tus datos desde Configuración."
+ },
+ "d725634e27c8": {
+  "en": "<a class=\"btn btn-g sm\" href=\"#profile\">{0}Add family members</a>",
+  "t": "<a class=\"btn btn-g sm\" href=\"#profile\">{0}Agregar familiares</a>"
+ },
+ "dac5648a88dd": {
+  "en": "{0}Add goal",
+  "t": "{0}Agregar meta"
+ },
+ "dd0499a60985": {
+  "en": "<a class=\"go\" href=\"#assessment\"><span class=\"n\">01 · 7 min</span><b>Take the self-assessment</b><small>Find your investor profile and risk level.</small></a>",
+  "t": "<a class=\"go\" href=\"#assessment\"><span class=\"n\">01 · 7 min</span><b>Haz la autoevaluación</b><small>Descubre tu perfil de inversionista y tu nivel de riesgo.</small></a>"
+ },
+ "ddef91fa0575": {
+  "en": "<a href=\"#signin\">Create a free account</a> to keep it on all your devices.",
+  "t": "<a href=\"#signin\">Crea una cuenta gratuita</a> para tenerlo en todos tus dispositivos."
+ },
+ "e34ea2c1c498": {
+  "en": "Add the people who share your money: a partner's income, kids you are saving for, a parent you help. Goals and net worth can then be split by person.",
+  "t": "Agrega a las personas con las que compartes el dinero: los ingresos de una pareja, los hijos para los que ahorras, un padre o madre al que ayudas. Así las metas y el patrimonio neto se pueden dividir por persona."
+ },
+ "e8e3bee5224f": {
+  "en": "an asset",
+  "t": "un activo"
+ },
+ "eaf210b99925": {
+  "en": "Edit an asset or debt and today's point on the chart updates. Record a day any time to mark it.",
+  "t": "Edita un activo o una deuda y el punto de hoy en el gráfico se actualiza. Registra un día cuando quieras para marcarlo."
+ },
+ "ef7a3504a471": {
+  "en": "<span class=\"dsh-chip acc\"><i class=\"dsh-dot\"></i>Saved in this browser only</span><span>Anyone using this browser can see it, so on a shared computer delete it from <a href=\"#settings\">Settings</a> when you're done. Export a file to move it.{0}{1}</span>",
+  "t": "<span class=\"dsh-chip acc\"><i class=\"dsh-dot\"></i>Guardado solo en este navegador</span><span>Cualquiera que use este navegador lo puede ver, así que en un computador compartido bórralo desde <a href=\"#settings\">Configuración</a> cuando termines. Exporta un archivo para moverlo.{0}{1}</span>"
  }
 }

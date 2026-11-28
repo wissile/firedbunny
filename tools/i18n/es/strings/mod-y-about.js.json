@@ -3,6 +3,10 @@
   "en": "Tools",
   "t": "Herramientas"
  },
+ "6403f2b7eb2a": {
+  "en": "New",
+  "t": "Nuevo"
+ },
  "a68eb230823a": {
   "en": "Playground",
   "t": "Práctica"
@@ -10,5 +14,9 @@
  "cf54f1b11b82": {
   "en": "Self-assessment",
   "t": "Autoevaluación"
+ },
+ "d87f47b47e4d": {
+  "en": "Dashboard",
+  "t": "Panel"
  }
 }
