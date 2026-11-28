@@ -1,0 +1,362 @@
+{
+ "00c3d37fbf91": {
+  "en": "Create my account",
+  "t": "Crear mi cuenta"
+ },
+ "0324c0a87f71": {
+  "en": "<a class=\"ulink\" href=\"#signin\">Sign in</a> to keep it on all your devices.",
+  "t": "<a class=\"ulink\" href=\"#signin\">Inicia sesión</a> para tenerlo en todos tus dispositivos."
+ },
+ "044b852f30b6": {
+  "en": "Show password",
+  "t": "Mostrar contraseña"
+ },
+ "050a11b9127b": {
+  "en": "<span>Income / yr</span>",
+  "t": "<span>Ingresos / año</span>"
+ },
+ "09259874fe8f": {
+  "en": "<span>Typical monthly spending</span>",
+  "t": "<span>Gasto mensual típico</span>"
+ },
+ "138ff2699430": {
+  "en": "<span>Birth year</span>",
+  "t": "<span>Año de nacimiento</span>"
+ },
+ "15d0e37637a6": {
+  "en": "Sign in on your phone, laptop or tablet and pick up where you left off.",
+  "t": "Inicia sesión en tu celular, portátil o tableta y sigue donde ibas."
+ },
+ "179359b39edb": {
+  "en": "Save changes",
+  "t": "Guardar cambios"
+ },
+ "19b20d228918": {
+  "en": "<span>Lessons done</span><b class=\"acc\">{0}</b>",
+  "t": "<span>Lecciones hechas</span><b class=\"acc\">{0}</b>"
+ },
+ "1adb1af97be3": {
+  "en": "Show weekly releases on the calendar",
+  "t": "Mostrar los datos semanales en el calendario"
+ },
+ "23d692f07a3f": {
+  "en": "Parent",
+  "t": "Padre o madre"
+ },
+ "29cbbd208fa1": {
+  "en": "You haven’t taken the self-assessment yet. It takes about 7 minutes, with sliders for goals, money, time, risk and temperament.",
+  "t": "Todavía no has hecho la autoevaluación. Toma cerca de 7 minutos, con controles para metas, dinero, tiempo, riesgo y temperamento."
+ },
+ "2e81d178f064": {
+  "en": "{0}<span>Usage stats: FiredBunny uses Google Analytics (through Google Tag Manager) to count visits and see which pages, lessons, tools and audio people use, so it can make better ones. It never sends your profile, goals, money figures or anything you type into the tools.</span>",
+  "t": "{0}<span>Estadísticas de uso: FiredBunny usa Google Analytics (a través de Google Tag Manager) para contar las visitas y ver qué páginas, lecciones, herramientas y audios usa la gente, para poder hacerlos mejores. Nunca envía tu perfil, tus metas, tus cifras de dinero ni nada de lo que escribes en las herramientas.</span>"
+ },
+ "2ec007286452": {
+  "en": "<span>Import a FiredBunny file</span>",
+  "t": "<span>Importar un archivo de FiredBunny</span>"
+ },
+ "321826332cb4": {
+  "en": "Create an account or sign in",
+  "t": "Crea una cuenta o inicia sesión"
+ },
+ "33026fa01ba2": {
+  "en": "<span>Assessments</span><b>{0}</b>",
+  "t": "<span>Evaluaciones</span><b>{0}</b>"
+ },
+ "34edca8d0258": {
+  "en": "<a class=\"acx-link\" href=\"#offline\">{0}<span><b>Offline &amp; app</b><small>Install the app, manage downloads and storage.</small></span></a>",
+  "t": "<a class=\"acx-link\" href=\"#offline\">{0}<span><b>Sin conexión y app</b><small>Instala la app, administra las descargas y el almacenamiento.</small></span></a>"
+ },
+ "36fff63ccbcd": {
+  "en": "Discard",
+  "t": "Descartar"
+ },
+ "3f79b3844a53": {
+  "en": "Permanently removes your profile, household, assets, debts, goals, net worth history, assessments and lesson progress{0}. Export first if you might want it back.",
+  "t": "Elimina para siempre tu perfil, hogar, activos, deudas, metas, historial del patrimonio neto, evaluaciones y progreso de las lecciones{0}. Exporta primero si de pronto los quieres recuperar."
+ },
+ "48480175d421": {
+  "en": "Your account stores your email address and what you save on FiredBunny, in FiredBunny’s database (hosted by Supabase). Other visitors can’t see it. Your password is handled by the sign-in service and is never stored in readable form. You can export everything or delete your account from <a class=\"ulink\" href=\"#settings\">Settings</a> at any time. Never enter passwords, account numbers or your Social Security number into your profile; FiredBunny never needs them.",
+  "t": "Tu cuenta guarda tu correo electrónico y lo que guardas en FiredBunny, en la base de datos de FiredBunny (alojada en Supabase). Los demás visitantes no lo pueden ver. Tu contraseña la maneja el servicio de inicio de sesión y nunca se guarda en forma legible. Puedes exportar todo o borrar tu cuenta desde <a class=\"ulink\" href=\"#settings\">Configuración</a> en cualquier momento. Nunca escribas contraseñas, números de cuenta ni tu número de documento de identidad en tu perfil; FiredBunny nunca los necesita."
+ },
+ "49402be6d2b2": {
+  "en": "Retire early, on time or never fully: your call.",
+  "t": "Retírate temprano, a tiempo o nunca del todo: tú decides."
+ },
+ "49a06f2fd36d": {
+  "en": "The FiredBunny mobile apps (wheel tracker, retirement runway and trader toolkit) are in development. {0} Until then, <b>Export</b> gives you everything in one file.",
+  "t": "Las apps móviles de FiredBunny (seguimiento de la rueda, pista hacia el retiro y caja de herramientas del trader) están en desarrollo. {0} Mientras tanto, <b>Exportar</b> te da todo en un solo archivo."
+ },
+ "4ea079e40e3c": {
+  "en": "<span class=\"acx-pill local\">{0}Saved in this browser</span>",
+  "t": "<span class=\"acx-pill local\">{0}Guardado en este navegador</span>"
+ },
+ "4f7a6ac4373d": {
+  "en": "Download everything as one file: profile, household, assets, debts, goals, net worth history, assessments and lesson progress. Import it on another device or browser to pick up where you left off.",
+  "t": "Descarga todo en un solo archivo: perfil, hogar, activos, deudas, metas, historial del patrimonio neto, evaluaciones y progreso de las lecciones. Impórtalo en otro dispositivo o navegador para seguir donde ibas."
+ },
+ "509f7e263dbb": {
+  "en": "<span>Born</span>",
+  "t": "<span>Nacimiento</span>"
+ },
+ "554393a215e4": {
+  "en": "Delete everything",
+  "t": "Borrar todo"
+ },
+ "5b7dcb92f37a": {
+  "en": "Sync, preferences, lesson progress, and full control over your data: export it, import it or delete it.",
+  "t": "Sincronización, preferencias, progreso de las lecciones y control total de tus datos: expórtalos, impórtalos o bórralos."
+ },
+ "633d150546d5": {
+  "en": "<span>Type DELETE to confirm</span>",
+  "t": "<span>Escribe DELETE para confirmar</span>"
+ },
+ "64c24fa93688": {
+  "en": "<a class=\"acx-link\" href=\"#apps\">{0}<span><b>See the apps</b><small>What’s coming, and what each one does.</small></span></a>",
+  "t": "<a class=\"acx-link\" href=\"#apps\">{0}<span><b>Mira las apps</b><small>Lo que viene, y qué hace cada una.</small></span></a>"
+ },
+ "65177904e22a": {
+  "en": "<span>What should we call you?</span>",
+  "t": "<span>¿Cómo te llamamos?</span>"
+ },
+ "65f1bf53978d": {
+  "en": "<span>Household</span><b data-acx=\"hh\">{0}</b>",
+  "t": "<span>Hogar</span><b data-acx=\"hh\">{0}</b>"
+ },
+ "67d933623bc9": {
+  "en": "<span>Household income</span><b data-acx=\"inc\"></b>",
+  "t": "<span>Ingresos del hogar</span><b data-acx=\"inc\"></b>"
+ },
+ "6842c74c4d51": {
+  "en": "Child",
+  "t": "Hijo o hija"
+ },
+ "6cf80571fd90": {
+  "en": "<span class=\"acx-pill local\">Coming soon</span>",
+  "t": "<span class=\"acx-pill local\">Muy pronto</span>"
+ },
+ "6eefdfe09f77": {
+  "en": "How saving works",
+  "t": "Cómo se guarda"
+ },
+ "741e56865dda": {
+  "en": "{0}<span>Never enter account numbers, logins or your Social Security number. FiredBunny only needs rough amounts.</span>",
+  "t": "{0}<span>Nunca escribas números de cuenta, contraseñas ni tu número de documento de identidad. FiredBunny solo necesita montos aproximados.</span>"
+ },
+ "751088be885b": {
+  "en": "+ Add a member",
+  "t": "+ Agregar a alguien"
+ },
+ "75282015e32e": {
+  "en": "{0}<span>As a guest, your data is saved in this browser only. Anyone using this browser can see it, so on a shared computer delete it here when you’re done.</span>",
+  "t": "{0}<span>Como invitado, tus datos se guardan solo en este navegador. Cualquiera que use este navegador los puede ver, así que en un computador compartido bórralos aquí cuando termines.</span>"
+ },
+ "75a7636267a8": {
+  "en": "<a class=\"btn btn-p sm\" href=\"#signin\">Sign in or create an account</a>",
+  "t": "<a class=\"btn btn-p sm\" href=\"#signin\">Inicia sesión o crea una cuenta</a>"
+ },
+ "7c3468a79c9d": {
+  "en": "Guest · saved in this browser",
+  "t": "Invitado · guardado en este navegador"
+ },
+ "8090cd4cc564": {
+  "en": "Free. Keeps your progress, plans and profile on every device.",
+  "t": "Gratis. Guarda tu progreso, tus planes y tu perfil en todos tus dispositivos."
+ },
+ "813049880b52": {
+  "en": "We’ll email you a link to confirm your address.",
+  "t": "Te enviaremos un enlace por correo para confirmar tu dirección."
+ },
+ "85575882a125": {
+  "en": "{0}<span>Lesson progress, quiz results and your self-assessment history</span>",
+  "t": "{0}<span>El progreso de las lecciones, los resultados de los quices y el historial de tu autoevaluación</span>"
+ },
+ "88c0c9a35626": {
+  "en": "<a class=\"acx-link\" href=\"#dashboard\">{0}<span><b>Dashboard</b><small>Goals, net worth and progress over time.</small></span></a>\n              <a class=\"acx-link\" href=\"#results\">{1}<span><b>Assessment results</b><small>Your investor profile and recommendations.</small></span></a>\n              <a class=\"acx-link\" href=\"#settings\">{2}<span><b>Settings</b><small>Sync, preferences, export and import.</small></span></a>",
+  "t": "<a class=\"acx-link\" href=\"#dashboard\">{0}<span><b>Panel</b><small>Metas, patrimonio neto y progreso en el tiempo.</small></span></a>\n              <a class=\"acx-link\" href=\"#results\">{1}<span><b>Resultados de la evaluación</b><small>Tu perfil de inversionista y recomendaciones.</small></span></a>\n              <a class=\"acx-link\" href=\"#settings\">{2}<span><b>Configuración</b><small>Sincronización, preferencias, exportar e importar.</small></span></a>"
+ },
+ "8a1657196ec9": {
+  "en": "<span>Target age to stop needing a paycheck</span>",
+  "t": "<span>Edad a la que quieres dejar de necesitar un sueldo</span>"
+ },
+ "8bd3c92c0258": {
+  "en": "{0}<span>Your trade journal, FIRE plan, spreadsheets and preferences</span>",
+  "t": "{0}<span>Tu diario de trading, tu plan FIRE, tus hojas de cálculo y tus preferencias</span>"
+ },
+ "8fb6afcaa754": {
+  "en": "Install FiredBunny on your phone or computer, and download lesson audio to listen without a connection.",
+  "t": "Instala FiredBunny en tu celular o computador, y descarga el audio de las lecciones para escucharlas sin conexión."
+ },
+ "915ad6aace01": {
+  "en": "<span>Relation</span>",
+  "t": "<span>Parentesco</span>"
+ },
+ "91da04530c0b": {
+  "en": "At least 8 characters. A few random words make a strong one.",
+  "t": "Por lo menos 8 caracteres. Unas cuantas palabras al azar hacen una contraseña fuerte."
+ },
+ "9357e0ad0671": {
+  "en": "Partner",
+  "t": "Pareja"
+ },
+ "9449336bd379": {
+  "en": "<span><b>Show weekly releases on the calendar</b><small>Jobless claims every Thursday and oil inventories every Wednesday.</small></span>",
+  "t": "<span><b>Mostrar los datos semanales en el calendario</b><small>Las solicitudes de subsidio por desempleo cada jueves y los inventarios de petróleo cada miércoles.</small></span>"
+ },
+ "963b72df9891": {
+  "en": "Add the people whose income or goals are part of your plan. Your dashboard uses this to total household income and to tag assets and debts by owner.",
+  "t": "Agrega a las personas cuyos ingresos o metas hacen parte de tu plan. Tu panel usa esto para sumar los ingresos del hogar y para marcar los activos y las deudas según su dueño."
+ },
+ "979613ed7680": {
+  "en": "You’re not signed in, so your data is saved in this browser only. Anyone using this browser can see it, so on a shared computer delete it below when you’re done. Create a free account to keep it on all your devices, or export a file to keep a copy.",
+  "t": "No has iniciado sesión, así que tus datos se guardan solo en este navegador. Cualquiera que use este navegador los puede ver, así que en un computador compartido bórralos abajo cuando termines. Crea una cuenta gratuita para tenerlos en todos tus dispositivos, o exporta un archivo para guardar una copia."
+ },
+ "99789fed2169": {
+  "en": "{0}<span>Signed in, your data is saved to your FiredBunny account, in FiredBunny’s database (hosted by Supabase), together with your email address. Other visitors can’t see it. Export it or delete your account here at any time.</span>",
+  "t": "{0}<span>Con la sesión iniciada, tus datos se guardan en tu cuenta de FiredBunny, en la base de datos de FiredBunny (alojada en Supabase), junto con tu correo electrónico. Los demás visitantes no los pueden ver. Expórtalos o borra tu cuenta aquí en cualquier momento.</span>"
+ },
+ "9d2631ab066d": {
+  "en": "<a class=\"btn btn-p sm\" href=\"#assessment\">Take the self-assessment {0}</a>",
+  "t": "<a class=\"btn btn-p sm\" href=\"#assessment\">Haz la autoevaluación {0}</a>"
+ },
+ "a2af9f2cba23": {
+  "en": "<span><b>Track the Lessons page opens on</b><small>Where “Continue” and the Lessons tab take you.</small></span>",
+  "t": "<span><b>Recorrido con el que abre la página de Lecciones</b><small>A dónde te llevan “Continuar” y la pestaña Lecciones.</small></span>"
+ },
+ "a689455643ff": {
+  "en": "<a class=\"acx-link\" href=\"#portfolio\">{0}<span><b>Portfolio</b><small>{1}</small></span></a>",
+  "t": "<a class=\"acx-link\" href=\"#portfolio\">{0}<span><b>Portafolio</b><small>{1}</small></span></a>"
+ },
+ "aaf374479756": {
+  "en": "Create account",
+  "t": "Crear cuenta"
+ },
+ "af93a7c4e248": {
+  "en": "{0}<span>Goals, net worth, household and your investor profile</span>",
+  "t": "{0}<span>Metas, patrimonio neto, hogar y tu perfil de inversionista</span>"
+ },
+ "b01e31fd3a6f": {
+  "en": "{0}Export my data (.json)",
+  "t": "{0}Exportar mis datos (.json)"
+ },
+ "b25b519b246a": {
+  "en": "Made-up sample data.",
+  "t": "Datos de ejemplo inventados."
+ },
+ "b29391a553e7": {
+  "en": "{0}<span>Feedback you send from the About page or the help chat goes to FiredBunny’s database (hosted by Supabase) for the person who runs the site to read: your message, its kind, the page, the time and your browser type, plus your email only if you give one, and your account id if you’re signed in. The help chat keeps its conversation in this tab only.</span>",
+  "t": "{0}<span>Los comentarios que envías desde la página Acerca de o el chat de ayuda van a la base de datos de FiredBunny (alojada en Supabase) para que los lea la persona que maneja el sitio: tu mensaje, su tipo, la página, la hora y el tipo de navegador, más tu correo solo si lo das, y el id de tu cuenta si iniciaste sesión. El chat de ayuda guarda su conversación solo en esta pestaña.</span>"
+ },
+ "b29959477614": {
+  "en": "e.g. salary",
+  "t": "p. ej., sueldo"
+ },
+ "b5b16c4faa72": {
+  "en": "FiredBunny, a relaxed bunny in orange sunglasses next to rising candles",
+  "t": "FiredBunny, un conejo relajado con gafas de sol naranjas junto a velas que suben"
+ },
+ "bbd1e39066fe": {
+  "en": "Helps size your FIRE number and emergency fund.",
+  "t": "Ayuda a calcular tu número FIRE y tu fondo de emergencia."
+ },
+ "bc5edf42990b": {
+  "en": "The basics the bunny uses to tailor your dashboard, goals and assessment. Fill in what you like; everything is optional.",
+  "t": "Lo básico que usa el conejo para ajustar tu panel, tus metas y tu evaluación. Llena lo que quieras; todo es opcional."
+ },
+ "bd0447639084": {
+  "en": "Used for retirement timelines.",
+  "t": "Se usa para los plazos del retiro."
+ },
+ "c1833c0b2c2a": {
+  "en": "Progress saves automatically as you mark lessons complete{0}.",
+  "t": "El progreso se guarda automáticamente a medida que marcas lecciones como completas{0}."
+ },
+ "c748e7e4b194": {
+  "en": "They will sign in with your FiredBunny account, so your goals, net worth and progress show up on your phone.",
+  "t": "Iniciarán sesión con tu cuenta de FiredBunny, así que tus metas, tu patrimonio neto y tu progreso aparecerán en tu celular."
+ },
+ "cb6189f06f47": {
+  "en": "Reset lesson progress",
+  "t": "Reiniciar el progreso de las lecciones"
+ },
+ "ce2bd99c4758": {
+  "en": "Nickname",
+  "t": "Apodo"
+ },
+ "ce99a1054bcb": {
+  "en": "<span>Note</span>",
+  "t": "<span>Nota</span>"
+ },
+ "cea2d99d764b": {
+  "en": "{0}Saved in this browser only. Anyone using this browser can see it, so on a shared computer delete it from <a class=\"ulink\" href=\"#settings\">Settings</a> when you’re done. Export a file to move it. <a class=\"ulink\" href=\"#signin\">{1}</a>",
+  "t": "{0}Guardado solo en este navegador. Cualquiera que use este navegador lo puede ver, así que en un computador compartido bórralo desde <a class=\"ulink\" href=\"#settings\">Configuración</a> cuando termines. Exporta un archivo para moverlo. <a class=\"ulink\" href=\"#signin\">{1}</a>"
+ },
+ "cf57812835f9": {
+  "en": "{0}<span>Delete everything any time with the button on this page.</span>",
+  "t": "{0}<span>Borra todo en cualquier momento con el botón de esta página.</span>"
+ },
+ "d174c87f007d": {
+  "en": "Shown on your dashboard.",
+  "t": "Se muestra en tu panel."
+ },
+ "d3326ca70d0c": {
+  "en": "{0}<span>The same data on every device where you sign in, and offline</span>",
+  "t": "{0}<span>Los mismos datos en cada dispositivo donde inicies sesión, y sin conexión</span>"
+ },
+ "dec9589f2dbb": {
+  "en": " from this browser",
+  "t": " de este navegador"
+ },
+ "e2968044c19a": {
+  "en": "Default track",
+  "t": "Recorrido predeterminado"
+ },
+ "e6197584ba6d": {
+  "en": "{0}<span>If you join the waitlist on the <a class=\"ulink\" href=\"#plans\">Plans</a> page, FiredBunny’s database keeps the extras you tick, any note and the time, with your account id if you’re signed in or the email you give if you’re not. That email is used only to tell you if the plan opens. Signed in, you can leave the list on that page, and deleting your account removes it; otherwise send a note to be taken off.</span>",
+  "t": "{0}<span>Si te unes a la lista de espera en la página de <a class=\"ulink\" href=\"#plans\">Planes</a>, la base de datos de FiredBunny guarda los extras que marques, cualquier nota y la hora, con el id de tu cuenta si iniciaste sesión o el correo que des si no. Ese correo se usa solo para avisarte si el plan abre. Con la sesión iniciada, puedes salir de la lista en esa página, y borrar tu cuenta la elimina; si no, envía una nota para que te saquen.</span>"
+ },
+ "ea678e3d93a6": {
+  "en": "<span>Name</span>",
+  "t": "<span>Nombre</span>"
+ },
+ "ede04aafe822": {
+  "en": "See a sample portfolio explained: allocation, concentration, taxes, options and income.",
+  "t": "Mira un portafolio de ejemplo explicado: asignación, concentración, impuestos, opciones e ingresos."
+ },
+ "f00e31ef0921": {
+  "en": "Create a free FiredBunny account to keep your lessons, plans and profile on every device. Or keep going as a guest: everything still saves in this browser.",
+  "t": "Crea una cuenta gratuita de FiredBunny para guardar tus lecciones, planes y perfil en todos tus dispositivos. O sigue como invitado: todo se sigue guardando en este navegador."
+ },
+ "f3214aa25db4": {
+  "en": "Export a copy once a month. It takes two seconds and it is the best insurance for your data, especially in guest mode.",
+  "t": "Exporta una copia una vez al mes. Toma dos segundos y es el mejor seguro para tus datos, sobre todo en modo invitado."
+ },
+ "f3fab2359cbb": {
+  "en": "<span>Email</span>",
+  "t": "<span>Correo electrónico</span>"
+ },
+ "f59aa6260da3": {
+  "en": "Saved in this browser",
+  "t": "Guardado en este navegador"
+ },
+ "f69dcdf886d2": {
+  "en": "<span><b>Show bunny tips</b><small>Short asides from the bunny on your dashboard and results.</small></span>",
+  "t": "<span><b>Mostrar consejos del conejo</b><small>Comentarios cortos del conejo en tu panel y tus resultados.</small></span>"
+ },
+ "f8f9fd198b8f": {
+  "en": "Your pages",
+  "t": "Tus páginas"
+ },
+ "face83ee3014": {
+  "en": "Guest",
+  "t": "Invitado"
+ },
+ "fbe2748f5958": {
+  "en": "Guest in this browser",
+  "t": "Invitado en este navegador"
+ },
+ "fd2f5232da24": {
+  "en": "Show bunny tips",
+  "t": "Mostrar consejos del conejo"
+ }
+}
