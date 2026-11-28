@@ -1,6 +1,246 @@
 {
+ "0b476493463c": {
+  "en": "Add a <b>trusted contact person</b> to your brokerage and retirement accounts, so the firm has someone to call if something looks wrong.",
+  "t": "Agrega una <b>persona de contacto de confianza</b> a tus cuentas de corretaje y de retiro, para que la firma tenga a quién llamar si algo se ve mal."
+ },
+ "0c8008de0b92": {
+  "en": "For people 60 and over, the National Elder Fraud Hotline is 1-833-FRAUD-11 (1-833-372-8311).",
+  "t": "Para personas de 60 años o más en EE. UU., la Línea Nacional contra el Fraude a Adultos Mayores es el 1-833-FRAUD-11 (1-833-372-8311)."
+ },
+ "0d1bc711538a": {
+  "en": "They say a branch employee is involved, so you must not tell anyone there, and you need to move $48,000 to a “safe account” today.",
+  "t": "Dice que un empleado de la sucursal está involucrado, así que no le puedes contar a nadie allá, y que tienes que pasar US$48.000 a una “cuenta segura” hoy mismo."
+ },
+ "0d35887e3367": {
+  "en": "You hang up and call the number on the back of your card. The bank confirms your account is fine and notes the attempt.",
+  "t": "Cuelgas y llamas al número del respaldo de tu tarjeta. El banco confirma que tu cuenta está bien y anota el intento."
+ },
+ "11577651ec03": {
+  "en": "Unexpected contact, pressure, secrecy and payments you cannot reverse mark nearly every scam.",
+  "t": "El contacto inesperado, la presión, el secreto y los pagos que no se pueden reversar marcan casi todas las estafas."
+ },
+ "115fa335a0c6": {
+  "en": "<b>Grandparent and family emergencies:</b> a panicked call, sometimes with an AI-cloned voice, asking for bail or hospital money.",
+  "t": "<b>Emergencias de nietos y familiares:</b> una llamada desesperada, a veces con una voz clonada con IA, pidiendo dinero para una fianza o un hospital."
+ },
+ "17079d0401aa": {
+  "en": "Real government agencies never demand gift cards, crypto or wire transfers.",
+  "t": "Las entidades del gobierno de verdad nunca exigen tarjetas de regalo, cripto ni transferencias internacionales."
+ },
+ "1d752038a07d": {
+  "en": "Call your bank or broker right away. Wires and transfers can sometimes be stopped if you act fast.",
+  "t": "Llama de inmediato a tu banco o bróker. A veces las transferencias se pueden frenar si actúas rápido."
+ },
+ "22cff60140cc": {
+  "en": "Change passwords, freeze your credit, and watch for “recovery” services that promise to get your money back for a fee. That is a second scam.",
+  "t": "Cambia las contraseñas, congela tu crédito y desconfía de los servicios de “recuperación” que prometen devolverte el dinero a cambio de una comisión. Esa es una segunda estafa."
+ },
+ "24eacf4ede41": {
+  "en": "<b>Payment you cannot reverse:</b> gift cards, crypto, wire transfers, cash handed to a courier, or a “safe account”.",
+  "t": "<b>Pagos que no puedes reversar:</b> tarjetas de regalo, cripto, transferencias internacionales, efectivo entregado a un mensajero o una “cuenta segura”."
+ },
+ "274e516eb12f": {
+  "en": "[[1|BANK FRAUD ALERT]]: Suspicious login blocked on your account.",
+  "t": "[[1|ALERTA DE FRAUDE BANCARIO]]: se bloqueó un inicio de sesión sospechoso en tu cuenta."
+ },
+ "2d211e0feffa": {
+  "en": "A free lock on your credit report at each bureau that stops new accounts being opened in your name until you lift it.",
+  "t": "Un bloqueo gratuito de tu reporte de crédito en cada agencia que impide abrir cuentas nuevas a tu nombre hasta que lo levantes."
+ },
+ "2e5231b12629": {
+  "en": "Hang up and call the number on the back of your card",
+  "t": "Colgar y llamar al número del respaldo de tu tarjeta"
+ },
+ "2fffe6fbfb58": {
+  "en": "Your phone shows your bank’s name. The caller says your account was hacked and reads the last four digits of your card to sound real.",
+  "t": "Tu celular muestra el nombre de tu banco. Quien llama dice que hackearon tu cuenta y te lee los últimos cuatro dígitos de tu tarjeta para sonar creíble."
+ },
+ "3192d9805073": {
+  "en": "Banks never ask you to move money to protect it. Calling back on a number you trust ends the scam.",
+  "t": "Los bancos nunca te piden mover dinero para protegerlo. Devolver la llamada a un número de confianza acaba con la estafa."
+ },
+ "32118d25890f": {
+  "en": "You freeze your credit at the three bureaus and add a trusted contact to your brokerage account. It takes about 20 minutes.",
+  "t": "Congelas tu crédito en las tres agencias y agregas un contacto de confianza a tu cuenta de corretaje. Toma unos 20 minutos."
+ },
+ "34a03e0405b1": {
+  "en": "Hang up, then contact the company yourself on a number or site you already know.",
+  "t": "Cuelga, y luego contacta tú mismo a la empresa en un número o sitio que ya conozcas."
+ },
+ "3e251741be17": {
+  "en": "Trusted contact person",
+  "t": "Persona de contacto de confianza"
+ },
+ "3e9e68a2f267": {
+  "en": "Phishing",
+  "t": "Phishing"
+ },
+ "3ec395688088": {
+  "en": "Staying quiet out of embarrassment. Fast reporting is the only chance to stop a transfer, and it helps protect others.",
+  "t": "Quedarse callado por vergüenza. Denunciar rápido es la única oportunidad de frenar una transferencia, y ayuda a proteger a otros."
+ },
+ "4181a2e3f094": {
+  "en": "Check any adviser or firm on FINRA BrokerCheck before you send money (see <a href=\"#l-broker\">choosing a broker</a>).",
+  "t": "Revisa a cualquier asesor o firma en FINRA BrokerCheck antes de mandar dinero (mira <a href=\"#l-broker\">cómo escoger un bróker</a>)."
+ },
+ "4d263a3432fe": {
+  "en": "If money moved, call your bank at once and report at ReportFraud.ftc.gov and ic3.gov.",
+  "t": "Si el dinero se movió, llama de inmediato a tu banco y, en EE. UU., denúncialo en ReportFraud.ftc.gov e ic3.gov."
+ },
+ "4d49064aaa2c": {
+  "en": "Americans reported <b>$15.9 billion</b> lost to fraud in 2025 to the Federal Trade Commission, up from about $12.5 billion in 2024. Investment scams caused the most damage, <b>$7.9 billion</b>, and impostor scams were the most common, with more than a million reports. The FBI’s Internet Crime Complaint Center counted <b>$20.9 billion</b> in reported losses, including <b>$7.7 billion</b> from people aged 60 and over. Savers and retirees are targets because they have money in accounts that can be moved quickly.",
+  "t": "En EE. UU., la gente le reportó a la Comisión Federal de Comercio (FTC) <b>US$15.900 millones</b> perdidos por fraude en 2025, frente a cerca de US$12.500 millones en 2024. Las estafas de inversión causaron el mayor daño, <b>US$7.900 millones</b>, y las estafas de impostores fueron las más comunes, con más de un millón de reportes. El Centro de Denuncias de Delitos en Internet del FBI contó <b>US$20.900 millones</b> en pérdidas reportadas, incluidos <b>US$7.700 millones</b> de personas de 60 años o más. Los ahorradores y los jubilados son objetivos porque tienen dinero en cuentas que se puede mover rápido."
+ },
+ "59f964390aaa": {
+  "en": "FTC consumer alert: Get a credit freeze",
+  "t": "Alerta al consumidor de la FTC: congela tu crédito (en inglés)"
+ },
+ "5c3fb1d27815": {
+  "en": "<b>Out of the blue:</b> a call, text, email, pop-up or new online friend you did not expect.",
+  "t": "<b>De la nada:</b> una llamada, un mensaje de texto, un correo, una ventana emergente o un nuevo amigo en línea que no esperabas."
+ },
+ "5c6f24efeceb": {
+  "en": "Thinking you are too careful to fall for it. Investment scams are slow, friendly and convincing, and they target smart, busy people.",
+  "t": "Creer que eres demasiado cuidadoso para caer. Las estafas de inversión son lentas, amables y convincentes, y apuntan a gente inteligente y ocupada."
+ },
+ "636fda2dfabc": {
+  "en": "Move it quickly; they already know your card number",
+  "t": "Moverlo rápido; ya saben el número de tu tarjeta"
+ },
+ "671946d68d24": {
+  "en": "Faking a caller ID, sender name or web address so a scam looks like it comes from someone you trust.",
+  "t": "Falsificar un identificador de llamadas, un nombre de remitente o una dirección web para que una estafa parezca venir de alguien en quien confías."
+ },
+ "6ad2b4df15a5": {
+  "en": "<b>Pressure:</b> a deadline, a threat of arrest or a locked account, or a once-only chance.",
+  "t": "<b>Presión:</b> un plazo, una amenaza de arresto o de cuenta bloqueada, o una oportunidad única."
+ },
+ "6e86cd3c8ce2": {
+  "en": "Ask them to email you the account details first",
+  "t": "Pedirles que primero te manden por correo los datos de la cuenta"
+ },
+ "7b8aee45b09f": {
+  "en": "It’s a scam",
+  "t": "Es una estafa"
+ },
+ "7e1fc9cddbc9": {
+  "en": "Use two-factor authentication, ideally an authenticator app, to protect your logins, and never read a one-time code to anyone.",
+  "t": "Usa la verificación en dos pasos, idealmente con una app de autenticación, para proteger tus inicios de sesión, y nunca le leas un código de un solo uso a nadie."
+ },
+ "824f152a3683": {
+  "en": "Paying a “tax” or “fee” to unlock a withdrawal from an app. Money that needs a fee to come out is already gone.",
+  "t": "Pagar un “impuesto” o una “comisión” para desbloquear un retiro de una app. El dinero que necesita una comisión para salir ya se perdió."
+ },
+ "901d2532a329": {
+  "en": "Verify now at [[2|secure-acct-verify.co]] or your account [[3|will be locked in 24 hours]].",
+  "t": "Verifica ya en [[2|secure-acct-verify.co]] o tu cuenta [[3|quedará bloqueada en 24 horas]]."
+ },
+ "91b65a305f94": {
+  "en": "<b>Phishing and smishing:</b> emails and texts that copy real companies to steal logins and one-time codes.",
+  "t": "<b>Phishing y smishing:</b> correos y mensajes de texto que copian empresas reales para robar contraseñas y códigos de un solo uso."
+ },
+ "95a50ad4898e": {
+  "en": "Agree on a family code word to unmask fake emergency calls from “relatives”.",
+  "t": "Acuerda una palabra clave familiar para desenmascarar las falsas llamadas de emergencia de “parientes”."
+ },
+ "980dee27abf6": {
+  "en": "Report it at ReportFraud.ftc.gov and to the FBI at ic3.gov. Use IdentityTheft.gov if your identity was stolen.",
+  "t": "En EE. UU., denúncialo en ReportFraud.ftc.gov y ante el FBI en ic3.gov. Usa IdentityTheft.gov si te robaron la identidad."
+ },
+ "9afd0b2a7ec9": {
+  "en": "Office for Victims of Crime: National Elder Fraud Hotline",
+  "t": "Office for Victims of Crime: Línea Nacional contra el Fraude a Adultos Mayores (en inglés)"
+ },
+ "9b684e2bf3fa": {
+  "en": "Looks safe",
+  "t": "Parece seguro"
+ },
+ "a6259a10254c": {
+  "en": "Trusting caller ID or a sender name. Both are easy to fake.",
+  "t": "Confiar en el identificador de llamadas o en el nombre del remitente. Los dos son fáciles de falsificar."
+ },
+ "a89fc5affd2b": {
+  "en": "<b>Freeze your credit</b> at Equifax, Experian and TransUnion. It is free and stops new accounts in your name; you can lift it when you apply for credit.",
+  "t": "<b>Congela tu crédito</b> en Equifax, Experian y TransUnion. En EE. UU. es gratis y frena la apertura de cuentas nuevas a tu nombre; lo puedes levantar cuando pidas crédito."
+ },
+ "ad7d125a6bfe": {
+  "en": "<b>Fake checks and overpayments:</b> you are sent too much and asked to send the difference back before the check bounces.",
+  "t": "<b>Cheques falsos y pagos de más:</b> te mandan de más y te piden devolver la diferencia antes de que el cheque rebote."
+ },
+ "ae214346fd08": {
+  "en": "<b>Investment and romance scams:</b> a friendly stranger, often after a “wrong number” text, introduces a trading app or crypto platform that shows fake profits. The ending is always a fee or “tax” to withdraw.",
+  "t": "<b>Estafas de inversión y románticas:</b> un desconocido amable, a menudo después de un mensaje de “número equivocado”, te presenta una app de trading o una plataforma de cripto que muestra ganancias falsas. El final siempre es una comisión o un “impuesto” para retirar."
+ },
+ "be4963b64a34": {
+  "en": "<b>Too good to be true:</b> high returns with no risk, or a fee you must pay before you can withdraw.",
+  "t": "<b>Demasiado bueno para ser cierto:</b> rentabilidades altas sin riesgo, o una comisión que tienes que pagar antes de poder retirar."
+ },
+ "c10af6692ced": {
+  "en": "Spoofing",
+  "t": "Suplantación (spoofing)"
+ },
+ "c9c25f2dc30f": {
+  "en": "Read it like it just arrived. Would you act on it?",
+  "t": "Léelo como si acabara de llegar. ¿Actuarías?"
+ },
+ "d5315896c62e": {
+  "en": "<b>Impostors:</b> fake bank fraud teams, IRS, Social Security, police or tech support. Caller ID can be faked to show a real name.",
+  "t": "<b>Impostores:</b> falsos equipos de fraude del banco, el IRS, el Seguro Social, la policía o el soporte técnico. El identificador de llamadas se puede falsificar para mostrar un nombre real."
+ },
+ "d651c4940c7b": {
+  "en": "Spot impostor calls, fake investments and romance scams before they reach your savings.",
+  "t": "Detecta las llamadas de impostores, las inversiones falsas y las estafas románticas antes de que lleguen a tus ahorros."
+ },
+ "ddb002135972": {
+  "en": "Scams that target savers",
+  "t": "Estafas que apuntan a los ahorradores"
+ },
+ "df2753e0b4d2": {
+  "en": "Read each message and decide: safe or scam. Then see the red flags, and what to do next.",
+  "t": "Lee cada mensaje y decide: seguro o estafa. Luego mira las señales de alerta y qué hacer después."
+ },
  "e3960a5d4fda": {
   "en": "Next message",
   "t": "Siguiente mensaje"
+ },
+ "e3eecadb4b22": {
+  "en": "The biggest losses come from people sending money themselves. Against investment and impostor scams, the defense is to hang up and verify through a number you look up yourself.",
+  "t": "Las mayores pérdidas vienen de gente que manda el dinero ella misma. Contra las estafas de inversión y de impostores, la defensa es colgar y verificar en un número que tú mismo busques."
+ },
+ "e501bb4e71d2": {
+  "en": "Every scam rushes you, isolates you and asks for money you cannot get back. Slow down and check on your own.",
+  "t": "Toda estafa te apura, te aísla y te pide dinero que no puedes recuperar. Bájale el ritmo y verifica por tu cuenta."
+ },
+ "e655352641f2": {
+  "en": "Hanging up and calling back on a number you trust beat the whole script, and the $48,000 never moved.",
+  "t": "Colgar y devolver la llamada a un número de confianza le ganó a todo el libreto, y los US$48.000 nunca se movieron."
+ },
+ "f078bbf53da5": {
+  "en": "Each tool below blocks one kind of attack. The biggest losses, from investment and impostor scams, happen when people send the money themselves, and no lock stops that. There the defense is a habit: hang up and verify through a number you look up yourself.",
+  "t": "Cada herramienta de abajo bloquea un tipo de ataque. Las mayores pérdidas, por estafas de inversión y de impostores, pasan cuando la gente misma manda el dinero, y ningún bloqueo frena eso. Ahí la defensa es un hábito: cuelga y verifica en un número que tú mismo busques."
+ },
+ "f2713a0ee6c0": {
+  "en": "Each tool has one job: a credit freeze stops new accounts in your name, two-factor authentication protects your logins, and a family code word beats fake-family calls.",
+  "t": "Cada herramienta tiene una tarea: congelar el crédito frena las cuentas nuevas a tu nombre, la verificación en dos pasos protege tus inicios de sesión y una palabra clave familiar le gana a las llamadas de falsos familiares."
+ },
+ "f50e0bbfc188": {
+  "en": "<b>Secrecy:</b> “do not tell your bank”, “do not tell Mom”.",
+  "t": "<b>Secreto:</b> “no le digas a tu banco”, “no le digas a mi mamá”."
+ },
+ "f896e1ff2832": {
+  "en": "Hang up and call back on a number you already trust: the back of your card, the app, or a site you type yourself.",
+  "t": "Cuelga y devuelve la llamada a un número en el que ya confíes: el del respaldo de tu tarjeta, el de la app o el de un sitio que escribas tú mismo."
+ },
+ "fabac9f80d7d": {
+  "en": "Messages that copy a real company to trick you into giving a login, code or payment. By text it is called smishing.",
+  "t": "Mensajes que copian a una empresa real para engañarte y que entregues una contraseña, un código o un pago. Por mensaje de texto se llama smishing."
+ },
+ "fd52ec3685e4": {
+  "en": "Someone your broker may call if it suspects fraud or cannot reach you. They cannot trade or log in, but the firm may share limited account information with them if it suspects exploitation or cannot reach you.",
+  "t": "Alguien a quien tu bróker puede llamar si sospecha un fraude o no logra contactarte. No puede operar ni iniciar sesión, pero la firma puede compartirle información limitada de la cuenta si sospecha explotación o no logra contactarte."
+ },
+ "fefb63305db1": {
+  "en": "Count the flags: unexpected call, pressure, secrecy, and moving money to protect it. Real banks never ask you to move money to keep it safe.",
+  "t": "Cuenta las señales: llamada inesperada, presión, secreto y mover dinero para protegerlo. Los bancos de verdad nunca te piden mover dinero para mantenerlo a salvo."
  }
 }
