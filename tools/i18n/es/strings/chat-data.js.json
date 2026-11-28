@@ -55,6 +55,10 @@
   "en": "Risk",
   "t": "Riesgo"
  },
+ "63399a7334c5": {
+  "en": "Correct an inaccuracy",
+  "t": "Corregir un error"
+ },
  "64716e652483": {
   "en": "Expense ratio",
   "t": "Gasto total del fondo"
@@ -70,6 +74,10 @@
  "7427cf697be1": {
   "en": "Glossary",
   "t": "Glosario"
+ },
+ "76d3c27407c3": {
+  "en": "About FiredBunny",
+  "t": "Acerca de FiredBunny"
  },
  "7aeba4cd15b1": {
   "en": "Budget",

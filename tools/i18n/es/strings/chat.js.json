@@ -1,7 +1,15 @@
 {
+ "002ff598115d": {
+  "en": "Question",
+  "t": "Pregunta"
+ },
  "188ecdea21f3": {
   "en": "Lesson",
   "t": "Lección"
+ },
+ "3207a5ad14d2": {
+  "en": "Something to improve",
+  "t": "Algo para mejorar"
  },
  "51dd91dc98a9": {
   "en": "Start over",
@@ -22,5 +30,9 @@
  "bbfa773e5a63": {
   "en": "Close",
   "t": "Cierre"
+ },
+ "bd69a4732fe1": {
+  "en": "Idea",
+  "t": "Idea"
  }
 }
