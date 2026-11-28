@@ -1,0 +1,41 @@
+{
+ "_about": "Runtime patterns for English pieces the code glues into translated text (src/i18n.js applies them to whole text nodes, anchored, first match wins). [regex source, replacement].",
+ "patterns": [
+  [
+   "Agregar a debt",
+   "Agregar una deuda"
+  ],
+  [
+   "El (.+) track",
+   "La ruta de $1"
+  ],
+  [
+   "(.+) track",
+   "Ruta de $1"
+  ],
+  [
+   "(.+) tools",
+   "Herramientas de $1"
+  ],
+  [
+   "Getting started",
+   "Primeros pasos"
+  ],
+  [
+   "Start here",
+   "Empieza aquí"
+  ],
+  [
+   "premium",
+   "prima"
+  ],
+  [
+   "(\\d+) of (\\d+) lessons saved",
+   "$1 de $2 lecciones guardadas"
+  ],
+  [
+   "([\\d.,]+) MB of ([\\d.,]+) MB",
+   "$1 MB de $2 MB"
+  ]
+ ]
+}

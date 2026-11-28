@@ -305,7 +305,7 @@
  },
  "a2af9f2cba23": {
   "en": "<span><b>Track the Lessons page opens on</b><small>Where “Continue” and the Lessons tab take you.</small></span>",
-  "t": "<span><b>Recorrido con el que abre la página de Lecciones</b><small>A dónde te llevan “Continuar” y la pestaña Lecciones.</small></span>"
+  "t": "<span><b>Ruta con la que abre la página de Lecciones</b><small>A dónde te llevan “Continuar” y la pestaña Lecciones.</small></span>"
  },
  "a689455643ff": {
   "en": "<a class=\"acx-link\" href=\"#portfolio\">{0}<span><b>Portfolio</b><small>{1}</small></span></a>",
@@ -425,7 +425,7 @@
  },
  "e2968044c19a": {
   "en": "Default track",
-  "t": "Recorrido predeterminado"
+  "t": "Ruta predeterminada"
  },
  "e6197584ba6d": {
   "en": "{0}<span>If you join the waitlist on the <a class=\"ulink\" href=\"#plans\">Plans</a> page, FiredBunny’s database keeps the extras you tick, any note and the time, with your account id if you’re signed in or the email you give if you’re not. That email is used only to tell you if the plan opens. Signed in, you can leave the list on that page, and deleting your account removes it; otherwise send a note to be taken off.</span>",
