@@ -2,5 +2,13 @@
  "04928533c75d": {
   "en": "Loan term",
   "t": "Plazo del préstamo"
+ },
+ "c78c7ddb84de": {
+  "en": "<span class=\"ctl-lab\">Federal tax bracket</span>{0}",
+  "t": "<span class=\"ctl-lab\">Franja del impuesto federal</span>{0}"
+ },
+ "e0205e231153": {
+  "en": "Federal bracket",
+  "t": "Franja federal"
  }
 }
