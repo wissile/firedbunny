@@ -1,0 +1,342 @@
+{
+ "0302e93a3181": {
+  "en": "A starting mix for a {0} profile. <span class=\"pill acc\">Educational rule of thumb</span>",
+  "t": "Una mezcla inicial para un perfil {0}. <span class=\"pill acc\">Regla práctica educativa</span>"
+ },
+ "03de5b46a1d1": {
+  "en": "Social Security and pensions are not counted. If you expect some, they will reduce what you need to withdraw once they start.",
+  "t": "El Seguro Social y las pensiones no se cuentan. Si esperas recibir algo, reducirá lo que necesitas retirar una vez empiece."
+ },
+ "05a78d98ed64": {
+  "en": "Hours you can really give to markets each week.",
+  "t": "Las horas que de verdad le puedes dedicar a los mercados cada semana."
+ },
+ "08c30c96c1fc": {
+  "en": "Seven quick sections with sliders and taps: goals, money, time, risk and temperament. You get your own bunny, your best-fit styles, a risk level, a starting mix and a learning path.",
+  "t": "Siete secciones rápidas con controles y toques: metas, dinero, tiempo, riesgo y temperamento. Recibes tu propio conejo, los estilos que mejor te quedan, un nivel de riesgo, una mezcla inicial y una ruta de aprendizaje."
+ },
+ "0f0e6cf2f5c2": {
+  "en": "Following your own rules, even when it is boring.",
+  "t": "Seguir tus propias reglas, incluso cuando es aburrido."
+ },
+ "11fd22e33004": {
+  "en": "Other debt",
+  "t": "Otras deudas"
+ },
+ "134e361b8841": {
+  "en": "Risk capacity: what your money can take",
+  "t": "Capacidad de riesgo: lo que tu dinero puede aguantar"
+ },
+ "14877e80cbce": {
+  "en": "Discipline",
+  "t": "Disciplina"
+ },
+ "176fb53af6f3": {
+  "en": "Built for growth",
+  "t": "Hecho para crecer"
+ },
+ "1cdd3f97c4a0": {
+  "en": "Dry powder and peace of mind.",
+  "t": "Pólvora seca y tranquilidad."
+ },
+ "1f4b4085a96c": {
+  "en": "Crypto slice",
+  "t": "Tajada de cripto"
+ },
+ "2b577be7fb1b": {
+  "en": "<b>High-interest debt: {0}.</b> Credit cards and personal loans usually charge 10% or more. At 10% APR or more, paying it off beats the stock market's long-run average. {1}",
+  "t": "<b>Deuda de interés alto: {0}.</b> Las tarjetas de crédito y los préstamos personales por lo general cobran un 10 % o más. Con una tasa anual del 10 % o más, pagarla le gana al promedio de largo plazo de la bolsa. {1}"
+ },
+ "2c1a697d7519": {
+  "en": "The shock absorber.",
+  "t": "El amortiguador."
+ },
+ "2ca41988dbd8": {
+  "en": "Small changes add up",
+  "t": "Los cambios pequeños suman"
+ },
+ "32006281665c": {
+  "en": "Patience",
+  "t": "Paciencia"
+ },
+ "34e759c8efb4": {
+  "en": "Calm under stress",
+  "t": "Calma bajo estrés"
+ },
+ "3ea4d1545482": {
+  "en": "{0}<span>Best fits: {1} and {2}</span>",
+  "t": "{0}<span>Lo que mejor te queda: {1} y {2}</span>"
+ },
+ "407628f6fcfe": {
+  "en": "on current pace",
+  "t": "al ritmo actual"
+ },
+ "41389dac1cba": {
+  "en": "How well each style fits you, from 0 to 100. Most people are a mix. Your top two are lit up.",
+  "t": "Qué tan bien te queda cada estilo, de 0 a 100. La mayoría de la gente es una mezcla. Tus dos primeros están iluminados."
+ },
+ "470529939ef5": {
+  "en": "Educational rule of thumb, not personal advice. The numbers come from your answers and simple rules.",
+  "t": "Regla práctica educativa, no asesoría personal. Los números salen de tus respuestas y de reglas sencillas."
+ },
+ "4e33e078b6e4": {
+  "en": "protect first",
+  "t": "primero proteger"
+ },
+ "4ec8fd36e8ed": {
+  "en": "Radar of your eight traits: ",
+  "t": "Radar de tus ocho rasgos: "
+ },
+ "50574d28caf5": {
+  "en": "Your FIRE number is the pot that could cover your spending for good, about 25 times a year of it. Here is the road from today.",
+  "t": "Tu número FIRE es la bolsa que podría cubrir tu gasto para siempre, cerca de 25 veces un año de gasto. Este es el camino desde hoy."
+ },
+ "52489f522b47": {
+  "en": "Your target is {0} months of spending{1}.{2}{3}",
+  "t": "Tu meta son {0} meses de gasto{1}.{2}{3}"
+ },
+ "54cc108b2a92": {
+  "en": "Projection from age {0} to {1}: {2} at age {3} on current saving, against a FIRE number of {4}",
+  "t": "Proyección de los {0} a los {1} años: {2} a los {3} con el ahorro actual, frente a un número FIRE de {4}"
+ },
+ "56fd26ac5f65": {
+  "en": "able, not keen",
+  "t": "puede, pero no le entusiasma"
+ },
+ "5825a220234d": {
+  "en": "About {0} of {1}. The growth engine.",
+  "t": "Cerca de {0} de {1}. El motor del crecimiento."
+ },
+ "5a7daa2fd7d4": {
+  "en": "<b>Included:</b> {0}. <b>Not included:</b> cash, home equity and other assets. {1}",
+  "t": "<b>Incluido:</b> {0}. <b>No incluido:</b> efectivo, patrimonio en la vivienda y otros activos. {1}"
+ },
+ "5bd8705da6a0": {
+  "en": "Analytical",
+  "t": "Analítico"
+ },
+ "5de64aff0962": {
+  "en": "Investments",
+  "t": "Inversiones"
+ },
+ "631c32b248ba": {
+  "en": "{0}<b>Sample result — take the assessment to see yours</b>",
+  "t": "{0}<b>Resultado de ejemplo: haz la evaluación para ver el tuyo</b>"
+ },
+ "679d6d1edd8a": {
+  "en": "{0}<small>% max</small>",
+  "t": "{0}<small>% máx.</small>"
+ },
+ "69fa129f0783": {
+  "en": "<b>Strongest: {0} ({1}).</b> {2}",
+  "t": "<b>Lo más fuerte: {0} ({1}).</b> {2}"
+ },
+ "6a6edbf6c74b": {
+  "en": "Your two scores are close, which makes a plan much easier to stick to when markets get loud.",
+  "t": "Tus dos puntajes están cerca, lo que hace mucho más fácil seguir un plan cuando los mercados se ponen ruidosos."
+ },
+ "6c58b9343f9e": {
+  "en": "<span><i class=\"sw-info\"></i>Current pace: {0} a month</span>{1}<span><i class=\"dash\"></i>FIRE number</span>",
+  "t": "<span><i class=\"sw-info\"></i>Ritmo actual: {0} al mes</span>{1}<span><i class=\"dash\"></i>Número FIRE</span>"
+ },
+ "728dc7f7be8e": {
+  "en": "<a class=\"btn btn-p\" href=\"#assessment\">Take the assessment{0}</a>",
+  "t": "<a class=\"btn btn-p\" href=\"#assessment\">Haz la evaluación{0}</a>"
+ },
+ "75b0a8a1b339": {
+  "en": "Eight things that shape how you invest, from 0 to 100. None is good or bad on its own.",
+  "t": "Ocho cosas que moldean cómo inviertes, de 0 a 100. Ninguna es buena o mala por sí sola."
+ },
+ "772f96285f0c": {
+  "en": "Your archetype",
+  "t": "Tu arquetipo"
+ },
+ "7dac03113233": {
+  "en": "<span><b>Core {0}%</b> broad funds you rarely touch</span><span><b>Satellite {1}%</b> active ideas</span>",
+  "t": "<span><b>Núcleo {0} %</b> fondos amplios que casi nunca tocas</span><span><b>Satélite {1} %</b> ideas activas</span>"
+ },
+ "818e45279fe6": {
+  "en": "<a class=\"btn yr-go\" href=\"#assessment\">Take the assessment{0}</a>",
+  "t": "<a class=\"btn yr-go\" href=\"#assessment\">Haz la evaluación{0}</a>"
+ },
+ "869ba1ecc3ce": {
+  "en": "Risk map: capacity {0}, willingness {1}, zone {2}",
+  "t": "Mapa de riesgo: capacidad {0}, disposición {1}, zona {2}"
+ },
+ "89b83ffbe01c": {
+  "en": "Learn it",
+  "t": "Apréndelo"
+ },
+ "8a9d2d08863e": {
+  "en": "Risk appetite",
+  "t": "Apetito por el riesgo"
+ },
+ "8dd3ec3d963a": {
+  "en": "Behind",
+  "t": "Atrasado"
+ },
+ "93b550b06303": {
+  "en": "Save hard, invest simply and buy your time back years early.",
+  "t": "Ahorra duro, invierte sencillo y recupera tu tiempo años antes."
+ },
+ "941f75a4c878": {
+  "en": "Play it safe",
+  "t": "Ve a la segura"
+ },
+ "98473f2221ee": {
+  "en": "Time available",
+  "t": "Tiempo disponible"
+ },
+ "99f2c2d92872": {
+  "en": "<a href=\"#tool-payoff\">Plan the payoff</a>",
+  "t": "<a href=\"#tool-payoff\">Planea cómo pagarla</a>"
+ },
+ "9eb6889e6727": {
+  "en": "<span class=\"pill yr-fl\">Sample</span>{0}",
+  "t": "<span class=\"pill yr-fl\">Ejemplo</span>{0}"
+ },
+ "a00fc1b54ef1": {
+  "en": "Risk score gauge: {0} out of 100, in the {1} band",
+  "t": "Medidor del puntaje de riesgo: {0} de 100, en la franja {1}"
+ },
+ "a014375223fa": {
+  "en": "Suggested allocation: {0}% stocks, {1}% bonds, {2}% cash",
+  "t": "Asignación sugerida: {0} % acciones, {1} % bonos, {2} % efectivo"
+ },
+ "a06903d68b6e": {
+  "en": "invested money (retirement accounts, brokerage, crypto) and what you save each month, growing about {0}% a year after inflation, in today's dollars",
+  "t": "el dinero invertido (cuentas de retiro, corretaje, cripto) y lo que ahorras cada mes, creciendo cerca de un {0} % al año por encima de la inflación, en dólares de hoy"
+ },
+ "a36a54af2128": {
+  "en": "What you own: cash {0}, investments {1}, home equity {2}, other {3}. Net worth {4}.",
+  "t": "Lo que tienes: efectivo {0}, inversiones {1}, patrimonio en la vivienda {2}, otros {3}. Patrimonio neto {4}."
+ },
+ "a73c76647741": {
+  "en": "This page showed a sample bunny. Yours could look very different. <a href=\"#assessment\">Take the assessment</a> and see who you are as an investor.",
+  "t": "Esta página mostró un conejo de ejemplo. El tuyo podría verse muy distinto. <a href=\"#assessment\">Haz la evaluación</a> y descubre quién eres como inversionista."
+ },
+ "ab4f97100e17": {
+  "en": "What to lean on, and what to keep an eye on.",
+  "t": "En qué apoyarte y qué vigilar."
+ },
+ "b11e528dbd3d": {
+  "en": "Take the assessment",
+  "t": "Haz la evaluación"
+ },
+ "b23bb8ac871f": {
+  "en": "<span><b>{0}</b> invested today</span><span><b>{1}%</b> of {2}</span>",
+  "t": "<span><b>{0}</b> invertidos hoy</span><span><b>{1} %</b> de {2}</span>"
+ },
+ "b26b713c5970": {
+  "en": "Small moves, in this order. Each one is a hop toward your goal.",
+  "t": "Movidas pequeñas, en este orden. Cada una es un salto hacia tu meta."
+ },
+ "b57d7a7ff39e": {
+  "en": "Save your result to your profile, retake it through the year and watch how you change.",
+  "t": "Guarda tu resultado en tu perfil, vuelve a hacerla durante el año y mira cómo cambias."
+ },
+ "b5dcd61d5118": {
+  "en": "Reached around {0}",
+  "t": "Se alcanza hacia los {0}"
+ },
+ "b600d49ae868": {
+  "en": "You are keen for risk but your cushion is thin. Build the emergency fund and clear costly debt first, then take bigger swings with a small slice.",
+  "t": "Te entusiasma el riesgo, pero tu colchón es delgado. Arma primero el fondo de emergencia y salda las deudas caras, y luego toma riesgos más grandes con una tajada pequeña."
+ },
+ "b8c52146c9f0": {
+  "en": "able and willing",
+  "t": "puede y quiere"
+ },
+ "c254a8212b67": {
+  "en": "Willingness",
+  "t": "Disposición"
+ },
+ "c4600d77622e": {
+  "en": "<span class=\"pill acc\">Next up</span>",
+  "t": "<span class=\"pill acc\">Lo siguiente</span>"
+ },
+ "c9d449a95060": {
+  "en": "Options wheel",
+  "t": "Rueda de opciones"
+ },
+ "c9e6aaebf82f": {
+  "en": "Real markets move in bumps, not lines. Educational estimate, not a promise.",
+  "t": "Los mercados reales se mueven a saltos, no en línea recta. Estimado educativo, no una promesa."
+ },
+ "ca8b284f4d92": {
+  "en": "The satellite is where value picks, swing trades or the wheel live. If it goes badly, the core still carries your future.",
+  "t": "El satélite es donde viven las apuestas de valor, el swing trading o la rueda. Si sale mal, el núcleo igual carga tu futuro."
+ },
+ "ccbdb255c2b4": {
+  "en": "Risk capacity is what your money can take. Willingness is what your nerves can take. A plan that lasts respects both.",
+  "t": "La capacidad de riesgo es lo que tu dinero puede aguantar. La disposición es lo que aguantan tus nervios. Un plan que dura respeta las dos."
+ },
+ "cd8e7ddc7f7d": {
+  "en": "Up to {0}",
+  "t": "Hasta {0}"
+ },
+ "cd9f27eced5e": {
+  "en": "<span><i class=\"sw-up\"></i>Needed: {0} a month</span>",
+  "t": "<span><i class=\"sw-up\"></i>Necesario: {0} al mes</span>"
+ },
+ "cf7888ec0162": {
+  "en": "Broad index funds, automatic monthly buys and the patience to leave them alone.",
+  "t": "Fondos indexados amplios, compras automáticas cada mes y la paciencia para no tocarlos."
+ },
+ "d2a1adba6169": {
+  "en": "Risk bands",
+  "t": "Franjas de riesgo"
+ },
+ "dd404d1d87fc": {
+  "en": "Hands-on",
+  "t": "Práctico"
+ },
+ "dd521af2944c": {
+  "en": "Suggested mix",
+  "t": "Mezcla sugerida"
+ },
+ "df0e2c044fc3": {
+  "en": "Your investor profile",
+  "t": "Tu perfil de inversionista"
+ },
+ "df14640a4059": {
+  "en": "Play with your own numbers. Nothing is saved unless you choose to.",
+  "t": "Juega con tus propios números. No se guarda nada a menos que lo escojas."
+ },
+ "e264e2a61bd2": {
+  "en": "keen, thin cushion",
+  "t": "le entusiasma, colchón delgado"
+ },
+ "e32065db8d34": {
+  "en": "A blend works well: a core you rarely touch, plus a small satellite for the style you enjoy.{0}",
+  "t": "Una combinación funciona bien: un núcleo que casi nunca tocas, más un satélite pequeño para el estilo que disfrutas.{0}"
+ },
+ "e431fbf15c05": {
+  "en": "Lessons picked for you, in a sensible order. Your progress is saved as you go.",
+  "t": "Lecciones escogidas para ti, en un orden sensato. Tu progreso se guarda a medida que avanzas."
+ },
+ "edaea4c5c633": {
+  "en": "You save {0} now",
+  "t": "Hoy ahorras {0}"
+ },
+ "f203e2f137f9": {
+  "en": "<b>Room to grow: {0} ({1}).</b> {2}",
+  "t": "<b>Espacio para crecer: {0} ({1}).</b> {2}"
+ },
+ "f58f056f7d2c": {
+  "en": "What you own and what you owe, from your answers.",
+  "t": "Lo que tienes y lo que debes, según tus respuestas."
+ },
+ "f61b67ccd5b3": {
+  "en": "12+ months",
+  "t": "12+ meses"
+ },
+ "f6c80b8e7e63": {
+  "en": "About {0} more in cash gets you there.",
+  "t": "Te faltan cerca de {0} más en efectivo para llegar."
+ },
+ "f733f060146c": {
+  "en": "This is a sample so you can see what you get. Take the assessment to see yours. It only takes a few minutes.",
+  "t": "Esto es un ejemplo para que veas lo que recibes. Haz la evaluación para ver el tuyo. Solo toma unos minutos."
+ }
+}
