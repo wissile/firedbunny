@@ -1,7 +1,31 @@
 {
+ "06905ecdf491": {
+  "en": "Headlines and analysts focus on YoY growth. A sudden speed-up or slowdown in YoY growth often moves the stock.",
+  "t": "Los titulares y los analistas se fijan en el crecimiento año contra año. Una aceleración o desaceleración repentina de ese crecimiento a menudo mueve la acción."
+ },
+ "20572e455ac3": {
+  "en": "Revenue above or below what analysts expected is one of the first things traders react to in the minutes after a report.",
+  "t": "Unos ingresos por encima o por debajo de lo que esperaban los analistas son una de las primeras cosas a las que reaccionan los traders en los minutos posteriores a un informe."
+ },
+ "303f150e0c0f": {
+  "en": ", {0} from a year ago",
+  "t": ", {0} frente a hace un año"
+ },
+ "31dda73b2be2": {
+  "en": "Sales {0} YoY{1} in the {2}.",
+  "t": "Ventas {0} año contra año{1} en el {2}."
+ },
+ "331fe346816d": {
+  "en": "GAAP is the official US rulebook for counting revenue, costs and profit. Every number on this page is GAAP, taken from the company’s filings with the SEC. Non-GAAP (or “adjusted”) figures are the company’s own versions that leave out some costs, such as stock-based pay or one-time charges.",
+  "t": "Los GAAP son el reglamento oficial de EE. UU. para contar ingresos, costos y utilidades. Cada número de esta página es GAAP, tomado de los documentos que la empresa presenta ante la SEC. Las cifras no GAAP (o “ajustadas”) son las versiones propias de la empresa que dejan por fuera algunos costos, como el pago en acciones o los cargos de una sola vez."
+ },
  "33f336075568": {
   "en": "<span class=\"ern-lk\">Popular</span>{0}",
   "t": "<span class=\"ern-lk\">Populares</span>{0}"
+ },
+ "35fcaf4bcad7": {
+  "en": "Patterns through the year",
+  "t": "Patrones a lo largo del año"
  },
  "36159349f351": {
   "en": "Fiscal quarter",
@@ -15,6 +39,18 @@
   "en": "Open as a full-page tool",
   "t": "Abrir como herramienta de página completa"
  },
+ "3ce43aeff18b": {
+  "en": "Each report swaps a quarter from a year ago for the new one, so the TTM numbers, and the P/E, shift after every report.",
+  "t": "Cada informe cambia un trimestre de hace un año por el nuevo, así que los números TTM, y el P/U, se mueven después de cada informe."
+ },
+ "3cfbcc78b9b9": {
+  "en": "GAAP numbers follow the same rules at every US company and the yearly ones are audited, so you can compare them. Adjusted numbers can help you see the core business, but management decides what to leave out.",
+  "t": "Los números GAAP siguen las mismas reglas en todas las empresas de EE. UU. y los anuales están auditados, así que los puedes comparar. Los números ajustados pueden ayudarte a ver el negocio principal, pero la gerencia decide qué dejar por fuera."
+ },
+ "3d87ba6115d4": {
+  "en": "Analysts’ estimates already include the season, so traders compare results with those estimates and with the same quarter last year.",
+  "t": "Los estimados de los analistas ya incluyen la temporada, así que los traders comparan los resultados con esos estimados y con el mismo trimestre del año pasado."
+ },
  "3ddd7b8f6ecb": {
   "en": "Search any US stock and see its latest earnings explained in plain words, with charts that show whether the business is improving or getting worse.",
   "t": "Busca cualquier acción de EE. UU. y mira sus últimos resultados explicados en palabras sencillas, con gráficos que muestran si el negocio está mejorando o empeorando."
@@ -26,6 +62,10 @@
  "420c81e0e893": {
   "en": "about the same as",
   "t": "más o menos igual que"
+ },
+ "428389dde051": {
+  "en": "The last four quarters added together: a rolling one-year total that updates every quarter.",
+  "t": "Los últimos cuatro trimestres sumados: un total móvil de un año que se actualiza cada trimestre."
  },
  "47b383d82810": {
   "en": "All the money customers paid for what the company delivered in the period, before any costs.",
@@ -47,9 +87,29 @@
   "en": "Look up",
   "t": "Buscar"
  },
+ "6fd6d0027fdf": {
+  "en": "GAAP = Generally Accepted Accounting Principles",
+  "t": "GAAP = Principios de Contabilidad Generalmente Aceptados"
+ },
+ "715efffee8b3": {
+  "en": "YoY compares a quarter with the same quarter a year earlier. QoQ compares it with the quarter just before.",
+  "t": "Año contra año compara un trimestre con el mismo trimestre de un año antes. Trimestre contra trimestre lo compara con el trimestre inmediatamente anterior."
+ },
+ "721bc6f3aac9": {
+  "en": "and {0} QoQ",
+  "t": "y {0} trimestre contra trimestre"
+ },
  "7a1994999d18": {
   "en": "Company",
   "t": "Empresa"
+ },
+ "8227803903e1": {
+  "en": "Seasonality",
+  "t": "Estacionalidad"
+ },
+ "82c8c98d64b3": {
+  "en": "Year over year vs quarter over quarter",
+  "t": "Año contra año frente a trimestre contra trimestre"
  },
  "84d5b1cce853": {
   "en": "Diluted shares",
@@ -63,9 +123,17 @@
   "en": "Search a stock: AAPL, MSFT, NVDA…",
   "t": "Busca una acción: AAPL, MSFT, NVDA…"
  },
+ "962262143a8d": {
+  "en": "Many businesses are seasonal: a toy maker sells most in the holiday quarter. Comparing December with September would look like a boom, and March with December like a crash. YoY compares like with like.",
+  "t": "Muchos negocios son de temporada: un fabricante de juguetes vende la mayor parte en el trimestre de fin de año. Comparar diciembre con septiembre parecería una bonanza, y marzo con diciembre un desplome. Año contra año compara cosas comparables."
+ },
  "997e40b0ef08": {
   "en": "Search a company and see its latest quarter in plain words: is the business improving or getting worse, what each number means, and why it matters for the stock now and for an owner 10 years from now.",
   "t": "Busca una empresa y mira su último trimestre en palabras sencillas: si el negocio está mejorando o empeorando, qué significa cada número y por qué importa para la acción hoy y para un dueño dentro de 10 años."
+ },
+ "9e77cba38cdf": {
+  "en": "Hoppy’s $10,000 this June vs $8,000 last June is +25% YoY. Comparing with a slow, rainy May would exaggerate it.",
+  "t": "Los US$10.000 de Hoppy de este junio frente a los US$8.000 del junio pasado son +25 % año contra año. Comparar con un mayo lento y lluvioso lo exageraría."
  },
  "9f7ed32a201b": {
   "en": "The ",
@@ -75,6 +143,14 @@
   "en": "Earnings lookup",
   "t": "Consulta de resultados"
  },
+ "a69e66757022": {
+  "en": "Headlines and analyst estimates usually use adjusted EPS, so the first move after a report often follows the adjusted number compared with what analysts expected.",
+  "t": "Los titulares y los estimados de los analistas por lo general usan la UPA ajustada, así que el primer movimiento después de un informe a menudo sigue al número ajustado comparado con lo que esperaban los analistas."
+ },
+ "acb601f456f8": {
+  "en": "Over 10 years, owners keep what GAAP profit and cash flow say. If adjusted profit is always far above GAAP profit, real costs are being left out of the story.",
+  "t": "A lo largo de 10 años, los dueños se quedan con lo que dicen la utilidad GAAP y el flujo de caja. Si la utilidad ajustada siempre está muy por encima de la GAAP, se están dejando costos reales por fuera de la historia."
+ },
  "ad073d6c8c75": {
   "en": "Earnings words in plain English",
   "t": "Las palabras de los resultados en lenguaje sencillo"
@@ -83,13 +159,57 @@
   "en": " vs a year ago",
   "t": " frente a hace un año"
  },
+ "ada9437b5e02": {
+  "en": "A business can only grow profit for so long without growing sales. Steady revenue growth is the base of long-term compounding.",
+  "t": "Un negocio solo puede crecer en utilidades por un tiempo sin crecer en ventas. Un crecimiento constante de los ingresos es la base del interés compuesto de largo plazo."
+ },
+ "b4fe38f31245": {
+  "en": "It is why the year-ago quarter is the fair comparison, and why one quarter is not the whole year.",
+  "t": "Por eso el trimestre de hace un año es la comparación justa, y por eso un trimestre no es todo el año."
+ },
+ "b9baafc0fce1": {
+  "en": "YoY vs QoQ",
+  "t": "Anual frente a trimestral"
+ },
+ "b9bbf2d07afd": {
+  "en": "Seasons cancel out over a year. Look at the 12-month (TTM) and yearly totals for the long view.",
+  "t": "Las temporadas se compensan a lo largo de un año. Mira los totales de 12 meses (TTM) y los anuales para la visión larga."
+ },
  "ba5221f8cd01": {
   "en": "Buybacks",
   "t": "Recompras"
  },
+ "bbb06c20c3f8": {
+  "en": "GAAP vs non-GAAP",
+  "t": "GAAP frente a no GAAP"
+ },
+ "cc71dc89f5e9": {
+  "en": "Hoppy’s cart sells more on sunny summer days than in a rainy spring.",
+  "t": "El carrito de Hoppy vende más en los días soleados de verano que en una primavera lluviosa."
+ },
+ "cd18ffd5432b": {
+  "en": "For a long-term owner, the trend in YoY growth over many quarters says more than any single number.",
+  "t": "Para un dueño de largo plazo, la tendencia del crecimiento año contra año a lo largo de muchos trimestres dice más que cualquier número aislado."
+ },
+ "ceb363f6a9f4": {
+  "en": "Leaving out the $200 of cart-loan interest would make Hoppy’s June profit look $200 bigger before tax. The interest is still paid.",
+  "t": "Dejar por fuera los US$200 de intereses del préstamo del carrito haría que la utilidad de junio de Hoppy se viera US$200 más grande antes de impuestos. Los intereses igual se pagan."
+ },
+ "cf1d573b1f53": {
+  "en": "It smooths out the seasons and gives a full-year view without waiting for the annual report. The P/E and FCF yield on this page use TTM numbers.",
+  "t": "Suaviza las temporadas y da una visión del año completo sin esperar el informe anual. El P/U y el rendimiento del FCL de esta página usan números TTM."
+ },
  "d2436db07f98": {
   "en": "Type a ticker or a company name above. You will get the latest quarter in plain words: a report card, charts that show whether the business is improving, and what every number means.",
   "t": "Escribe arriba un ticker o el nombre de una empresa. Recibirás el último trimestre en palabras sencillas: un boletín de calificaciones, gráficos que muestran si el negocio está mejorando y qué significa cada número."
+ },
+ "d25b8e3006bd": {
+  "en": "Every dollar of profit starts as a dollar of sales. Growing revenue means more customers, higher prices or new products.",
+  "t": "Cada dólar de utilidad empieza como un dólar de ventas. Que crezcan los ingresos significa más clientes, precios más altos o productos nuevos."
+ },
+ "d3f38bb32737": {
+  "en": "Sales, the top line",
+  "t": "Ventas, la línea superior"
  },
  "dc316d294e30": {
   "en": "The bottom line",
@@ -98,5 +218,13 @@
  "f02eece1c7ed": {
   "en": "Listen: Apple’s earnings call, explained",
   "t": "Escucha: la llamada de resultados de Apple, explicada"
+ },
+ "f30854b14455": {
+  "en": "{0} in the {1}{2}. Over the last 12 months: {3}.",
+  "t": "{0} en el {1}{2}. En los últimos 12 meses: {3}."
+ },
+ "f8b9f27a2007": {
+  "en": "A regular pattern through the year: retailers sell most around the holidays, travel peaks in summer, some software sells most in the last quarter of the year.",
+  "t": "Un patrón regular a lo largo del año: los minoristas venden más cerca de las festividades, los viajes llegan a su pico en verano, algunos programas se venden más en el último trimestre del año."
  }
 }

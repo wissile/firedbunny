@@ -50,5 +50,9 @@
  "e151d80ece70": {
   "en": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Card's foreign transaction fee</span></span>{0}",
   "t": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Comisión de la tarjeta por transacciones en el exterior</span></span>{0}"
+ },
+ "ff4fc0276e96": {
+  "en": "Profile",
+  "t": "Perfil"
  }
 }

@@ -39,9 +39,17 @@
   "en": "A stock price reflects what investors expect a company to earn and the interest rate they use to value those earnings. A headline matters for stocks only if it changes one of those. Fear arrives first: oil, gold and the VIX “fear gauge” jump, investors buy Treasuries and dollars, and stocks dip. Traders call this <b>risk-off</b>. Then the real question takes over: how long will it last, and what will it cost the economy?",
   "t": "El precio de una acción refleja lo que los inversionistas esperan que gane una empresa y la tasa de interés que usan para valorar esas utilidades. Un titular importa para las acciones solo si cambia una de esas dos cosas. Primero llega el miedo: el petróleo, el oro y el VIX, el “medidor del miedo”, saltan, los inversionistas compran bonos del Tesoro y dólares, y las acciones bajan. Los traders llaman a esto <b>aversión al riesgo</b> (risk-off). Luego manda la pregunta de fondo: ¿cuánto va a durar y cuánto le va a costar a la economía?"
  },
+ "0beb8c34592a": {
+  "en": "Your $100,000",
+  "t": "Tus US$100.000"
+ },
  "0ece1cbd46c2": {
   "en": "A written plan turned a frightening week into a $2,400 paper loss and no rushed decisions. Leverage on the same stocks would have roughly tripled the loss.",
   "t": "Un plan escrito convirtió una semana aterradora en una pérdida en el papel de US$2.400 y cero decisiones apuradas. El apalancamiento sobre las mismas acciones habría triplicado, más o menos, la pérdida."
+ },
+ "0f53a935eef7": {
+  "en": "Energy and defense",
+  "t": "Energía y defensa"
  },
  "0f6d67d559f3": {
   "en": "Trading Economics: US Dollar Index (October 2026)",
@@ -50,6 +58,10 @@
  "0fac62a331eb": {
   "en": "Traders: cut position size or stand aside when headline risk is high, and use stop losses.",
   "t": "Traders: reduzcan el tamaño de la posición o quédense por fuera cuando el riesgo de titulares es alto, y usen stop loss."
+ },
+ "11a36b35cd0b": {
+  "en": "How sanctions work",
+  "t": "Cómo funcionan las sanciones"
  },
  "145d0683f240": {
   "en": "Markets fall fast on frightening news and usually recover within weeks. The exceptions are shocks that change inflation, interest rates or profits for years.",
@@ -66,6 +78,10 @@
  "172fb983aac3": {
   "en": "Mark known risk dates (elections, deadlines, central bank meetings) in the <a href=\"#calendar\">calendar</a>.",
   "t": "Marca las fechas de riesgo conocidas (elecciones, plazos, reuniones de bancos centrales) en el <a href=\"#calendar\">calendario</a>."
+ },
+ "17cac1f06c70": {
+  "en": "Strong dollar hurts",
+  "t": "El dólar fuerte perjudica"
  },
  "1822ba10d87a": {
   "en": "Gold rose about 67% in 2025.",
@@ -99,9 +115,17 @@
   "en": "Made-up numbers. On a Monday, fighting breaks out near a major oil route.",
   "t": "Números inventados. Un lunes estallan combates cerca de una ruta petrolera importante."
  },
+ "1f7bb93c6569": {
+  "en": "Your international fund",
+  "t": "Tu fondo internacional"
+ },
  "20d03a13a239": {
   "en": "1.08 ÷ 1.10 − 1 ≈ −1.8%: the stronger dollar more than wiped out the local gain.",
   "t": "1,08 ÷ 1,10 − 1 ≈ −1,8 %: el dólar más fuerte borró de sobra la ganancia local."
+ },
+ "2176713002ef": {
+  "en": "A strong dollar: who wins and who loses",
+  "t": "Un dólar fuerte: quién gana y quién pierde"
  },
  "2466facf48df": {
   "en": "Have the plan before the headline: cash buffer, rebalancing rules, smaller size, no leverage on news.",
@@ -127,6 +151,14 @@
   "en": "<b>Fear.</b> In a global panic, investors and companies want dollars and Treasuries, the world’s main safe haven. See <a href=\"#l-geopolitics\">tension and war</a>.",
   "t": "<b>Miedo.</b> En un pánico global, los inversionistas y las empresas quieren dólares y bonos del Tesoro, el principal refugio del mundo. Mira <a href=\"#l-geopolitics\">tensiones y guerras</a>."
  },
+ "2f6ac6ec71b1": {
+  "en": "Panic-sell at the low",
+  "t": "Vender en pánico en el mínimo"
+ },
+ "30bbcb685f8d": {
+  "en": "$100 of foreign sales become",
+  "t": "US$100 de ventas en el exterior se vuelven"
+ },
  "317695c146da": {
   "en": "NPR: why the dollar fell over 9% in 2025",
   "t": "NPR: por qué el dólar cayó más del 9 % en 2025 (en inglés)"
@@ -134,6 +166,10 @@
  "32a3e27ab634": {
   "en": "Sales this year",
   "t": "Ventas de este año"
+ },
+ "336a80edd2b3": {
+  "en": "Tariffs: who pays and what changes",
+  "t": "Aranceles: quién paga y qué cambia"
  },
  "34327af3d4ec": {
   "en": "Rebalance on a schedule: it sells what held up and buys what fell, without guessing headlines.",
@@ -175,9 +211,17 @@
   "en": "Assuming the dollar always rises in a crisis. In 2025 it fell about 9.5% amid tariff and policy uncertainty.",
   "t": "Suponer que el dólar siempre sube en una crisis. En 2025 cayó cerca de un 9,5 % en medio de la incertidumbre por los aranceles y las políticas."
  },
+ "414b78910967": {
+  "en": "In local money",
+  "t": "En moneda local"
+ },
  "42337a2a0656": {
   "en": "Don’t panic-sell after a big drop: you lock in the loss and usually miss the rebound.",
   "t": "No vendas en pánico después de una caída grande: dejas amarrada la pérdida y por lo general te pierdes el rebote."
+ },
+ "49720aff2c74": {
+  "en": "Why the dollar moves",
+  "t": "Por qué se mueve el dólar"
  },
  "4d8f7d04fffd": {
   "en": "Keep a cash buffer so you never have to sell stocks at a low to pay bills.",
@@ -202,6 +246,10 @@
  "53bdd5d6992d": {
   "en": "Holding through the drop to {0} felt awful, but by day {1} the model is back at {2}. Most geopolitical shocks were sold hard and then recovered; the ones that did lasting damage changed inflation, rates or profits for years.",
   "t": "Aguantar la caída hasta {0} se sintió horrible, pero para el día {1} el modelo vuelve a {2}. La mayoría de los choques geopolíticos se vendieron con fuerza y luego se recuperaron; los que hicieron daño duradero cambiaron la inflación, las tasas o las utilidades durante años."
+ },
+ "552f001b50bb": {
+  "en": "Rebound",
+  "t": "Rebote"
  },
  "562873eff556": {
   "en": "Translation effect only: same local sales and costs, no hedging contracts, no change in demand. Real companies hedge part of this and say how much in their reports.",
@@ -235,13 +283,25 @@
   "en": "Conflict near oil producers or shipping lanes threatens supply, so prices jump. Fuel and freight costs rise, inflation follows, and the Fed may have to keep rates higher. 2026 is a live example. After US and Israeli strikes on Iran began on February 28, tanker traffic through the Strait of Hormuz nearly stopped. Brent crude touched $126 intraday on April 30 and was still near $110 in October. US gasoline averaged $4.26 a gallon on October 21 against $3.05 a year earlier, energy prices were up 20.4% over the year to September, and the Fed raised rates on September 16. Stocks bottomed on March 30 and, after the April 8 ceasefire, set a record close by April 15, while bonds later fell as the 10-year yield passed 5%. More in <a href=\"#l-oil\">Oil</a>, <a href=\"#l-inflation\">Inflation</a> and <a href=\"#l-fed\">the Fed</a>.",
   "t": "Un conflicto cerca de los productores de petróleo o de las rutas marítimas amenaza la oferta, así que los precios saltan. Suben los costos del combustible y de los fletes, la inflación los sigue y la Fed puede tener que mantener las tasas más altas. 2026 es un ejemplo en vivo. Después de que empezaron los ataques de EE. UU. e Israel contra Irán el 28 de febrero, el tráfico de buques tanque por el estrecho de Ormuz casi se detuvo. El Brent tocó US$126 dentro del día el 30 de abril y seguía cerca de US$110 en octubre. La gasolina en EE. UU. promedió US$4,26 el galón el 21 de octubre frente a US$3,05 un año antes, los precios de la energía subieron un 20,4 % en el año hasta septiembre y la Fed subió las tasas el 16 de septiembre. Las acciones tocaron fondo el 30 de marzo y, después del cese al fuego del 8 de abril, marcaron un cierre récord para el 15 de abril, mientras que los bonos cayeron más tarde, cuando el rendimiento a 10 años pasó del 5 %. Más en <a href=\"#l-oil\">Petróleo</a>, <a href=\"#l-inflation\">Inflación</a> y <a href=\"#l-fed\">la Fed</a>."
  },
+ "606e4e983314": {
+  "en": "Dollar change vs other currencies",
+  "t": "Cambio del dólar frente a otras monedas"
+ },
  "61fb4068f0e5": {
   "en": "It usually never recovered",
   "t": "Por lo general nunca se recuperó"
  },
+ "63ae299e5fb1": {
+  "en": "History: mostly short dips, a few long ones",
+  "t": "La historia: casi siempre caídas cortas, unas pocas largas"
+ },
  "6426af5ce51d": {
   "en": "Keep a cash buffer and an <a href=\"#l-allocation\">asset mix</a> you can live with, so you never sell at a low to pay bills.",
   "t": "Mantén un colchón de efectivo y una <a href=\"#l-allocation\">mezcla de activos</a> con la que puedas vivir, para que nunca vendas en un mínimo para pagar cuentas."
+ },
+ "67ffe58e75cb": {
+  "en": "In LPL Research’s study of 27 geopolitical events, about how long did the S&amp;P 500 take on average to get back to its pre-event level?",
+  "t": "En el estudio de LPL Research sobre 27 eventos geopolíticos, ¿más o menos cuánto tardó en promedio el S&amp;P 500 en volver a su nivel anterior al evento?"
  },
  "6833cca45045": {
   "en": "Commodities priced in dollars, such as gold, often move opposite to the dollar.",
@@ -254,6 +314,10 @@
  "6b9e1bb6a753": {
   "en": "The shocks that last change inflation, interest rates or profits, usually through oil.",
   "t": "Los choques que duran cambian la inflación, las tasas de interés o las utilidades, por lo general a través del petróleo."
+ },
+ "6f1512063336": {
+  "en": "60/40 and rebalance",
+  "t": "60/40 y rebalancear"
  },
  "6f6c9bceee17": {
   "en": "The US Treasury office that runs sanctions programs.",
@@ -287,6 +351,10 @@
   "en": "Sales last year",
   "t": "Ventas del año pasado"
  },
+ "758bdf696b6e": {
+  "en": "Strong dollar",
+  "t": "Dólar fuerte"
+ },
  "76b2ebd7cffe": {
   "en": "OFAC’s list of people and companies whose US property is blocked and that Americans may not deal with.",
   "t": "La lista de la OFAC de personas y empresas cuyos bienes en EE. UU. están bloqueados y con las que los estadounidenses no pueden hacer negocios."
@@ -298,6 +366,10 @@
  "78ba2eda6602": {
   "en": "Profit last year",
   "t": "Utilidad del año pasado"
+ },
+ "78c199970123": {
+  "en": "What the dollar index measures",
+  "t": "Qué mide el índice del dólar"
  },
  "79e2dc312f97": {
   "en": "A rising dollar usually comes with higher US rates or fear in markets. It is a quiet headwind for big US companies that sell abroad.",
@@ -319,6 +391,14 @@
   "en": "In the US, sanctions are run by the Treasury’s <b>OFAC</b>. Putting a person or company on the <b>SDN list</b> blocks its property under US jurisdiction and bars Americans from dealing with it.",
   "t": "En EE. UU., las sanciones las maneja la <b>OFAC</b> del Departamento del Tesoro. Poner a una persona o una empresa en la <b>lista SDN</b> bloquea sus bienes bajo jurisdicción de EE. UU. y les prohíbe a los estadounidenses hacer negocios con ella."
  },
+ "7bae43e6a5f0": {
+  "en": "Your return in $",
+  "t": "Tu rentabilidad en US$"
+ },
+ "7cc81eedd055": {
+  "en": "Your international funds",
+  "t": "Tus fondos internacionales"
+ },
  "7dc7c53d38a5": {
   "en": "The <b>US Dollar Index (DXY)</b> tracks the dollar against six major currencies. The euro is by far the largest weight, more than half the index, followed by the Japanese yen, British pound, Canadian dollar, Swedish krona and Swiss franc. It was about <b>101.7</b> on October 21, 2026. In 2025 it fell about 9.5%, its worst year since 2017; reporting at the time pointed to Fed rate cuts, tariff and policy uncertainty, and the dollar coming down from very high levels. In 2026 it bottomed near 95.3 in late January and climbed back above 101 by October as US yields rose and the Fed raised rates.",
   "t": "El <b>Índice del Dólar (DXY)</b> sigue al dólar frente a seis monedas principales. El euro es, por mucho, el que más pesa, más de la mitad del índice, seguido por el yen japonés, la libra esterlina, el dólar canadiense, la corona sueca y el franco suizo. Estaba cerca de <b>101,7</b> el 21 de octubre de 2026. En 2025 cayó cerca de un 9,5 %, su peor año desde 2017; los informes de entonces apuntaban a los recortes de tasas de la Fed, la incertidumbre por los aranceles y las políticas, y un dólar que bajaba desde niveles muy altos. En 2026 tocó fondo cerca de 95,3 a finales de enero y volvió a subir por encima de 101 para octubre, a medida que subían los rendimientos de EE. UU. y la Fed subía las tasas."
@@ -326,6 +406,10 @@
  "80d4470056bd": {
   "en": "A rule that Western shipping, insurance and finance firms may only handle Russian oil sold at or below a set price.",
   "t": "Una regla según la cual las empresas occidentales de transporte marítimo, seguros y finanzas solo pueden manejar petróleo ruso vendido a un precio fijado o por debajo."
+ },
+ "8242692525b7": {
+  "en": "Oil supply shock",
+  "t": "Choque de oferta de petróleo"
  },
  "88e37e93a941": {
   "en": "Big US companies sell abroad in euros, yen and pounds, then report in dollars. When the dollar rises, the same foreign sales convert into fewer dollars: the <b>translation effect</b>. Companies call this a currency headwind and often report <b>constant-currency</b> growth to show how the business really did. A strong dollar also makes imports and foreign trips cheaper for Americans, tends to weigh on commodities priced in dollars (gold pays no interest, so a stronger dollar and higher rates raise the cost of holding it), and squeezes emerging markets that borrowed in dollars. A weak dollar flips each of these. See <a href=\"#l-gold-silver\">gold</a> and <a href=\"#l-earnings-season\">earnings season</a>.",
@@ -351,6 +435,14 @@
   "en": "Assuming every shock is short. Oil shocks that push up inflation and interest rates, such as 1973 and 1990, did far more damage.",
   "t": "Suponer que todos los choques son cortos. Los choques petroleros que subieron la inflación y las tasas de interés, como los de 1973 y 1990, hicieron mucho más daño."
  },
+ "8ee0c8f1f5af": {
+  "en": "Foreign sales lose",
+  "t": "Las ventas en el exterior pierden"
+ },
+ "8fc7fc9f0ee5": {
+  "en": "The dollar rises 10% against the euro and a European stock fund gains 8% in euros. Roughly what does an unhedged US investor earn?",
+  "t": "El dólar sube un 10 % frente al euro y un fondo de acciones europeas gana un 8 % en euros. ¿Más o menos cuánto gana un inversionista de EE. UU. sin cobertura?"
+ },
  "9077925afafd": {
   "en": "Oil price cap",
   "t": "Tope al precio del petróleo"
@@ -366,6 +458,14 @@
  "9403e43a5e05": {
   "en": "A narrow sea route, such as the Strait of Hormuz or the Suez Canal, that a large share of trade must pass through.",
   "t": "Una ruta marítima estrecha, como el estrecho de Ormuz o el canal de Suez, por la que tiene que pasar una buena parte del comercio."
+ },
+ "95eb9e5a867c": {
+  "en": "Profit in dollars",
+  "t": "Utilidad en dólares"
+ },
+ "96b461389d18": {
+  "en": "A strong-dollar year for a US multinational",
+  "t": "Un año de dólar fuerte para una multinacional de EE. UU."
  },
  "988edf2a24e5": {
   "en": "<b>US multinationals and exporters</b>: currency headwind on earnings.",
@@ -383,6 +483,10 @@
   "en": "Rebalance on a schedule rather than on headlines.",
   "t": "Rebalancea en fechas fijas y no según los titulares."
  },
+ "9c54f12b2c34": {
+  "en": "A war headline and an 80/20 account",
+  "t": "Un titular de guerra y una cuenta 80/20"
+ },
  "9e82c846fec9": {
   "en": "Oil jumps 40% that week and your stock fund falls 6%: $40,000 × 0.94 = $37,600, a $2,400 paper loss. Bonds stay flat at $10,000.",
   "t": "El petróleo salta un 40 % esa semana y tu fondo de acciones cae un 6 %: US$40.000 × 0,94 = US$37.600, una pérdida en el papel de US$2.400. Los bonos se quedan planos en US$10.000."
@@ -399,6 +503,10 @@
   "en": "Simplified paths in calendar days. The size of each fall, the recovery time and the oil moves come from the sources named in the lesson; the daily wiggles and the exact day of each low are illustrative. The 60/40 mix assumes bonds held flat. Past shocks do not predict the next one.",
   "t": "Trayectorias simplificadas en días calendario. El tamaño de cada caída, el tiempo de recuperación y los movimientos del petróleo vienen de las fuentes citadas en la lección; las oscilaciones diarias y el día exacto de cada mínimo son ilustrativos. La mezcla 60/40 supone que los bonos se quedan planos. Los choques pasados no predicen el próximo."
  },
+ "a14d22c19bc3": {
+  "en": "Sales in dollars",
+  "t": "Ventas en dólares"
+ },
  "a31adb58f25b": {
   "en": "The VIX closed at 45.31.",
   "t": "El VIX cerró en 45,31."
@@ -406,6 +514,14 @@
  "a3546424392a": {
   "en": "LPL Research: how markets have reacted to geopolitical events (updated March 2026)",
   "t": "LPL Research: cómo han reaccionado los mercados a los eventos geopolíticos (actualizado en marzo de 2026) (en inglés)"
+ },
+ "a63a394ed7ee": {
+  "en": "Rising dollar",
+  "t": "Dólar que sube"
+ },
+ "a6c403282612": {
+  "en": "Oil is the main channel",
+  "t": "El petróleo es el canal principal"
  },
  "a953e73058c9": {
   "en": "Forgetting hidden exposure: international funds, companies with big sales in the region, and higher fuel costs in your own budget.",
@@ -431,6 +547,10 @@
   "en": "Secondary sanctions",
   "t": "Sanciones secundarias"
  },
+ "b05295d2d25c": {
+  "en": "Surprise attack",
+  "t": "Ataque sorpresa"
+ },
  "b15f4d9e3cec": {
   "en": "A <b>tariff</b> is a tax on imports, paid by the US importer at the border. The cost is then shared between the importer’s profit margin, the foreign supplier’s price and the final customer, and other countries may retaliate. When broad tariffs were announced on April 2, 2025, the S&amp;P 500 fell 4.84% and 5.97% on the next two days and jumped 9.52% when a 90-day pause came on April 9. On February 20, 2026 the Supreme Court ruled 6–3 that the emergency powers law used for many of those tariffs (IEEPA) does not authorize tariffs; tariffs under other laws (Sections 232 and 301) stayed. A temporary 10% tariff under Section 122 ran from February 24 to July 24, 2026, and Section 301 tariffs of 10% or 12.5% on 60 economies replaced it. A Minneapolis Fed analysis found tariffs had added about 0.2 to 0.4 percentage points to core PCE inflation by July 2026, showing up late, for example in clothing prices. Copper got its own tariff: see <a href=\"#l-copper\">Copper</a>.",
   "t": "Un <b>arancel</b> es un impuesto a las importaciones, que paga el importador estadounidense en la frontera. El costo luego se reparte entre el margen de utilidad del importador, el precio del proveedor extranjero y el cliente final, y otros países pueden tomar represalias. Cuando se anunciaron aranceles amplios el 2 de abril de 2025, el S&amp;P 500 cayó un 4,84 % y un 5,97 % en los dos días siguientes y saltó un 9,52 % cuando llegó una pausa de 90 días el 9 de abril. El 20 de febrero de 2026, la Corte Suprema decidió 6–3 que la ley de poderes de emergencia usada para muchos de esos aranceles (IEEPA) no autoriza aranceles; los aranceles bajo otras leyes (Secciones 232 y 301) se mantuvieron. Un arancel temporal del 10 % bajo la Sección 122 rigió del 24 de febrero al 24 de julio de 2026, y lo reemplazaron aranceles de la Sección 301 del 10 % o el 12,5 % a 60 economías. Un análisis de la Fed de Minneapolis encontró que los aranceles habían sumado cerca de 0,2 a 0,4 puntos porcentuales a la inflación PCE básica para julio de 2026, apareciendo tarde, por ejemplo en los precios de la ropa. El cobre tuvo su propio arancel: mira <a href=\"#l-copper\">Cobre</a>."
@@ -439,9 +559,21 @@
   "en": "Chokepoint",
   "t": "Punto de estrangulamiento"
  },
+ "b81bdc6f3b00": {
+  "en": "1,000-euro hotel, was $1,100",
+  "t": "Hotel de 1.000 euros, antes US$1.100"
+ },
  "ba497fcbebd0": {
   "en": "Customers abroad pay the same euros or yen, but each one buys fewer dollars, so {0}% of sales shrink by {1}% when counted in dollars. Profit falls {2}%. Costs paid abroad soften it: a natural hedge.",
   "t": "Los clientes en el exterior pagan los mismos euros o yenes, pero cada uno compra menos dólares, así que el {0} % de las ventas se achica un {1} % cuando se cuenta en dólares. La utilidad cae un {2} %. Los costos pagados en el exterior lo suavizan: una cobertura natural."
+ },
+ "bb163f189c37": {
+  "en": "An unhedged fund converts back to dollars when you sell",
+  "t": "Un fondo sin cobertura vuelve a convertirse a dólares cuando vendes"
+ },
+ "bb2516e3de58": {
+  "en": "Currency effect",
+  "t": "Efecto cambiario"
  },
  "bbf799456e3e": {
   "en": "US + abroad",
@@ -454,6 +586,10 @@
  "bc99c577298c": {
   "en": "Your $50,000 account holds $40,000 in an S&amp;P 500 fund and $10,000 in bonds.",
   "t": "Tu cuenta de US$50.000 tiene US$40.000 en un fondo del S&amp;P 500 y US$10.000 en bonos."
+ },
+ "c06a1b2396cc": {
+  "en": "Dollar change",
+  "t": "Cambio del dólar"
  },
  "c132c81a5379": {
   "en": "<b>Importers and shoppers</b>: foreign goods cost fewer dollars.",
@@ -483,6 +619,10 @@
   "en": "A few narrow sea routes, such as the Strait of Hormuz and the Red Sea with the Suez Canal, carry a large share of world trade. When ships are attacked there, insurance and freight costs jump and many vessels sail the long way around Africa, adding time and cost. Lloyd’s List counted Suez transits in August 2026 still 39% below their level before the Red Sea attacks began. Delays raise prices for goods, hurt importers and retailers, and help shipping companies that can charge more.",
   "t": "Unas pocas rutas marítimas estrechas, como el estrecho de Ormuz y el mar Rojo con el canal de Suez, cargan una buena parte del comercio mundial. Cuando atacan barcos allí, los costos de seguros y fletes saltan y muchos buques dan la vuelta larga alrededor de África, lo que suma tiempo y costo. Lloyd’s List contó los tránsitos por Suez de agosto de 2026 todavía un 39 % por debajo de su nivel antes de que empezaran los ataques en el mar Rojo. Los retrasos suben los precios de los productos, golpean a los importadores y minoristas, y ayudan a las navieras que pueden cobrar más."
  },
+ "c70f6c07a925": {
+  "en": "Winners and losers",
+  "t": "Ganadores y perdedores"
+ },
  "c89d43777ec9": {
   "en": "A stronger dollar shrinks the dollar value of everything earned abroad. A weaker dollar does the opposite.",
   "t": "Un dólar más fuerte achica el valor en dólares de todo lo que se gana en el exterior. Un dólar más débil hace lo contrario."
@@ -494,6 +634,10 @@
  "caed11f20330": {
   "en": "The dollar and global money",
   "t": "El dólar y el dinero global"
+ },
+ "cd72c7d89869": {
+  "en": "Worst point",
+  "t": "Peor punto"
  },
  "cda94ac536ca": {
   "en": "Move the dollar slider, then switch between a US company, your international fund and the winners and losers.",
@@ -507,6 +651,10 @@
   "en": "The dollar rises 10%. Each unit of foreign currency now buys 1 ÷ 1.10 = 0.909 dollars, so the same foreign sales count as $40 billion × 0.909 ≈ $36.4 billion.",
   "t": "El dólar sube un 10 %. Cada unidad de moneda extranjera ahora compra 1 ÷ 1,10 = 0,909 dólares, así que las mismas ventas en el exterior cuentan como US$40.000 millones × 0,909 ≈ US$36.400 millones."
  },
+ "d09b485322ed": {
+  "en": "What to do when the headlines hit",
+  "t": "Qué hacer cuando llegan los titulares"
+ },
  "d2444eec85ad": {
   "en": "The low",
   "t": "El mínimo"
@@ -515,6 +663,14 @@
   "en": "Total sales fall to about $96.4 billion, down 3.6%, without losing a single customer.",
   "t": "Las ventas totales caen a cerca de US$96.400 millones, un 3,6 % menos, sin perder un solo cliente."
  },
+ "d4f6ce14f12a": {
+  "en": "Strong dollar helps",
+  "t": "El dólar fuerte ayuda"
+ },
+ "d51f309d3647": {
+  "en": "Importers, retailers",
+  "t": "Importadores, minoristas"
+ },
  "d613dc6713d5": {
   "en": "Ask one question: does this change inflation, interest rates or company profits for years? If not, history says the dip is usually short.",
   "t": "Hazte una pregunta: ¿esto cambia la inflación, las tasas de interés o las utilidades de las empresas durante años? Si no, la historia dice que la caída suele ser corta."
@@ -522,6 +678,10 @@
  "dc75c00b2952": {
   "en": "General tendencies, not rules. Hotel example assumes 1.10 dollars per euro before the move.",
   "t": "Tendencias generales, no reglas. El ejemplo del hotel supone 1,10 dólares por euro antes del movimiento."
+ },
+ "e1f5caba7a08": {
+  "en": "Of those, costs also abroad",
+  "t": "De esas, costos también en el exterior"
  },
  "e212a9c3cb4f": {
   "en": "A 10% stronger dollar cut reported profit by about 11% while the business itself did not change.",
@@ -535,13 +695,29 @@
   "en": "Constant currency",
   "t": "Moneda constante"
  },
+ "e45f905602e6": {
+  "en": "What moved, and which way",
+  "t": "Qué se movió, y hacia dónde"
+ },
  "e85f5224fde1": {
   "en": "<b>LPL Research studied 27 geopolitical shocks since 1941.</b> On average the S&amp;P 500 fell 1.0% on the first day and 4.4% in total, hit bottom after about 18 days and was back to its starting level after about 39 days. The median fall was only 2.9%.",
   "t": "<b>LPL Research estudió 27 choques geopolíticos desde 1941.</b> En promedio, el S&amp;P 500 cayó un 1,0 % el primer día y un 4,4 % en total, tocó fondo después de unos 18 días y volvió a su nivel inicial después de unos 39 días. La caída mediana fue de solo el 2,9 %."
  },
+ "e8be4be738ab": {
+  "en": "3× leveraged fund",
+  "t": "Fondo apalancado 3×"
+ },
+ "e8bf312e1656": {
+  "en": "How traders use it",
+  "t": "Cómo lo usan los traders"
+ },
  "e91bfcbf9fea": {
   "en": "Reading a currency headwind as a weaker business. Check constant-currency growth in the earnings report.",
   "t": "Leer un viento en contra cambiario como un negocio más débil. Revisa el crecimiento a moneda constante en el informe de resultados."
+ },
+ "ead15db43eaa": {
+  "en": "What markets are really pricing",
+  "t": "Lo que de verdad están descontando los mercados"
  },
  "eb77149eb29a": {
   "en": "<span class=\"lab\">What you do with $100,000</span>{0}",
@@ -579,9 +755,21 @@
   "en": "Typical event",
   "t": "Evento típico"
  },
+ "f1fd33e823a6": {
+  "en": "A US multinational",
+  "t": "Una multinacional de EE. UU."
+ },
+ "f2974121237e": {
+  "en": "Days after the event",
+  "t": "Días después del evento"
+ },
  "f31c075349ca": {
   "en": "Broad US tariffs announced April 2, 2025",
   "t": "Aranceles amplios de EE. UU. anunciados el 2 de abril de 2025"
+ },
+ "f3737b5e5b09": {
+  "en": "War that hits oil",
+  "t": "Guerra que golpea el petróleo"
  },
  "f39d173d91c2": {
   "en": "Falling",
@@ -599,9 +787,21 @@
   "en": "The VIX “fear gauge” spikes.",
   "t": "El VIX, el “medidor del miedo”, se dispara."
  },
+ "f6371a4980da": {
+  "en": "Phase",
+  "t": "Fase"
+ },
+ "f779a45730b7": {
+  "en": "Shipping and supply chains",
+  "t": "Transporte marítimo y cadenas de suministro"
+ },
  "f80ab01e5d47": {
   "en": "LPL Research looked at <b>27 geopolitical shocks since 1941</b>. On average the S&amp;P 500 fell 1.0% on the first day and <b>4.4% in total</b>, bottomed after about <b>18 days</b> and was back to its starting level after about <b>39 days</b>. The median fall was only 2.9%. The two big outliers were Pearl Harbor (−19.8%, about 307 days to recover) and Iraq’s invasion of Kuwait in 1990 (−16.9%, about 189 days).",
   "t": "LPL Research revisó <b>27 choques geopolíticos desde 1941</b>. En promedio, el S&amp;P 500 cayó un 1,0 % el primer día y un <b>4,4 % en total</b>, tocó fondo después de unos <b>18 días</b> y volvió a su nivel inicial después de unos <b>39 días</b>. La caída mediana fue de solo el 2,9 %. Los dos grandes casos atípicos fueron Pearl Harbor (−19,8 %, unos 307 días para recuperarse) y la invasión de Irak a Kuwait en 1990 (−16,9 %, unos 189 días)."
+ },
+ "f8d37f92b66a": {
+  "en": "Sales from abroad",
+  "t": "Ventas en el exterior"
  },
  "fa47852fd1d0": {
   "en": "The dollar index fell about 9.5% over 2025.",

@@ -3,6 +3,10 @@
   "en": "Target · ",
   "t": "Meta · "
  },
+ "0860b5dfe399": {
+  "en": "What you save or invest each month",
+  "t": "Lo que ahorras o inviertes cada mes"
+ },
  "0d2920d3df7f": {
   "en": "One income, one set of decisions",
   "t": "Un ingreso, un solo conjunto de decisiones"
@@ -14,6 +18,10 @@
  "13b4e96f1ab7": {
   "en": "Passive index",
   "t": "Índice pasivo"
+ },
+ "15d7f9cdb444": {
+  "en": "Rent or mortgage, food, bills, fun.",
+  "t": "Arriendo o hipoteca, comida, cuentas, diversión."
  },
  "1663a46bf7ad": {
   "en": "Family with kids",
@@ -35,6 +43,10 @@
   "en": "Patient. You can sit through boring stretches, which is where most long-term returns come from.",
   "t": "Paciente. Aguantas los tramos aburridos, que es de donde sale la mayor parte de la rentabilidad de largo plazo."
  },
+ "2c91837412e3": {
+  "en": "Past a typical retirement age. Capital and income matter more than time here.",
+  "t": "Más allá de una edad de retiro típica. Aquí importan más el capital y los ingresos que el tiempo."
+ },
  "2f5b4ac04335": {
   "en": "The basics that shape how much risk your life can carry.",
   "t": "Lo básico que define cuánto riesgo puede cargar tu vida."
@@ -51,6 +63,26 @@
   "en": "Low-cost index funds for the {0}% core. A {1} mix for your answers. Educational rule of thumb, not personal advice.",
   "t": "Fondos indexados de bajo costo para el núcleo del {0} %. Una mezcla {1} según tus respuestas. Regla práctica educativa, no asesoría personal."
  },
+ "39170f25a367": {
+  "en": "Home equity: what your home is worth minus the mortgage",
+  "t": "Patrimonio en la vivienda: lo que vale tu vivienda menos la hipoteca"
+ },
+ "3a53b603ea13": {
+  "en": "<span>You owe</span>",
+  "t": "<span>Lo que debes</span>"
+ },
+ "3b92eae861c2": {
+  "en": "Student loans, car loans, other debt",
+  "t": "Créditos estudiantiles, créditos de carro, otras deudas"
+ },
+ "3cfbcfea12ce": {
+  "en": "So far you look like",
+  "t": "Hasta ahora pareces"
+ },
+ "3e4802e8b8b1": {
+  "en": "A start.",
+  "t": "Un comienzo."
+ },
  "4364b1b5bf16": {
   "en": "Commission, freelance, startup",
   "t": "Comisiones, independiente, startup"
@@ -59,6 +91,10 @@
   "en": "Goals",
   "t": "Metas"
  },
+ "4aeac7d7fbfa": {
+  "en": "The expensive kind, usually 10% interest or more.",
+  "t": "Las caras, por lo general con un 10 % de interés o más."
+ },
  "4bb53b18c8d5": {
   "en": "Pretty steady",
   "t": "Bastante estables"
@@ -66,6 +102,10 @@
  "4d8c9c62195b": {
   "en": "Conservative",
   "t": "Conservador"
+ },
+ "4ed2c63470a1": {
+  "en": "What kind of <em>investor</em> are you?",
+  "t": "¿Qué tipo de <em>inversionista</em> eres?"
  },
  "4f2cef137420": {
   "en": "<b>Still sniffing around</b><span>Your type shows up once you reach Time and style.</span>",
@@ -111,6 +151,10 @@
   "en": " (with a family, dependents or income that can swing, more cushion helps)",
   "t": " (con familia, personas a cargo o ingresos que pueden variar, más colchón ayuda)"
  },
+ "628949f2a0a6": {
+  "en": "Part {0} / {1}",
+  "t": "Parte {0} / {1}"
+ },
  "62b4fcf69bfe": {
   "en": "Steady Bunny",
   "t": "Conejo Constante"
@@ -119,9 +163,17 @@
   "en": "{0} of {1} answered",
   "t": "{0} de {1} respondidas"
  },
+ "6868e4906a9e": {
+  "en": "401(k), IRA and other retirement accounts",
+  "t": "401(k), IRA y otras cuentas de retiro"
+ },
  "69facc1801fe": {
   "en": "You · ",
   "t": "Tú · "
+ },
+ "6a1af264c6bd": {
+  "en": "Farmer Bunny",
+  "t": "Conejo Granjero"
  },
  "6b85a4b1f8be": {
   "en": "See my results",
@@ -135,13 +187,41 @@
   "en": ", a placeholder you will set in Goals",
   "t": ", un valor provisional que vas a fijar en Metas"
  },
+ "72d8773c4ab3": {
+  "en": "Rough numbers are fine. Drag the sliders, or tap a number to type it.",
+  "t": "Los números aproximados sirven. Arrastra los controles, o toca un número para escribirlo."
+ },
+ "751345bb02a5": {
+  "en": "Cash: checking, savings, money market",
+  "t": "Efectivo: cuenta corriente, ahorros, fondo del mercado monetario"
+ },
+ "75840f5fbea5": {
+  "en": "Investable (retirement, brokerage, crypto): <b>{0}</b>",
+  "t": "Invertible (retiro, corretaje, cripto): <b>{0}</b>"
+ },
+ "78d36af32cd9": {
+  "en": "Detective Bunny",
+  "t": "Conejo Detective"
+ },
+ "831f4f301c9e": {
+  "en": "Surfer Bunny",
+  "t": "Conejo Surfista"
+ },
  "856f7b1142e1": {
   "en": "Set a monthly transfer into your index funds and check in once a year.",
   "t": "Programa una transferencia mensual a tus fondos indexados y revísalos una vez al año."
  },
+ "95181106037a": {
+  "en": "Lessons · Self-assessment",
+  "t": "Lecciones · Autoevaluación"
+ },
  "9719abe9f39e": {
   "en": "You like simple, cheap and automatic. Your edge is not touching it: low-cost index funds, money going in every month, a rebalance once a year. Boring is the point, and boring has quietly beaten most professionals over long stretches.",
   "t": "Te gusta lo sencillo, barato y automático. Tu ventaja es no tocarlo: fondos indexados de bajo costo, dinero que entra cada mes, un rebalanceo al año. Lo aburrido es justamente la idea, y lo aburrido le ha ganado calladito a la mayoría de los profesionales en periodos largos."
+ },
+ "980332e59cfc": {
+  "en": "Freedom Bunny",
+  "t": "Conejo Libre"
  },
  "98e517791d56": {
   "en": "Government, tenure, long-time employer",
@@ -163,6 +243,10 @@
   "en": "Buy the whole market, keep hopping, let time do the heavy lifting.",
   "t": "Compra todo el mercado, sigue saltando y deja que el tiempo haga el trabajo pesado."
  },
+ "a6452e97a135": {
+  "en": "Regular brokerage account (taxable)",
+  "t": "Cuenta de corretaje normal (gravable)"
+ },
  "a7ae9a49d56a": {
   "en": "Aim for {0} months of spending, about {1}{2}, parked somewhere safe that pays interest.",
   "t": "Apunta a {0} meses de gasto, cerca de {1}{2}, guardados en algún lugar seguro que pague intereses."
@@ -175,13 +259,37 @@
   "en": "{0}<span>Your answers stay in this browser so you can pick up where you left off; nothing goes to your profile until you save.</span>",
   "t": "{0}<span>Tus respuestas se quedan en este navegador para que sigas donde ibas; nada va a tu perfil hasta que guardes.</span>"
  },
+ "ac5d15ec06ce": {
+  "en": "What you spend each month, all in",
+  "t": "Lo que gastas cada mes, todo incluido"
+ },
+ "b3456924d2fe": {
+  "en": "Each month",
+  "t": "Cada mes"
+ },
+ "b7b6d4cc12f7": {
+  "en": "Your numbers",
+  "t": "Tus números"
+ },
  "b9f92b63babe": {
   "en": "Use a Roth IRA if you qualify",
   "t": "Usa una Roth IRA si calificas"
  },
+ "ba0eb0ea832a": {
+  "en": "{0} · past target {1}",
+  "t": "{0} · más allá de la meta de {1}"
+ },
  "bb85f35804b0": {
   "en": "Seven short parts, about 7 minutes. Sliders and taps, no wrong answers. You get your investor type, a risk profile, a starting mix, your FIRE number and a learning path built for you.",
   "t": "Siete partes cortas, cerca de 7 minutos. Controles y toques, sin respuestas equivocadas. Recibes tu tipo de inversionista, un perfil de riesgo, una mezcla inicial, tu número FIRE y una ruta de aprendizaje hecha para ti."
+ },
+ "bbce59ef7e64": {
+  "en": "{0} You keep {1}% of what comes in (savings divided by savings plus spending).",
+  "t": "{0} Guardas el {1} % de lo que te entra (el ahorro dividido entre el ahorro más el gasto)."
+ },
+ "bf0dd732999c": {
+  "en": "Sprinter Bunny",
+  "t": "Conejo Velocista"
  },
  "c00a3bcc2051": {
   "en": "It swings",
@@ -191,6 +299,10 @@
   "en": "How old are you?",
   "t": "¿Cuántos años tienes?"
  },
+ "c1066c99088d": {
+  "en": "Leave out the mortgage; home equity already counts it.",
+  "t": "Deja por fuera la hipoteca; el patrimonio en la vivienda ya la cuenta."
+ },
  "c45ce98bbd95": {
   "en": "Disciplined. You follow your own rules, even when it stings.",
   "t": "Disciplinado. Sigues tus propias reglas, incluso cuando duele."
@@ -198,6 +310,14 @@
  "c8d040f74182": {
   "en": "Between jobs, retired or studying",
   "t": "Entre trabajos, jubilado o estudiando"
+ },
+ "c8eb976dc3fe": {
+  "en": "<span>You own</span>",
+  "t": "<span>Lo que tienes</span>"
+ },
+ "cbc6d981e178": {
+  "en": "Your cash covers <b>{0} months</b> of spending. {1}",
+  "t": "Tu efectivo cubre <b>{0} meses</b> de gasto. {1}"
  },
  "cd7060e3eab8": {
   "en": "{0} · {1} to {2}",
@@ -210,6 +330,10 @@
  "d7fc60e68ad5": {
   "en": "Rock solid",
   "t": "Muy estables"
+ },
+ "d8f3c17423ed": {
+  "en": "Most plans start at 3 to 6.",
+  "t": "La mayoría de los planes empiezan en 3 a 6."
  },
  "da604b78a061": {
   "en": ", {0} more than today",
@@ -234,6 +358,10 @@
  "e3dc875bba5d": {
   "en": "Salaried, skills in demand",
   "t": "Asalariado, habilidades muy pedidas"
+ },
+ "e3dd8826f3f6": {
+  "en": "Credit cards and personal loans",
+  "t": "Tarjetas de crédito y préstamos personales"
  },
  "ea8b09c2354b": {
   "en": "Moderate",
@@ -270,6 +398,10 @@
  "fae970d33ddf": {
   "en": "Pay off high-interest debt first",
   "t": "Paga primero las deudas de interés alto"
+ },
+ "fc0597f74a75": {
+  "en": "Anything else: business, rental property, vehicles",
+  "t": "Cualquier otra cosa: negocio, propiedad para arrendar, vehículos"
  },
  "fd04e5a763e1": {
   "en": "Age and runway",

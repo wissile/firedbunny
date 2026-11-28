@@ -3,9 +3,17 @@
   "en": "Is it tax-deductible?",
   "t": "¿Es deducible de impuestos?"
  },
+ "16852b89394b": {
+  "en": "Where the money goes",
+  "t": "A dónde va el dinero"
+ },
  "198a2fc77845": {
   "en": "The read-only connection service behind the Portfolio page, which charges for each person who connects.",
   "t": "El servicio de conexión de solo lectura detrás de la página de Portafolio, que cobra por cada persona que se conecta."
+ },
+ "238bfd4975b4": {
+  "en": "Before you chip in",
+  "t": "Antes de aportar"
  },
  "27eeec7f5011": {
   "en": "Everything. Chipping in unlocks nothing.",
@@ -27,6 +35,10 @@
   "en": "No. Support doesn’t buy a say in what any page says, and nobody gets a mention or a lesson in return. The <a href=\"#editorial\">editorial standards</a> apply the same way.",
   "t": "No. El apoyo no compra voz en lo que dice ninguna página, y nadie recibe una mención ni una lección a cambio. Los <a href=\"#editorial\">estándares editoriales</a> aplican igual."
  },
+ "5bcb4bc0ba84": {
+  "en": "Thank <em>you.</em>",
+  "t": "<em>Gracias.</em>"
+ },
  "66bf52d8ba9e": {
   "en": "The software and AI tools used to draft lessons, build the calculators and test the site.",
   "t": "El software y las herramientas de IA que se usan para redactar lecciones, construir las calculadoras y probar el sitio."
@@ -46,6 +58,10 @@
  "8766cde61214": {
   "en": "Hosting",
   "t": "Alojamiento"
+ },
+ "9549abbb7bf1": {
+  "en": "Free to use. <em>Not free to make.</em>",
+  "t": "Gratis para usar. <em>No es gratis de hacer.</em>"
  },
  "a2dccfb827c2": {
   "en": "Does it change what the lessons say?",
@@ -94,6 +110,10 @@
  "ef2c5bba0ff1": {
   "en": "<a class=\"btn btn-p\" href=\"#learn\">Back to the lessons {0}</a><a class=\"btn btn-g\" href=\"#support\">Support page</a>",
   "t": "<a class=\"btn btn-p\" href=\"#learn\">Volver a las lecciones {0}</a><a class=\"btn btn-g\" href=\"#support\">Página de Apoyo</a>"
+ },
+ "f1e6ff86fd84": {
+  "en": "What stays free",
+  "t": "Lo que sigue siendo gratis"
  },
  "f5282f32dfcb": {
   "en": "{0}<span><b>Chipping in changes nothing you see.</b> No badge, no extra features, no special treatment. It’s a tip for lessons and tools you’ve already used, not a way into the optional <a href=\"#plans\">paid plan being considered</a> for a few new extras.</span>",

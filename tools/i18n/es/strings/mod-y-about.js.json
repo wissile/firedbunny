@@ -47,6 +47,10 @@
   "en": "<a href=\"#glossary\"><b>{0}</b><span>Glossary terms</span></a>",
   "t": "<a href=\"#glossary\"><b>{0}</b><span>Términos del glosario</span></a>"
  },
+ "2ac40da1e848": {
+  "en": "10 yrs",
+  "t": "10 años"
+ },
  "2cdac0a56311": {
   "en": "<a class=\"btn btn-p\" href=\"#assessment\">Find your investor profile {0}</a><a class=\"btn btn-g\" href=\"#ab-feedback\" data-jump=\"ab-feedback\">Send feedback</a>",
   "t": "<a class=\"btn btn-p\" href=\"#assessment\">Descubre tu perfil de inversionista {0}</a><a class=\"btn btn-g\" href=\"#ab-feedback\" data-jump=\"ab-feedback\">Enviar comentarios</a>"
@@ -59,6 +63,10 @@
   "en": "<b>FiredBunny is a pen name.</b> It is the name the person who writes and runs this site publishes under. The site is published by <b>FluidWeb LLC</b>, the company responsible for it (see the <a href=\"#terms\">terms</a> and the <a href=\"#privacy\">privacy policy</a>). The story behind the site is on the <a href=\"#about\">About page</a>.",
   "t": "<b>FiredBunny es un seudónimo.</b> Es el nombre con el que publica la persona que escribe y maneja este sitio. El sitio lo publica <b>FluidWeb LLC</b>, la empresa responsable de él (mira los <a href=\"#terms\">términos</a> y la <a href=\"#privacy\">política de privacidad</a>). La historia detrás del sitio está en la <a href=\"#about\">página Acerca de</a>."
  },
+ "32fbd22f14ed": {
+  "en": "15 yrs",
+  "t": "15 años"
+ },
  "332f2fbf5514": {
   "en": "<a href=\"#learn\"><b>{0}</b><span>Lessons</span></a>",
   "t": "<a href=\"#learn\"><b>{0}</b><span>Lecciones</span></a>"
@@ -66,6 +74,10 @@
  "34904c5e1dcf": {
   "en": "Today's dollars: growth is after inflation, compounded monthly, deposits at the end of each month. A teaching model with a steady return; real markets go up and down.",
   "t": "Dólares de hoy: el crecimiento es por encima de la inflación, con capitalización mensual y depósitos al final de cada mes. Un modelo didáctico con una rentabilidad pareja; los mercados reales suben y bajan."
+ },
+ "368f98386816": {
+  "en": "Early starter at 62",
+  "t": "Quien empezó temprano, a los 62"
  },
  "3ba432046fd7": {
   "en": "Hi, I'm FiredBunny. For ten years I collected money lessons in bits and pieces, mostly the hard way. This site puts all of it in one place, in plain words you can play with, for free.",
@@ -103,9 +115,21 @@
   "en": "Browse the tracks",
   "t": "Explora los recorridos"
  },
+ "47984a1b8eac": {
+  "en": "Why start with your first paycheck",
+  "t": "Por qué empezar con tu primer sueldo"
+ },
  "4bd6bf43305b": {
   "en": "{0}<span>Lessons link the official sources their figures were checked against, with the month they were checked. <a href=\"#editorial\">How pages are written and checked</a>.</span>",
   "t": "{0}<span>Las lecciones enlazan las fuentes oficiales con las que se verificaron sus cifras, con el mes en que se verificaron. <a href=\"#editorial\">Cómo se escriben y se revisan las páginas</a>.</span>"
+ },
+ "4d5f1d5ba92f": {
+  "en": "What is inside",
+  "t": "Qué hay adentro"
+ },
+ "4e139fccfa7f": {
+  "en": "What FiredBunny believes",
+  "t": "En qué cree FiredBunny"
  },
  "4fa8cc860c52": {
   "en": "Tools",
@@ -127,6 +151,10 @@
   "en": "<b>Rules of thumb and opinions</b>, like risking about 1% per trade or only wheeling stocks you would hold for years, are presented as common practice or FiredBunny’s view, not as facts.",
   "t": "<b>Las reglas prácticas y las opiniones</b>, como arriesgar cerca del 1 % por operación o hacer la rueda solo con acciones que tendrías durante años, se presentan como práctica común o como la opinión de FiredBunny, no como hechos."
  },
+ "5ab42c298367": {
+  "en": "How FiredBunny is <em>written and checked</em>",
+  "t": "Cómo se <em>escribe y se revisa</em> FiredBunny"
+ },
  "5add0ab1817a": {
   "en": "Each sourced lesson shows the month its figures were last checked. Tax limits, rates and rules change every year, so confirm current figures with the official source before you act.",
   "t": "Cada lección con fuentes muestra el mes en que se revisaron sus cifras por última vez. Los límites, las tasas y las reglas tributarias cambian cada año, así que confirma las cifras vigentes con la fuente oficial antes de actuar."
@@ -147,6 +175,10 @@
   "en": "<b>Not advice.</b> Nothing here is financial, investment, tax or legal advice, and nothing is tailored to your situation. For big decisions, talk to a professional who knows your details.",
   "t": "<b>No es asesoría.</b> Nada de aquí es asesoría financiera, de inversión, tributaria ni legal, y nada está ajustado a tu situación. Para decisiones grandes, habla con un profesional que conozca tus detalles."
  },
+ "602aa771725c": {
+  "en": "Late starter must invest",
+  "t": "Quien empieza tarde tiene que invertir"
+ },
  "61396c7b58e9": {
   "en": "Point me to the exact lesson or page and, for corrections, the source you saw. It makes fixes much faster.",
   "t": "Indícame la lección o página exacta y, para las correcciones, la fuente que viste. Así los arreglos son mucho más rápidos."
@@ -162,6 +194,10 @@
  "67f9a10e11c2": {
   "en": "Track it on your dashboard",
   "t": "Síguelo en tu panel"
+ },
+ "6c754393575e": {
+  "en": "<span>Retire early</span><span>Stay chill</span>",
+  "t": "<span>Retírate temprano</span><span>Mantén la calma</span>"
  },
  "6e356c3a9c3d": {
   "en": "Go to my dashboard",
@@ -199,6 +235,14 @@
   "en": "No hot tips and no promises. Risk comes first, and the boring habits get as much space as the exciting ones.",
   "t": "Sin datos calientes y sin promesas. El riesgo va primero, y los hábitos aburridos reciben tanto espacio como los emocionantes."
  },
+ "7aa7a165ea10": {
+  "en": "Who writes FiredBunny",
+  "t": "Quién escribe FiredBunny"
+ },
+ "7c27006dece9": {
+  "en": "Age at first paycheck",
+  "t": "Edad en el primer sueldo"
+ },
  "7de865cdc7f7": {
   "en": "Official and original sources first.",
   "t": "Primero las fuentes oficiales y originales."
@@ -210,6 +254,10 @@
  "8267f4df917f": {
   "en": "Drag it, step through it, break it. A picture you can touch beats a page of text.",
   "t": "Arrástralo, recórrelo paso a paso, rómpelo. Una imagen que puedes tocar le gana a una página de texto."
+ },
+ "8564711f1f27": {
+  "en": "First paycheck",
+  "t": "Primer sueldo"
  },
  "85b15f7e556f": {
   "en": "Play to learn",
@@ -234,6 +282,14 @@
  "8be7afd0af0d": {
   "en": "Plain words",
   "t": "Palabras sencillas"
+ },
+ "8dfe7d13b939": {
+  "en": "How to use the site",
+  "t": "Cómo usar el sitio"
+ },
+ "8f38653523c0": {
+  "en": "Facts, assumptions and opinions",
+  "t": "Hechos, supuestos y opiniones"
  },
  "8ff45c015203": {
   "en": "<span>Where (optional)</span>",
@@ -267,6 +323,10 @@
   "en": "Tax limits, rates and rules change every year. If a number looks off or a lesson is out of date, I would rather fix it today than have you act on it.",
   "t": "Los límites, las tasas y las reglas tributarias cambian cada año. Si un número se ve raro o una lección está desactualizada, prefiero arreglarlo hoy a que actúes con base en eso."
  },
+ "a2a2221901e6": {
+  "en": "What FiredBunny is not",
+  "t": "Lo que FiredBunny no es"
+ },
  "a32517592819": {
   "en": "Investing {0} a month from age {1} grows to about {2} by 62; starting at {3} grows to about {4}",
   "t": "Invertir {0} al mes desde los {1} años crece a cerca de {2} a los 62; empezar a los {3} crece a cerca de {4}"
@@ -287,9 +347,21 @@
   "en": "<a href=\"#learn\"><b>{0}</b><span>Courses</span></a>",
   "t": "<a href=\"#learn\"><b>{0}</b><span>Cursos</span></a>"
  },
+ "b1a758660888": {
+  "en": "How pages are made",
+  "t": "Cómo se hacen las páginas"
+ },
  "b3438ab1bd28": {
   "en": "Take the self-assessment",
   "t": "Haz la autoevaluación"
+ },
+ "b550f383a85c": {
+  "en": "Why this exists",
+  "t": "Por qué existe esto"
+ },
+ "b57d10d16e17": {
+  "en": "<b>Add a few words first.</b> Tell me what you noticed or what you would like to see.",
+  "t": "<b>Escribe primero unas palabras.</b> Cuéntame qué notaste o qué te gustaría ver."
  },
  "b7dd9159acc2": {
   "en": "<span>What kind of feedback?</span>",
@@ -323,9 +395,21 @@
   "en": "{0}<span>Ten years of notes, turned into {1} lessons across {2} tracks.</span>",
   "t": "{0}<span>Diez años de notas, convertidas en {1} lecciones en {2} recorridos.</span>"
  },
+ "c31c89667725": {
+  "en": "{0}<span>FiredBunny</span>",
+  "t": "{0}<span>FiredBunny</span>"
+ },
  "c431a2625852": {
   "en": "Send feedback",
   "t": "Enviar comentarios"
+ },
+ "c605550de622": {
+  "en": "<span><i style=\"background:var(--accent)\"></i>Starts with the first paycheck</span><span><i style=\"background:var(--info)\"></i>Starts later</span>",
+  "t": "<span><i style=\"background:var(--accent)\"></i>Empieza con el primer sueldo</span><span><i style=\"background:var(--info)\"></i>Empieza después</span>"
+ },
+ "ccc70f2dc6b5": {
+  "en": "Corrections",
+  "t": "Correcciones"
  },
  "cf54f1b11b82": {
   "en": "Self-assessment",
@@ -335,9 +419,17 @@
   "en": "second person starts at ",
   "t": "la segunda persona empieza a los "
  },
+ "d60dec6d5506": {
+  "en": "What should change, and why?",
+  "t": "¿Qué debería cambiar y por qué?"
+ },
  "d6a0b481bc0c": {
   "en": "<b>Assumptions</b>, like a 7% return or 3% inflation, are labeled as assumptions, and each calculator lists the ones it uses.",
   "t": "<b>Los supuestos</b>, como una rentabilidad del 7 % o una inflación del 3 %, están marcados como supuestos, y cada calculadora lista los que usa."
+ },
+ "d7cb7c73d464": {
+  "en": "Cost of waiting",
+  "t": "Costo de esperar"
  },
  "d87f47b47e4d": {
   "en": "Dashboard",
@@ -346,6 +438,10 @@
  "d96b1e39602c": {
   "en": "Not every lesson lists its sources yet. Lessons that are pure arithmetic show the formula so you can check it yourself, and sources are being added to the rest.",
   "t": "No todas las lecciones citan sus fuentes todavía. Las lecciones que son pura aritmética muestran la fórmula para que la revises tú mismo, y se están agregando fuentes al resto."
+ },
+ "dab1d9c20adf": {
+  "en": "The money school they <em>skipped</em>",
+  "t": "La escuela del dinero que se <em>saltaron</em>"
  },
  "de9d46e0ed5c": {
   "en": "Education, not advice.",
@@ -375,6 +471,10 @@
   "en": "Trading, Retirement &amp; Wealth or FIRE. Each lesson is one idea, a picture to play with, a worked example and a quick check.",
   "t": "Trading, Retiro y riqueza o FIRE. Cada lección es una idea, una imagen para jugar, un ejemplo resuelto y una revisión rápida."
  },
+ "ee6bd0f410bd": {
+  "en": "Invested each month",
+  "t": "Invertido cada mes"
+ },
  "efaff60286a2": {
   "en": "Start the assessment",
   "t": "Empezar la evaluación"
@@ -391,6 +491,10 @@
   "en": "Education, not advice",
   "t": "Educación, no asesoría"
  },
+ "f31d1a5b8f9f": {
+  "en": "Late starter at 62",
+  "t": "Quien empezó tarde, a los 62"
+ },
  "f58b622ac5f1": {
   "en": "e.g. a lesson link or a source",
   "t": "p. ej., el enlace a una lección o una fuente"
@@ -398,6 +502,10 @@
  "f740e8e0e9d0": {
   "en": "Who writes the lessons and calculators, how their facts and numbers are checked, how to tell a fact from an assumption or an opinion, and what this site is not. Last updated November 2026.",
   "t": "Quién escribe las lecciones y las calculadoras, cómo se verifican sus hechos y números, cómo distinguir un hecho de un supuesto o una opinión, y lo que este sitio no es. Última actualización: noviembre de 2026."
+ },
+ "f993bcd0cc5d": {
+  "en": "Sources and dates",
+  "t": "Fuentes y fechas"
  },
  "fb620825d4fa": {
   "en": "Where a calculator has a <b>How this calculator works</b> section, its formulas, assumptions and example were checked against the calculator’s own code, so what the page says is what the tool does.",

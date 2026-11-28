@@ -3,6 +3,14 @@
   "en": "Falling; the Fed is cutting",
   "t": "Bajando; la Fed está recortando"
  },
+ "01e26c5394e7": {
+  "en": "Hot print",
+  "t": "Dato caliente"
+ },
+ "02a6ec42daf3": {
+  "en": "Straddle price (call + put)",
+  "t": "Precio del straddle (call + put)"
+ },
  "03753eedcbf0": {
   "en": "Under 1 year",
   "t": "Menos de 1 año"
@@ -10,6 +18,10 @@
  "03b45092af81": {
   "en": "An investor holding 100 shares is down about $1,215 overnight. A trader who bought calls for the beat loses on the price and on the drop in volatility.",
   "t": "Un inversionista con 100 acciones pierde cerca de US$1.215 de la noche a la mañana. Un trader que compró calls por la sorpresa positiva pierde con el precio y con la caída de la volatilidad."
+ },
+ "04b18001ba2c": {
+  "en": "Core CPI vs forecast",
+  "t": "IPC básico frente al pronóstico"
  },
  "0519ab681bba": {
   "en": "Business cycle clock showing {0}; the readings point to {1}",
@@ -27,17 +39,37 @@
   "en": "<b>2007 to 2009</b>: stocks peaked in October 2007, two months before the recession began, and bottomed in March 2009, three months before it ended in June.",
   "t": "<b>2007 a 2009</b>: las acciones tocaron su pico en octubre de 2007, dos meses antes de que empezara la recesión, y tocaron fondo en marzo de 2009, tres meses antes de que terminara en junio."
  },
+ "07e10b5bd625": {
+  "en": "In range",
+  "t": "Dentro del rango"
+ },
+ "0b14736fc4c6": {
+  "en": "The rhythm of a season",
+  "t": "El ritmo de una temporada"
+ },
  "0b777aa36a3b": {
   "en": "8:30 am ET, about mid-month, before the open",
   "t": "8:30 a. m., hora de Nueva York, más o menos a mitad de mes, antes de la apertura"
+ },
+ "0cede46d6f7a": {
+  "en": "A {0} jump beats the ±{1}% the options market expected. That usually takes a raise in guidance or a revenue surprise, not just an EPS beat.",
+  "t": "Un salto de {0} supera el ±{1} % que esperaba el mercado de opciones. Eso suele requerir una subida de las proyecciones o una sorpresa en los ingresos, no solo superar la UPA."
  },
  "0e3c33b72046": {
   "en": "FRED: Real-time Sahm rule recession indicator",
   "t": "FRED: indicador de recesión de la regla de Sahm en tiempo real (en inglés)"
  },
+ "0eca0054f10a": {
+  "en": "The events that move everything",
+  "t": "Los eventos que lo mueven todo"
+ },
  "0f0d9d22e922": {
   "en": "The same surprise can push stocks either way. When the market fears inflation, a strong jobs report lifts yields because the Fed may keep rates high, and stocks can fall: good news is bad news. When the market fears a slowdown, the same report eases recession worries and stocks rise.",
   "t": "La misma sorpresa puede empujar las acciones hacia cualquier lado. Cuando el mercado le teme a la inflación, un informe de empleo fuerte sube los rendimientos porque la Fed podría mantener las tasas altas, y las acciones pueden caer: una buena noticia es una mala noticia. Cuando el mercado le teme a una desaceleración, el mismo informe calma los miedos de recesión y las acciones suben."
+ },
+ "13a4ff0a604d": {
+  "en": "Sahm rule reading",
+  "t": "Lectura de la regla de Sahm"
  },
  "1500d0f68dec": {
   "en": "In 2009 and 2020 stocks bottomed in March, before the June 2009 and April 2020 troughs. 2001 to 2002 was the exception.",
@@ -46,6 +78,10 @@
  "15376c81cd50": {
   "en": "Reading “beat” in a headline and buying, without checking revenue and guidance.",
   "t": "Leer “supera lo esperado” en un titular y comprar, sin revisar los ingresos ni las proyecciones."
+ },
+ "155e4289f514": {
+  "en": "Textbook late",
+  "t": "Final de libro"
  },
  "156ef1ebd582": {
   "en": "<b>2001</b>: the exception. The recession ended in November 2001, but the dot-com bear market kept falling until October 2002.",
@@ -59,9 +95,17 @@
   "en": "Trading data-release days",
   "t": "Operar en días de datos"
  },
+ "1b0a968af50a": {
+  "en": "A company beats its EPS estimate by 8% but lowers next quarter’s guidance well below forecasts. What usually matters most for the next-day move?",
+  "t": "Una empresa supera su estimado de UPA por un 8 % pero baja sus proyecciones del próximo trimestre muy por debajo de los pronósticos. ¿Qué suele importar más para el movimiento del día siguiente?"
+ },
  "1bbd2971b894": {
   "en": "DEMO stock",
   "t": "Acción DEMO"
+ },
+ "1da9517b3fbc": {
+  "en": "Layoffs rising",
+  "t": "Despidos en aumento"
  },
  "1e092afb785f": {
   "en": "In past late cycles, energy, health care, consumer staples and utilities tended to hold up better, and stocks often fell before a recession was declared.",
@@ -70,6 +114,10 @@
  "1e180237c057": {
   "en": "Usual shape of the {0} earnings season by week",
   "t": "Forma habitual de la temporada de resultados de {0} por semana"
+ },
+ "218824d58fc1": {
+  "en": "Next-day move (model)",
+  "t": "Movimiento del día siguiente (modelo)"
  },
  "22ac04259a53": {
   "en": "Federal Reserve: FOMC meeting calendar",
@@ -131,6 +179,14 @@
   "en": "Your plan: buy with a stop 0.4% ($2) below. Normal sizing gives $250 ÷ $2 = <b>125 shares</b>.",
   "t": "Tu plan: comprar con un stop 0,4 % (US$2) por debajo. El dimensionamiento normal da US$250 ÷ US$2 = <b>125 acciones</b>."
  },
+ "2ace9829412a": {
+  "en": "Textbook recession",
+  "t": "Recesión de libro"
+ },
+ "2c53ed8ae013": {
+  "en": "ISM manufacturing PMI",
+  "t": "PMI manufacturero del ISM"
+ },
  "2d0bdea66e6c": {
   "en": "<b>Gold</b>: often dips when inflation-adjusted yields jump. See <a href=\"#l-gold-silver\">gold and silver</a>.",
   "t": "<b>El oro</b>: a menudo baja cuando saltan los rendimientos ajustados por inflación. Mira <a href=\"#l-gold-silver\">oro y plata</a>."
@@ -159,6 +215,10 @@
   "en": "Beating estimates for the quarter and raising guidance for the future. The combination markets like most.",
   "t": "Superar las estimaciones del trimestre y subir las proyecciones para el futuro. La combinación que más le gusta a los mercados."
  },
+ "31d59e381e81": {
+  "en": "Beat, but guidance cut",
+  "t": "Supera, pero recorta proyecciones"
+ },
  "31fbc725b0b6": {
   "en": "On Fed days the 2:30 pm press conference can undo the 2:00 pm move.",
   "t": "Los días de la Fed, la rueda de prensa de las 2:30 p. m. puede deshacer el movimiento de las 2:00 p. m."
@@ -175,9 +235,17 @@
   "en": "Usual first reaction of stocks, yields and the dollar to the surprise",
   "t": "Primera reacción habitual de las acciones, los rendimientos y el dólar a la sorpresa"
  },
+ "3480a559f226": {
+  "en": "Gap risk",
+  "t": "Riesgo de gap"
+ },
  "34a2000dd54a": {
   "en": "the weeks before: ",
   "t": "las semanas anteriores: "
+ },
+ "36e86220d91d": {
+  "en": "Bad open (2× the move)",
+  "t": "Mala apertura (2× el movimiento)"
  },
  "36ff0ee5f1de": {
   "en": "lower open",
@@ -203,6 +271,10 @@
   "en": "Rising gently",
   "t": "Subiendo suavemente"
  },
+ "3b043cd8e448": {
+  "en": "Leading indicators worth watching",
+  "t": "Indicadores adelantados que vale la pena vigilar"
+ },
  "3e3f9e3dbe09": {
   "en": "2× move",
   "t": "movimiento 2×"
@@ -210,6 +282,10 @@
  "4310ed540c1c": {
   "en": "Late",
   "t": "Final"
+ },
+ "44f69979443e": {
+  "en": "Leading indicators: set the readings",
+  "t": "Indicadores adelantados: fija las lecturas"
  },
  "45614b9d14ec": {
   "en": "<b>Fed decisions</b>: eight scheduled meetings a year, with the statement at 2:00 pm ET on the second day and the chair’s press conference at 2:30 pm. The next decisions are due October 28 and December 9, 2026. See <a href=\"#l-fed\">how the Fed works</a>.",
@@ -223,9 +299,17 @@
   "en": "Economies move in cycles. A few leading indicators hint at the phase, and different sectors have tended to lead in each one.",
   "t": "Las economías se mueven en ciclos. Unos pocos indicadores adelantados dan pistas sobre la fase, y distintos sectores han tendido a liderar en cada una."
  },
+ "47b7cf568cfa": {
+  "en": "Why a beat is normal",
+  "t": "Por qué superar lo esperado es lo normal"
+ },
  "4874c8875dd4": {
   "en": "Drag the hand around the clock to explore a phase, or move the readings to see where they point. A rough rule of thumb from past cycles, not a forecast; cycles differ, and sector leadership does not repeat every time.",
   "t": "Arrastra la manecilla alrededor del reloj para explorar una fase, o mueve las lecturas para ver hacia dónde apuntan. Una regla práctica aproximada sacada de ciclos pasados, no un pronóstico; los ciclos son distintos, y el liderazgo de los sectores no se repite cada vez."
+ },
+ "48c3df313d5c": {
+  "en": "Sectors that have tended to lead",
+  "t": "Sectores que han tendido a liderar"
  },
  "496ad53c94d8": {
   "en": "tend to fall",
@@ -259,6 +343,10 @@
   "en": "<b>Late cycle</b>: growth slows, inflation and rates are high, margins get squeezed.",
   "t": "<b>Final del ciclo</b>: el crecimiento se frena, la inflación y las tasas están altas, los márgenes se aprietan."
  },
+ "4de5727b8bf8": {
+  "en": "What usually moves, and which way",
+  "t": "Qué suele moverse, y hacia dónde"
+ },
  "4e9b9fc2028e": {
   "en": "The business cycle, sectors and recessions",
   "t": "El ciclo económico, los sectores y las recesiones"
@@ -275,6 +363,10 @@
   "en": "<b>EPS</b> (earnings per share) against the analysts’ consensus estimate.",
   "t": "La <b>UPA</b> (utilidad por acción) frente a la estimación de consenso de los analistas."
  },
+ "4f4a84ebdd7f": {
+  "en": "Stocks move before the economy",
+  "t": "Las acciones se mueven antes que la economía"
+ },
  "50342de00b0d": {
   "en": "<b class=\"n\">2</b><span>Size for the gap, not the stop. A stop cannot fill at a price that never trades.</span>",
   "t": "<b class=\"n\">2</b><span>Dimensiona para el gap, no para el stop. Un stop no se puede ejecutar a un precio al que nunca se negocia.</span>"
@@ -290,6 +382,10 @@
  "53408a3ad8b3": {
   "en": "BLS: The Employment Situation news release",
   "t": "BLS: comunicado The Employment Situation (en inglés)"
+ },
+ "535ac2871342": {
+  "en": "Results vs expectations",
+  "t": "Resultados frente a lo esperado"
  },
  "55125792b6b6": {
   "en": "Big-tech earnings",
@@ -314,6 +410,10 @@
  "612f950e5089": {
   "en": "<b>CPI inflation</b>: 8:30 am ET, usually around the middle of the month (the September 2026 report came out on Wednesday, October 14). See <a href=\"#l-inflation\">inflation</a>.",
   "t": "<b>Inflación del IPC</b>: 8:30 a. m., hora de Nueva York, por lo general cerca de la mitad del mes (el informe de septiembre de 2026 salió el miércoles 14 de octubre). Mira <a href=\"#l-inflation\">inflación</a>."
+ },
+ "622ac1e3f50f": {
+  "en": "Sizing a trade on CPI morning",
+  "t": "Calcular el tamaño de una operación la mañana del IPC"
  },
  "62479f9f47ff": {
   "en": "Stocks usually turn before the economy does, so waiting for good news often means buying higher.",
@@ -354,6 +454,10 @@
  "688bf2d14287": {
   "en": "Illustrative readings, not today’s data.",
   "t": "Lecturas ilustrativas, no los datos de hoy."
+ },
+ "68a5299b8175": {
+  "en": "Stop distance",
+  "t": "Distancia al stop"
  },
  "68b37ca9ff65": {
   "en": "<b>The dollar</b>: a strong dollar shrinks foreign sales when they are converted back, a headwind for multinationals. See <a href=\"#l-dollar\">the dollar</a>.",
@@ -403,9 +507,17 @@
   "en": "<span class=\"lab\">Your trade</span>{0}",
   "t": "<span class=\"lab\">Tu operación</span>{0}"
  },
+ "74d8703ef652": {
+  "en": "Shares for your risk",
+  "t": "Acciones según tu riesgo"
+ },
  "74f24b28637d": {
   "en": "The Sahm rule reads 0.4, close to the 0.5 trigger. Three of the four lights are amber or red, pointing to late cycle.",
   "t": "La regla de Sahm marca 0,4, cerca del disparador de 0,5. Tres de las cuatro luces están en ámbar o en rojo, y apuntan al final del ciclo."
+ },
+ "798faffa3a94": {
+  "en": "Run-up into the report",
+  "t": "Subida antes del informe"
  },
  "7d393601bad9": {
   "en": "FactSet: S&P 500 earnings season update (Oct. 16, 2026)",
@@ -415,9 +527,21 @@
   "en": "The straddle’s price is roughly the size of the move the options market expects: $6 on $400 is 1.5%.",
   "t": "El precio del straddle es más o menos el tamaño del movimiento que espera el mercado de opciones: US$6 sobre US$400 es 1,5 %."
  },
+ "7dc44e009619": {
+  "en": "Move priced in by options",
+  "t": "Movimiento descontado por las opciones"
+ },
  "7e1a074aef25": {
   "en": "The {0}% run-up meant buyers already expected good news, so a plain beat disappointed.",
   "t": "La subida previa del {0} % significaba que los compradores ya esperaban buenas noticias, así que una simple sorpresa positiva decepcionó."
+ },
+ "7eddf49b6352": {
+  "en": "Chance it jumps your stop",
+  "t": "Probabilidad de que salte tu stop"
+ },
+ "7f262e0a5dca": {
+  "en": "Week of ",
+  "t": "Semana del "
  },
  "7f2cac3f2563": {
   "en": "<b>Costs</b>: oil, metals, wages and tariffs squeeze or lift margins. See <a href=\"#l-oil\">oil</a>, <a href=\"#l-copper\">copper</a> and <a href=\"#l-geopolitics\">tariffs</a>.",
@@ -430,6 +554,10 @@
  "8018ca287da5": {
   "en": "DEMO is a made-up company. The numbers follow the widget’s first scenario.",
   "t": "DEMO es una empresa inventada. Los números siguen el primer escenario del widget."
+ },
+ "8089274d9dfe": {
+  "en": "The surprise is what moves prices",
+  "t": "La sorpresa es lo que mueve los precios"
  },
  "80b6778e9b97": {
   "en": "Whole index",
@@ -455,9 +583,17 @@
   "en": "<b>1990 to 1991</b>: stocks bottomed in October 1990; the recession ended in March 1991.",
   "t": "<b>1990 a 1991</b>: las acciones tocaron fondo en octubre de 1990; la recesión terminó en marzo de 1991."
  },
+ "821becd18102": {
+  "en": "How big a move is priced in",
+  "t": "Qué tan grande es el movimiento descontado"
+ },
  "827b4538a2d8": {
   "en": "<span class=\"wg-title\">DEMO reports</span><span class=\"grow\"></span>{0}",
   "t": "<span class=\"wg-title\">DEMO reporta</span><span class=\"grow\"></span>{0}"
+ },
+ "82935d775f16": {
+  "en": "beat and raise",
+  "t": "supera y sube proyecciones"
  },
  "8301f49179bf": {
   "en": "Size for a bad open, not just your stop. A move of twice the priced-in move should still fit inside your normal risk (see <a href=\"#l-position-size\">position size</a> and <a href=\"#l-one-percent\">the 1% rule</a>), or wait until after the release.",
@@ -467,9 +603,21 @@
   "en": "Hawkish means leaning toward higher rates to fight inflation; dovish means leaning toward lower rates to support jobs.",
   "t": "Halcón (hawkish) significa inclinarse por tasas más altas para combatir la inflación; paloma (dovish) significa inclinarse por tasas más bajas para apoyar el empleo."
  },
+ "83e1ca989d80": {
+  "en": "Tended to lag",
+  "t": "Han tendido a quedarse atrás"
+ },
+ "846a486fa780": {
+  "en": "Move priced in",
+  "t": "Movimiento descontado"
+ },
  "84bfd912ee86": {
   "en": "If the print is hot and the fund opens twice the priced-in move lower ($10 a share), 125 shares lose $1,250: <b>5R</b> instead of 1R.",
   "t": "Si el dato sale caliente y el fondo abre el doble del movimiento descontado más abajo (US$10 por acción), 125 acciones pierden US$1.250: <b>5R</b> en vez de 1R."
+ },
+ "851e22ed0b7e": {
+  "en": "Miss, low hopes",
+  "t": "Queda por debajo, con pocas expectativas"
  },
  "85e5903db0a7": {
   "en": "Before the recession ended",
@@ -515,6 +663,10 @@
   "en": "After the close it reports EPS of $1.10 against a $1.00 estimate, a 10% beat. Revenue matches the estimate.",
   "t": "Después del cierre reporta una UPA de US$1,10 frente a una estimación de US$1,00, un 10 % por encima. Los ingresos igualan la estimación."
  },
+ "90bde771d314": {
+  "en": "Four phases",
+  "t": "Cuatro fases"
+ },
  "91d01d209c12": {
   "en": "<b>Weekly jobless claims</b>: a steady rise means layoffs are spreading. See <a href=\"#l-jobs\">jobs</a>.",
   "t": "<b>Las solicitudes semanales de subsidio por desempleo</b>: una subida constante significa que los despidos se están extendiendo. Mira <a href=\"#l-jobs\">empleo</a>."
@@ -543,6 +695,22 @@
   "en": "When companies report, what really moves the stock, and how the economy shows up in results.",
   "t": "Cuándo reportan las empresas, qué mueve de verdad la acción y cómo aparece la economía en los resultados."
  },
+ "95fe2eb041ac": {
+  "en": "How to use the cycle",
+  "t": "Cómo usar el ciclo"
+ },
+ "962a67115abb": {
+  "en": "EPS vs estimate",
+  "t": "UPA frente al estimado"
+ },
+ "964377e6c119": {
+  "en": "ISM PMI",
+  "t": "PMI del ISM"
+ },
+ "9791346dc120": {
+  "en": "Still fell",
+  "t": "Igual cayó"
+ },
  "9861363dcd32": {
   "en": "Prices are built on future profits. Guidance changes the future; the beat describes a quarter that is already over.",
   "t": "Los precios se construyen con las utilidades futuras. Las proyecciones cambian el futuro; la sorpresa positiva describe un trimestre que ya terminó."
@@ -550,6 +718,14 @@
  "9876f7a2d1cb": {
   "en": "Markets move on the surprise, not the number. Options show how big a move is priced in; size so a gap cannot break your plan.",
   "t": "Los mercados se mueven con la sorpresa, no con el número. Las opciones muestran qué tan grande es el movimiento descontado; dimensiona para que un gap no pueda romper tu plan."
+ },
+ "987736cccb74": {
+  "en": "Priced for perfection",
+  "t": "Con precio de perfección"
+ },
+ "99643d12b8a8": {
+  "en": " red · ",
+  "t": " en rojo · "
  },
  "99874d4a7769": {
   "en": "CNN Business via KVIA: what caused the last 12 bear markets",
@@ -563,6 +739,10 @@
   "en": "<b>Margins and commentary</b>: costs, demand, hiring and investment plans, mostly heard on the conference call.",
   "t": "<b>Los márgenes y los comentarios</b>: costos, demanda, contrataciones y planes de inversión, sobre todo los que se oyen en la llamada de resultados."
  },
+ "9d143a350d1f": {
+  "en": "10-year minus 2-year yield",
+  "t": "Rendimiento a 10 años menos el de 2 años"
+ },
  "a18aaabcc2fe": {
   "en": "Teaching model. The straddle price is roughly the average size of the move the options market expects. Chances use a normal bell curve, so real jumps can be bigger. Example prices; check your broker’s quotes.",
   "t": "Modelo didáctico. El precio del straddle es más o menos el tamaño promedio del movimiento que espera el mercado de opciones. Las probabilidades usan una campana normal, así que los saltos reales pueden ser más grandes. Precios de ejemplo; revisa las cotizaciones de tu bróker."
@@ -571,9 +751,21 @@
   "en": "Sam’s $100,000 portfolio has drifted to 68% stocks and 32% bonds. Instead of guessing, Sam rebalances to the 60/40 target: sell $8,000 of stocks and buy $8,000 of bonds.",
   "t": "El portafolio de US$100.000 de Sam se desvió a 68 % acciones y 32 % bonos. En vez de adivinar, Sam rebalancea a la meta 60/40: vende US$8.000 de acciones y compra US$8.000 de bonos."
  },
+ "a43605350e6b": {
+  "en": "That bad open is",
+  "t": "Esa mala apertura es"
+ },
  "a4513b1e627c": {
   "en": "Let the first 15 minutes finish; on Fed days, wait for the press conference.",
   "t": "Deja que terminen los primeros 15 minutos; los días de la Fed, espera la rueda de prensa."
+ },
+ "a50d8b905bb1": {
+  "en": "Reading a late-cycle dashboard",
+  "t": "Leer un tablero de final de ciclo"
+ },
+ "a543e3943ebc": {
+  "en": "Big move",
+  "t": "Movimiento grande"
  },
  "a780e060ed42": {
   "en": "Investors: judge the trend across several quarters (revenue, margins, guidance) rather than one headline.",
@@ -619,6 +811,10 @@
   "en": "Start with “Beat, but guidance cut”, then switch the guidance to Raised and shrink the run-up. Watch which bar drives the move.",
   "t": "Empieza con “Supera, pero recorta proyecciones”, luego cambia las proyecciones a Subidas y achica la subida previa. Mira qué barra impulsa el movimiento."
  },
+ "b3a85c159936": {
+  "en": "Long (bought)",
+  "t": "Largo (comprado)"
+ },
  "b438b622cf98": {
   "en": "<b>Recession</b>: output and jobs fall, and the Fed cuts rates.",
   "t": "<b>Recesión</b>: la producción y el empleo caen, y la Fed recorta las tasas."
@@ -635,6 +831,14 @@
   "en": "The guidance cut speaks about the next quarters, which is what the price is really built on.",
   "t": "El recorte de las proyecciones habla de los próximos trimestres, que es en lo que de verdad se construye el precio."
  },
+ "b70cfb3ccd3f": {
+  "en": "Even an open twice the priced-in move against you costs about {0} ({1}R). That fits a plan built around the data.",
+  "t": "Incluso una apertura en tu contra del doble del movimiento descontado cuesta cerca de {0} ({1}R). Eso cabe en un plan armado alrededor del dato."
+ },
+ "b7148ef9f899": {
+  "en": "Where the economy shows up",
+  "t": "Dónde aparece la economía"
+ },
  "b765c779d31a": {
   "en": "Its sector",
   "t": "Su sector"
@@ -647,9 +851,17 @@
   "en": "DEMO stock chart into its earnings report, a gap of {0} and what drove it",
   "t": "Gráfico de la acción DEMO hasta su informe de resultados, un gap de {0} y lo que lo impulsó"
  },
+ "bc67818e8a08": {
+  "en": "In most past US recessions, when did stocks hit their low?",
+  "t": "En la mayoría de las recesiones pasadas de EE. UU., ¿cuándo tocaron fondo las acciones?"
+ },
  "bcbb4d146e15": {
   "en": "The call after a report where executives explain results and answer analysts’ questions.",
   "t": "La llamada después de un informe en la que los directivos explican los resultados y responden las preguntas de los analistas."
+ },
+ "bd5d57d09344": {
+  "en": "Typical length",
+  "t": "Duración típica"
  },
  "bdc673fb48bf": {
   "en": "peak weeks",
@@ -682,6 +894,10 @@
  "c1f6debf3c0b": {
   "en": "About a year after it ended",
   "t": "Más o menos un año después de que terminó"
+ },
+ "c27845863a42": {
+  "en": "Planned loss (1R)",
+  "t": "Pérdida planeada (1R)"
  },
  "c3c299579832": {
   "en": "The {0} quarter ends {1} {2}.",
@@ -755,6 +971,10 @@
   "en": "The options market tells you. Add the prices of the at-the-money call and put that expire just after the event: that pair is a <b>straddle</b>. Its price is roughly the size of the move traders expect. If an index fund trades at $500 and the straddle costs $5, the market is pricing about ±$5, or 1%. A smaller move happens a bit more than half the time; a move twice as big is rarer, but it happens. For the S&amp;P 500, options have priced roughly 0.6% to 1% for recent CPI days and about 1.2% for a jobs report in May 2024. Real moves can be far bigger: on September 13, 2022, a hot CPI report sent the S&amp;P 500 down 4.3% in one day. More in <a href=\"#l-volatility\">volatility and the expected move</a>.",
   "t": "El mercado de opciones te lo dice. Suma los precios del call y del put en el dinero que vencen justo después del evento: ese par es un <b>straddle</b>. Su precio es más o menos el tamaño del movimiento que esperan los traders. Si un fondo indexado se negocia a US$500 y el straddle cuesta US$5, el mercado está descontando cerca de ±US$5, o 1 %. Un movimiento más pequeño pasa un poco más de la mitad de las veces; uno del doble es más raro, pero pasa. Para el S&P 500, las opciones han descontado más o menos del 0,6 % al 1 % en los días recientes del IPC y cerca del 1,2 % para un informe de empleo en mayo de 2024. Los movimientos reales pueden ser mucho más grandes: el 13 de septiembre de 2022, un IPC caliente hizo caer el S&P 500 un 4,3 % en un día. Más en <a href=\"#l-volatility\">la volatilidad y el movimiento esperado</a>."
  },
+ "d3c6d92a7a76": {
+  "en": "A release-morning routine",
+  "t": "Una rutina para la mañana del dato"
+ },
  "d46b1be45023": {
   "en": "Index ETF",
   "t": "ETF de índice"
@@ -762,6 +982,10 @@
  "d4eaba5d2b33": {
   "en": "Do not carry a full-size position with a tight stop into 8:30 am data. A stop becomes a market order: if the price gaps past it, you are filled at the gap.",
   "t": "No lleves una posición de tamaño completo con un stop ajustado hasta un dato de las 8:30 a. m. Un stop se vuelve una orden de mercado: si el precio salta con un gap, te ejecutan en el gap."
+ },
+ "d795114eac42": {
+  "en": "What a report contains",
+  "t": "Qué trae un informe"
  },
  "d81cacabd053": {
   "en": "Holding a full-size position with a tight stop through 8:30 am data, as if the stop guaranteed the exit price.",
@@ -779,13 +1003,25 @@
   "en": "Readings",
   "t": "Lecturas"
  },
+ "dc315f8eafb3": {
+  "en": "What reacts first",
+  "t": "Qué reacciona primero"
+ },
  "dd06bb59ad26": {
   "en": "Fidelity: The Business Cycle Approach to Sector Investing",
   "t": "Fidelity: The Business Cycle Approach to Sector Investing (en inglés)"
  },
+ "dd7ebae2bada": {
+  "en": "Revenue vs estimate",
+  "t": "Ingresos frente al estimado"
+ },
  "dda67ee088f7": {
   "en": "Buying options just before an event? Implied volatility drops right after the news (<a href=\"#l-iv-crush\">IV crush</a>), so you need a bigger move than priced in to profit.",
   "t": "¿Vas a comprar opciones justo antes de un evento? La volatilidad implícita cae justo después de la noticia (<a href=\"#l-iv-crush\">el desplome de la IV</a>), así que necesitas un movimiento más grande que el descontado para ganar."
+ },
+ "ddc16ac1747b": {
+  "en": "Textbook early",
+  "t": "Inicio de libro"
  },
  "de920609e08f": {
   "en": "The cycle runs early, mid, late and recession; expansions have lasted far longer than contractions.",
@@ -815,6 +1051,10 @@
   "en": "Why CPI, jobs and Fed days move markets, and how to size around the release.",
   "t": "Por qué los días del IPC, del empleo y de la Fed mueven los mercados, y cómo dimensionar alrededor del dato."
  },
+ "e69a5e1f896b": {
+  "en": "Market fears inflation",
+  "t": "El mercado le teme a la inflación"
+ },
  "eac1c8cdc8c4": {
   "en": "Treating sector rotation as a law. It is a tendency, and some cycles break it.",
   "t": "Tomar la rotación de sectores como una ley. Es una tendencia, y algunos ciclos la rompen."
@@ -823,17 +1063,37 @@
   "en": "Check the calendar the night before and write down the time.",
   "t": "Revisa el calendario la noche anterior y anota la hora."
  },
+ "ec6ff07ea215": {
+  "en": "Release-morning rules",
+  "t": "Reglas para la mañana del dato"
+ },
  "ece6e99dedd9": {
   "en": "<span class=\"wg-title\">The business cycle</span><span class=\"grow\"></span>{0}",
   "t": "<span class=\"wg-title\">El ciclo económico</span><span class=\"grow\"></span>{0}"
+ },
+ "ed1984dc8754": {
+  "en": "An index fund trades at $400. Just before CPI, the at-the-money straddle costs $6. Roughly what move is priced in?",
+  "t": "Un fondo indexado se negocia a US$400. Justo antes del IPC, el straddle en el dinero cuesta US$6. ¿Más o menos qué movimiento está descontado?"
  },
  "ee9bde577afd": {
   "en": "Same idea, sized for the data: a bad open now costs 1R, not 5R.",
   "t": "La misma idea, dimensionada para el dato: una mala apertura ahora cuesta 1R, no 5R."
  },
+ "f04cad5a95ab": {
+  "en": "Rates",
+  "t": "Tasas"
+ },
+ "f1806d253c62": {
+  "en": "Vs priced-in move",
+  "t": "Frente al movimiento descontado"
+ },
  "f1b5a12ccb23": {
   "en": " But the four lights miss two late-cycle features of October 2026: inflation back at 3.7% and a Fed rate hike in September.",
   "t": " Pero las cuatro luces no ven dos rasgos de final de ciclo de octubre de 2026: la inflación de vuelta en 3,7 % y una subida de tasas de la Fed en septiembre."
+ },
+ "f2db63e85be4": {
+  "en": "Trading and investing through reports",
+  "t": "Operar e invertir a través de los informes"
  },
  "f2decdcfb80e": {
   "en": "In the US, the National Bureau of Economic Research (NBER) dates recessions, usually many months after they start. From 1945 to 2020 the average expansion lasted about 64 months and the average contraction about 10 months.",
@@ -859,6 +1119,10 @@
   "en": "<b>The dollar</b>: higher US yields tend to lift it. See <a href=\"#l-dollar\">the dollar</a>.",
   "t": "<b>El dólar</b>: los rendimientos más altos en EE. UU. tienden a subirlo. Mira <a href=\"#l-dollar\">el dólar</a>."
  },
+ "f7902fb8f9be": {
+  "en": "Market fears a slowdown",
+  "t": "El mercado le teme a una desaceleración"
+ },
  "f7b3737e2e41": {
   "en": "Simple teaching model built from common patterns: guidance and revenue matter more than an EPS beat, and a big run-up raises the bar. Real reactions vary a lot. DEMO is a made-up company.",
   "t": "Un modelo didáctico simple construido con patrones comunes: las proyecciones y los ingresos importan más que superar la UPA, y una gran subida previa sube la vara. Las reacciones reales varían mucho. DEMO es una empresa inventada."
@@ -882,6 +1146,14 @@
  "fc3941565d88": {
   "en": "2-year yield",
   "t": "Rendimiento a 2 años"
+ },
+ "fcdeaedf5ff5": {
+  "en": "Oct 2026",
+  "t": "Oct. 2026"
+ },
+ "fd0364b1cca7": {
+  "en": "The index view",
+  "t": "La vista del índice"
  },
  "fd507d81493f": {
   "en": "× bigger",

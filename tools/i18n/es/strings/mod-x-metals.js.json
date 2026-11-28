@@ -15,6 +15,10 @@
   "en": "iShares Gold Trust (IAU) fund page",
   "t": "Página del fondo iShares Gold Trust (IAU) (en inglés)"
  },
+ "0153a20244c3": {
+  "en": "Factory boom",
+  "t": "Auge de las fábricas"
+ },
  "02ff0f564577": {
   "en": "Why copper is read as a sign of growth, when that signal works and when it lies.",
   "t": "Por qué el cobre se lee como una señal de crecimiento, cuándo funciona esa señal y cuándo engaña."
@@ -26,6 +30,10 @@
  "05f6e9f8681c": {
   "en": "The gap between the price of crude and the fuels refined from it. It is roughly a refiner’s profit margin.",
   "t": "La brecha entre el precio del crudo y el de los combustibles refinados a partir de él. Es más o menos el margen de ganancia de una refinería."
+ },
+ "0712a01ea01c": {
+  "en": "Gallons of gas you buy a year",
+  "t": "Galones de gasolina que compras al año"
  },
  "08c41f2af016": {
   "en": "A Goldman Sachs look at the 1973, 1979, 1990 and 2022 shocks found oil rose a median 169% and the S&P 500 fell a median 23% from peak to trough. Shocks that feed inflation and change the Fed's path do far more damage than brief scares (see <a href=\"#l-geopolitics\">Tension, war, sanctions and tariffs</a>).",
@@ -39,6 +47,14 @@
   "en": "Silver follows gold but swings harder because industry uses so much of it.",
   "t": "La plata sigue al oro pero oscila más fuerte porque la industria usa mucha."
  },
+ "0b06a9722bc5": {
+  "en": "Where copper goes",
+  "t": "A dónde va el cobre"
+ },
+ "0b0a5f47c35e": {
+  "en": "Supply shock",
+  "t": "Choque de oferta"
+ },
  "0b243e696f14": {
   "en": "Gold ETF (GLD)",
   "t": "ETF de oro (GLD)"
@@ -50,6 +66,10 @@
  "0c990be5978d": {
   "en": "spot $",
   "t": "spot US$"
+ },
+ "0d6791dadb3b": {
+  "en": "$10,000 becomes",
+  "t": "US$10.000 se convierten en"
  },
  "0f8df39994b2": {
   "en": "Trucking and delivery",
@@ -66,6 +86,10 @@
  "10cc51e4ec33": {
   "en": "<b>The Strategic Petroleum Reserve</b>: the government's emergency stockpile, released in a crisis. After large releases it held about 283 million barrels in mid-October 2026, reportedly the lowest since 1982.",
   "t": "<b>La Reserva Estratégica de Petróleo</b>: las existencias de emergencia del gobierno de EE. UU., que se liberan en una crisis. Después de grandes liberaciones tenía cerca de 283 millones de barriles a mediados de octubre de 2026, según se informó lo más bajo desde 1982."
+ },
+ "1115fdf50788": {
+  "en": "Fund that rolls futures",
+  "t": "Fondo que rota futuros"
  },
  "12c4d7f37af6": {
   "en": "Buying an oil fund and expecting it to match the oil price. Futures rolls in contango can leave it far behind over a year.",
@@ -131,6 +155,10 @@
   "en": "Same 15% move: Rally A was a growth signal, Rally B was noise.",
   "t": "El mismo movimiento del 15 %: la subida A fue una señal de crecimiento, la subida B fue ruido."
  },
+ "20bfb50582bd": {
+  "en": "What moves them",
+  "t": "Qué los mueve"
+ },
  "210de8b12351": {
   "en": "<span class=\"wg-title\">Why oil moved</span>{0}",
   "t": "<span class=\"wg-title\">Por qué se movió el petróleo</span>{0}"
@@ -155,6 +183,10 @@
   "en": "Every Wednesday at 10:30 am ET the Energy Information Administration (EIA) reports US crude and gasoline inventories. A surprise build or draw can move oil a few percent in minutes.",
   "t": "Cada miércoles a las 10:30 a. m., hora de Nueva York, la Administración de Información Energética (EIA) reporta los inventarios de crudo y gasolina de EE. UU. Un aumento o una baja inesperados pueden mover el petróleo unos cuantos puntos porcentuales en minutos."
  },
+ "26cd96b8f564": {
+  "en": "Why copper is called Dr. Copper",
+  "t": "Por qué al cobre le dicen Dr. Cobre"
+ },
  "26d187b3e4a4": {
   "en": "Gold and silver",
   "t": "Oro y plata"
@@ -175,9 +207,17 @@
   "en": "Supply is slow to change, so mine problems can cause big price swings.",
   "t": "La oferta tarda en cambiar, así que los problemas en las minas pueden causar grandes oscilaciones de precio."
  },
+ "2dc9beee482e": {
+  "en": "Two copper rallies, two meanings",
+  "t": "Dos subidas del cobre, dos significados"
+ },
  "2e2f537e239d": {
   "en": "Stock index fund",
   "t": "Fondo de índice accionario"
+ },
+ "2f100faf9712": {
+  "en": "From the barrel to your tank to inflation",
+  "t": "Del barril a tu tanque y a la inflación"
  },
  "2f3a391be58d": {
   "en": "Most copper comes from a small number of very large mines. A new mine can take many years to plan and build, so supply cannot jump quickly when demand rises. Strikes, floods and political changes at a single big mine can move the world price.",
@@ -186,6 +226,10 @@
  "313c1ba08df6": {
   "en": "Your fuel bill: 600 gallons × {0} ≈ {1} more a year, money that no longer goes to restaurants or shops.",
   "t": "Tu cuenta de combustible: 600 galones × {0} ≈ {1} más al año, dinero que ya no va a restaurantes ni tiendas."
+ },
+ "319a720b1fc8": {
+  "en": "Gas a gallon",
+  "t": "Gasolina por galón"
  },
  "335ef190bd89": {
   "en": "Rally B: a strike shuts one of the world’s largest mines. Copper jumps 15%, but the PMI stays at 48 and new orders keep falling.",
@@ -211,6 +255,10 @@
   "en": "A slow, long-term demand trend: power grids, data centers and electric cars use a lot of copper. Prices can rise even when factory surveys are flat.",
   "t": "Una tendencia de demanda lenta y de largo plazo: las redes eléctricas, los centros de datos y los carros eléctricos usan mucho cobre. Los precios pueden subir incluso cuando las encuestas industriales están planas."
  },
+ "390c7307d106": {
+  "en": "Gold ETF after tax",
+  "t": "ETF de oro después de impuestos"
+ },
  "392696b69184": {
   "en": "Copper",
   "t": "Cobre"
@@ -219,9 +267,17 @@
   "en": "Pass-through to the pump: $25 ÷ 42 gallons ≈ {0} a gallon (about {1} cents), so regular gas rises from about {2} to about {3}, a {4} jump.",
   "t": "Traslado a la bomba: US$25 ÷ 42 galones ≈ {0} por galón (cerca de {1} centavos), así que la gasolina corriente sube de cerca de {2} a cerca de {3}, un salto de {4}."
  },
+ "3935c608c2e7": {
+  "en": "Years held",
+  "t": "Años en tu poder"
+ },
  "3c0179d04a91": {
   "en": "The IRS treats physical gold and silver as <b>collectibles</b>. Sell coins, bars or a physically backed ETF after more than a year and the gain is taxed at your ordinary rate, capped at 28%, instead of the 0/15/20% rates for stocks (see <a href=\"#l-cap-gains\">Capital gains</a>). Held a year or less, it is ordinary income like any short-term gain. Mining-stock funds are taxed like stocks. Futures-based funds set up as partnerships (commodity pools that send you a K-1) pass through the 60/40 treatment of Section 1256 contracts, but many futures ETFs set up as regular funds pay ordinary distributions on a 1099; check the tax section of the fund's prospectus. Holding a gold ETF inside an IRA sidesteps the collectibles rate.",
   "t": "En EE. UU., el IRS trata el oro y la plata físicos como <b>coleccionables</b>. Si vendes monedas, lingotes o un ETF respaldado físicamente después de más de un año, la ganancia paga impuesto a tu tarifa ordinaria, con un tope del 28 %, en vez de las tarifas de 0/15/20 % de las acciones (mira <a href=\"#l-cap-gains\">Ganancias de capital</a>). Si lo mantuviste un año o menos, es ingreso ordinario como cualquier ganancia de corto plazo. Los fondos de acciones mineras pagan impuesto como acciones. Los fondos basados en futuros organizados como sociedades (fondos de materias primas que te envían un K-1) trasladan el tratamiento 60/40 de los contratos de la Sección 1256, pero muchos ETF de futuros organizados como fondos normales pagan distribuciones ordinarias en un 1099; revisa la sección tributaria del prospecto del fondo. Mantener un ETF de oro dentro de una IRA evita la tarifa de coleccionables."
+ },
+ "3cb8c4c5edbf": {
+  "en": "Oil price (WTI, a barrel)",
+  "t": "Precio del petróleo (WTI, por barril)"
  },
  "3cc68f6fe5bd": {
   "en": "<b>Mining stocks</b> (such as the GDX fund, {0}% fee): companies whose profits rise faster than gold when prices climb, and fall faster when they drop, with company risk on top.",
@@ -230,6 +286,10 @@
  "3ce5797f4ce0": {
   "en": "Crack spread",
   "t": "Margen de refinación (crack spread)"
+ },
+ "3d8e3a82b9dc": {
+  "en": "Demand slump",
+  "t": "Caída de la demanda"
  },
  "419377416f39": {
   "en": "BLS: Consumer Price Index news release",
@@ -255,13 +315,33 @@
   "en": "The check: before treating copper as a forecast, ask what moved it and whether surveys and orders agree.",
   "t": "La revisión: antes de tomar el cobre como un pronóstico, pregúntate qué lo movió y si las encuestas y los pedidos coinciden."
  },
+ "46a3610b4838": {
+  "en": "A $25 oil spike and your budget",
+  "t": "Un salto de US$25 en el petróleo y tu presupuesto"
+ },
  "47489641cf40": {
   "en": "Gold pays no interest or dividend. People hold it because it is scarce, lasts forever, is owned by central banks and has been treated as money for thousands of years. Its main drivers:",
   "t": "El oro no paga intereses ni dividendos. La gente lo tiene porque es escaso, dura para siempre, los bancos centrales lo tienen y se ha tratado como dinero durante miles de años. Sus principales factores:"
  },
+ "4a1129671129": {
+  "en": "Two prices, one barrel",
+  "t": "Dos precios, un barril"
+ },
  "4afb6dfff013": {
   "en": "Supply shocks put the Fed in a bind between inflation and growth.",
   "t": "Los choques de oferta ponen a la Fed en un aprieto entre la inflación y el crecimiento."
+ },
+ "4dc1c6572ce1": {
+  "en": "Who controls supply and demand",
+  "t": "Quién controla la oferta y la demanda"
+ },
+ "4e54e852de26": {
+  "en": "Oil falls 30% because a recession is starting. What usually happens to the broad stock market?",
+  "t": "El petróleo cae un 30 % porque está empezando una recesión. ¿Qué suele pasarle a la bolsa en general?"
+ },
+ "4f723da4befb": {
+  "en": "Stock fund after tax",
+  "t": "Fondo de acciones después de impuestos"
  },
  "4f72f8a9b5ac": {
   "en": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Your top tax bracket</span></span>{0}",
@@ -279,13 +359,25 @@
   "en": "Most oil funds hold futures, not barrels. When later months cost more than the current month (<b>contango</b>), the fund keeps selling the expiring contract and buying a pricier one, losing a little each roll. When later months are cheaper (<b>backwardation</b>), rolling adds return. Energy company stocks are another route; their profits follow oil but also costs, debt and management choices. Try the curve below.",
   "t": "La mayoría de los fondos de petróleo tienen futuros, no barriles. Cuando los meses posteriores cuestan más que el mes actual (<b>contango</b>), el fondo sigue vendiendo el contrato que vence y comprando uno más caro, y pierde un poco en cada renovación. Cuando los meses posteriores son más baratos (<b>backwardation</b>), renovar suma rentabilidad. Las acciones de empresas de energía son otro camino; sus utilidades siguen al petróleo pero también a los costos, la deuda y las decisiones de la gerencia. Prueba la curva de abajo."
  },
+ "545a8383056e": {
+  "en": "Fear spike",
+  "t": "Pico de miedo"
+ },
  "5498d57d6576": {
   "en": "<b>Long-term trends</b> such as power grids, data centers and electric cars can lift demand even when factory surveys are flat.",
   "t": "<b>Las tendencias de largo plazo</b>, como las redes eléctricas, los centros de datos y los carros eléctricos, pueden subir la demanda incluso cuando las encuestas industriales están planas."
  },
+ "56206a527650": {
+  "en": "Copper jumps 20% after a strike shuts a giant mine. What does that tell you about the global economy?",
+  "t": "El cobre salta un 20 % después de que una huelga cierra una mina gigante. ¿Qué te dice eso de la economía mundial?"
+ },
  "5632a82afe26": {
   "en": "<b>Fear</b>: wars, bank failures and crashes send buyers to <b>safe havens</b>.",
   "t": "<b>El miedo</b>: las guerras, las quiebras de bancos y los desplomes mandan a los compradores a los <b>refugios seguros</b>."
+ },
+ "56411f69dd62": {
+  "en": "The Fed's dilemma",
+  "t": "El dilema de la Fed"
  },
  "57eb1350e314": {
   "en": "strong up",
@@ -294,6 +386,18 @@
  "5a12c2f5ec24": {
   "en": "Simplified: the spot price and the curve's shape stay the same the whole time, and the fund holds next month's contract and rolls once a month. Real curves change shape all the time.",
   "t": "Simplificado: el precio spot y la forma de la curva se quedan iguales todo el tiempo, y el fondo tiene el contrato del mes siguiente y lo renueva una vez al mes. Las curvas reales cambian de forma todo el tiempo."
+ },
+ "5ab04bf9bb35": {
+  "en": "Oil price (spot)",
+  "t": "Precio del petróleo (spot)"
+ },
+ "5ad4c9f552a6": {
+  "en": "How much gold?",
+  "t": "¿Cuánto oro?"
+ },
+ "5afed79c279b": {
+  "en": "Owning oil: why funds can trail the price",
+  "t": "Tener petróleo: por qué los fondos pueden quedarse atrás del precio"
  },
  "5cdc75001ea3": {
   "en": "World Gold Council: central bank demand, full year 2025",
@@ -339,6 +443,10 @@
   "en": "Assuming gold always rises with inflation or in a crisis. It has had long flat and falling stretches.",
   "t": "Suponer que el oro siempre sube con la inflación o en una crisis. Ha tenido temporadas largas planas y a la baja."
  },
+ "6660f4662d22": {
+  "en": "Size of the copper move",
+  "t": "Tamaño del movimiento del cobre"
+ },
  "68597a3ae701": {
   "en": "direct effect only",
   "t": "solo efecto directo"
@@ -363,6 +471,10 @@
   "en": "Coins and bars",
   "t": "Monedas y lingotes"
  },
+ "6dbab8d645bd": {
+  "en": "Why gold has a price at all",
+  "t": "Por qué el oro tiene precio, para empezar"
+ },
  "6f1a416da571": {
   "en": "<b>Central banks</b>: {0}",
   "t": "<b>Los bancos centrales</b>: {0}"
@@ -370,6 +482,10 @@
  "6fd92f01a166": {
   "en": "Made-up example. Over three months copper rises 15% twice in different years.",
   "t": "Ejemplo inventado. En tres meses el cobre sube 15 % dos veces, en años distintos."
+ },
+ "705fc08cc186": {
+  "en": "Tax rate on the gold ETF",
+  "t": "Tasa de impuesto del ETF de oro"
  },
  "713376bd0bd9": {
   "en": "etf.com: Navigating the tax minefield of gold ETFs",
@@ -394,6 +510,14 @@
  "73e9c53c5814": {
   "en": "The standard unit for crude oil: 42 US gallons.",
   "t": "La unidad estándar del crudo: 42 galones estadounidenses."
+ },
+ "75e1b7d4d245": {
+  "en": "You hold a physically backed gold ETF for three years in the 24% bracket and sell at a gain. What federal rate applies?",
+  "t": "Tienes un ETF de oro respaldado físicamente durante tres años en la franja del 24 % y lo vendes con ganancia. ¿Qué tasa federal aplica?"
+ },
+ "763ecd2d9248": {
+  "en": "Supply shock or demand shock?",
+  "t": "¿Choque de oferta o choque de demanda?"
  },
  "768f1fcb73bf": {
   "en": "Gasoline is roughly 3% to 4% of the CPI, so pump prices move headline inflation quickly.",
@@ -443,9 +567,25 @@
   "en": "Shops and restaurants",
   "t": "Tiendas y restaurantes"
  },
+ "7edd1b8f3e2f": {
+  "en": "Other industrial metals",
+  "t": "Otros metales industriales"
+ },
  "7f11f0858432": {
   "en": "Gold first topped $4,000 an ounce in October 2025, rose about 67% that year and set a record of roughly $5,600 on January 28–29, 2026. By October 21, 2026 it was about $4,141, around a quarter below the high, as rising bond yields and bets on rate hikes pulled it down even while geopolitical risk stayed high. Silver set a record of about $121.60 on January 29, 2026 and was about $58 in October.",
   "t": "El oro superó por primera vez los US$4.000 la onza en octubre de 2025, subió cerca de 67 % ese año y marcó un récord de más o menos US$5.600 el 28 y 29 de enero de 2026. Para el 21 de octubre de 2026 estaba en cerca de US$4.141, más o menos una cuarta parte por debajo del máximo, porque los rendimientos de los bonos al alza y las apuestas por subidas de tasas lo bajaron, aunque el riesgo geopolítico seguía alto. La plata marcó un récord de cerca de US$121,60 el 29 de enero de 2026 y estaba en cerca de US$58 en octubre."
+ },
+ "8083db74000d": {
+  "en": "Gold ETF vs a stock fund, after tax",
+  "t": "ETF de oro frente a un fondo de acciones, después de impuestos"
+ },
+ "814fd474a8c7": {
+  "en": "Tax quirk",
+  "t": "Peculiaridad tributaria"
+ },
+ "81936c801653": {
+  "en": "Global slowdown",
+  "t": "Desaceleración mundial"
  },
  "82bd00537d6a": {
   "en": "About {0} a year out of your pocket and about {1} points on headline inflation from one $25 move.",
@@ -475,9 +615,17 @@
   "en": "Gold miners fund",
   "t": "Fondo de mineras de oro"
  },
+ "8a13b6648401": {
+  "en": "Everything metal",
+  "t": "Todo lo metálico"
+ },
  "8a9840605d49": {
   "en": "Who tends to win or lose from this move",
   "t": "Quién suele ganar o perder con este movimiento"
+ },
+ "8bccb3a918cd": {
+  "en": "Ways to own gold and silver",
+  "t": "Formas de tener oro y plata"
  },
  "8c090687682c": {
   "en": "Growth is speeding up",
@@ -499,6 +647,10 @@
   "en": "Gold tends to rise when real yields fall, the dollar weakens, fear spikes or central banks buy.",
   "t": "El oro tiende a subir cuando bajan los rendimientos reales, se debilita el dólar, se dispara el miedo o compran los bancos centrales."
  },
+ "922a47cbd4fb": {
+  "en": "Where prices are",
+  "t": "En qué van los precios"
+ },
  "935bd4a4d587": {
   "en": "Yes, early",
   "t": "Sí, antes"
@@ -506,6 +658,10 @@
  "95cb7e66889f": {
   "en": "Polsinelli: Section 232 tariffs formalized on copper imports",
   "t": "Polsinelli: se formalizan los aranceles de la Sección 232 sobre las importaciones de cobre (en inglés)"
+ },
+ "99fd7280991b": {
+  "en": "Central banks buy gold",
+  "t": "Los bancos centrales compran oro"
  },
  "9d05a8ae28b1": {
   "en": "Copper is a growth signal only when demand moves it; check the PMI and orders.",
@@ -523,9 +679,21 @@
   "en": "Chemicals and plastics",
   "t": "Químicos y plásticos"
  },
+ "9e9640d0c001": {
+  "en": "Mine strike",
+  "t": "Huelga en una mina"
+ },
+ "9fd7e71db543": {
+  "en": "Each later month costs",
+  "t": "Cada mes posterior cuesta"
+ },
  "a0527dc6812f": {
   "en": "Treating every oil drop as good news. If oil falls because a recession is coming, stocks usually fall with it.",
   "t": "Tomar cada caída del petróleo como una buena noticia. Si el petróleo cae porque viene una recesión, las acciones por lo general caen con él."
+ },
+ "a245081955fa": {
+  "en": "Price gain before you sell",
+  "t": "Valorización antes de vender"
  },
  "a28aa8b5d5f3": {
   "en": "<span class=\"wg-title\">What is moving copper?</span>{0}",
@@ -571,6 +739,10 @@
   "en": "It hit a modern record of about 124 in March 2020, averaged 86 in 2019, and dropped to about 45 at the January 2026 peaks. In October 2026 it was about 71.",
   "t": "Llegó a un récord moderno de cerca de 124 en marzo de 2020, promedió 86 en 2019 y bajó a cerca de 45 en los picos de enero de 2026. En octubre de 2026 estaba en cerca de 71."
  },
+ "af4da5da57bf": {
+  "en": "Copper over 18 months",
+  "t": "El cobre en 18 meses"
+ },
  "af5ec253ad93": {
   "en": "Oil itself",
   "t": "El petróleo en sí"
@@ -582,6 +754,18 @@
  "b01c38204524": {
   "en": "A weaker dollar and falling real yields lift all three, since they are priced in dollars and pay no interest.",
   "t": "Un dólar más débil y unos rendimientos reales a la baja suben a los tres, porque tienen precio en dólares y no pagan intereses."
+ },
+ "b08b6c1a21e4": {
+  "en": "The tax quirk",
+  "t": "La peculiaridad tributaria"
+ },
+ "b09e775441f9": {
+  "en": "Is it a growth signal?",
+  "t": "¿Es una señal de crecimiento?"
+ },
+ "b255362deb13": {
+  "en": "Supply is slow",
+  "t": "La oferta es lenta"
  },
  "b3ce0e883ea1": {
   "en": "The Fed: headline inflation rises while consumers slow down. Central banks often look through a one-time energy jump as long as core inflation stays calm; if it spreads into other prices, they may raise rates instead.",
@@ -639,6 +823,10 @@
   "en": "Where copper goes (world, rough shares)",
   "t": "A dónde va el cobre (mundo, partes aproximadas)"
  },
+ "bfa2ba3c7cc1": {
+  "en": "Ways to own + tax",
+  "t": "Formas de tenerlos + impuestos"
+ },
  "bfd0d3b69b2f": {
   "en": "Later months cost more, so every roll sells low and buys high. Over {0} months the fund loses about {1}% even though oil did not move. This is why oil funds can trail the price you see on the news.",
   "t": "Los meses posteriores cuestan más, así que cada renovación vende barato y compra caro. En {0} meses el fondo pierde cerca de {1} % aunque el petróleo no se movió. Por eso los fondos de petróleo pueden quedarse detrás del precio que ves en las noticias."
@@ -683,6 +871,10 @@
   "en": "A teaching model with made-up paths, not real data. The PMI is a monthly survey of purchasing managers: above 50 means factories are growing. Copper's link to the economy only holds when demand, not supply or policy, is moving the price.",
   "t": "Un modelo didáctico con caminos inventados, no datos reales. El PMI es una encuesta mensual a gerentes de compras: por encima de 50 significa que las fábricas están creciendo. El vínculo del cobre con la economía solo se cumple cuando es la demanda, no la oferta ni la política, la que mueve el precio."
  },
+ "c6e4dd1e2ac6": {
+  "en": "When the signal fails",
+  "t": "Cuando la señal falla"
+ },
  "c78de8f08e48": {
   "en": "Pick why oil moved, then drag the price. Watch gas, inflation, the Fed and each sector react.",
   "t": "Escoge por qué se movió el petróleo y luego arrastra el precio. Mira cómo reaccionan la gasolina, la inflación, la Fed y cada sector."
@@ -694,6 +886,10 @@
  "c8bf1fcd818b": {
   "en": "Copper is only a growth signal when <b>demand</b> moves it. Supply problems and policy can move the price with no change in the economy:",
   "t": "El cobre solo es una señal de crecimiento cuando lo mueve la <b>demanda</b>. Los problemas de oferta y la política pueden mover el precio sin ningún cambio en la economía:"
+ },
+ "c9c4adc82688": {
+  "en": "The gold-silver ratio",
+  "t": "La relación oro-plata"
  },
  "ca8e6d3f9d7c": {
   "en": "Federal Reserve History: Oil shock of 1973–74",
@@ -714,6 +910,18 @@
  "cd53dcc5e41e": {
   "en": "Same price gain, but about {0} less in your pocket from the gold ETF in a taxable account.",
   "t": "La misma subida de precio, pero cerca de {0} menos en tu bolsillo con el ETF de oro en una cuenta gravable."
+ },
+ "cea7f2c3ddf7": {
+  "en": "Your fuel bill",
+  "t": "Tu cuenta de combustible"
+ },
+ "ceeeb9f29b44": {
+  "en": "OPEC+ cut",
+  "t": "Recorte de la OPEP+"
+ },
+ "d0098e07d64c": {
+  "en": "Months the fund holds",
+  "t": "Meses que el fondo mantiene"
  },
  "d15ea20c25ad": {
   "en": "You invest $10,000 in a physical gold ETF (IAU) or in a stock index fund. Both rise 60% over 5 years. You are in the 24% bracket.",
@@ -775,6 +983,10 @@
   "en": "BLS: CPI relative importance of components, December 2025",
   "t": "BLS: importancia relativa de los componentes del IPC, diciembre de 2025 (en inglés)"
  },
+ "dd82d8b836a3": {
+  "en": "Silver: part money, part factory metal",
+  "t": "La plata: en parte dinero, en parte metal industrial"
+ },
  "dfd557e43777": {
   "en": "2022: after Russia invaded Ukraine, Brent peaked at about $139 in March, the highest since 2008.",
   "t": "2022: después de que Rusia invadió Ucrania, el Brent tocó un pico de cerca de US$139 en marzo, el más alto desde 2008."
@@ -787,9 +999,21 @@
   "en": "S&P Global: prices decline as US 50% tariff excludes refined copper",
   "t": "S&P Global: los precios bajan porque el arancel del 50 % de EE. UU. excluye el cobre refinado (en inglés)"
  },
+ "e05e9b557da9": {
+  "en": "Factory survey (PMI)",
+  "t": "Encuesta a las fábricas (PMI)"
+ },
  "e1e87e2f0720": {
   "en": "A demand-driven drop signals weaker spending and profits; cheap gas does not offset that.",
   "t": "Una caída impulsada por la demanda señala menos gasto y menos utilidades; la gasolina barata no compensa eso."
+ },
+ "e216349b2cde": {
+  "en": "Headline CPI push",
+  "t": "Empuje al IPC general"
+ },
+ "e23add3dc93f": {
+  "en": "Big oil moves in history",
+  "t": "Grandes movimientos del petróleo en la historia"
  },
  "e5f2b46b4d05": {
   "en": "collectibles rate",
@@ -818,6 +1042,10 @@
  "ed0a4416f95f": {
   "en": "Why oil swings, how it reaches your gas tank and inflation, and who wins or loses.",
   "t": "Por qué oscila el petróleo, cómo llega a tu tanque de gasolina y a la inflación, y quién gana o pierde."
+ },
+ "ee3a897880e2": {
+  "en": "Owning copper",
+  "t": "Tener cobre"
  },
  "ee50552e1f2f": {
   "en": "After {0} month{1} with spot unchanged",

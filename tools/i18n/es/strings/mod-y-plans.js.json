@@ -15,6 +15,10 @@
   "en": "Would it tell me what to buy or sell?",
   "t": "¿Me diría qué comprar o vender?"
  },
+ "0e0dcc72d72d": {
+  "en": "Which extras would you use? (optional)",
+  "t": "¿Qué extras usarías? (opcional)"
+ },
  "15709e59bd1d": {
   "en": "What happens to my sign-up?",
   "t": "¿Qué pasa con mi inscripción?"
@@ -103,6 +107,10 @@
   "en": "The self-assessment and your dashboard:",
   "t": "La autoevaluación y tu panel:"
  },
+ "683f94fec24f": {
+  "en": "<b>Add your email</b> so you can hear if the plan opens.",
+  "t": "<b>Agrega tu correo</b> para enterarte si el plan abre."
+ },
  "6b43b41497de": {
   "en": "including the trade replay and the wheel simulator.",
   "t": "incluidos la repetición de operaciones y el simulador de la rueda."
@@ -150,6 +158,10 @@
  "8d8971b95ca8": {
   "en": "to copy and keep.",
   "t": "para copiar y guardar."
+ },
+ "91ad20c2db7a": {
+  "en": "Two plans",
+  "t": "Dos planes"
  },
  "92d08fc2d872": {
   "en": "Every lesson and quiz",
@@ -211,6 +223,10 @@
   "en": "How a connected portfolio’s allocation, income and gains changed over months and years, not just today.",
   "t": "Cómo cambiaron durante meses y años la asignación, los ingresos y las ganancias de un portafolio conectado, no solo hoy."
  },
+ "d8cdb2be9e40": {
+  "en": "Plain answers",
+  "t": "Respuestas claras"
+ },
  "d9d9fcdf2f0b": {
   "en": "<b>Education, not advice.</b> Each extra would explain your own numbers with the lessons. None would tell you what to buy or sell, manage money for you or promise a return.",
   "t": "<b>Educación, no asesoría.</b> Cada extra explicaría tus propios números con las lecciones. Ninguno te diría qué comprar o vender, manejaría dinero por ti ni prometería una rentabilidad."
@@ -238,5 +254,9 @@
  "f1c1f76533d8": {
   "en": "All of FiredBunny as it is today, for everyone, with or without an account.",
   "t": "Todo FiredBunny tal como es hoy, para todo el mundo, con o sin cuenta."
+ },
+ "fbf632e8c165": {
+  "en": "Free stays <em>free.</em>",
+  "t": "Lo gratis sigue siendo <em>gratis.</em>"
  }
 }

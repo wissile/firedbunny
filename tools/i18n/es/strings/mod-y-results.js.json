@@ -19,9 +19,21 @@
   "en": "Following your own rules, even when it is boring.",
   "t": "Seguir tus propias reglas, incluso cuando es aburrido."
  },
+ "10a63643064c": {
+  "en": "Short at {0}",
+  "t": "Te faltan a los {0}"
+ },
  "11fd22e33004": {
   "en": "Other debt",
   "t": "Otras deudas"
+ },
+ "1231e15eff37": {
+  "en": "Your money picture",
+  "t": "Tu panorama de dinero"
+ },
+ "12cfc297d2eb": {
+  "en": "Passive index builder",
+  "t": "Constructor de índice pasivo"
  },
  "134e361b8841": {
   "en": "Risk capacity: what your money can take",
@@ -43,6 +55,10 @@
   "en": "Crypto slice",
   "t": "Tajada de cripto"
  },
+ "22eee86894ef": {
+  "en": "<span>Next: {0}</span>",
+  "t": "<span>Sigue: {0}</span>"
+ },
  "2b577be7fb1b": {
   "en": "<b>High-interest debt: {0}.</b> Credit cards and personal loans usually charge 10% or more. At 10% APR or more, paying it off beats the stock market's long-run average. {1}",
   "t": "<b>Deuda de interés alto: {0}.</b> Las tarjetas de crédito y los préstamos personales por lo general cobran un 10 % o más. Con una tasa anual del 10 % o más, pagarla le gana al promedio de largo plazo de la bolsa. {1}"
@@ -63,6 +79,10 @@
   "en": "Calm under stress",
   "t": "Calma bajo estrés"
  },
+ "372c365a8e32": {
+  "en": "Top fit",
+  "t": "Lo que mejor te queda"
+ },
  "3ea4d1545482": {
   "en": "{0}<span>Best fits: {1} and {2}</span>",
   "t": "{0}<span>Lo que mejor te queda: {1} y {2}</span>"
@@ -75,6 +95,18 @@
   "en": "How well each style fits you, from 0 to 100. Most people are a mix. Your top two are lit up.",
   "t": "Qué tan bien te queda cada estilo, de 0 a 100. La mayoría de la gente es una mezcla. Tus dos primeros están iluminados."
  },
+ "44bbac8aaa1f": {
+  "en": "Strengths and watch-outs",
+  "t": "Fortalezas y puntos a vigilar"
+ },
+ "456145bef796": {
+  "en": "Spending",
+  "t": "Gasto"
+ },
+ "45bd908df490": {
+  "en": "Capacity",
+  "t": "Capacidad"
+ },
  "470529939ef5": {
   "en": "Educational rule of thumb, not personal advice. The numbers come from your answers and simple rules.",
   "t": "Regla práctica educativa, no asesoría personal. Los números salen de tus respuestas y de reglas sencillas."
@@ -86,6 +118,10 @@
  "4ec8fd36e8ed": {
   "en": "Radar of your eight traits: ",
   "t": "Radar de tus ocho rasgos: "
+ },
+ "4f22c39542d1": {
+  "en": "Reached around age",
+  "t": "Se alcanza hacia los"
  },
  "50574d28caf5": {
   "en": "Your FIRE number is the pot that could cover your spending for good, about 25 times a year of it. Here is the road from today.",
@@ -102,6 +138,10 @@
  "56fd26ac5f65": {
   "en": "able, not keen",
   "t": "puede, pero no le entusiasma"
+ },
+ "57e270d3c9f4": {
+  "en": "Sample result · you would be a",
+  "t": "Resultado de ejemplo · serías un"
  },
  "5825a220234d": {
   "en": "About {0} of {1}. The growth engine.",
@@ -143,6 +183,10 @@
   "en": "<a class=\"btn btn-p\" href=\"#assessment\">Take the assessment{0}</a>",
   "t": "<a class=\"btn btn-p\" href=\"#assessment\">Haz la evaluación{0}</a>"
  },
+ "739a7c874a21": {
+  "en": "Strengths",
+  "t": "Fortalezas"
+ },
  "75b0a8a1b339": {
   "en": "Eight things that shape how you invest, from 0 to 100. None is good or bad on its own.",
   "t": "Ocho cosas que moldean cómo inviertes, de 0 a 100. Ninguna es buena o mala por sí sola."
@@ -150,6 +194,10 @@
  "772f96285f0c": {
   "en": "Your archetype",
   "t": "Tu arquetipo"
+ },
+ "7b420acfb8e2": {
+  "en": "Your risk",
+  "t": "Tu riesgo"
  },
  "7dac03113233": {
   "en": "<span><b>Core {0}%</b> broad funds you rarely touch</span><span><b>Satellite {1}%</b> active ideas</span>",
@@ -171,9 +219,17 @@
   "en": "Risk appetite",
   "t": "Apetito por el riesgo"
  },
+ "8d4dc8b2a506": {
+  "en": "Crypto cap",
+  "t": "Tope para cripto"
+ },
  "8dd3ec3d963a": {
   "en": "Behind",
   "t": "Atrasado"
+ },
+ "939983f445f6": {
+  "en": "Your freedom goal",
+  "t": "Tu meta de libertad"
  },
  "93b550b06303": {
   "en": "Save hard, invest simply and buy your time back years early.",
@@ -190,6 +246,10 @@
  "99f2c2d92872": {
   "en": "<a href=\"#tool-payoff\">Plan the payoff</a>",
   "t": "<a href=\"#tool-payoff\">Planea cómo pagarla</a>"
+ },
+ "9ce099f7ddda": {
+  "en": "Stocks, bonds and cash",
+  "t": "Acciones, bonos y efectivo"
  },
  "9eb6889e6727": {
   "en": "<span class=\"pill yr-fl\">Sample</span>{0}",
@@ -211,13 +271,29 @@
   "en": "What you own: cash {0}, investments {1}, home equity {2}, other {3}. Net worth {4}.",
   "t": "Lo que tienes: efectivo {0}, inversiones {1}, patrimonio en la vivienda {2}, otros {3}. Patrimonio neto {4}."
  },
+ "a53adf96441f": {
+  "en": "First actions",
+  "t": "Primeras acciones"
+ },
  "a73c76647741": {
   "en": "This page showed a sample bunny. Yours could look very different. <a href=\"#assessment\">Take the assessment</a> and see who you are as an investor.",
   "t": "Esta página mostró un conejo de ejemplo. El tuyo podría verse muy distinto. <a href=\"#assessment\">Haz la evaluación</a> y descubre quién eres como inversionista."
  },
+ "a8bd93d8c056": {
+  "en": "Suggested allocation",
+  "t": "Asignación sugerida"
+ },
+ "aa11e52ddd21": {
+  "en": "Capped side bet",
+  "t": "Apuesta lateral con tope"
+ },
  "ab4f97100e17": {
   "en": "What to lean on, and what to keep an eye on.",
   "t": "En qué apoyarte y qué vigilar."
+ },
+ "afd15158dc4a": {
+  "en": "Your traits",
+  "t": "Tus rasgos"
  },
  "b11e528dbd3d": {
   "en": "Take the assessment",
@@ -247,9 +323,17 @@
   "en": "able and willing",
   "t": "puede y quiere"
  },
+ "bceb95852389": {
+  "en": "Core and satellite",
+  "t": "Núcleo y satélite"
+ },
  "c254a8212b67": {
   "en": "Willingness",
   "t": "Disposición"
+ },
+ "c3340e4a4fca": {
+  "en": "Your sweet spot",
+  "t": "Tu punto ideal"
  },
  "c4600d77622e": {
   "en": "<span class=\"pill acc\">Next up</span>",
@@ -263,9 +347,17 @@
   "en": "Real markets move in bumps, not lines. Educational estimate, not a promise.",
   "t": "Los mercados reales se mueven a saltos, no en línea recta. Estimado educativo, no una promesa."
  },
+ "ca6c0223d57d": {
+  "en": "Runner-up",
+  "t": "Segundo lugar"
+ },
  "ca8b284f4d92": {
   "en": "The satellite is where value picks, swing trades or the wheel live. If it goes badly, the core still carries your future.",
   "t": "El satélite es donde viven las apuestas de valor, el swing trading o la rueda. Si sale mal, el núcleo igual carga tu futuro."
+ },
+ "cbd97b6d377c": {
+  "en": "Your investor <em>profile</em>",
+  "t": "Tu <em>perfil</em> de inversionista"
  },
  "ccbdb255c2b4": {
   "en": "Risk capacity is what your money can take. Willingness is what your nerves can take. A plan that lasts respects both.",
@@ -287,6 +379,10 @@
   "en": "Risk bands",
   "t": "Franjas de riesgo"
  },
+ "dba5d93e86d3": {
+  "en": "Tools to try",
+  "t": "Herramientas para probar"
+ },
  "dd404d1d87fc": {
   "en": "Hands-on",
   "t": "Práctico"
@@ -294,6 +390,10 @@
  "dd521af2944c": {
   "en": "Suggested mix",
   "t": "Mezcla sugerida"
+ },
+ "ddc25644f564": {
+  "en": "Your learning path",
+  "t": "Tu ruta de aprendizaje"
  },
  "df0e2c044fc3": {
   "en": "Your investor profile",
@@ -315,6 +415,10 @@
   "en": "Lessons picked for you, in a sensible order. Your progress is saved as you go.",
   "t": "Lecciones escogidas para ti, en un orden sensato. Tu progreso se guarda a medida que avanzas."
  },
+ "e5883bed1b4c": {
+  "en": "Your blend",
+  "t": "Tu combinación"
+ },
  "edaea4c5c633": {
   "en": "You save {0} now",
   "t": "Hoy ahorras {0}"
@@ -322,6 +426,10 @@
  "f203e2f137f9": {
   "en": "<b>Room to grow: {0} ({1}).</b> {2}",
   "t": "<b>Espacio para crecer: {0} ({1}).</b> {2}"
+ },
+ "f22967081956": {
+  "en": "Needed a month",
+  "t": "Necesario al mes"
  },
  "f58f056f7d2c": {
   "en": "What you own and what you owe, from your answers.",

@@ -23,6 +23,10 @@
   "en": "Oct 20, 2026",
   "t": "20 de oct. de 2026"
  },
+ "0a5711b8b33f": {
+  "en": "Who votes on interest rates at an FOMC meeting?",
+  "t": "¿Quién vota las tasas de interés en una reunión del FOMC?"
+ },
  "0c505be399db": {
   "en": "Betting heavily on rate cuts while the Fed is still saying inflation is too high.",
   "t": "Apostar fuerte a recortes de tasas mientras la Fed todavía dice que la inflación está muy alta."
@@ -58,6 +62,10 @@
  "1399ed7245a1": {
   "en": "A long-term investor with 70% stocks and 30% bonds does nothing: the mix is still inside the 5-point band that would trigger a rebalance.",
   "t": "Un inversionista de largo plazo con 70 % acciones y 30 % bonos no hace nada: la mezcla todavía está dentro de la banda de 5 puntos que activaría un rebalanceo."
+ },
+ "13c7eea4f5d3": {
+  "en": "Deficits and the supply of Treasuries",
+  "t": "Los déficits y la oferta de bonos del Tesoro"
  },
  "15e2b2700997": {
   "en": "When yields rise, existing bonds with lower coupons are worth less, so their prices fall. <b>Duration</b> tells you by how much: a bond fund with a duration of 6 loses about 6% if yields rise 1 point. Long bonds swing the most. In 2022 a US total bond market index fund lost about 13% and an S&P 500 index fund about 18%: inflation hit both at once. More on bonds in <a href=\"#l-bonds\">bonds and interest rates</a>.",
@@ -98,6 +106,10 @@
  "2000cd6576bf": {
   "en": "Prices fall",
   "t": "Los precios caen"
+ },
+ "202e1aa059fb": {
+  "en": "Bonds: the seesaw",
+  "t": "Los bonos: el balancín"
  },
  "20307f082726": {
   "en": "Typical first reactions, not rules. Markets move on the surprise against what was expected, and every cycle is different. Arrows show direction only.",
@@ -175,6 +187,10 @@
   "en": "A hotter-than-expected inflation morning",
   "t": "Una mañana de inflación más caliente de lo esperado"
  },
+ "2e96cc05d35f": {
+  "en": "From a Fed hike to your credit card",
+  "t": "De una subida de la Fed a tu tarjeta de crédito"
+ },
  "2ea93266218a": {
   "en": "Stock prices follow two things: expected profits and interest rates. The economy moves both.",
   "t": "Los precios de las acciones siguen dos cosas: las utilidades esperadas y las tasas de interés. La economía mueve las dos."
@@ -223,6 +239,10 @@
   "en": "<b>As a trader:</b> know the <a href=\"#calendar\">calendar</a>. Cut size or stay flat into big 8:30 am releases, and let the first few minutes settle before you trade. <b>As an investor:</b> macro explains why markets move, but it rarely tells you when. Keep your mix, rebalance on a schedule and avoid rebuilding a portfolio around one month’s data.",
   "t": "<b>Como trader:</b> conoce el <a href=\"#calendar\">calendario</a>. Reduce el tamaño o quédate sin posición antes de los grandes datos de las 8:30 a. m., y deja que se asienten los primeros minutos antes de operar. <b>Como inversionista:</b> lo macro explica por qué se mueven los mercados, pero rara vez te dice cuándo. Mantén tu mezcla, rebalancea según un calendario y evita rearmar un portafolio por los datos de un mes."
  },
+ "38d0afad73d8": {
+  "en": "How a meeting works",
+  "t": "Cómo funciona una reunión"
+ },
  "3946b99f01bf": {
   "en": "How to use this",
   "t": "Cómo usar esto"
@@ -234,6 +254,10 @@
  "39aab290dcca": {
   "en": " Your rate is close to the simple rule.",
   "t": " Tu tasa está cerca de la regla simple."
+ },
+ "3a1d2391f3d2": {
+  "en": "The tools",
+  "t": "Las herramientas"
  },
  "3b1383278216": {
   "en": "TIME TO MATURITY →",
@@ -351,6 +375,10 @@
   "en": "Congress gave the Fed two main goals, <b>maximum employment</b> and <b>stable prices</b>, known as the dual mandate. (The law also lists moderate long-term interest rates.) The Fed defines stable prices as 2% inflation a year, measured by the PCE price index (<a href=\"#l-inflation\">see inflation</a>). When the two goals pull apart, as in stagflation, the Fed has to choose which miss to fight first.",
   "t": "El Congreso le dio a la Fed dos metas principales, <b>el máximo empleo</b> y <b>la estabilidad de precios</b>, conocidas como el doble mandato. (La ley también menciona tasas de interés moderadas de largo plazo.) La Fed define la estabilidad de precios como una inflación del 2 % al año, medida con el índice de precios del PCE (<a href=\"#l-inflation\">mira inflación</a>). Cuando las dos metas se separan, como en la estanflación, la Fed tiene que escoger cuál incumplimiento combatir primero."
  },
+ "5213d741c9bc": {
+  "en": "Short rates and long rates",
+  "t": "Tasas cortas y tasas largas"
+ },
  "55e20518ab73": {
   "en": "New York Fed president (amber)",
   "t": "Presidente de la Fed de Nueva York (ámbar)"
@@ -422,6 +450,10 @@
  "6220965a0304": {
   "en": "The Federal Reserve is the US central bank. It has three parts:",
   "t": "La Reserva Federal es el banco central de EE. UU. Tiene tres partes:"
+ },
+ "633d6e7c79ff": {
+  "en": "Four moments that shaped today’s Fed",
+  "t": "Cuatro momentos que moldearon la Fed de hoy"
  },
  "64a362f9ba58": {
   "en": "Hike 0.25",
@@ -527,6 +559,10 @@
   "en": "Oil and gas producers",
   "t": "Productores de petróleo y gas"
  },
+ "7c4b19bd7ec7": {
+  "en": "The 10-year yield jumps from 4% to 5%. Which usually falls the most?",
+  "t": "El rendimiento a 10 años salta del 4 % al 5 %. ¿Qué suele caer más?"
+ },
  "7ebc0251d126": {
   "en": "The FOMC has 12 voters: 7 governors, the New York Fed president and 4 rotating presidents.",
   "t": "El FOMC tiene 12 votantes: 7 gobernadores, el presidente de la Fed de Nueva York y 4 presidentes rotativos."
@@ -603,6 +639,14 @@
   "en": "Savings yields",
   "t": "Rendimientos del ahorro"
  },
+ "91f9359f2a8b": {
+  "en": "One point higher, two companies",
+  "t": "Un punto más arriba, dos empresas"
+ },
+ "92f1eb607d4e": {
+  "en": "Real yields",
+  "t": "Rendimientos reales"
+ },
  "936c32c4dde3": {
   "en": "Stimulus or tax cut",
   "t": "Estímulo o recorte de impuestos"
@@ -650,6 +694,10 @@
  "a02c6f3a7142": {
   "en": "October 2026",
   "t": "octubre de 2026"
+ },
+ "a06b4f136776": {
+  "en": "Why rates move stock prices",
+  "t": "Por qué las tasas mueven los precios de las acciones"
  },
  "a27e976548ff": {
   "en": "Illustrative discounted-earnings model: required return = 10-year yield + the extra return you set. Steady company: profits grow 3% a year, pays out 70%. Fast-grower: 14% a year for ten years, then 3.5%. Levels are made up; the direction and the gap are the lesson.",
@@ -859,6 +907,10 @@
   "en": "Two numbers drive every stock",
   "t": "Dos números mueven cada acción"
  },
+ "ce45a1e608af": {
+  "en": "From the Fed to your wallet",
+  "t": "De la Fed a tu bolsillo"
+ },
  "cef57e52a350": {
   "en": "Both goals are missed in opposite directions. Stagflation forces the Fed to choose which pain to fight first.",
   "t": "Las dos metas se incumplen en direcciones opuestas. La estanflación obliga a la Fed a escoger qué dolor combatir primero."
@@ -971,6 +1023,10 @@
   "en": "All 19 governors and regional presidents",
   "t": "Los 19 gobernadores y presidentes regionales"
  },
+ "ee8fef73465f": {
+  "en": "Mortgage rates",
+  "t": "Tasas hipotecarias"
+ },
  "f0ddff409ecb": {
   "en": "<b>Savings and money market funds:</b> drift the same way, often more slowly.",
   "t": "<b>Ahorros y fondos del mercado monetario:</b> se mueven en la misma dirección, a menudo más despacio."
@@ -1022,6 +1078,10 @@
  "fab85bd9abf1": {
   "en": "<b>The target range for the federal funds rate</b>, the overnight rate banks charge each other. It anchors every short-term rate.",
   "t": "<b>El rango objetivo de la tasa de fondos federales</b>, la tasa a un día que se cobran los bancos entre sí. Ancla todas las tasas de corto plazo."
+ },
+ "fcae13dff918": {
+  "en": "Where things stand in October 2026",
+  "t": "En qué van las cosas en octubre de 2026"
  },
  "fd794ed78cc4": {
   "en": "Long-dated assets, whether bonds or growth stocks, feel rate moves the most.",

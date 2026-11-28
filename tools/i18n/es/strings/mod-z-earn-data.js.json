@@ -1,0 +1,58 @@
+{
+ "0dd6fed0a25a": {
+  "en": "Live lookups are not switched on for this copy of the site: its data relay is not running.",
+  "t": "Las consultas en vivo no están activadas en esta copia del sitio: su servicio de datos no está funcionando."
+ },
+ "0ff7d2ed2939": {
+  "en": "Dec 2023",
+  "t": "Dic. 2023"
+ },
+ "15d749127289": {
+  "en": "Sep 2023",
+  "t": "Sep. 2023"
+ },
+ "18bd826c7303": {
+  "en": "Demo Devices Inc. (SAMPLE DATA, NOT REAL)",
+  "t": "Demo Devices Inc. (DATOS DE EJEMPLO, NO REALES)"
+ },
+ "1a80c4420b43": {
+  "en": "Dec 2024",
+  "t": "Dic. 2024"
+ },
+ "2d41b01410cf": {
+  "en": "USD millions",
+  "t": "Millones de US$"
+ },
+ "56b6d57147df": {
+  "en": "Mar 2025",
+  "t": "Mar. 2025"
+ },
+ "7752d3aa097a": {
+  "en": " instead of JSON: the /api Worker is not running on this deployment.",
+  "t": " en vez de JSON: el Worker de /api no está funcionando en este despliegue."
+ },
+ "98f250c3003a": {
+  "en": "Electronic Computers",
+  "t": "Computadores electrónicos"
+ },
+ "afe60223e596": {
+  "en": "Q4 figures are derived: full-year 10-K minus the first nine months.",
+  "t": "Las cifras del Q4 son calculadas: el 10-K del año completo menos los primeros nueve meses."
+ },
+ "c39cb448ba34": {
+  "en": "Sep 2024",
+  "t": "Sep. 2024"
+ },
+ "cabbe0321670": {
+  "en": "Figures are GAAP, as filed with the SEC. Amounts in $ millions except per-share.",
+  "t": "Las cifras son GAAP, tal como se presentaron ante la SEC. Montos en millones de US$, salvo los de por acción."
+ },
+ "cb304dc3b2bb": {
+  "en": "Mar 2024",
+  "t": "Mar. 2024"
+ },
+ "dd83e4ba083a": {
+  "en": "Jun 2024",
+  "t": "Jun. 2024"
+ }
+}
