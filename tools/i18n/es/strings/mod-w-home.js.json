@@ -1,10 +1,618 @@
 {
+ "00b71db9d9ce": {
+  "en": "Points are assumed to cut the rate by the amount in “Taxes, insurance and PMI”; lenders vary. PMI uses the original price as the home value. Hover the chart for any year.",
+  "t": "Se supone que los puntos bajan la tasa en lo que pongas en “Impuestos, seguro y PMI”; cada prestamista es distinto. El PMI usa el precio original como valor de la vivienda. Pasa el cursor sobre el gráfico para ver cualquier año."
+ },
+ "035824179a45": {
+  "en": "Selling in year {0}, renting and investing the difference leaves you about <b>{1}</b> ahead. {2} Renting only wins if you really invest the difference. Each 1-point change in the rate moves the payment by about {3} a month.",
+  "t": "Vendiendo en el año {0}, arrendar e invertir la diferencia te deja cerca de <b>{1}</b> adelante. {2} Arrendar solo gana si de verdad inviertes la diferencia. Cada punto de cambio en la tasa mueve la cuota cerca de {3} al mes."
+ },
+ "03660494b6d1": {
+  "en": "Break-even = closing costs ÷ monthly savings. Lifetime interest compares the rest of the old loan with the full new loan, plus closing costs.",
+  "t": "Punto de equilibrio = costos de cierre ÷ ahorro mensual. Los intereses totales comparan lo que le queda al préstamo viejo con todo el préstamo nuevo, más los costos de cierre."
+ },
+ "051aa924289f": {
+  "en": "In a year",
+  "t": "En un año"
+ },
+ "092c3803dfc6": {
+  "en": "Your home: loan + your equity",
+  "t": "Tu vivienda: préstamo + tu patrimonio"
+ },
+ "09aa1cd7705b": {
+  "en": "<b>Do not bank on a refinance:</b> buying at a payment you can only afford if rates fall is a bet. Rates may stay high for years; make sure today’s payment works on its own.",
+  "t": "<b>No cuentes con una refinanciación:</b> comprar con una cuota que solo puedes pagar si las tasas bajan es una apuesta. Las tasas pueden quedarse altas durante años; asegúrate de que la cuota de hoy funcione por sí sola."
+ },
+ "0a465fe37661": {
+  "en": "After 60 months",
+  "t": "Después de 60 meses"
+ },
+ "0bff87c96dd1": {
+  "en": "After 12 months",
+  "t": "Después de 12 meses"
+ },
+ "0d1e6fad1070": {
+  "en": "Payments, amortization, PMI, points, 15 vs 30 years and when to refinance.",
+  "t": "Cuotas, amortización, PMI, puntos, 15 frente a 30 años y cuándo refinanciar."
+ },
+ "0ee63d7b91a2": {
+  "en": "<b>Selling costs:</b> agent commissions have stayed around 5%–6% of the price even after the 2024 NAR settlement (buyer-agent fees averaged about 2.4% in 2025), plus transfer taxes and other fees.",
+  "t": "<b>Costos de venta:</b> en EE. UU., las comisiones de los agentes se han mantenido cerca del 5 %–6 % del precio incluso después del acuerdo de la NAR de 2024 (las comisiones del agente del comprador promediaron cerca del 2,4 % en 2025), más impuestos de traspaso y otros cargos."
+ },
+ "12d4fbde27a3": {
+  "en": "PMI applies under 20% down; you can drop it at 80% of the original value and it ends at 78%.",
+  "t": "El PMI aplica con menos del 20 % de cuota inicial; puedes quitarlo al 80 % del valor original y termina al 78 %."
+ },
+ "1680409d5a10": {
+  "en": "Rate, term and extra payments can each move what the home really costs by six figures.",
+  "t": "La tasa, el plazo y los abonos extra pueden mover, cada uno, lo que de verdad cuesta la vivienda en cientos de miles de dólares."
+ },
+ "17e8d9523767": {
+  "en": "Buying for a two- or three-year stay, so about 10% in buying and selling costs wipes out any price gain.",
+  "t": "Comprar para quedarse dos o tres años, de modo que cerca de un 10 % en costos de compra y venta borra cualquier valorización."
+ },
+ "189432817869": {
+  "en": "Cumulative refinance savings minus closing costs over the first ten years",
+  "t": "Ahorro acumulado de la refinanciación menos los costos de cierre durante los primeros diez años"
+ },
+ "198cd0bdf5fb": {
+  "en": "<b>Local cycles:</b> housing markets move town by town. After a fast run-up, prices can stall or fall for years; after a slump, price-to-rent ratios often look better. Compare local rents and prices, not national headlines.",
+  "t": "<b>Ciclos locales:</b> los mercados de vivienda se mueven ciudad por ciudad. Después de una subida rápida, los precios pueden estancarse o caer durante años; después de una caída, la relación precio-arriendo a menudo se ve mejor. Compara los arriendos y precios locales, no los titulares nacionales."
+ },
+ "19d1bc3faf23": {
+  "en": "Treating home equity as a cash machine, using a HELOC for vacations or cars.",
+  "t": "Tratar el patrimonio de la vivienda como un cajero automático, usando una HELOC para vacaciones o carros."
+ },
+ "1a6075731157": {
+  "en": "Quick tests: price-to-rent is $420,000 ÷ $25,200 = 16.7, and the 5% rule gives $1,750 a month. Both say “close call”, leaning slightly toward buying.",
+  "t": "Pruebas rápidas: la relación precio-arriendo es US$420.000 ÷ US$25.200 = 16,7, y la regla del 5 % da US$1.750 al mes. Las dos dicen “decisión reñida”, con una leve inclinación hacia comprar."
+ },
+ "1a622bc2efcb": {
+  "en": "A home is a solid long-term store of value once you count the rent you save, but leverage and costs make any single year a gamble.",
+  "t": "Una vivienda es una reserva de valor sólida a largo plazo cuando cuentas el arriendo que te ahorras, pero el apalancamiento y los costos hacen de cualquier año aislado una apuesta."
+ },
+ "1d926c0a74d6": {
+  "en": "Loan balance and yearly interest versus principal over {0} years",
+  "t": "Saldo del préstamo e intereses frente a capital por año durante {0} años"
+ },
+ "242dba354b95": {
+  "en": "In the $400,000 example at 7.4%, year 1 brings about $23,600 of interest and $10,000 of property tax, insurance and upkeep: more than double the $16,000 price rise. Count the $25,200 of rent you no longer pay and the home earns about 8% on your $92,000 of cash. Leave the rent out and it loses money. Selling adds commissions of about 5%–6% of the price plus other fees.",
+  "t": "En el ejemplo de US$400.000 al 7,4 %, el año 1 trae cerca de US$23.600 de intereses y US$10.000 de impuesto predial, seguro y mantenimiento: más del doble de la subida de precio de US$16.000. Cuenta los US$25.200 de arriendo que ya no pagas y la vivienda gana cerca del 8 % sobre tus US$92.000 de efectivo. Sin el arriendo, pierde dinero. Vender suma comisiones de cerca del 5 %–6 % del precio más otros cargos."
+ },
+ "24bf278eac0f": {
+  "en": "Your $30,000 of equity absorbs the whole $30,000 drop, so it is gone. Leverage works both ways.",
+  "t": "Tus US$30.000 de patrimonio absorben toda la caída de US$30.000, así que desaparecen. El apalancamiento funciona en las dos direcciones."
+ },
+ "2557862e8445": {
+  "en": "<b>PMI:</b> with under 20% down on a conventional loan you pay private mortgage insurance, priced on your credit and down payment. You can ask to cancel it once the balance reaches 80% of the original value, and it ends automatically at 78% if you are current.",
+  "t": "<b>PMI:</b> en EE. UU., con menos del 20 % de cuota inicial en un préstamo convencional pagas un seguro hipotecario privado, cuyo precio depende de tu crédito y tu cuota inicial. Puedes pedir que lo cancelen cuando el saldo llegue al 80 % del valor original, y termina automáticamente al 78 % si estás al día."
+ },
+ "269e462402e0": {
+  "en": "Stability, schools and control are valid reasons to buy. Just know what they cost.",
+  "t": "La estabilidad, los colegios y el control son razones válidas para comprar. Solo conoce lo que cuestan."
+ },
+ "295a901082ce": {
+  "en": "Over the long run, US home prices have grown only a little faster than inflation: about 0.6% a year above inflation from 1890 to 2022 in Robert Shiller’s data, with faster gains since 1989. Stocks have returned roughly 6%–7% a year above inflation. A price chart leaves out two big things: the costs of owning, and the rent you no longer pay, which is most of a home’s real return.",
+  "t": "A largo plazo, los precios de la vivienda en EE. UU. han crecido solo un poco más rápido que la inflación: cerca de un 0,6 % al año por encima de la inflación entre 1890 y 2022 según los datos de Robert Shiller, con alzas más rápidas desde 1989. Las acciones han rendido más o menos un 6 %–7 % al año por encima de la inflación. Un gráfico de precios deja por fuera dos cosas grandes: los costos de ser dueño y el arriendo que ya no pagas, que es la mayor parte de la rentabilidad real de una vivienda."
+ },
+ "2aaf1a6c7b09": {
+  "en": "You value stability: no landlord, no forced moves, freedom to renovate. That is a fair reason; just know its price.",
+  "t": "Valoras la estabilidad: sin arrendador, sin mudanzas forzadas, libertad para remodelar. Es una razón válida; solo conoce su precio."
+ },
+ "2ab23c193b68": {
+  "en": "Drag the top of the “In a year” bar up and down. Then turn the rent you no longer pay off and on.",
+  "t": "Arrastra hacia arriba y hacia abajo la parte de arriba de la barra “En un año”. Luego apaga y prende el arriendo que ya no pagas."
+ },
+ "2fc97b571e21": {
+  "en": "principal, each year",
+  "t": "capital, cada año"
+ },
+ "31671862a6cb": {
+  "en": "Later, rates fall. You owe $380,000 at 7.8% with 27 years left: $2,815 a month. A new 30-year loan at 6.5% costs $2,402, saving $413 a month; $7,600 of closing costs (2%) pays back in about 18 months.",
+  "t": "Más adelante, las tasas bajan. Debes US$380.000 al 7,8 % y te quedan 27 años: US$2.815 al mes. Un préstamo nuevo a 30 años al 6,5 % cuesta US$2.402, un ahorro de US$413 al mes; US$7.600 de costos de cierre (2 %) se recuperan en unos 18 meses."
+ },
+ "392f74756244": {
+  "en": "Savings so far, after closing costs",
+  "t": "Ahorro hasta ahora, después de los costos de cierre"
+ },
  "3a12015d49db": {
   "en": "Interest",
   "t": "Intereses"
  },
+ "3b9c3a13f993": {
+  "en": "You would rather keep money liquid and invested. Renting only wins if you <b>actually invest the difference</b>; spent, it is just a higher lifestyle.",
+  "t": "Prefieres mantener el dinero líquido e invertido. Arrendar solo gana si <b>de verdad inviertes la diferencia</b>; si te lo gastas, es solo un estilo de vida más alto."
+ },
+ "3c52adbd31ac": {
+  "en": "Prices are high compared with rents (a ratio above about 20).",
+  "t": "Los precios están altos comparados con los arriendos (una relación por encima de cerca de 20)."
+ },
+ "3cabc3f2bf6f": {
+  "en": "Living in one unit of a 2–4 unit building, or renting out rooms, lets tenants cover part of your mortgage. FHA loans allow 1–4 units with 3.5% down (credit score 580+) if you live in one unit for at least a year; for 3–4 units the rents must pass a self-sufficiency test. Conventional loans allow 5% down on owner-occupied 2–4 unit homes. Buying without really moving in is occupancy fraud. Running numbers on a pure rental is in <a href=\"#l-rental\">Rental property: the real numbers</a>.",
+  "t": "Vivir en una unidad de un edificio de 2–4 unidades, o arrendar habitaciones, deja que los inquilinos paguen parte de tu hipoteca. En EE. UU., los préstamos FHA permiten 1–4 unidades con un 3,5 % de cuota inicial (puntaje de crédito de 580 o más) si vives en una unidad por lo menos un año; para 3–4 unidades, los arriendos deben pasar una prueba de autosuficiencia. Los préstamos convencionales permiten un 5 % de cuota inicial en viviendas de 2–4 unidades ocupadas por el dueño. Comprar sin mudarte de verdad es fraude de ocupación. Cómo hacer los números de una propiedad solo para arrendar está en <a href=\"#l-rental\">Propiedad para arrendar: los números reales</a>."
+ },
+ "3d86d97fafe1": {
+  "en": "<span class=\"wh-seglab\">New term</span>{0}",
+  "t": "<span class=\"wh-seglab\">Plazo nuevo</span>{0}"
+ },
+ "3ee120cf4cb5": {
+  "en": "Lenders talk about <b>PITI</b>: <b>principal</b> (paying down the loan), <b>interest</b>, property <b>taxes</b> and home <b>insurance</b>. Taxes and insurance are often collected with the payment into an escrow account and paid for you. Add PMI if you put less than 20% down, and HOA dues if the home has them.",
+  "t": "En EE. UU., los prestamistas hablan de <b>PITI</b>: <b>capital</b> (lo que abonas al préstamo), <b>intereses</b>, <b>impuestos</b> prediales y <b>seguro</b> de la vivienda. Los impuestos y el seguro a menudo se cobran con la cuota en una cuenta de depósito (escrow) y se pagan por ti. Suma el PMI si das menos del 20 % de cuota inicial, y la administración (HOA) si la vivienda la tiene."
+ },
+ "424d70ce9a0c": {
+  "en": "Under 15 tends to favor buying, over 20 favors renting.",
+  "t": "Por debajo de 15 tiende a favorecer comprar; por encima de 20, arrendar."
+ },
+ "437b880b2dd7": {
+  "en": "It falls 10%",
+  "t": "Cae un 10 %"
+ },
+ "45ff643db532": {
+  "en": "A 30-year loan of $336,000 at 7.4% costs $2,326 a month. In year 1, $24,758 of the $27,917 you pay is interest; only $3,158 builds equity.",
+  "t": "Un préstamo a 30 años de US$336.000 al 7,4 % cuesta US$2.326 al mes. En el año 1, US$24.758 de los US$27.917 que pagas son intereses; solo US$3.158 construyen patrimonio."
+ },
+ "49d476688d98": {
+  "en": "<b>Inflation helps fixed-rate borrowers:</b> with a fixed rate, your principal and interest payment never rises while wages and rents usually do, so the loan gets lighter over time. Property tax and insurance can still rise.",
+  "t": "<b>La inflación ayuda a quien tiene tasa fija:</b> con una tasa fija, tu cuota de capital e intereses nunca sube mientras los salarios y los arriendos por lo general sí, así que el préstamo pesa menos con el tiempo. El impuesto predial y el seguro igual pueden subir."
+ },
+ "4c8d00001a6d": {
+  "en": "Pick an example, then drag the year you sell. Switch to “Rates drop to 5%” and watch a break-even year appear.",
+  "t": "Escoge un ejemplo y luego arrastra el año en que vendes. Cambia a “Las tasas bajan al 5 %” y mira cómo aparece un año de equilibrio."
+ },
+ "4e29c8b05292": {
+  "en": "Owning costs can be bigger than the price gain in any single year.",
+  "t": "Los costos de ser dueño pueden ser más grandes que la valorización en cualquier año aislado."
+ },
+ "4fdf8e3ad043": {
+  "en": "You can rent a home for $2,100 a month, or buy a similar one for $420,000 with 20% down ($84,000) plus about $12,600 (3%) in closing costs.",
+  "t": "Puedes arrendar una vivienda por US$2.100 al mes, o comprar una parecida por US$420.000 con un 20 % de cuota inicial (US$84.000) más cerca de US$12.600 (3 %) en costos de cierre."
+ },
+ "503157fe1268": {
+  "en": "Over 30 years you would pay about $501,500 of interest, more than the amount you borrowed.",
+  "t": "En 30 años pagarías cerca de US$501.500 de intereses, más de lo que pediste prestado."
+ },
+ "52768138556e": {
+  "en": "On October 15, 2026 the average 15-year rate was 6.71% and the 30-year 7.40% (Freddie Mac). On $336,000 that is $2,966 a month for 15 years versus $2,326 for 30, and about $198,000 versus $502,000 of total interest. The 30 gives breathing room; the 15 forces saving. Taking the 30 and investing the difference only wins if you really invest it and earn more than the loan costs.",
+  "t": "El 15 de octubre de 2026 la tasa promedio a 15 años en EE. UU. era del 6,71 % y la de 30 años del 7,40 % (Freddie Mac). Sobre US$336.000 son US$2.966 al mes a 15 años frente a US$2.326 a 30, y cerca de US$198.000 frente a US$502.000 de intereses totales. La de 30 da aire; la de 15 obliga a ahorrar. Tomar la de 30 e invertir la diferencia solo gana si de verdad la inviertes y ganas más de lo que cuesta el préstamo."
+ },
+ "53374121a386": {
+  "en": "<b>Illiquid:</b> selling takes months and a big slice of the price.",
+  "t": "<b>Poco líquida:</b> vender toma meses y una tajada grande del precio."
+ },
+ "53775f2c5a83": {
+  "en": "Owning costs about 5% of the price a year. Rent below {0} a month leans rent.",
+  "t": "Ser dueño cuesta cerca del 5 % del precio al año. Un arriendo por debajo de {0} al mes inclina la balanza hacia arrendar."
+ },
+ "550f00e1fcbe": {
+  "en": "After 24 months",
+  "t": "Después de 24 meses"
+ },
+ "5c4e6c278920": {
+  "en": "Rent",
+  "t": "Arriendo"
+ },
+ "5de77f62c65b": {
+  "en": "NerdWallet: FHA mortgage insurance (MIP) rules",
+  "t": "NerdWallet: reglas del seguro hipotecario de la FHA (MIP) (en inglés)"
+ },
+ "5f9d6598585f": {
+  "en": "A 15-year loan has a higher payment and a lower rate, and costs far less interest.",
+  "t": "Un préstamo a 15 años tiene una cuota más alta y una tasa más baja, y cuesta muchos menos intereses."
+ },
+ "5f9f7bd9e49e": {
+  "en": "Rent or buy?",
+  "t": "¿Arrendar o comprar?"
+ },
+ "64afe260aefc": {
+  "en": "% of loan",
+  "t": "% del préstamo"
+ },
+ "6595a88a3390": {
+  "en": "Saying “rent is throwing money away” while ignoring that interest, taxes and upkeep are also gone for good.",
+  "t": "Decir que “arrendar es botar el dinero” sin tener en cuenta que los intereses, los impuestos y el mantenimiento también se van para siempre."
+ },
+ "689ee8946f84": {
+  "en": "Year ",
+  "t": "Año "
+ },
+ "6a8501584b6a": {
+  "en": "<b>Tools when rates are high:</b> an ARM starts lower but can reset higher; a rate buydown (points, or a seller paying to lower your rate) cuts the payment at a price; FHA and VA loans can often be taken over by a buyer with lender approval, keeping a seller’s older, lower rate. Each has trade-offs to price out.",
+  "t": "<b>Herramientas cuando las tasas están altas:</b> una ARM (tasa ajustable) empieza más baja pero puede reajustarse más alta; una reducción de tasa (puntos, o un vendedor que paga para bajarte la tasa) recorta la cuota a cambio de un precio; en EE. UU., los préstamos FHA y VA a menudo los puede asumir un comprador con aprobación del prestamista, conservando la tasa más vieja y más baja del vendedor. Cada una tiene costos y beneficios que hay que calcular."
+ },
+ "6aa932601d9a": {
+  "en": "High mortgage rates push the answer toward renting; lower rates pull it toward buying.",
+  "t": "Las tasas hipotecarias altas empujan la respuesta hacia arrendar; las tasas más bajas la jalan hacia comprar."
+ },
+ "6adbb737dea0": {
+  "en": "Rent you skip",
+  "t": "Arriendo que te ahorras"
+ },
+ "6fa3986725bf": {
+  "en": "CFPB: What is a home equity line of credit (HELOC)?",
+  "t": "CFPB: ¿qué es una línea de crédito sobre el patrimonio de la vivienda (HELOC)? (en inglés)"
+ },
+ "7038721d8439": {
+  "en": "Rent and invest the difference",
+  "t": "Arrendar e invertir la diferencia"
+ },
+ "705eef83e748": {
+  "en": "You sell: year ",
+  "t": "Vendes: año "
+ },
+ "706b5a38dae7": {
+  "en": "In year 1, <b>{0}</b> of your {1} in payments is interest ({2}%).",
+  "t": "En el año 1, <b>{0}</b> de tus {1} en cuotas son intereses ({2} %)."
+ },
+ "727764857fa4": {
+  "en": "Leverage, the costs that eat price gains, house hacking and the risks of HELOCs.",
+  "t": "El apalancamiento, los costos que se comen la valorización, el house hacking y los riesgos de las HELOC."
+ },
+ "741068e0f9c5": {
+  "en": "Choosing the house first and the loan as an afterthought. Compare Loan Estimates from several lenders; a small rate gap costs thousands.",
+  "t": "Escoger primero la casa y dejar el préstamo para después. Compara los Loan Estimates de varios prestamistas; una pequeña diferencia de tasa cuesta miles."
+ },
+ "74b4ea50c461": {
+  "en": "<b>Insurance and HOA dues:</b> insurance has been rising fast in states like Florida and California.",
+  "t": "<b>Seguro y cuotas de administración (HOA):</b> el seguro ha subido rápido en estados como Florida y California."
+ },
+ "7574b4ff0369": {
+  "en": "Your job and income are steady and you still have an emergency fund after closing.",
+  "t": "Tu empleo y tus ingresos son estables y todavía te queda un fondo de emergencia después del cierre."
+ },
+ "75a4188baf9f": {
+  "en": "<b>Buying costs:</b> closing costs typically run 2%–5% of the price.",
+  "t": "<b>Costos de compra:</b> en EE. UU., los costos de cierre suelen estar entre el 2 % y el 5 % del precio."
+ },
+ "78a84511ab10": {
+  "en": "<b>The 5% rule:</b> owning costs roughly 5% of the home’s value a year in unrecoverable costs: about 1% property tax, 1% maintenance and 3% cost of money. Multiply the price by 5% and divide by 12. If you can rent a similar home for less, renting is competitive. For a $420,000 home that is $1,750 a month. The 3% was set when mortgages were cheaper, so with rates above 7% treat the rule as a floor.",
+  "t": "<b>La regla del 5 %:</b> ser dueño cuesta más o menos el 5 % del valor de la vivienda al año en costos que no se recuperan: cerca del 1 % de impuesto predial, 1 % de mantenimiento y 3 % de costo del dinero. Multiplica el precio por 5 % y divide entre 12. Si puedes arrendar una vivienda parecida por menos, arrendar es competitivo. Para una vivienda de US$420.000 son US$1.750 al mes. El 3 % se fijó cuando las hipotecas eran más baratas, así que con tasas por encima del 7 % toma la regla como un piso."
+ },
+ "78cf3e4995fe": {
+  "en": "$1,500 × 12 ÷ 5% = $360,000. If similar homes cost more than that, renting tends to be the better deal.",
+  "t": "US$1.500 × 12 ÷ 5 % = US$360.000. Si las viviendas parecidas cuestan más que eso, arrendar tiende a ser el mejor negocio."
+ },
+ "7a9707309d60": {
+  "en": "Leverage: a {0}% home price change moves your equity {1}%. Year-1 return on your cash {2}%.",
+  "t": "Apalancamiento: un cambio del {0} % en el precio de la vivienda mueve tu patrimonio un {1} %. Rentabilidad del año 1 sobre tu dinero: {2} %."
+ },
+ "7d26dea4c6ec": {
+  "en": "Loan balance",
+  "t": "Saldo del préstamo"
+ },
+ "7fa063c6b584": {
+  "en": "Early payments are mostly interest, so extra principal early saves the most.",
+  "t": "Las primeras cuotas son casi todas intereses, así que abonar capital extra al principio es lo que más ahorra."
+ },
+ "81306ef945ae": {
+  "en": "Borrowing the most a lender approves, leaving nothing for savings, repairs or a job loss.",
+  "t": "Pedir prestado lo máximo que aprueba el prestamista, sin dejar nada para ahorros, reparaciones o la pérdida del empleo."
+ },
+ "816b1b125bef": {
+  "en": "Every payment is the same size, but interest is charged on what you still owe. On a $336,000 loan at 7.4%, about 89% of the first year’s payments is interest. The split slowly flips, and in the last years almost all of each payment is principal. That is why extra payments early in the loan save the most.",
+  "t": "Todas las cuotas son del mismo tamaño, pero los intereses se cobran sobre lo que todavía debes. En un préstamo de US$336.000 al 7,4 %, cerca del 89 % de las cuotas del primer año son intereses. La proporción se va volteando despacio, y en los últimos años casi toda cada cuota es capital. Por eso los abonos extra al principio del préstamo son los que más ahorran."
+ },
+ "82a91a8b0542": {
+  "en": ", and counting the rent you skip",
+  "t": ", y contando el arriendo que te ahorras"
+ },
+ "845dace5ab76": {
+  "en": "Year 1, in dollars",
+  "t": "Año 1, en dólares"
+ },
+ "8464fd85e841": {
+  "en": "Refinancing into a fresh 30-year loan for a lower payment without noticing the total interest goes up.",
+  "t": "Refinanciar a un préstamo nuevo a 30 años por una cuota más baja sin notar que los intereses totales suben."
+ },
+ "8d422123587a": {
+  "en": "Prices rise 4%: the home gains $16,000, a 20% gain on your $80,000 of equity. That is leverage at work.",
+  "t": "Los precios suben un 4 %: la vivienda gana US$16.000, una ganancia del 20 % sobre tus US$80.000 de patrimonio. Eso es el apalancamiento en acción."
+ },
+ "8ec47e826901": {
+  "en": "Mortgage basics",
+  "t": "Lo básico de la hipoteca"
+ },
+ "8ecfec8d84c7": {
+  "en": "Change the rate and term and add an extra payment. Then switch to “15 vs 30 years” and “Refinance”.",
+  "t": "Cambia la tasa y el plazo y agrega un abono extra. Luego cambia a “15 frente a 30 años” y a “Refinanciar”."
+ },
+ "91a4851fcbed": {
+  "en": "Year 1 also brings $23,579 of interest and $10,000 of property tax, insurance and upkeep (2.5% of the price).",
+  "t": "El año 1 también trae US$23.579 de intereses y US$10.000 de impuesto predial, seguro y mantenimiento (el 2,5 % del precio)."
+ },
+ "94de303bbef8": {
+  "en": "Maintenance",
+  "t": "Mantenimiento"
+ },
+ "969d67817c4b": {
+  "en": "You no longer pay $2,100 a month of rent: $25,200 saved. Net: $16,000 − $23,579 − $10,000 + $25,200 = $7,621, about 8.3% on your $92,000.",
+  "t": "Ya no pagas US$2.100 al mes de arriendo: US$25.200 ahorrados. Neto: US$16.000 − US$23.579 − US$10.000 + US$25.200 = US$7.621, cerca del 8,3 % sobre tus US$92.000."
+ },
+ "97201a0e7247": {
+  "en": "Judging a home by its price chart and forgetting interest, taxes, upkeep and selling costs.",
+  "t": "Juzgar una vivienda por su gráfico de precios y olvidar los intereses, los impuestos, el mantenimiento y los costos de venta."
+ },
+ "97d44615849e": {
+  "en": "Property tax",
+  "t": "Impuesto predial"
+ },
+ "9a3a56ec3f2d": {
+  "en": "You expect to stay at least 5–7 years, long enough to earn back roughly 10% in buying and selling costs.",
+  "t": "Esperas quedarte por lo menos 5–7 años, lo suficiente para recuperar más o menos el 10 % en costos de compra y venta."
+ },
  "9be70f66f8dd": {
   "en": "Tax",
   "t": "Impuestos"
+ },
+ "9f5a34a470ec": {
+  "en": "You buy a $400,000 home with $80,000 down plus $12,000 of closing costs: $92,000 of your cash. The loan is $320,000 at 7.4%.",
+  "t": "Compras una vivienda de US$400.000 con US$80.000 de cuota inicial más US$12.000 de costos de cierre: US$92.000 de tu dinero. El préstamo es de US$320.000 al 7,4 %."
+ },
+ "9fe2fb093bab": {
+  "en": "None in 30 yrs",
+  "t": "Ninguno en 30 años"
+ },
+ "a4b6bd739532": {
+  "en": "Drag the handle under the chart (or tap the chart) to pick the year you sell. Both paths spend the same each month: whoever pays less invests the difference. Net worth is what you would walk away with after selling the home, paying selling costs and paying 15% tax on investment gains (home gains are tax-free up to the Section 121 exclusion). Simplified model, not advice.",
+  "t": "Arrastra el control debajo del gráfico (o toca el gráfico) para escoger el año en que vendes. Los dos caminos gastan lo mismo cada mes: el que paga menos invierte la diferencia. El patrimonio neto es lo que te quedaría después de vender la vivienda, pagar los costos de venta y pagar un 15 % de impuesto sobre las ganancias de las inversiones (en EE. UU., las ganancias de la vivienda están libres de impuesto hasta la exclusión de la Sección 121). Modelo simplificado, no es asesoría."
+ },
+ "a5ce50a57c40": {
+  "en": "A home equity line of credit lets you borrow against your equity, usually at a variable rate. Payments can jump when the draw period ends, the lender can freeze or cut the line if your home’s value or your finances fall, and default can cost you the home. Use it for repairs or improvements, not for spending. More on borrowing wisely in <a href=\"#l-smart-leverage\">Leverage the smart way</a>.",
+  "t": "Una línea de crédito sobre el patrimonio de la vivienda (HELOC) te deja pedir prestado contra tu patrimonio, por lo general a tasa variable. Las cuotas pueden saltar cuando termina el periodo de desembolso, el prestamista puede congelar o recortar la línea si bajan el valor de tu vivienda o tus finanzas, y no pagar te puede costar la vivienda. Úsala para reparaciones o mejoras, no para gastar. Más sobre pedir prestado con cabeza en <a href=\"#l-smart-leverage\">El apalancamiento inteligente</a>."
+ },
+ "a69e2e147b38": {
+  "en": "A <b>fixed-rate</b> loan keeps the same rate for its whole life. An <b>adjustable-rate mortgage</b> (ARM), such as a 7/6 ARM, is fixed for the first years and then resets with a market index plus a margin, within caps. An ARM usually starts cheaper but moves the risk of rising rates onto you.",
+  "t": "Un préstamo a <b>tasa fija</b> mantiene la misma tasa toda su vida. Una <b>hipoteca de tasa ajustable</b> (ARM), como una ARM 7/6, es fija los primeros años y luego se reajusta con un índice de mercado más un margen, dentro de unos topes. Una ARM por lo general empieza más barata, pero te pasa a ti el riesgo de que las tasas suban."
+ },
+ "a6e5d3f7b625": {
+  "en": "Next: what a mortgage really costs in <a href=\"#l-mortgage\">Mortgage basics</a>, and whether a home is a good investment in <a href=\"#l-house-invest\">Is a house an investment?</a>",
+  "t": "Sigue: lo que de verdad cuesta una hipoteca en <a href=\"#l-mortgage\">Lo básico de la hipoteca</a>, y si una vivienda es una buena inversión en <a href=\"#l-house-invest\">¿Una casa es una inversión?</a>"
+ },
+ "a80eef65e5c7": {
+  "en": "Points and refinancing are break-even math: up-front cost ÷ monthly saving.",
+  "t": "Los puntos y la refinanciación son cuentas de punto de equilibrio: costo inicial ÷ ahorro mensual."
+ },
+ "a8a4b61a0489": {
+  "en": "You buy a $420,000 home with 20% down and borrow $336,000 at 7.4% for 30 years: $2,326 a month for principal and interest.",
+  "t": "Compras una vivienda de US$420.000 con un 20 % de cuota inicial y pides prestados US$336.000 al 7,4 % a 30 años: US$2.326 al mes de capital e intereses."
+ },
+ "a91f0c2b989c": {
+  "en": "At these numbers buying does not catch up within 30 years.",
+  "t": "Con estos números, comprar no alcanza a arrendar en 30 años."
+ },
+ "aa9bceb20b01": {
+  "en": "% equity",
+  "t": "% de patrimonio"
+ },
+ "aaa5f945a64d": {
+  "en": "In today’s range, each 1-point rise in the rate adds about $65 a month for every $100,000 you borrow. On October 15, 2026 the average 30-year rate was 7.40% (Freddie Mac). A $336,000 loan costs $2,326 a month at that rate and $1,804 at 5%. In the calculator, the typical home never catches renting within 30 years at 7.4%, but pulls ahead after about 6 years at 5%. High rates push the answer toward renting and investing; falling rates pull it toward buying. Refinancing later is possible, but no one can promise rates will fall.",
+  "t": "En el rango actual de EE. UU., cada punto que sube la tasa suma cerca de US$65 al mes por cada US$100.000 que pidas prestados. El 15 de octubre de 2026 la tasa promedio a 30 años era del 7,40 % (Freddie Mac). Un préstamo de US$336.000 cuesta US$2.326 al mes a esa tasa y US$1.804 al 5 %. En la calculadora, la vivienda típica nunca alcanza a arrendar en 30 años al 7,4 %, pero toma la delantera después de unos 6 años al 5 %. Las tasas altas empujan la respuesta hacia arrendar e invertir; las tasas que bajan la jalan hacia comprar. Refinanciar más adelante es posible, pero nadie puede prometer que las tasas vayan a bajar."
+ },
+ "ab08c5da1692": {
+  "en": "Comparing rent with the mortgage payment alone, and forgetting property tax, insurance, upkeep, HOA dues and PMI.",
+  "t": "Comparar el arriendo solo con la cuota de la hipoteca y olvidar el impuesto predial, el seguro, el mantenimiento, la administración y el PMI."
+ },
+ "ab1fcc592172": {
+  "en": "Net worth from buying versus renting over 30 years. Selling in year {0}: buying {1}, renting {2}.",
+  "t": "Patrimonio neto comprando frente a arrendando durante 30 años. Vendiendo en el año {0}: comprar {1}, arrendar {2}."
+ },
+ "ab32ed9909b0": {
+  "en": "Is a house an investment?",
+  "t": "¿Una casa es una inversión?"
+ },
+ "ab4fe4d067ea": {
+  "en": "Rent is gone once you pay it. So are big parts of owning: mortgage interest, property tax, insurance, upkeep, and the return your down payment could have earned invested. Only the loan principal you pay down and any rise in the home’s price build wealth. A fair comparison puts these unrecoverable costs side by side, which is what the calculator does month by month.",
+  "t": "El arriendo se va apenas lo pagas. Lo mismo pasa con partes grandes de ser dueño: los intereses de la hipoteca, el impuesto predial, el seguro, el mantenimiento y la rentabilidad que habría ganado tu cuota inicial invertida. Solo el capital del préstamo que abonas y cualquier valorización de la vivienda construyen riqueza. Una comparación justa pone lado a lado estos costos que no se recuperan, que es lo que hace la calculadora mes a mes."
+ },
+ "acd62a076e8e": {
+  "en": "When owning beats renting, and how rates, prices and time change the answer.",
+  "t": "Cuándo ser dueño le gana a arrendar, y cómo las tasas, los precios y el tiempo cambian la respuesta."
+ },
+ "b54add91d27f": {
+  "en": "Closing costs of {0} come back after <b>{1}</b> of {2} monthly savings. Stay longer than that and you come out ahead.{3}",
+  "t": "Los costos de cierre de {0} se recuperan después de <b>{1}</b> de ahorrar {2} al mes. Si te quedas más tiempo que eso, sales ganando.{3}"
+ },
+ "b5e76b0643bd": {
+  "en": "Renting to “invest the difference” and then spending it. The renting path only wins if the money is invested.",
+  "t": "Arrendar para “invertir la diferencia” y luego gastársela. El camino de arrendar solo gana si el dinero se invierte."
+ },
+ "b64b2b0f86cd": {
+  "en": "Price-to-rent under about 15 leans buy, over about 20 leans rent; the 5% rule is a fast second check.",
+  "t": "Una relación precio-arriendo por debajo de cerca de 15 inclina a comprar y por encima de cerca de 20 a arrendar; la regla del 5 % es una segunda revisión rápida."
+ },
+ "b6f4518e7e06": {
+  "en": "<span class=\"wh-seglab\">Term</span>{0}",
+  "t": "<span class=\"wh-seglab\">Plazo</span>{0}"
+ },
+ "b7646932beee": {
+  "en": "A Wealth of Common Sense: real estate vs the stock market (Shiller home price data)",
+  "t": "A Wealth of Common Sense: finca raíz frente a la bolsa (datos de precios de vivienda de Shiller) (en inglés)"
+ },
+ "b81b74821f94": {
+  "en": "Putting almost nothing down in a hot market, so a small dip leaves you underwater and unable to sell.",
+  "t": "Dar casi nada de cuota inicial en un mercado caliente, de modo que una pequeña baja te deja debiendo más de lo que vale la vivienda y sin poder vender."
+ },
+ "b8639c4afb33": {
+  "en": "A mortgage payment is mostly interest at first. The rate, the term and every extra dollar change what your home really costs.",
+  "t": "Al principio, la cuota de una hipoteca es casi toda intereses. La tasa, el plazo y cada dólar extra cambian lo que de verdad cuesta tu vivienda."
+ },
+ "b9a5e9fff70b": {
+  "en": "When rates fall, a new loan can cut your payment. Divide the closing costs by the monthly saving: if you will keep the home longer than that, it can pay. Watch the term: restarting a 30-year clock can raise your total interest even when the payment drops. Whether a home is worth buying at all is in <a href=\"#l-rent-vs-buy\">Rent or buy?</a>",
+  "t": "Cuando las tasas bajan, un préstamo nuevo puede recortar tu cuota. Divide los costos de cierre entre el ahorro mensual: si vas a conservar la vivienda más tiempo que eso, puede valer la pena. Ojo con el plazo: volver a arrancar un reloj de 30 años puede subir tus intereses totales incluso cuando la cuota baja. Si vale la pena comprar una vivienda está en <a href=\"#l-rent-vs-buy\">¿Arrendar o comprar?</a>"
+ },
+ "bb020089aaaf": {
+  "en": "You might move within a few years, or your job is uncertain.",
+  "t": "Podrías mudarte en pocos años, o tu empleo es incierto."
+ },
+ "bc35f31cc478": {
+  "en": "Keeping the 30-year loan and paying $200 extra every month ends it in 23 years 4 months and saves about $132,500 of interest.",
+  "t": "Conservar el préstamo a 30 años y abonar US$200 extra cada mes lo termina en 23 años y 4 meses y ahorra cerca de US$132.500 de intereses."
+ },
+ "bdcd3dc6d268": {
+  "en": "Your home is first a place to live. Leverage makes small price moves big in both directions, and costs eat most of the price gain.",
+  "t": "Tu vivienda es primero un lugar para vivir. El apalancamiento agranda los movimientos pequeños de precio en las dos direcciones, y los costos se comen la mayor parte de la valorización."
+ },
+ "c0fffbd52b4f": {
+  "en": "Had prices fallen 10% instead, the same math gives −$48,379: about 53% of your cash, while $92,000 in an index fund that fell 10% would lose $9,200.",
+  "t": "Si los precios hubieran caído un 10 %, la misma cuenta da −US$48.379: cerca del 53 % de tu dinero, mientras que US$92.000 en un fondo indexado que cayera un 10 % perderían US$9.200."
+ },
+ "c1c7f6cb449b": {
+  "en": "Tax, insurance, upkeep",
+  "t": "Impuestos, seguro, mantenimiento"
+ },
+ "c5a1d138be41": {
+  "en": "<b>Extra payments:</b> every extra dollar goes straight to principal. $200 more a month on the $336,000 loan saves about $132,500 of interest and ends it 6 years 8 months early.",
+  "t": "<b>Abonos extra:</b> cada dólar extra va directo al capital. US$200 más al mes en el préstamo de US$336.000 ahorran cerca de US$132.500 de intereses y lo terminan 6 años y 8 meses antes."
+ },
+ "c75d9a4a2de6": {
+  "en": "NAR: Existing-home sales, September 2026 (median price $417,500)",
+  "t": "NAR: ventas de vivienda usada, septiembre de 2026 (precio mediano US$417.500) (en inglés)"
+ },
+ "c884dd5d3764": {
+  "en": "At October 2026 rates this home favors renting, unless prices grow faster, rents jump or rates fall. Run your own numbers above.",
+  "t": "Con las tasas de octubre de 2026, esta vivienda favorece arrendar, a menos que los precios suban más rápido, los arriendos se disparen o las tasas bajen. Haz tus propios números arriba."
+ },
+ "c95219a1aa87": {
+  "en": "Add property tax ($350 a month at 1%), insurance ($175) and upkeep ($350). Owning takes about $3,201 a month in cash, $1,101 more than rent.",
+  "t": "Suma el impuesto predial (US$350 al mes, al 1 %), el seguro (US$175) y el mantenimiento (US$350). Ser dueño exige cerca de US$3.201 al mes en efectivo, US$1.101 más que el arriendo."
+ },
+ "ca380481a1f6": {
+  "en": "Lenders look at your <b>debt-to-income ratio</b> (DTI): monthly debt payments divided by gross monthly income. Fannie Mae’s automated underwriting can approve up to 50%, but a payment that big leaves nothing for saving or surprises. A long-used comfort guideline keeps housing near 28% of gross income and all debts near 36%. Get Loan Estimates from at least three lenders; they are standardized so you can compare rates and fees line by line.",
+  "t": "Los prestamistas miran tu <b>relación deuda-ingreso</b> (DTI): las cuotas mensuales de deuda divididas entre el ingreso mensual bruto. La evaluación automática de Fannie Mae puede aprobar hasta el 50 %, pero una cuota tan grande no deja nada para ahorrar ni para imprevistos. Una guía de comodidad que se usa hace mucho mantiene la vivienda cerca del 28 % del ingreso bruto y todas las deudas cerca del 36 %. Pide un Loan Estimate a por lo menos tres prestamistas; están estandarizados para que compares tasas y cargos línea por línea."
+ },
+ "cdad7d5a4c5c": {
+  "en": "The longer you stay, the more the buying and selling costs are spread out. Under about 5 years, renting usually wins.",
+  "t": "Entre más tiempo te quedes, más se reparten los costos de compra y venta. Por debajo de unos 5 años, arrendar por lo general gana."
+ },
+ "ce5030d220e1": {
+  "en": "<b>FHA loans</b> charge their own insurance (MIP): 1.75% of the loan up front plus a yearly premium that lasts for the life of the loan if you put less than 10% down.",
+  "t": "<b>Los préstamos FHA</b> cobran su propio seguro (MIP): el 1,75 % del préstamo al inicio más una prima anual que dura toda la vida del préstamo si das menos del 10 % de cuota inicial."
+ },
+ "d0bc0dd30594": {
+  "en": "<b>Concentrated:</b> one building in one town, often the same place your job depends on.",
+  "t": "<b>Concentrada:</b> un edificio en una ciudad, a menudo el mismo lugar del que depende tu empleo."
+ },
+ "d152642acf12": {
+  "en": "Your cash = down payment + 3% closing costs. Year-1 return = price change − interest − tax, insurance and upkeep + rent you no longer pay (+ house-hack rent), divided by your cash. Principal you pay down is still your money, so it is not counted as a cost. Selling would cost another 6% or so.",
+  "t": "Tu dinero = cuota inicial + 3 % de costos de cierre. Rentabilidad del año 1 = cambio de precio − intereses − impuestos, seguro y mantenimiento + el arriendo que ya no pagas (+ el arriendo del house hacking), dividido entre tu dinero. El capital que abonas sigue siendo tu dinero, así que no se cuenta como costo. Vender costaría cerca de otro 6 %."
+ },
+ "d27567339b16": {
+  "en": "Mortgage Daily: house hacking with an FHA multi-unit loan",
+  "t": "Mortgage Daily: house hacking con un préstamo FHA para varias unidades (en inglés)"
+ },
+ "d2e7ef8d71dd": {
+  "en": "Paying points on a loan you will sell or refinance before the points break even.",
+  "t": "Pagar puntos en un préstamo que vas a vender o refinanciar antes de que los puntos lleguen al punto de equilibrio."
+ },
+ "d42c102a3b0a": {
+  "en": "A 15-year loan at 6.71% costs $2,966 a month, $639 more, but total interest drops to about $197,900.",
+  "t": "Un préstamo a 15 años al 6,71 % cuesta US$2.966 al mes, US$639 más, pero los intereses totales bajan a cerca de US$197.900."
+ },
+ "d89576105fd4": {
+  "en": "Counting your home as retirement savings when you will still need somewhere to live.",
+  "t": "Contar tu vivienda como ahorro para el retiro cuando igual vas a necesitar dónde vivir."
+ },
+ "da1bbd451263": {
+  "en": "Leverage multiplies price moves: with 20% down, a 4% move is a 20% move in your equity.",
+  "t": "El apalancamiento multiplica los movimientos de precio: con un 20 % de cuota inicial, un movimiento del 4 % es un movimiento del 20 % en tu patrimonio."
+ },
+ "ddedc7dc8c4a": {
+  "en": "<span class=\"k\">Money you don’t get back, year 1</span>",
+  "t": "<span class=\"k\">Dinero que no recuperas, año 1</span>"
+ },
+ "de4ecb86cde5": {
+  "en": "Compare unrecoverable costs: interest, tax, insurance, upkeep and lost returns versus rent.",
+  "t": "Compara los costos que no se recuperan: intereses, impuestos, seguro, mantenimiento y rentabilidad perdida frente al arriendo."
+ },
+ "deaa5ff42073": {
+  "en": "<b>PMI</b> if you put less than 20% down (see <a href=\"#l-mortgage\">Mortgage basics</a>).",
+  "t": "<b>PMI</b> si das menos del 20 % de cuota inicial (mira <a href=\"#l-mortgage\">Lo básico de la hipoteca</a>)."
+ },
+ "e17827d635f7": {
+  "en": "<b>Jobs and recessions:</b> the biggest risk is having to sell early. If your industry is shaky or a recession looks likely, a short or uncertain stay favors renting, because forced sales happen when prices are weak.",
+  "t": "<b>Empleo y recesiones:</b> el mayor riesgo es tener que vender antes de tiempo. Si tu sector está inestable o una recesión parece probable, una estadía corta o incierta favorece arrendar, porque las ventas forzadas pasan cuando los precios están débiles."
+ },
+ "e32018fa168e": {
+  "en": "<b>Maintenance:</b> plan on about 1% of the value a year.",
+  "t": "<b>Mantenimiento:</b> calcula cerca del 1 % del valor al año."
+ },
+ "e33ab283689a": {
+  "en": "Leverage turns a {0}% price move into {1}% on your equity. After interest and running costs{2}, your cash earns about <b>{3}</b> this year, versus {4} in the index fund.",
+  "t": "El apalancamiento convierte un movimiento del {0} % en el precio en un {1} % sobre tu patrimonio. Después de intereses y costos de operación{2}, tu dinero gana cerca de <b>{3}</b> este año, frente a {4} en el fondo indexado."
+ },
+ "e44e6c0f1082": {
+  "en": "Owning: interest, tax, insurance, upkeep{0}{1} and the return your cash gives up, minus expected price growth.",
+  "t": "Ser dueño: intereses, impuestos, seguro, mantenimiento{0}{1} y la rentabilidad a la que renuncia tu dinero, menos la valorización esperada."
+ },
+ "e4e610836033": {
+  "en": "The new loan runs {0} year{1} longer, but the lower rate still cuts lifetime interest by {2}.",
+  "t": "El préstamo nuevo dura {0} año{1} más, pero la tasa más baja igual recorta los intereses totales en {2}."
+ },
+ "e8d8de0c17f8": {
+  "en": "House hacking and forced saving are real advantages; HELOCs and thin equity are real risks.",
+  "t": "El house hacking y el ahorro forzado son ventajas reales; las HELOC y un patrimonio delgado son riesgos reales."
+ },
+ "ea8747113504": {
+  "en": "The break-even is year {0}: sell earlier and about {1} of buying and selling costs eats the gain.",
+  "t": "El punto de equilibrio es el año {0}: si vendes antes, cerca de {1} en costos de compra y venta se comen la ganancia."
+ },
+ "ec524bf61091": {
+  "en": "With 20% down you control a home five times the size of your cash. A 4% rise on a $400,000 home is $16,000: a 20% gain on your $80,000. A 10% fall is $40,000: half your equity gone. With 5% down, a 5% dip leaves you owing as much as the home is worth, and selling would cost you money. That is what happened to many owners after the 2006 peak.",
+  "t": "Con un 20 % de cuota inicial controlas una vivienda cinco veces más grande que tu dinero. Una subida del 4 % en una vivienda de US$400.000 son US$16.000: una ganancia del 20 % sobre tus US$80.000. Una caída del 10 % son US$40.000: la mitad de tu patrimonio, perdida. Con un 5 % de cuota inicial, una baja del 5 % te deja debiendo lo mismo que vale la vivienda, y vender te costaría dinero. Eso les pasó a muchos dueños en EE. UU. después del pico de 2006."
+ },
+ "ed9e727bd90d": {
+  "en": "Long-run home prices beat inflation only slightly; most of the return is the rent you do not pay.",
+  "t": "A largo plazo, los precios de la vivienda le ganan a la inflación solo por poco; la mayor parte de la rentabilidad es el arriendo que no pagas."
+ },
+ "ee7883ac9ae4": {
+  "en": "Selling in year {0}, buying leaves you about <b>{1}</b> ahead. {2} Each 1-point change in the rate moves the payment by about {3} a month.",
+  "t": "Vendiendo en el año {0}, comprar te deja cerca de <b>{1}</b> adelante. {2} Cada punto de cambio en la tasa mueve la cuota cerca de {3} al mes."
+ },
+ "eef4b5f1fce8": {
+  "en": "New term",
+  "t": "Plazo nuevo"
+ },
+ "f01c7c4d7ea3": {
+  "en": "CFPB: When can I remove private mortgage insurance (PMI)?",
+  "t": "CFPB: ¿cuándo puedo quitar el seguro hipotecario privado (PMI)? (en inglés)"
+ },
+ "f19a5c93464d": {
+  "en": "Renting is not throwing money away. Compare the money neither path gets back, and how long you will stay.",
+  "t": "Arrendar no es botar el dinero. Compara el dinero que ninguno de los dos caminos recupera, y cuánto tiempo te vas a quedar."
+ },
+ "f2760a9fe27c": {
+  "en": "The full model has the renter invest the $96,600 up front and the monthly gap at 6% a year. It assumes the home grows 3.5% a year, rent rises 3% a year, insurance is 0.5% of the value, selling costs 7%, investment gains are taxed at 15%, and the mortgage interest deduction is counted (married filing jointly, 22% bracket). Selling in year 10, renting is about $49,000 ahead, and buying never catches up within 30 years at 7.4%. At a 5% rate, buying pulls ahead after year 6.",
+  "t": "El modelo completo pone al arrendatario a invertir los US$96.600 iniciales y la diferencia mensual al 6 % al año. Supone que la vivienda se valoriza un 3,5 % al año, el arriendo sube un 3 % al año, el seguro es el 0,5 % del valor, vender cuesta un 7 %, las ganancias de inversión pagan un 15 % de impuesto y se cuenta la deducción de intereses hipotecarios de EE. UU. (declaración conjunta, franja del 22 %). Vendiendo en el año 10, arrendar va cerca de US$49.000 adelante, y comprar nunca alcanza en 30 años al 7,4 %. Con una tasa del 5 %, comprar toma la delantera después del año 6."
+ },
+ "f5ff3531041a": {
+  "en": "It is wiped out",
+  "t": "Desaparece por completo"
+ },
+ "f957191200fd": {
+  "en": "<b>Forced saving:</b> the good side. Paying down principal builds wealth even for people who would never invest on their own, and a fixed payment gets easier as wages rise.",
+  "t": "<b>Ahorro forzado:</b> el lado bueno. Abonar capital construye riqueza incluso para quienes nunca invertirían por su cuenta, y una cuota fija se vuelve más fácil a medida que suben los salarios."
+ },
+ "fbc140b99199": {
+  "en": "<b>Price-to-rent ratio:</b> the home’s price divided by a year of rent for a similar place. Under about 15 tends to favor buying; over about 20 favors renting. At the national numbers for September 2026 it is roughly 16 to 18 depending on the data source: Zillow’s typical home value ($366,913) over its typical rent ($1,932 a month) gives about 15.8, while NAR’s median sale price ($417,500) gives about 18. Either way it is a close call that depends on your town.",
+  "t": "<b>Relación precio-arriendo:</b> el precio de la vivienda dividido entre un año de arriendo de un lugar parecido. Por debajo de cerca de 15 tiende a favorecer comprar; por encima de cerca de 20, arrendar. Con las cifras nacionales de EE. UU. de septiembre de 2026 está más o menos entre 16 y 18, según la fuente: el valor típico de vivienda de Zillow (US$366.913) sobre su arriendo típico (US$1.932 al mes) da cerca de 15,8, mientras que el precio de venta mediano de la NAR (US$417.500) da cerca de 18. En cualquier caso es una decisión reñida que depende de tu ciudad."
+ },
+ "fc885d09de0c": {
+  "en": "It falls 50%",
+  "t": "Cae un 50 %"
+ },
+ "fd9eae7e11df": {
+  "en": "$6,000 ÷ $250 = 24 months. If you expect to move or refinance again before then, it does not pay.",
+  "t": "US$6.000 ÷ US$250 = 24 meses. Si esperas mudarte o volver a refinanciar antes, no vale la pena."
+ },
+ "fefbeaa84626": {
+  "en": "<b>Property tax:</b> often around 1% of the value a year, and much more or less depending on your state.",
+  "t": "<b>Impuesto predial:</b> en EE. UU., a menudo cerca del 1 % del valor al año, y mucho más o mucho menos según el estado."
+ },
+ "ff8062a8143d": {
+  "en": "Local price-to-rent is reasonable and the payment fits easily in your budget.",
+  "t": "La relación precio-arriendo local es razonable y la cuota cabe fácilmente en tu presupuesto."
+ },
+ "fffcf958311e": {
+  "en": "% of price",
+  "t": "% del precio"
  }
 }
