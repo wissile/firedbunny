@@ -1,7 +1,23 @@
 {
+ "05c22576e58e": {
+  "en": "<span class=\"nar-ic\">{0}</span><span>Listen to this lesson</span><small>{1}</small>",
+  "t": "<span class=\"nar-ic\">{0}</span><span>Escucha esta lección</span><small>{1}</small>"
+ },
+ "17a39dc15f6e": {
+  "en": "<span>Autoplay<span class=\"nar-long\"> next lesson</span></span>",
+  "t": "<span>Reproducción automática<span class=\"nar-long\"> de la siguiente lección</span></span>"
+ },
+ "300f5bb071ec": {
+  "en": "Listen to this lesson",
+  "t": "Escucha esta lección"
+ },
  "6ff42b75c926": {
   "en": "Playback speed",
   "t": "Velocidad de reproducción"
+ },
+ "932c01758785": {
+  "en": "When a lesson ends, the next one starts on its own until you pause",
+  "t": "Cuando termina una lección, la siguiente empieza sola hasta que pauses"
  },
  "d167e9a509be": {
   "en": "Worked example",
@@ -10,5 +26,13 @@
  "efa0357bda86": {
   "en": "Key takeaways",
   "t": "Conclusiones clave"
+ },
+ "f905c1574393": {
+  "en": "Lesson audio",
+  "t": "Audio de la lección"
+ },
+ "fe13ca095619": {
+  "en": "Play or pause",
+  "t": "Reproducir o pausar"
  }
 }

@@ -1,0 +1,34 @@
+{
+ "1dc6c01a65dd": {
+  "en": "Goes to the person who runs FiredBunny.",
+  "t": "Le llega a la persona que maneja FiredBunny."
+ },
+ "213d306fcbcd": {
+  "en": "What gets sent: {0}. Only the person who runs FiredBunny can read it.",
+  "t": "Lo que se envía: {0}. Solo la persona que maneja FiredBunny lo puede leer."
+ },
+ "266cd12c614e": {
+  "en": "the time",
+  "t": "la hora"
+ },
+ "372cd8524a42": {
+  "en": "your browser type",
+  "t": "tu tipo de navegador"
+ },
+ "830d4fec35f3": {
+  "en": "the page{0}",
+  "t": "la página{0}"
+ },
+ "b374a76cea4f": {
+  "en": "its kind",
+  "t": "su tipo"
+ },
+ "de5f9e87e95e": {
+  "en": "your email if you add one (used only to reply)",
+  "t": "tu correo si lo agregas (solo para responderte)"
+ },
+ "f2a87757085b": {
+  "en": "your message",
+  "t": "tu mensaje"
+ }
+}
