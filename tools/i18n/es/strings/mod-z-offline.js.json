@@ -11,6 +11,14 @@
   "en": "<b>Needs a connection:</b> live earnings lookups (companies you looked up before on this device still open offline) and links to other websites.",
   "t": "<b>Necesita conexión:</b> las consultas de resultados en vivo (las empresas que ya consultaste en este dispositivo igual abren sin conexión) y los enlaces a otros sitios web."
  },
+ "0b4b9cebd132": {
+  "en": "{0} recordings saved for offline.",
+  "t": "{0} grabaciones guardadas para escuchar sin conexión."
+ },
+ "0c71b09f903b": {
+  "en": "the rest",
+  "t": "el resto"
+ },
  "0d60134bfee1": {
   "en": "<{0}>{1}Listen offline</{2}>",
   "t": "<{0}>{1}Escuchar sin conexión</{2}>"
@@ -19,13 +27,29 @@
   "en": "{0}Lesson audio",
   "t": "{0}Audio de las lecciones"
  },
+ "115fd6bb2b40": {
+  "en": "Take it <em>offline</em>.",
+  "t": "Llévatelo <em>sin conexión</em>."
+ },
  "12e4ccb99b28": {
   "en": "<b>Works offline:</b> every lesson, worked example and quiz, all tools and simulators, the trade replay, the calendar, the glossary, your dashboard and settings. Your progress saves on this device as usual.",
   "t": "<b>Funciona sin conexión:</b> todas las lecciones, ejemplos resueltos y quices, todas las herramientas y simuladores, la repetición de operaciones, el calendario, el glosario, tu panel y la configuración. Tu progreso se guarda en este dispositivo como siempre."
  },
+ "14774251de5e": {
+  "en": "Remove download",
+  "t": "Quitar la descarga"
+ },
  "268b9b986f59": {
   "en": "Nothing downloaded yet",
   "t": "Todavía no hay nada descargado"
+ },
+ "2845ca5190bf": {
+  "en": "<span class=\"st ok\">{0} Saved</span>",
+  "t": "<span class=\"st ok\">{0} Guardada</span>"
+ },
+ "30ae1bc11a99": {
+  "en": "<span class=\"off-note\" data-q aria-live=\"polite\">Downloading {0} of {1} · {2} of {3}</span>",
+  "t": "<span class=\"off-note\" data-q aria-live=\"polite\">Descargando {0} de {1} · {2} de {3}</span>"
  },
  "32bb447f5557": {
   "en": "Lessons saved on this device",
@@ -42,6 +66,14 @@
  "40aedfd79880": {
   "en": "Pick lessons one by one, or save the earnings call recordings, on the <a class=\"ulink\" href=\"#offline\">Offline &amp; app</a> page.",
   "t": "Escoge lecciones una por una, o guarda las grabaciones de las llamadas de resultados, en la página <a class=\"ulink\" href=\"#offline\">Sin conexión y app</a>."
+ },
+ "46d4287814ed": {
+  "en": "Download the rest",
+  "t": "Descargar el resto"
+ },
+ "4bafca073300": {
+  "en": "Delete every downloaded recording from this device",
+  "t": "Borrar todas las grabaciones descargadas de este dispositivo"
  },
  "4eadd0db532b": {
   "en": "Save the audio file to this device",
@@ -91,6 +123,14 @@
   "en": "Every lesson has a recording in a natural voice. Download the ones you want, or everything, and they play without a connection. A lesson is about 2 MB on average, so use Wi-Fi for big downloads.",
   "t": "Cada lección tiene una grabación con voz natural. Descarga las que quieras, o todas, y suenan sin conexión. Una lección ocupa cerca de 2 MB en promedio, así que usa wifi para las descargas grandes."
  },
+ "81e1bcb82384": {
+  "en": "<span class=\"off-ok\">{0}Saved</span>",
+  "t": "<span class=\"off-ok\">{0}Guardada</span>"
+ },
+ "858c11d79cb8": {
+  "en": "<span class=\"off-ok\">{0}All {1} lessons saved</span>",
+  "t": "<span class=\"off-ok\">{0}Las {1} lecciones están guardadas</span>"
+ },
  "879e9f9164fc": {
   "en": "What works offline",
   "t": "Qué funciona sin conexión"
@@ -99,9 +139,21 @@
   "en": "This browser did not let FiredBunny save itself for offline use. Lessons still work while you are online.",
   "t": "Este navegador no le permitió a FiredBunny guardarse para usarse sin conexión. Las lecciones igual funcionan mientras estés en línea."
  },
+ "8e235ec084aa": {
+  "en": "<span class=\"st\">Not saved</span>",
+  "t": "<span class=\"st\">Sin guardar</span>"
+ },
  "935e1915b5d9": {
   "en": "Every lesson, tool, simulator and the glossary work without a connection once this device has the site. Download lesson audio to listen on a plane, the subway or a run.",
   "t": "Todas las lecciones, herramientas, simuladores y el glosario funcionan sin conexión una vez que este dispositivo tiene el sitio. Descarga el audio de las lecciones para escuchar en un avión, en el metro o mientras corres."
+ },
+ "98e6b8f22815": {
+  "en": "Saved for offline listening.",
+  "t": "Guardada para escuchar sin conexión."
+ },
+ "9c8fe84bfbc4": {
+  "en": "Download progress",
+  "t": "Progreso de la descarga"
  },
  "9f37a4c5c082": {
   "en": "FiredBunny uses {0} on this device{1}.{2}",
@@ -115,6 +167,10 @@
   "en": " Your browser may clear downloads if the device runs low on space.",
   "t": " Tu navegador puede borrar las descargas si al dispositivo le queda poco espacio."
  },
+ "afc2846465d7": {
+  "en": "Download the other {0}",
+  "t": "Descargar las otras {0}"
+ },
  "b2f6d23ec91d": {
   "en": "Download for offline",
   "t": "Descargar para usar sin conexión"
@@ -122,6 +178,10 @@
  "b8f915219772": {
   "en": "<b>Every lesson offline</b><small>{0} of {1} saved</small>",
   "t": "<b>Todas las lecciones sin conexión</b><small>{0} de {1} guardadas</small>"
+ },
+ "be4abf74310f": {
+  "en": "<span class=\"off-ok\">{0}Everything is saved</span>",
+  "t": "<span class=\"off-ok\">{0}Todo está guardado</span>"
  },
  "c08844b5c736": {
   "en": "Show lessons",

@@ -1,19 +1,315 @@
 {
+ "017c56241097": {
+  "en": "(status {0})",
+  "t": "(estado {0})"
+ },
+ "01e7c7b99970": {
+  "en": "($10,000 − $4,000 of beans, milk and cups) ÷ $10,000 = 60%, up from 55% last June.",
+  "t": "(US$10.000 − US$4.000 de granos, leche y vasos) ÷ US$10.000 = 60 %, frente al 55 % del junio pasado."
+ },
+ "0225f5ccc45e": {
+  "en": "<b>Sample data, not a real company</b>{0} is made up so you can see what a result looks like. None of these numbers describe a real stock.",
+  "t": "<b>Datos de ejemplo, no es una empresa real</b>{0} es inventada para que veas cómo se ve un resultado. Ninguno de estos números describe una acción real."
+ },
+ "023ffc097529": {
+  "en": ", against {0} of {1} a year earlier",
+  "t": ", frente a {0} de {1} un año antes"
+ },
+ "02c2d9a01f16": {
+  "en": "Implied yearly return",
+  "t": "Rentabilidad anual implícita"
+ },
+ "04d11c8dfdf7": {
+  "en": "Operating cash flow minus capex: the cash left after running and investing in the business.",
+  "t": "El flujo de caja operativo menos el capex: el efectivo que queda después de manejar el negocio e invertir en él."
+ },
+ "04d33c2eeb49": {
+  "en": "{0}, typical {1}",
+  "t": "{0}, típico {1}"
+ },
+ "04f670bc50f4": {
+  "en": "Margins above or below what analysts modeled change the profit they expect for next year, which moves the price.",
+  "t": "Unos márgenes por encima o por debajo de lo que modelaron los analistas cambian la utilidad que esperan para el próximo año, lo que mueve el precio."
+ },
+ "04fc99644086": {
+  "en": "Yearly totals from the annual reports. The dashed bar is the last 12 months.",
+  "t": "Totales anuales de los informes anuales. La barra punteada son los últimos 12 meses."
+ },
+ "05b1a803348a": {
+  "en": "$2,440 a month is $29,280 a year. If the cart sold for $292,800, the FCF yield would be 10%.",
+  "t": "US$2.440 al mes son US$29.280 al año. Si el carrito se vendiera por US$292.800, el rendimiento del FCL sería del 10 %."
+ },
+ "05b2f65a69a8": {
+  "en": "Net income {0} {1} from a year ago, from {2} to {3}.",
+  "t": "La utilidad neta {0} {1} frente a hace un año, de {2} a {3}."
+ },
  "06905ecdf491": {
   "en": "Headlines and analysts focus on YoY growth. A sudden speed-up or slowdown in YoY growth often moves the stock.",
   "t": "Los titulares y los analistas se fijan en el crecimiento año contra año. Una aceleración o desaceleración repentina de ese crecimiento a menudo mueve la acción."
+ },
+ "08050390dccd": {
+  "en": "It ended the quarter with <b>{0}</b> of cash and investments and {1}",
+  "t": "Terminó el trimestre con <b>{0}</b> de efectivo e inversiones y {1}"
+ },
+ "0843b753e583": {
+  "en": "How much the stock moved around the report: from the last close before the results came out to the first close after.",
+  "t": "Cuánto se movió la acción alrededor del informe: desde el último cierre antes de que salieran los resultados hasta el primer cierre después."
+ },
+ "08b8359eb49a": {
+  "en": "Net income ÷ revenue",
+  "t": "Utilidad neta ÷ ingresos"
+ },
+ "09423064e1cb": {
+  "en": "Latest report: the <b>{0}</b>{1}",
+  "t": "Último informe: el <b>{0}</b>{1}"
+ },
+ "09899dacce8f": {
+  "en": "Over long periods, share prices have tended to follow profit per share. Steady growth in net income is what a 10-year owner is paying for.",
+  "t": "En periodos largos, los precios de las acciones han tendido a seguir la utilidad por acción. Un crecimiento constante de la utilidad neta es lo que paga un dueño a 10 años."
+ },
+ "099f6d5194f4": {
+  "en": "Written automatically from the filed numbers, in plain words.",
+  "t": "Escrito automáticamente a partir de los números presentados, en palabras sencillas."
+ },
+ "0cfc16b6dca8": {
+  "en": "{0} pts vs a year ago",
+  "t": "{0} ptos frente a hace un año"
+ },
+ "0dc662df9eac": {
+  "en": "Mostly improving",
+  "t": "Mejorando en general"
+ },
+ "0f3dfa277bb4": {
+  "en": "({0}{1} a year earlier)",
+  "t": "({0}{1} un año antes)"
+ },
+ "10318d9268a2": {
+  "en": "Data notes and sources",
+  "t": "Notas y fuentes de los datos"
+ },
+ "1071903ca7a9": {
+  "en": "Company and quarter",
+  "t": "Empresa y trimestre"
+ },
+ "1148fbd23f37": {
+  "en": ", last close {0}",
+  "t": ", último cierre {0}"
+ },
+ "114ea728a92b": {
+  "en": "Stock-based pay, 12 months",
+  "t": "Pago en acciones, 12 meses"
+ },
+ "11f2a34639f3": {
+  "en": "({0} a year earlier)",
+  "t": "({0} un año antes)"
+ },
+ "12f75d155655": {
+  "en": "<i></i>Search a stock",
+  "t": "<i></i>Busca una acción"
+ },
+ "1405f678f43f": {
+  "en": "Businesses that grow without heavy capex leave more cash for owners. Heavy capex is worth it only if it earns a good return later.",
+  "t": "Los negocios que crecen sin mucho capex les dejan más efectivo a los dueños. Un capex alto solo vale la pena si después gana una buena rentabilidad."
+ },
+ "14c3be9c3b8f": {
+  "en": "Your benchmark return",
+  "t": "Tu rentabilidad de referencia"
+ },
+ "1552057731cf": {
+  "en": "The fiscal year ends around {0} {1}. The latest quarter is fiscal {2} {3}.",
+  "t": "El año fiscal termina hacia el {0} de {1}. El último trimestre es el {2} fiscal de {3}."
+ },
+ "155eaf06d1dc": {
+  "en": "When revenue grows faster than costs, margins widen and profit grows faster than sales. That is operating leverage, and it drives a lot of long-term returns.",
+  "t": "Cuando los ingresos crecen más rápido que los costos, los márgenes se amplían y la utilidad crece más rápido que las ventas. Eso es el apalancamiento operativo, y explica buena parte de las rentabilidades de largo plazo."
+ },
+ "159397a7402e": {
+  "en": "The {0} compared with the same quarter a year earlier.",
+  "t": "El {0} comparado con el mismo trimestre de un año antes."
+ },
+ "15d7f221785f": {
+  "en": "Businesses that keep high gross margins for a decade often have something rivals cannot copy easily, such as a brand, a network or a patent.",
+  "t": "Los negocios que mantienen márgenes brutos altos durante una década a menudo tienen algo que sus rivales no pueden copiar fácilmente, como una marca, una red o una patente."
+ },
+ "163ae0b755bf": {
+  "en": "Revenue, 12 months",
+  "t": "Ingresos, 12 meses"
+ },
+ "169ec1f27fb6": {
+  "en": "Five years of price, with every earnings report",
+  "t": "Cinco años de precio, con cada informe de resultados"
+ },
+ "178904aec1fb": {
+  "en": "Trend over recent quarters",
+  "t": "Tendencia de los últimos trimestres"
+ },
+ "188b6437eac5": {
+  "en": "FCF = operating cash flow − capex",
+  "t": "FCL = flujo de caja operativo − capex"
+ },
+ "18bcfec077ea": {
+  "en": "One quarter is a snapshot. Look at the trend across several quarters and years before you decide what it means, and remember the price already reflects what investors expected.",
+  "t": "Un trimestre es una foto. Mira la tendencia de varios trimestres y años antes de decidir qué significa, y recuerda que el precio ya refleja lo que esperaban los inversionistas."
+ },
+ "18e29f90feba": {
+  "en": "The press release (8-K) comes first, usually before the market opens or after it closes, and the stock reacts within seconds. The full 10-Q often follows days later.",
+  "t": "El comunicado de prensa (8-K) llega primero, por lo general antes de que abra el mercado o después de que cierra, y la acción reacciona en segundos. El 10-Q completo a menudo llega días después."
+ },
+ "198cc06d2d80": {
+  "en": "Sales {0} vs the same quarter a year ago ({1} vs {2}).",
+  "t": "Ventas {0} frente al mismo trimestre de hace un año ({1} frente a {2})."
+ },
+ "19a65f90f11a": {
+  "en": "{0} over the last 12 months, against {1} of net income.",
+  "t": "{0} en los últimos 12 meses, frente a {1} de utilidad neta."
+ },
+ "1af2d2eb1f82": {
+  "en": "A strong balance sheet rarely moves the stock on earnings day, but heavy debt makes a stock swing more when results disappoint.",
+  "t": "Un balance sólido rara vez mueve la acción el día de resultados, pero una deuda grande hace que una acción se mueva más cuando los resultados decepcionan."
+ },
+ "1af98eb3994b": {
+  "en": "Every idea on this page: what it is, why it matters, how it moves the stock around earnings, and what it means for a 10-year owner.",
+  "t": "Cada idea de esta página: qué es, por qué importa, cómo mueve la acción alrededor de los resultados y qué significa para un dueño a 10 años."
+ },
+ "1bc2d18723f1": {
+  "en": "The share count fell {0} in a year, mostly from buybacks, so each share owns a slightly bigger slice of the company.",
+  "t": "El número de acciones bajó {0} en un año, sobre todo por recompras, así que cada acción es dueña de una tajada un poco más grande de la empresa."
+ },
+ "1bea44651498": {
+  "en": "Revenue minus the direct cost of what was sold (that is gross profit), as a percent of revenue.",
+  "t": "Los ingresos menos el costo directo de lo que se vendió (eso es la utilidad bruta), como porcentaje de los ingresos."
+ },
+ "1c0c31cda892": {
+  "en": "It shows how much the results surprised investors. The same results can send a stock up or down depending on what was expected.",
+  "t": "Muestra cuánto sorprendieron los resultados a los inversionistas. Los mismos resultados pueden subir o bajar una acción según lo que se esperaba."
+ },
+ "1d2d5a2fcbc9": {
+  "en": "rolling 12 months",
+  "t": "12 meses móviles"
+ },
+ "1ea783ec9d94": {
+  "en": "A 10-year return comes from EPS growth, dividends and the change in the P/E. Buying at a very high P/E means a lot of growth must happen just to stand still.",
+  "t": "Una rentabilidad a 10 años sale del crecimiento de la UPA, los dividendos y el cambio en el P/U. Comprar con un P/U muy alto significa que tiene que pasar mucho crecimiento solo para quedarse en el mismo lugar."
+ },
+ "1ea9b009bbce": {
+  "en": "How much of each sales dollar is kept",
+  "t": "Cuánto se queda de cada dólar de ventas"
+ },
+ "1f66532d71d4": {
+  "en": "A high P/S only makes sense if margins will one day be high enough to turn those sales into a lot of profit.",
+  "t": "Un P/V alto solo tiene sentido si algún día los márgenes van a ser lo bastante altos para convertir esas ventas en mucha utilidad."
  },
  "20572e455ac3": {
   "en": "Revenue above or below what analysts expected is one of the first things traders react to in the minutes after a report.",
   "t": "Unos ingresos por encima o por debajo de lo que esperaban los analistas son una de las primeras cosas a las que reaccionan los traders en los minutos posteriores a un informe."
  },
+ "2073070bbead": {
+  "en": "A new $600 grinder.",
+  "t": "Un molino nuevo de US$600."
+ },
+ "2209dd756439": {
+  "en": "Diluted EPS went from {0}{1} a year ago to {2}{3}{4}.",
+  "t": "La UPA diluida pasó de {0}{1} hace un año a {2}{3}{4}."
+ },
+ "22be0dce17b4": {
+  "en": "<b>This result uses made-up sample data.</b>",
+  "t": "<b>Este resultado usa datos de ejemplo inventados.</b>"
+ },
+ "2490243608eb": {
+  "en": "Gross, operating and net margin by quarter, in percent of revenue.",
+  "t": "Margen bruto, operativo y neto por trimestre, en porcentaje de los ingresos."
+ },
+ "25cad9a59e02": {
+  "en": "The long view",
+  "t": "La visión larga"
+ },
+ "27d37b026d5e": {
+  "en": "Analyst estimates and the company’s guidance are not part of this data, so this page cannot say whether the quarter beat expectations. Check the earnings release and the call for the outlook.",
+  "t": "Los estimados de los analistas y las proyecciones de la empresa no hacen parte de estos datos, así que esta página no puede decir si el trimestre superó lo esperado. Revisa el comunicado de resultados y la llamada para las perspectivas."
+ },
+ "28244034cc01": {
+  "en": "Cash generation",
+  "t": "Generación de efectivo"
+ },
+ "287ece0306b5": {
+  "en": "Gross profit ÷ revenue",
+  "t": "Utilidad bruta ÷ ingresos"
+ },
+ "297edb477cc5": {
+  "en": "Every earnings term, with Hoppy’s Coffee Cart and Apple side by side.",
+  "t": "Cada término de resultados, con el carrito de café de Hoppy y Apple lado a lado."
+ },
+ "29c841742920": {
+  "en": "Buybacks over the last year ({0}) were {1} times the stock-based pay ({2}).",
+  "t": "Las recompras del último año ({0}) fueron {1} veces el pago en acciones ({2})."
+ },
+ "29e9b9755f58": {
+  "en": "<span>{0} Here is what a result looks like, with sample data from a made-up company.</span>",
+  "t": "<span>{0} Así se ve un resultado, con datos de ejemplo de una empresa inventada.</span>"
+ },
+ "29f08faf59c2": {
+  "en": "See every quarterly number in a table",
+  "t": "Ver todos los números trimestrales en una tabla"
+ },
+ "2b7f5916427d": {
+  "en": "Paying the barista partly in new shares saves cash today, but every owner’s slice of the cart gets a little smaller.",
+  "t": "Pagarle al barista en parte con acciones nuevas ahorra efectivo hoy, pero la tajada del carrito de cada dueño se achica un poco."
+ },
+ "2c0eeefe0cc3": {
+  "en": "Your benchmark",
+  "t": "Tu referencia"
+ },
+ "2c7f7239e63b": {
+  "en": "Blue: cash and investments. Red: debt. The orange line is the difference (net cash above zero, net debt below).",
+  "t": "Azul: efectivo e inversiones. Rojo: deuda. La línea naranja es la diferencia (caja neta por encima de cero, deuda neta por debajo)."
+ },
+ "2d69dba83a1d": {
+  "en": "Paying employees with shares or stock options instead of cash.",
+  "t": "Pagarles a los empleados con acciones u opciones sobre acciones en vez de efectivo."
+ },
+ "2d869a035dd4": {
+  "en": "Pale bars are operating cash flow; the solid bars inside are what is left after capex (free cash flow).",
+  "t": "Las barras pálidas son el flujo de caja operativo; las sólidas de adentro son lo que queda después del capex (flujo de caja libre)."
+ },
+ "2da1564a09e5": {
+  "en": "Fiscal labels differ between companies, so this page shows the calendar months too.",
+  "t": "Las etiquetas fiscales varían entre empresas, así que esta página también muestra los meses del calendario."
+ },
+ "2e0562ed8d11": {
+  "en": "Around its last {0} reports it moved {1} on average, either way.",
+  "t": "Alrededor de sus últimos {0} informes se movió {1} en promedio, hacia cualquier lado."
+ },
+ "2ec4c436667f": {
+  "en": "<span class=\"ern-stag\">Sample data</span>",
+  "t": "<span class=\"ern-stag\">Datos de ejemplo</span>"
+ },
+ "2f11407b72c0": {
+  "en": "The stock went from {0} ({1}) to {2} ({3}), {4}.",
+  "t": "La acción pasó de {0} ({1}) a {2} ({3}), {4}."
+ },
  "303f150e0c0f": {
   "en": ", {0} from a year ago",
   "t": ", {0} frente a hace un año"
  },
+ "3138caf48df7": {
+  "en": "{0} reported its {1}{2}{3}.",
+  "t": "{0} reportó su {1}{2}{3}."
+ },
+ "31b7f8bb8a94": {
+  "en": "TTM revenue {0}, TTM net income {1}, TTM free cash flow {2}.",
+  "t": "Ingresos TTM {0}, utilidad neta TTM {1}, flujo de caja libre TTM {2}."
+ },
+ "31c4c8424704": {
+  "en": "On average it moved {0} either way after its last {1} reports (biggest: {2}).",
+  "t": "En promedio se movió {0} hacia cualquier lado después de sus últimos {1} informes (el mayor: {2})."
+ },
  "31dda73b2be2": {
   "en": "Sales {0} YoY{1} in the {2}.",
   "t": "Ventas {0} año contra año{1} en el {2}."
+ },
+ "32399f46d527": {
+  "en": "Keep learning",
+  "t": "Sigue aprendiendo"
  },
  "331fe346816d": {
   "en": "GAAP is the official US rulebook for counting revenue, costs and profit. Every number on this page is GAAP, taken from the company’s filings with the SEC. Non-GAAP (or “adjusted”) figures are the company’s own versions that leave out some costs, such as stock-based pay or one-time charges.",
@@ -23,6 +319,18 @@
   "en": "<span class=\"ern-lk\">Popular</span>{0}",
   "t": "<span class=\"ern-lk\">Populares</span>{0}"
  },
+ "34c344d71335": {
+  "en": "Above usual",
+  "t": "Por encima de lo habitual"
+ },
+ "358b7dc077eb": {
+  "en": "Stock move around each earnings report, in percent.",
+  "t": "Movimiento de la acción alrededor de cada informe de resultados, en porcentaje."
+ },
+ "35a73a03ddd0": {
+  "en": "A plain-words retelling of a real call, with the numbers on screen.",
+  "t": "Una llamada real contada en palabras sencillas, con los números en pantalla."
+ },
  "35fcaf4bcad7": {
   "en": "Patterns through the year",
   "t": "Patrones a lo largo del año"
@@ -31,21 +339,73 @@
   "en": "Fiscal quarter",
   "t": "Trimestre fiscal"
  },
+ "3704df2c04cd": {
+  "en": "Cash plus short- and long-term investments, minus all borrowed money. Positive is net cash; negative is net debt.",
+  "t": "El efectivo más las inversiones de corto y largo plazo, menos todo el dinero prestado. Positivo es caja neta; negativo es deuda neta."
+ },
  "3734565e4e2b": {
   "en": "Show me a sample first",
   "t": "Muéstrame primero un ejemplo"
+ },
+ "3762ac67609a": {
+  "en": "The cash the business actually brought in from customers after paying suppliers, staff, interest and taxes.",
+  "t": "El efectivo que el negocio de verdad recibió de los clientes después de pagar proveedores, personal, intereses e impuestos."
+ },
+ "39491275b8ca": {
+  "en": "Long term (10 years)",
+  "t": "Largo plazo (10 años)"
+ },
+ "396d314eecf6": {
+  "en": "({0} in the 12 months before)",
+  "t": "({0} en los 12 meses anteriores)"
+ },
+ "39ea4e24c786": {
+  "en": "A business is worth the cash it can hand its owners over its life. Free cash flow per share that grows for 10 years is a strong sign.",
+  "t": "Un negocio vale el efectivo que les puede entregar a sus dueños durante su vida. Un flujo de caja libre por acción que crece durante 10 años es una señal fuerte."
+ },
+ "3a25829022a8": {
+  "en": "Free cash flow is rarely the headline, but a big miss on cash can matter, especially for companies with a lot of debt.",
+  "t": "El flujo de caja libre rara vez es el titular, pero un incumplimiento grande en el efectivo puede importar, sobre todo en empresas con mucha deuda."
+ },
+ "3a3bb0f16bfd": {
+  "en": "price × shares",
+  "t": "precio × acciones"
+ },
+ "3a92ca768420": {
+  "en": "Revenue by quarter",
+  "t": "Ingresos por trimestre"
  },
  "3b79cc977775": {
   "en": "Open as a full-page tool",
   "t": "Abrir como herramienta de página completa"
  },
+ "3bb8fdaf7bbe": {
+  "en": "See the chart",
+  "t": "Ver el gráfico"
+ },
+ "3bd691286146": {
+  "en": "Guidance is management’s own forecast for the next quarter or year (not every company gives one). Consensus is the average of analysts’ estimates.",
+  "t": "Las proyecciones son el pronóstico propio de la gerencia para el próximo trimestre o año (no todas las empresas dan uno). El consenso es el promedio de los estimados de los analistas."
+ },
+ "3bda2c2636c7": {
+  "en": "A big jump in planned capex can push a stock down even after good results, because it means less free cash for a while.",
+  "t": "Un salto grande en el capex planeado puede tumbar una acción incluso después de buenos resultados, porque significa menos efectivo libre por un tiempo."
+ },
  "3ce43aeff18b": {
   "en": "Each report swaps a quarter from a year ago for the new one, so the TTM numbers, and the P/E, shift after every report.",
   "t": "Cada informe cambia un trimestre de hace un año por el nuevo, así que los números TTM, y el P/U, se mueven después de cada informe."
  },
+ "3cf2583abde1": {
+  "en": "If {0} grows {1} a year and investors pay {2}× it in year 10, buying at {3} works out to about <b>{4} a year</b>, {5} your {6}% benchmark. To match the benchmark at that multiple, it would need to grow about <b>{7}</b> a year for 10 years.{8} The real question is whether those assumptions are believable.",
+  "t": "Si {0} crece {1} al año y los inversionistas pagan {2}× eso en el año 10, comprar a {3} da cerca de <b>{4} al año</b>, {5} tu referencia del {6} %. Para igualar la referencia con ese múltiplo, tendría que crecer cerca de <b>{7}</b> al año durante 10 años.{8} La pregunta de fondo es si esos supuestos son creíbles."
+ },
  "3cfbcc78b9b9": {
   "en": "GAAP numbers follow the same rules at every US company and the yearly ones are audited, so you can compare them. Adjusted numbers can help you see the core business, but management decides what to leave out.",
   "t": "Los números GAAP siguen las mismas reglas en todas las empresas de EE. UU. y los anuales están auditados, así que los puedes comparar. Los números ajustados pueden ayudarte a ver el negocio principal, pero la gerencia decide qué dejar por fuera."
+ },
+ "3d31bc192cc9": {
+  "en": "Price = EPS × P/E, and why guidance matters most.",
+  "t": "Precio = UPA × P/U, y por qué las proyecciones son lo que más importa."
  },
  "3d87ba6115d4": {
   "en": "Analysts’ estimates already include the season, so traders compare results with those estimates and with the same quarter last year.",
@@ -55,9 +415,21 @@
   "en": "Search any US stock and see its latest earnings explained in plain words, with charts that show whether the business is improving or getting worse.",
   "t": "Busca cualquier acción de EE. UU. y mira sus últimos resultados explicados en palabras sencillas, con gráficos que muestran si el negocio está mejorando o empeorando."
  },
+ "3e90e4cbf473": {
+  "en": "Ownership",
+  "t": "Propiedad"
+ },
  "3f5518489af3": {
   "en": "Matching companies",
   "t": "Empresas que coinciden"
+ },
+ "3f68404fcbf1": {
+  "en": "At Hoppy’s cart",
+  "t": "En el carrito de Hoppy"
+ },
+ "410c192065bb": {
+  "en": "Cash vs debt",
+  "t": "Efectivo frente a deuda"
  },
  "420c81e0e893": {
   "en": "about the same as",
@@ -67,6 +439,26 @@
   "en": "The last four quarters added together: a rolling one-year total that updates every quarter.",
   "t": "Los últimos cuatro trimestres sumados: un total móvil de un año que se actualiza cada trimestre."
  },
+ "43eff4f989b4": {
+  "en": "Cash and investments {0}, debt {1}: {2} at {3}.",
+  "t": "Efectivo e inversiones {0}, deuda {1}: {2} al {3}."
+ },
+ "44a836245679": {
+  "en": "For a 10-year owner, one day’s move is noise. It matters only if it reflects a real change in the business.",
+  "t": "Para un dueño a 10 años, el movimiento de un día es ruido. Solo importa si refleja un cambio real en el negocio."
+ },
+ "453da792e8e4": {
+  "en": "What would you need to believe for today’s price to pay off? An educational calculator with the company’s real numbers and your assumptions.",
+  "t": "¿Qué tendrías que creer para que el precio de hoy valga la pena? Una calculadora educativa con los números reales de la empresa y tus supuestos."
+ },
+ "45937dc26725": {
+  "en": "At {0} the stock costs {1} its last 12 months of earnings",
+  "t": "A {0}, la acción cuesta {1} sus utilidades de los últimos 12 meses"
+ },
+ "478f2b46ca5c": {
+  "en": "For a 10-year owner, a company that cannot be forced to raise money at a bad time is much safer. Net debt that keeps growing is a warning.",
+  "t": "Para un dueño a 10 años, una empresa a la que no pueden obligar a conseguir dinero en un mal momento es mucho más segura. Una deuda neta que sigue creciendo es una advertencia."
+ },
  "47b383d82810": {
   "en": "All the money customers paid for what the company delivered in the period, before any costs.",
   "t": "Todo el dinero que los clientes pagaron por lo que la empresa entregó en el periodo, antes de cualquier costo."
@@ -75,17 +467,209 @@
   "en": "How earnings move the stock price",
   "t": "Cómo los resultados mueven el precio de la acción"
  },
+ "488d6027878f": {
+  "en": "Not in this data. Guidance: the earnings release and the earnings call, on the company’s investor relations site. Consensus: finance news sites and your broker’s research pages.",
+  "t": "No está en estos datos. Proyecciones: el comunicado de resultados y la llamada de resultados, en el sitio de relación con inversionistas de la empresa. Consenso: los sitios de noticias financieras y las páginas de análisis de tu bróker."
+ },
+ "48914e497d21": {
+  "en": "{0}, against a typical {1} over the reports shown. {2}",
+  "t": "{0}, frente a un {1} típico en los informes mostrados. {2}"
+ },
+ "48ce464cc9f0": {
+  "en": "Buybacks and dilution",
+  "t": "Recompras y dilución"
+ },
+ "496b3e67f671": {
+  "en": "Math, not advice",
+  "t": "Cuentas, no asesoría"
+ },
+ "49d64876b840": {
+  "en": "This is the profit from the core business before interest and taxes. It shows how well the company turns sales into profit as it grows.",
+  "t": "Es la utilidad del negocio principal antes de intereses e impuestos. Muestra qué tan bien convierte la empresa sus ventas en utilidad a medida que crece."
+ },
+ "4ac47e45dca4": {
+  "en": "It does not change the long-term picture. Compare the same fiscal quarter year to year, or use 12-month totals.",
+  "t": "No cambia el panorama de largo plazo. Compara el mismo trimestre fiscal año contra año, o usa los totales de 12 meses."
+ },
+ "4b0f300d367a": {
+  "en": "The move around the report",
+  "t": "El movimiento alrededor del informe"
+ },
+ "4b4f222047fb": {
+  "en": "You own shares, not the whole company. EPS is your slice of the profit.",
+  "t": "Eres dueño de acciones, no de toda la empresa. La UPA es tu tajada de la utilidad."
+ },
+ "4ce8c39ddd79": {
+  "en": "Where to find it",
+  "t": "Dónde encontrarlo"
+ },
+ "4e350a4e396d": {
+  "en": "It works when there is no profit yet, so it is used for young or loss-making companies, and to compare companies with very different margins.",
+  "t": "Sirve cuando todavía no hay utilidades, así que se usa para empresas jóvenes o con pérdidas, y para comparar empresas con márgenes muy distintos."
+ },
+ "4f6a394f38f0": {
+  "en": "Price in year 10",
+  "t": "Precio en el año 10"
+ },
+ "50bd3551309e": {
+  "en": "EPS (diluted)",
+  "t": "UPA (diluida)"
+ },
+ "5248b3f8eda5": {
+  "en": "$3,040 in June: profit $3,040 + $200 depreciation − $300 of extra beans stocked + $100 bean bill not yet paid.",
+  "t": "US$3.040 en junio: utilidad de US$3.040 + US$200 de depreciación − US$300 de granos extra en inventario + US$100 de una cuenta de granos todavía sin pagar."
+ },
+ "52b95f8da741": {
+  "en": "$3,040 in June, up from $1,920 last June.",
+  "t": "US$3.040 en junio, frente a US$1.920 el junio pasado."
+ },
+ "53a7b0bdf232": {
+  "en": "Fewer shares means each one owns a bigger slice of the profit. More shares means a smaller slice.",
+  "t": "Menos acciones significa que cada una es dueña de una tajada más grande de la utilidad. Más acciones significa una tajada más pequeña."
+ },
+ "53bfd4649347": {
+  "en": "{0}: about {1} of free cash a year for each $100 of stock.",
+  "t": "{0}: cerca de {1} de efectivo libre al año por cada US$100 en acciones."
+ },
+ "54f93ba81160": {
+  "en": "Guidance often matters more than the quarter just reported. A beat with weak guidance often falls; a miss with raised guidance can rise.",
+  "t": "Las proyecciones a menudo importan más que el trimestre recién reportado. Superar lo esperado con proyecciones débiles a menudo cae; quedar por debajo con proyecciones al alza puede subir."
+ },
+ "55cff2562476": {
+  "en": "Diluted share count by quarter.",
+  "t": "Número de acciones diluidas por trimestre."
+ },
+ "5837521820c9": {
+  "en": "Ten years, one bar per fiscal year",
+  "t": "Diez años, una barra por año fiscal"
+ },
+ "584b1a7f3258": {
+  "en": "Rarely a trading signal on its own.",
+  "t": "Rara vez es una señal de trading por sí solo."
+ },
+ "58e9624e0a4c": {
+  "en": "Report dates follow each company’s fiscal calendar, so companies in the same industry can report weeks apart.",
+  "t": "Las fechas de los informes siguen el calendario fiscal de cada empresa, así que empresas del mismo sector pueden reportar con semanas de diferencia."
+ },
+ "5a44fd6909d9": {
+  "en": "Fast growers trade on P/S, so a change in growth speed can move the multiple a lot in one day.",
+  "t": "Las empresas de crecimiento rápido se negocian según su P/V, así que un cambio en la velocidad de crecimiento puede mover mucho el múltiplo en un solo día."
+ },
+ "5c5280e75ee3": {
+  "en": "Op. cash flow",
+  "t": "Flujo de caja op."
+ },
+ "5d6c3407ccc9": {
+  "en": "Reports public companies file with the SEC (the Securities and Exchange Commission, the US market regulator). 10-Q: the quarterly report. 10-K: the annual report, with audited statements. 8-K: news between reports; the earnings press release is filed under Item 2.02.",
+  "t": "Informes que las empresas que cotizan en bolsa presentan ante la SEC (la Comisión de Bolsa y Valores, el regulador del mercado de EE. UU.). 10-Q: el informe trimestral. 10-K: el informe anual, con estados auditados. 8-K: noticias entre informes; el comunicado de resultados se presenta bajo el punto 2.02."
+ },
+ "5f49cf885131": {
+  "en": "({0} a year earlier, {1})",
+  "t": "({0} un año antes, {1})"
+ },
+ "5fd6c19f106d": {
+  "en": "Investors are paying more than usual for each dollar of ",
+  "t": "Los inversionistas están pagando más de lo habitual por cada dólar de "
+ },
+ "5fea715098a8": {
+  "en": "{0}{1} Open <a href=\"/api/health\" target=\"_blank\" rel=\"noopener\">/api/health</a> to test each data source.",
+  "t": "{0}{1} Abre <a href=\"/api/health\" target=\"_blank\" rel=\"noopener\">/api/health</a> para probar cada fuente de datos."
+ },
+ "6066f0629888": {
+  "en": "<span>Results released <b>{0}</b></span>",
+  "t": "<span>Resultados publicados el <b>{0}</b></span>"
+ },
  "60978877a0db": {
   "en": "Apple’s earnings, line by line",
   "t": "Los resultados de Apple, línea por línea"
+ },
+ "616794f2b539": {
+  "en": "Money in US dollars{0}. Net cash on this page = cash + short- and long-term investments − short- and long-term debt. Margins, growth rates, TTM sums, the report card and the 10-year lens are worked out on this page from the filed numbers.{1}",
+  "t": "Dinero en dólares estadounidenses{0}. La caja neta en esta página = efectivo + inversiones de corto y largo plazo − deuda de corto y largo plazo. Los márgenes, las tasas de crecimiento, las sumas TTM, el boletín de calificaciones y el lente de 10 años se calculan en esta página a partir de los números presentados.{1}"
+ },
+ "61c6adaeedb1": {
+  "en": "Multiple investors pay in year 10",
+  "t": "Múltiplo que pagan los inversionistas en el año 10"
+ },
+ "6261d5b67cd5": {
+  "en": "Net income divided by the number of shares. “Diluted” also counts shares that could be created from employee stock awards, options and convertible bonds, so it is the more careful figure.",
+  "t": "La utilidad neta dividida entre el número de acciones. “Diluida” también cuenta las acciones que se podrían crear con los pagos en acciones a empleados, las opciones y los bonos convertibles, así que es la cifra más prudente."
+ },
+ "62a53f0baa7a": {
+  "en": "Start from",
+  "t": "Partir de"
+ },
+ "6319682a26a3": {
+  "en": "Operating income ÷ revenue",
+  "t": "Utilidad operativa ÷ ingresos"
+ },
+ "63a270e64b0e": {
+  "en": "A big jump or drop often has a one-time cause. Check whether operating income moved the same way.",
+  "t": "Un salto o una caída grande a menudo tiene una causa de una sola vez. Revisa si la utilidad operativa se movió en la misma dirección."
+ },
+ "63c160d977be": {
+  "en": "Improving",
+  "t": "Mejorando"
+ },
+ "651b1ef786c5": {
+  "en": "$3,040 of profit ÷ $10,000 of sales = 30.4%.",
+  "t": "US$3.040 de utilidad ÷ US$10.000 de ventas = 30,4 %."
+ },
+ "664c9718021c": {
+  "en": "Diluted shares each quarter, in millions. Falling means buybacks; rising means dilution.",
+  "t": "Acciones diluidas de cada trimestre, en millones. Si baja, son recompras; si sube, dilución."
+ },
+ "664dba67c220": {
+  "en": "Hover or tap any chart to see the numbers. Each chart has the words it uses, explained underneath.",
+  "t": "Pasa el cursor o toca cualquier gráfico para ver los números. Cada gráfico tiene debajo las palabras que usa, explicadas."
+ },
+ "66cc97acc637": {
+  "en": "That is {0}% of net income over the same 12 months.",
+  "t": "Eso es el {0} % de la utilidad neta de los mismos 12 meses."
+ },
+ "67aeb9c23a8f": {
+  "en": "$4,000 of operating income ÷ $10,000 of sales = 40%, up from 32.5% last June.",
+  "t": "US$4.000 de utilidad operativa ÷ US$10.000 de ventas = 40 %, frente al 32,5 % del junio pasado."
  },
  "6b12d06ba166": {
   "en": "Operating",
   "t": "Operación"
  },
+ "6b2f8391161a": {
+  "en": "SBC = stock-based compensation",
+  "t": "SBC = compensación basada en acciones"
+ },
+ "6badbc3e1adc": {
+  "en": "Each quarter",
+  "t": "Cada trimestre"
+ },
+ "6c8aab2d41c1": {
+  "en": "{0} went from {1} in fiscal {2} to {3} in fiscal {4}",
+  "t": "{0} pasó de {1} en el año fiscal {2} a {3} en el año fiscal {4}"
+ },
+ "6cf38210d8be": {
+  "en": ", against a typical {0} over the years shown",
+  "t": ", frente a un {0} típico en los años mostrados"
+ },
  "6d7049b88568": {
   "en": "Look up",
   "t": "Buscar"
+ },
+ "6e2162118d0d": {
+  "en": "{0} diluted shares in the {1} quarter{2}.",
+  "t": "{0} acciones diluidas en el trimestre {1}{2}."
+ },
+ "6e717a2a1123": {
+  "en": "Net debt {0} from {1} to {2} in a year.",
+  "t": "La deuda neta {0} de {1} a {2} en un año."
+ },
+ "6ed267f1668b": {
+  "en": "Cash and investments, debt and net cash at each quarter end.",
+  "t": "Efectivo e inversiones, deuda y caja neta al cierre de cada trimestre."
+ },
+ "6f1331984915": {
+  "en": "Operating income (gross profit minus running costs such as research, sales and offices) as a percent of revenue.",
+  "t": "La utilidad operativa (la utilidad bruta menos los costos de funcionamiento, como investigación, ventas y oficinas) como porcentaje de los ingresos."
  },
  "6fd6d0027fdf": {
   "en": "GAAP = Generally Accepted Accounting Principles",
@@ -95,57 +679,309 @@
   "en": "YoY compares a quarter with the same quarter a year earlier. QoQ compares it with the quarter just before.",
   "t": "Año contra año compara un trimestre con el mismo trimestre de un año antes. Trimestre contra trimestre lo compara con el trimestre inmediatamente anterior."
  },
+ "71c5adc68880": {
+  "en": "These filings are the official source behind every number on finance sites. This page reads them directly.",
+  "t": "Estos documentos son la fuente oficial detrás de cada número de los sitios financieros. Esta página los lee directamente."
+ },
  "721bc6f3aac9": {
   "en": "and {0} QoQ",
   "t": "y {0} trimestre contra trimestre"
+ },
+ "729535298f44": {
+  "en": "At {0}",
+  "t": "A {0}"
+ },
+ "732f053efcad": {
+  "en": "After a report, the price often moves because the P/E investors will pay changes, along with the EPS they expect.",
+  "t": "Después de un informe, el precio a menudo se mueve porque cambia el P/U que los inversionistas están dispuestos a pagar, junto con la UPA que esperan."
+ },
+ "73cb06219c3d": {
+  "en": "The stock",
+  "t": "La acción"
+ },
+ "765e2dca05c0": {
+  "en": "For a real company, links to its SEC filing and earnings release appear here.",
+  "t": "Para una empresa real, aquí aparecen los enlaces a su documento ante la SEC y a su comunicado de resultados."
+ },
+ "77251632be91": {
+  "en": "<b>{0}</b><span>{1} improving · {2} steady · {3} weakening{4} (valuation is shown apart)</span>",
+  "t": "<b>{0}</b><span>{1} mejorando · {2} estables · {3} empeorando{4} (la valoración se muestra aparte)</span>"
+ },
+ "775eeeef18f0": {
+  "en": "typical move ±",
+  "t": "movimiento típico ±"
+ },
+ "782c0e0c3a42": {
+  "en": " More of each sale turned into profit.",
+  "t": " Una mayor parte de cada venta se convirtió en utilidad."
  },
  "7a1994999d18": {
   "en": "Company",
   "t": "Empresa"
  },
+ "7b16fdb54dc8": {
+  "en": "Stock-based pay",
+  "t": "Pago en acciones"
+ },
+ "7bce70121632": {
+  "en": "EPS against the analysts’ estimate (the “beat” or “miss”) is the headline on earnings day. Most estimates are adjusted, while this page shows GAAP, so the two can differ.",
+  "t": "La UPA frente al estimado de los analistas (si “superó” o “quedó por debajo”) es el titular del día de resultados. La mayoría de los estimados son ajustados, mientras que esta página muestra GAAP, así que las dos pueden diferir."
+ },
+ "7c1a89330248": {
+  "en": "Education only. Nothing here is investment advice or a prediction; it is not a reason to buy or sell any stock.",
+  "t": "Solo educación. Nada de esto es asesoría de inversión ni una predicción; no es una razón para comprar o vender ninguna acción."
+ },
+ "7c6226fe48c5": {
+  "en": "<span>+ dividends along the way</span><b>{0}</b>",
+  "t": "<span>+ dividendos en el camino</span><b>{0}</b>"
+ },
+ "7c796a546dda": {
+  "en": "Pick a stock to begin",
+  "t": "Escoge una acción para empezar"
+ },
+ "7cae65a63e83": {
+  "en": "It shows pricing power. A high or rising gross margin means customers pay well above what the product costs to make.",
+  "t": "Muestra el poder de fijar precios. Un margen bruto alto o en alza significa que los clientes pagan bastante más de lo que cuesta hacer el producto."
+ },
+ "7f4d44574152": {
+  "en": "Sales are seasonal: the quarter ending in {0} is usually the biggest, about {1}% above an average quarter. Compare each quarter with the same one a year earlier.",
+  "t": "Las ventas son de temporada: el trimestre que termina en {0} suele ser el más grande, cerca de un {1} % por encima de un trimestre promedio. Compara cada trimestre con el mismo de un año antes."
+ },
+ "81027998ad2b": {
+  "en": "Over the years, operating cash flow should track or beat net income. If profit keeps rising while cash does not, look closer.",
+  "t": "Con los años, el flujo de caja operativo debería seguir de cerca o superar a la utilidad neta. Si la utilidad sigue subiendo mientras el efectivo no, mira más de cerca."
+ },
  "8227803903e1": {
   "en": "Seasonality",
   "t": "Estacionalidad"
+ },
+ "82532a5d0efd": {
+  "en": "Price-to-sales ratio",
+  "t": "Relación precio-ventas"
  },
  "82c8c98d64b3": {
   "en": "Year over year vs quarter over quarter",
   "t": "Año contra año frente a trimestre contra trimestre"
  },
+ "8308d7fefe50": {
+  "en": "Net income and EPS",
+  "t": "Utilidad neta y UPA"
+ },
+ "83834378a741": {
+  "en": "Sales grew {0} from a year ago to {1}{2}.",
+  "t": "Las ventas crecieron {0} frente a hace un año, a {1}{2}."
+ },
+ "84844e9ca2f9": {
+  "en": "{0} quarter",
+  "t": "Trimestre {0}"
+ },
  "84d5b1cce853": {
   "en": "Diluted shares",
   "t": "Acciones diluidas"
+ },
+ "852aacd6ce3a": {
+  "en": "TTM free cash ÷ market cap",
+  "t": "efectivo libre TTM ÷ capitalización de mercado"
+ },
+ "8544a4772583": {
+  "en": "Profit",
+  "t": "Utilidad"
+ },
+ "864b85089311": {
+  "en": "Growth per year, for 10 years",
+  "t": "Crecimiento por año, durante 10 años"
+ },
+ "8861d0c2711e": {
+  "en": "Capex is an investment in future sales, but the cash is gone today. Some businesses need a lot of it just to stand still.",
+  "t": "El capex es una inversión en ventas futuras, pero el efectivo se va hoy. Algunos negocios necesitan mucho solo para quedarse en el mismo lugar."
+ },
+ "88db0427d832": {
+  "en": "<i>01</i>Report card",
+  "t": "<i>01</i>Boletín de calificaciones"
+ },
+ "89813484cc66": {
+  "en": "and diluted EPS was <b>{0}{1}</b>",
+  "t": "y la UPA diluida fue de <b>{0}{1}</b>"
+ },
+ "8a21faf333df": {
+  "en": "$6,000 of cash − the $5,000 cart loan = $1,000 of net cash.",
+  "t": "US$6.000 de efectivo − el préstamo del carrito de US$5.000 = US$1.000 de caja neta."
+ },
+ "8ca9f7689e8f": {
+  "en": "Grew",
+  "t": "Creció"
+ },
+ "8cdce014d31a": {
+  "en": "Dividends, 12 months",
+  "t": "Dividendos, 12 meses"
+ },
+ "8d1e10d2c2c2": {
+  "en": "your math",
+  "t": "tus cuentas"
+ },
+ "8de159f251e3": {
+  "en": "Last 12m",
+  "t": "Últimos 12 m"
+ },
+ "8eab3bd22069": {
+  "en": "It lets you compare companies of different sizes. A software company often keeps far more of each dollar than a supermarket does.",
+  "t": "Te deja comparar empresas de distintos tamaños. Una empresa de software a menudo se queda con mucho más de cada dólar que un supermercado."
  },
  "8fc3905b1c56": {
   "en": "Sales of $10,000 this June, up 25% from $8,000 last June.",
   "t": "Ventas de US$10.000 este junio, 25 % más que los US$8.000 del junio pasado."
  },
+ "904d7660acae": {
+  "en": "{0}{1} in the {2}{3}.{4}",
+  "t": "{0}{1} en el {2}{3}.{4}"
+ },
+ "910a97c51265": {
+  "en": "Many companies use a business year that does not end in December. Apple’s fiscal year ends in late September, so its April to June quarter is its fiscal Q3.",
+  "t": "Muchas empresas usan un año de negocio que no termina en diciembre. El año fiscal de Apple termina a finales de septiembre, así que su trimestre de abril a junio es su Q3 fiscal."
+ },
+ "91776e5c8afd": {
+  "en": "It is the price tag for the whole business. Compare it with yearly profit, sales or cash flow to judge value.",
+  "t": "Es la etiqueta de precio de todo el negocio. Compárala con la utilidad, las ventas o el flujo de caja anuales para juzgar el valor."
+ },
+ "925f36962153": {
+  "en": "Growth the price implies",
+  "t": "Crecimiento que implica el precio"
+ },
  "935d2be6f93b": {
   "en": "Search a stock: AAPL, MSFT, NVDA…",
   "t": "Busca una acción: AAPL, MSFT, NVDA…"
+ },
+ "93a2ea4955c7": {
+  "en": ", against {0} spent on buybacks",
+  "t": ", frente a {0} gastados en recompras"
+ },
+ "9580a6176fdb": {
+  "en": "Gross",
+  "t": "Bruto"
+ },
+ "95cc5cd0e89b": {
+  "en": "10-Q, 10-K and 8-K",
+  "t": "10-Q, 10-K y 8-K"
  },
  "962262143a8d": {
   "en": "Many businesses are seasonal: a toy maker sells most in the holiday quarter. Comparing December with September would look like a boom, and March with December like a crash. YoY compares like with like.",
   "t": "Muchos negocios son de temporada: un fabricante de juguetes vende la mayor parte en el trimestre de fin de año. Comparar diciembre con septiembre parecería una bonanza, y marzo con diciembre un desplome. Año contra año compara cosas comparables."
  },
+ "98e856820171": {
+  "en": "Not reported",
+  "t": "No reportado"
+ },
  "997e40b0ef08": {
   "en": "Search a company and see its latest quarter in plain words: is the business improving or getting worse, what each number means, and why it matters for the stock now and for an owner 10 years from now.",
   "t": "Busca una empresa y mira su último trimestre en palabras sencillas: si el negocio está mejorando o empeorando, qué significa cada número y por qué importa para la acción hoy y para un dueño dentro de 10 años."
+ },
+ "9d0ec6003a44": {
+  "en": "It moves every second with the share price.",
+  "t": "Se mueve cada segundo con el precio de la acción."
+ },
+ "9d501e5b57d9": {
+  "en": "<i>04</i>The 10-year lens",
+  "t": "<i>04</i>El lente de 10 años"
+ },
+ "9df55acd6db5": {
+  "en": "Green bars are profits, red bars are losses. The row underneath shows the change from a year earlier.",
+  "t": "Las barras verdes son utilidades y las rojas, pérdidas. La fila de abajo muestra el cambio frente a un año antes."
+ },
+ "9e0eaaed15e1": {
+  "en": "<i>02</i>What happened this quarter",
+  "t": "<i>02</i>Qué pasó este trimestre"
+ },
+ "9e142113fbee": {
+  "en": "Cash, debt and net cash",
+  "t": "Efectivo, deuda y caja neta"
  },
  "9e77cba38cdf": {
   "en": "Hoppy’s $10,000 this June vs $8,000 last June is +25% YoY. Comparing with a slow, rainy May would exaggerate it.",
   "t": "Los US$10.000 de Hoppy de este junio frente a los US$8.000 del junio pasado son +25 % año contra año. Comparar con un mayo lento y lluvioso lo exageraría."
  },
+ "9eac52b18e8b": {
+  "en": "A higher FCF yield gives a 10-year owner more cash per dollar invested, as long as the cash holds up or grows.",
+  "t": "Un rendimiento del FCL más alto le da a un dueño a 10 años más efectivo por cada dólar invertido, siempre que el efectivo se mantenga o crezca."
+ },
+ "9f16ae98cb90": {
+  "en": "<i>05</i>Words to know",
+  "t": "<i>05</i>Palabras que hay que conocer"
+ },
  "9f7ed32a201b": {
   "en": "The ",
   "t": "El "
+ },
+ "a11736b7927c": {
+  "en": "Short term",
+  "t": "Corto plazo"
  },
  "a12dd313091d": {
   "en": "Earnings lookup",
   "t": "Consulta de resultados"
  },
+ "a176c8112d17": {
+  "en": "Net income, 12 months",
+  "t": "Utilidad neta, 12 meses"
+ },
+ "a19fa4709004": {
+  "en": "What is left after every cost, interest payment and tax. A negative number is a net loss.",
+  "t": "Lo que queda después de todos los costos, pagos de intereses e impuestos. Un número negativo es una pérdida neta."
+ },
+ "a1cd1cfabb15": {
+  "en": "Guidance and consensus",
+  "t": "Proyecciones y consenso"
+ },
+ "a20be6fbe93a": {
+  "en": "Growing EPS for years, through more profit and fewer shares, is the engine behind long-term stock returns.",
+  "t": "Una UPA que crece durante años, con más utilidad y menos acciones, es el motor de las rentabilidades de largo plazo de las acciones."
+ },
+ "a300c643b157": {
+  "en": "Money spent on long-lasting things: factories, equipment, data centers, stores.",
+  "t": "El dinero gastado en cosas que duran: fábricas, equipos, centros de datos, tiendas."
+ },
+ "a36bb5afde92": {
+  "en": "It is the quickest way to see how much optimism is in the price. A high P/E means investors expect strong growth; a low one means they expect little, or see risk.",
+  "t": "Es la forma más rápida de ver cuánto optimismo hay en el precio. Un P/U alto significa que los inversionistas esperan un crecimiento fuerte; uno bajo, que esperan poco, o que ven riesgo."
+ },
+ "a610316bcbe1": {
+  "en": "It shows how much cash the business produces for each $100 you pay for it, which you can compare with what a savings account or a bond pays.",
+  "t": "Muestra cuánto efectivo produce el negocio por cada US$100 que pagas por él, lo que puedes comparar con lo que paga una cuenta de ahorros o un bono."
+ },
+ "a66e92a3761c": {
+  "en": ", {0} of sales",
+  "t": ", {0} de las ventas"
+ },
  "a69e66757022": {
   "en": "Headlines and analyst estimates usually use adjusted EPS, so the first move after a report often follows the adjusted number compared with what analysts expected.",
   "t": "Los titulares y los estimados de los analistas por lo general usan la UPA ajustada, así que el primer movimiento después de un informe a menudo sigue al número ajustado comparado con lo que esperaban los analistas."
+ },
+ "a6ff5c5982c6": {
+  "en": "Earnings, explained: look up any stock",
+  "t": "Los resultados, explicados: consulta cualquier acción"
+ },
+ "a7303395f7aa": {
+  "en": ", about the same pace as the {0} average of the quarters before",
+  "t": ", más o menos al mismo ritmo que el promedio de {0} de los trimestres anteriores"
+ },
+ "a8629039d582": {
+  "en": "If Hoppy earned $36.48 a share over a year ($3.04 a month) and a share sold for $730, the P/E would be about 20.",
+  "t": "Si Hoppy ganara US$36,48 por acción en un año (US$3,04 al mes) y una acción se vendiera a US$730, el P/U sería de cerca de 20."
+ },
+ "a8c7e7846f53": {
+  "en": "In the quarter it spent {0}.",
+  "t": "En el trimestre gastó {0}."
+ },
+ "a962509260b5": {
+  "en": "TTM{0}",
+  "t": "TTM{0}"
+ },
+ "ab0ba28f1e1c": {
+  "en": "<span>{0} now</span><b>{1}</b><span>grows {2} a year →</span><b>{3}</b><span>in year 10, × {4} =</span><b class=\"acc\">{5} a share</b>{6}<span>vs</span><b>{7} today</b>",
+  "t": "<span>{0} hoy</span><b>{1}</b><span>crece {2} al año →</span><b>{3}</b><span>en el año 10, × {4} =</span><b class=\"acc\">{5} por acción</b>{6}<span>frente a</span><b>{7} hoy</b>"
+ },
+ "ab447b004686": {
+  "en": "Buybacks, 12 months",
+  "t": "Recompras, 12 meses"
  },
  "acb601f456f8": {
   "en": "Over 10 years, owners keep what GAAP profit and cash flow say. If adjusted profit is always far above GAAP profit, real costs are being left out of the story.",
@@ -159,13 +995,89 @@
   "en": " vs a year ago",
   "t": " frente a hace un año"
  },
+ "ad0dfbc9968d": {
+  "en": ", close to the {0} average of the quarters before.",
+  "t": ", cerca del promedio de {0} de los trimestres anteriores."
+ },
  "ada9437b5e02": {
   "en": "A business can only grow profit for so long without growing sales. Steady revenue growth is the base of long-term compounding.",
   "t": "Un negocio solo puede crecer en utilidades por un tiempo sin crecer en ventas. Un crecimiento constante de los ingresos es la base del interés compuesto de largo plazo."
  },
+ "aef6bb2770dd": {
+  "en": "({0} in the data)",
+  "t": "({0} en los datos)"
+ },
+ "b00f5512f694": {
+  "en": "Rolling 12 months",
+  "t": "12 meses móviles"
+ },
+ "b18f52d4f511": {
+  "en": "Paid out as dividends",
+  "t": "Repartido como dividendos"
+ },
+ "b198614ecd9c": {
+  "en": "A net margin that holds up across good and bad years is a sign of a durable business.",
+  "t": "Un margen neto que se sostiene en años buenos y malos es señal de un negocio duradero."
+ },
+ "b1f2023605ea": {
+  "en": "What it owns minus what it owes",
+  "t": "Lo que tiene menos lo que debe"
+ },
+ "b217b28f8e08": {
+  "en": "<b>{0}</b> buying back its own shares",
+  "t": "<b>{0}</b> recomprando sus propias acciones"
+ },
+ "b243acea66ca": {
+  "en": "price ÷ TTM EPS",
+  "t": "precio ÷ UPA TTM"
+ },
+ "b2bb7604c825": {
+  "en": "Metric",
+  "t": "Indicador"
+ },
+ "b2d9f5832fce": {
+  "en": "{0}{1}<span>Quarter ended <b>{2}</b></span>",
+  "t": "{0}{1}<span>Trimestre terminado el <b>{2}</b></span>"
+ },
+ "b43bfff420e9": {
+  "en": "each quarter",
+  "t": "cada trimestre"
+ },
+ "b46b35d1c4a0": {
+  "en": "A new buyback announcement often gives the stock a small lift. A surprise share sale usually pushes it down.",
+  "t": "El anuncio de una nueva recompra a menudo le da un pequeño impulso a la acción. Una venta sorpresa de acciones por lo general la empuja a la baja."
+ },
+ "b4d15c3f3f55": {
+  "en": "Share price × shares outstanding: what the market says the whole company is worth today.",
+  "t": "Precio de la acción × acciones en circulación: lo que el mercado dice que vale hoy toda la empresa."
+ },
  "b4fe38f31245": {
   "en": "It is why the year-ago quarter is the fair comparison, and why one quarter is not the whole year.",
   "t": "Por eso el trimestre de hace un año es la comparación justa, y por eso un trimestre no es todo el año."
+ },
+ "b51dbab4d693": {
+  "en": "The direction of TTM revenue, profit and cash flow over the years is the cleanest picture of whether a business is growing.",
+  "t": "La dirección de los ingresos, la utilidad y el flujo de caja TTM a lo largo de los años es la imagen más limpia de si un negocio está creciendo."
+ },
+ "b5b3f9dffcab": {
+  "en": "The share price divided by EPS over the last 12 months: how many dollars you pay for each $1 of yearly profit.",
+  "t": "El precio de la acción dividido entre la UPA de los últimos 12 meses: cuántos dólares pagas por cada US$1 de utilidad anual."
+ },
+ "b7010922b56e": {
+  "en": "Cash from running the business",
+  "t": "El efectivo de manejar el negocio"
+ },
+ "b81314bad7da": {
+  "en": "Usually a smaller factor on earnings day than EPS, but a big gap between profit and cash can raise questions.",
+  "t": "Por lo general pesa menos que la UPA el día de resultados, pero una brecha grande entre la utilidad y el efectivo puede generar preguntas."
+ },
+ "b829f66bda36": {
+  "en": "For the site owner",
+  "t": "Para el dueño del sitio"
+ },
+ "b83e2c9e9339": {
+  "en": "It is a real cost: it creates new shares. GAAP counts it as an expense, adjusted figures often leave it out, and the cash flow statement adds it back because no cash left the company.",
+  "t": "Es un costo real: crea acciones nuevas. GAAP lo cuenta como gasto, las cifras ajustadas a menudo lo dejan por fuera y el estado de flujos de efectivo lo suma de vuelta porque no salió efectivo de la empresa."
  },
  "b9baafc0fce1": {
   "en": "YoY vs QoQ",
@@ -175,13 +1087,93 @@
   "en": "Seasons cancel out over a year. Look at the 12-month (TTM) and yearly totals for the long view.",
   "t": "Las temporadas se compensan a lo largo de un año. Mira los totales de 12 meses (TTM) y los anuales para la visión larga."
  },
+ "ba3fb91a24cc": {
+  "en": "{0} by fiscal year.",
+  "t": "{0} por año fiscal."
+ },
  "ba5221f8cd01": {
   "en": "Buybacks",
   "t": "Recompras"
  },
+ "ba69f6e79d62": {
+  "en": "vs a year ago",
+  "t": "frente a hace un año"
+ },
+ "bae36c5438ce": {
+  "en": "$1,000 growing at the implied return vs your benchmark over 10 years.",
+  "t": "US$1.000 creciendo a la rentabilidad implícita frente a tu referencia durante 10 años."
+ },
  "bbb06c20c3f8": {
   "en": "GAAP vs non-GAAP",
   "t": "GAAP frente a no GAAP"
+ },
+ "bca1020716ab": {
+  "en": "Profit follows accounting rules; cash pays the bills. A company can report a profit while customers are slow to pay and cash runs short.",
+  "t": "La utilidad sigue reglas contables; el efectivo paga las cuentas. Una empresa puede reportar utilidades mientras los clientes se demoran en pagar y el efectivo escasea."
+ },
+ "bd6348ea8782": {
+  "en": "Dots mark each report: green if the stock rose around it, red if it fell. Below: the size of each move.",
+  "t": "Los puntos marcan cada informe: verde si la acción subió alrededor de él, rojo si bajó. Abajo: el tamaño de cada movimiento."
+ },
+ "bd82ce8915c7": {
+  "en": "Revenue for the last {0} quarters. Latest {1}, {2} from a year earlier.",
+  "t": "Ingresos de los últimos {0} trimestres. Último: {1}, {2} frente a un año antes."
+ },
+ "be142a0d1a90": {
+  "en": "TTM free cash flow divided by the company’s market value, as a percent. It is the P/E idea turned upside down, using cash.",
+  "t": "El flujo de caja libre TTM dividido entre el valor de mercado de la empresa, en porcentaje. Es la idea del P/U al revés, usando efectivo."
+ },
+ "bef4a16d36fd": {
+  "en": ": about {0} a year on average over {1} years",
+  "t": ": cerca de {0} al año en promedio durante {1} años"
+ },
+ "bfcd10e31e37": {
+  "en": "It rarely moves the stock by itself, but it is often the biggest gap between adjusted and GAAP profit.",
+  "t": "Rara vez mueve la acción por sí solo, pero a menudo es la mayor diferencia entre la utilidad ajustada y la GAAP."
+ },
+ "c1c474b82e87": {
+  "en": "Share price over about five years with {0} earnings reports marked.",
+  "t": "Precio de la acción durante unos cinco años con {0} informes de resultados marcados."
+ },
+ "c1dee29c1b13": {
+  "en": "Stocks move on the surprise: results and outlook compared with what was expected.",
+  "t": "Las acciones se mueven por la sorpresa: los resultados y las perspectivas comparados con lo que se esperaba."
+ },
+ "c3846d91fc45": {
+  "en": "The company’s market value divided by its last 12 months of revenue.",
+  "t": "El valor de mercado de la empresa dividido entre sus ingresos de los últimos 12 meses."
+ },
+ "c61e89285db7": {
+  "en": "The 10-K’s risk factors and management discussion are where a long-term owner learns how the business really works.",
+  "t": "Los factores de riesgo y la discusión de la gerencia del 10-K son donde un dueño de largo plazo aprende cómo funciona de verdad el negocio."
+ },
+ "c6bd08c3898f": {
+  "en": "{0} at {1} a share.",
+  "t": "{0} a {1} por acción."
+ },
+ "c6fdd5f56e50": {
+  "en": "1,000 shares at $730 = $730,000 for Hoppy’s cart.",
+  "t": "1.000 acciones a US$730 = US$730.000 por el carrito de Hoppy."
+ },
+ "c7dc04ffd229": {
+  "en": "{0} in the {1}{2}.",
+  "t": "{0} en el {1}{2}."
+ },
+ "c7ff23ca77d7": {
+  "en": "Educational model, not a recommendation. It assumes the per-share number grows at one steady rate, the stock trades at your multiple in year 10, and dividends are a fixed share of it, paid each year and not reinvested. The default growth is the company’s own yearly growth over the annual reports shown (kept between 0% and 15%); the default benchmark of 8% is a placeholder you can change. Real results will differ, sometimes by a lot.",
+  "t": "Modelo educativo, no una recomendación. Supone que el número por acción crece a una sola tasa constante, que la acción se negocia a tu múltiplo en el año 10 y que los dividendos son una parte fija de él, pagados cada año y sin reinvertir. El crecimiento predeterminado es el crecimiento anual propio de la empresa en los informes anuales mostrados (entre el 0 % y el 15 %); la referencia predeterminada del 8 % es un valor provisional que puedes cambiar. Los resultados reales serán distintos, a veces por mucho."
+ },
+ "c8239a77770c": {
+  "en": "Cash and investments {0}, debt {1}.",
+  "t": "Efectivo e inversiones {0}, deuda {1}."
+ },
+ "c8e0609c4d22": {
+  "en": ", which often reflects high hopes for growth.",
+  "t": ", lo que a menudo refleja grandes esperanzas de crecimiento."
+ },
+ "c964d0c87d13": {
+  "en": "A snapshot of one report, worked out with simple rules from the filed numbers. It is not a forecast and not a reason to buy or sell.",
+  "t": "Una foto de un informe, calculada con reglas sencillas a partir de los números presentados. No es un pronóstico ni una razón para comprar o vender."
  },
  "cc71dc89f5e9": {
   "en": "Hoppy’s cart sells more on sunny summer days than in a rainy spring.",
@@ -191,6 +1183,18 @@
   "en": "For a long-term owner, the trend in YoY growth over many quarters says more than any single number.",
   "t": "Para un dueño de largo plazo, la tendencia del crecimiento año contra año a lo largo de muchos trimestres dice más que cualquier número aislado."
  },
+ "cd4ee32dadd1": {
+  "en": "Margins need revenue and profit, which are not reported.",
+  "t": "Los márgenes necesitan ingresos y utilidad, que no están reportados."
+ },
+ "cdec2fe51e85": {
+  "en": "For comparison, it grew {0} a year from fiscal {1} to {2}.",
+  "t": "Para comparar, creció {0} al año del año fiscal {1} al {2}."
+ },
+ "ce94fbeb1482": {
+  "en": "A margin below expectations can sink a stock even when sales beat, because it hints that costs or discounts are rising.",
+  "t": "Un margen por debajo de lo esperado puede hundir una acción incluso cuando las ventas superan lo esperado, porque sugiere que los costos o los descuentos están subiendo."
+ },
  "ceb363f6a9f4": {
   "en": "Leaving out the $200 of cart-loan interest would make Hoppy’s June profit look $200 bigger before tax. The interest is still paid.",
   "t": "Dejar por fuera los US$200 de intereses del préstamo del carrito haría que la utilidad de junio de Hoppy se viera US$200 más grande antes de impuestos. Los intereses igual se pagan."
@@ -198,6 +1202,26 @@
  "cf1d573b1f53": {
   "en": "It smooths out the seasons and gives a full-year view without waiting for the annual report. The P/E and FCF yield on this page use TTM numbers.",
   "t": "Suaviza las temporadas y da una visión del año completo sin esperar el informe anual. El P/U y el rendimiento del FCL de esta página usan números TTM."
+ },
+ "cfccfdf4c918": {
+  "en": "Net income for the last {0} quarters.",
+  "t": "Utilidad neta de los últimos {0} trimestres."
+ },
+ "d01f8dc1fa3f": {
+  "en": "Margins",
+  "t": "Márgenes"
+ },
+ "d028bb4fb7e2": {
+  "en": "It is the cash that can pay dividends, buy back shares, pay down debt or fund acquisitions. Many value investors care about it more than profit.",
+  "t": "Es el efectivo que puede pagar dividendos, recomprar acciones, pagar deudas o financiar adquisiciones. A muchos inversionistas de valor les importa más que la utilidad."
+ },
+ "d05402d96fe8": {
+  "en": "The company’s own calendar",
+  "t": "El calendario propio de la empresa"
+ },
+ "d1e168b4a003": {
+  "en": "Gross, operating and net margin each quarter. Tap the chips to show or hide a line.",
+  "t": "Margen bruto, operativo y neto de cada trimestre. Toca las fichas para mostrar u ocultar una línea."
  },
  "d2436db07f98": {
   "en": "Type a ticker or a company name above. You will get the latest quarter in plain words: a report card, charts that show whether the business is improving, and what every number means.",
@@ -207,24 +1231,220 @@
   "en": "Every dollar of profit starts as a dollar of sales. Growing revenue means more customers, higher prices or new products.",
   "t": "Cada dólar de utilidad empieza como un dólar de ventas. Que crezcan los ingresos significa más clientes, precios más altos o productos nuevos."
  },
+ "d2a224f061e0": {
+  "en": "If buybacks only cancel out the new shares from stock pay, the cash spent on buybacks is really paying staff.",
+  "t": "Si las recompras solo anulan las acciones nuevas del pago en acciones, el efectivo gastado en recompras en realidad está pagando al personal."
+ },
+ "d350cdd89849": {
+  "en": "EPS grew faster than profit because the share count fell {0}.",
+  "t": "La UPA creció más rápido que la utilidad porque el número de acciones bajó {0}."
+ },
+ "d395204b081e": {
+  "en": "Debt has to be repaid or refinanced, with interest. A net cash cushion lets a company survive a bad year and keep investing.",
+  "t": "La deuda hay que pagarla o refinanciarla, con intereses. Un colchón de caja neta le permite a una empresa sobrevivir un mal año y seguir invirtiendo."
+ },
  "d3f38bb32737": {
   "en": "Sales, the top line",
   "t": "Ventas, la línea superior"
+ },
+ "d594877e3988": {
+  "en": "Hoppy’s TTM sales are the last 12 months added up, so the slow winter and the busy summer both count.",
+  "t": "Las ventas TTM de Hoppy son los últimos 12 meses sumados, así que cuentan tanto el invierno lento como el verano agitado."
+ },
+ "d768da055f61": {
+  "en": "One-time items (a lawsuit, a tax change, a gain on an investment) can swing net margin for a quarter. Traders try to look through them.",
+  "t": "Las partidas de una sola vez (una demanda, un cambio tributario, una ganancia en una inversión) pueden mover el margen neto en un trimestre. Los traders intentan mirar más allá de ellas."
+ },
+ "d82cc55403e0": {
+  "en": "Prices: {0}{1}.",
+  "t": "Precios: {0}{1}."
+ },
+ "d83efad3de99": {
+  "en": "<i>03</i>Is it improving? The charts",
+  "t": "<i>03</i>¿Está mejorando? Los gráficos"
+ },
+ "d8cc874a81d6": {
+  "en": "Net income as a percent of revenue: how many cents of each sales dollar end up as profit after all costs, interest and taxes.",
+  "t": "La utilidad neta como porcentaje de los ingresos: cuántos centavos de cada dólar de ventas terminan como utilidad después de todos los costos, intereses e impuestos."
+ },
+ "d94249bc3cd8": {
+  "en": "$3,040 of operating cash − the $600 grinder = $2,440.",
+  "t": "US$3.040 de efectivo operativo − el molino de US$600 = US$2.440."
+ },
+ "d9a355ccceff": {
+  "en": "Ask whether the business could reasonably earn enough over the next decade to justify this price tag.",
+  "t": "Pregúntate si el negocio podría ganar razonablemente lo suficiente en la próxima década para justificar esta etiqueta de precio."
+ },
+ "d9c10c2a5b3e": {
+  "en": "<span><i class=\"up\"></i>Improving</span><span><i class=\"flat\"></i>Steady</span><span><i class=\"down\"></i>Weakening</span><span><i class=\"na\"></i>No data</span>",
+  "t": "<span><i class=\"up\"></i>Mejorando</span><span><i class=\"flat\"></i>Estable</span><span><i class=\"down\"></i>Empeorando</span><span><i class=\"na\"></i>Sin datos</span>"
+ },
+ "db56d72273b8": {
+  "en": "$3,040 ÷ 1,000 shares = $3.04, up from $1.92 last June.",
+  "t": "US$3.040 ÷ 1.000 acciones = US$3,04, frente a US$1,92 el junio pasado."
  },
  "dc316d294e30": {
   "en": "The bottom line",
   "t": "La última línea"
  },
+ "dcedd35ec3f7": {
+  "en": "<span class=\"ern-stag\" style=\"align-self:flex-start\">Sample data</span>",
+  "t": "<span class=\"ern-stag\" style=\"align-self:flex-start\">Datos de ejemplo</span>"
+ },
+ "de45468e9f55": {
+  "en": "Price you pay",
+  "t": "Precio que pagas"
+ },
+ "e0b2371386ac": {
+  "en": "If Hoppy’s whole cart sold for $240,000 on $120,000 of yearly sales, the P/S would be 2.",
+  "t": "Si todo el carrito de Hoppy se vendiera por US$240.000 con US$120.000 de ventas anuales, el P/V sería de 2."
+ },
+ "e1b8b4365fa4": {
+  "en": "Over 10 years, beating estimates by a penny does not matter. What matters is whether the business keeps growing its profit and cash.",
+  "t": "A 10 años, superar los estimados por un centavo no importa. Lo que importa es si el negocio sigue haciendo crecer su utilidad y su efectivo."
+ },
+ "e1e8b074252d": {
+  "en": "Operating cash flow and free cash flow, {0}.",
+  "t": "Flujo de caja operativo y flujo de caja libre, {0}."
+ },
+ "e26665d8f72f": {
+  "en": "Free cash flow yield",
+  "t": "Rendimiento del flujo de caja libre"
+ },
+ "e2fe373e2ed4": {
+  "en": "A real income statement as a waterfall, from revenue to EPS.",
+  "t": "Un estado de resultados real como una cascada, de los ingresos a la UPA."
+ },
+ "e36f1b2b2ea5": {
+  "en": "{0} (market value {1} ÷ TTM revenue {2}).",
+  "t": "{0} (valor de mercado {1} ÷ ingresos TTM {2})."
+ },
+ "e49e43942812": {
+  "en": "Valuation",
+  "t": "Valoración"
+ },
+ "e4b5ad503b3b": {
+  "en": "<span class=\"ern-lk\">Tap to learn</span>{0}",
+  "t": "<span class=\"ern-lk\">Toca para aprender</span>{0}"
+ },
+ "e4e085883741": {
+  "en": "The orange bar is the latest quarter; the dashed one is the same quarter a year earlier, the fair comparison.",
+  "t": "La barra naranja es el último trimestre; la punteada es el mismo trimestre de un año antes, la comparación justa."
+ },
+ "e4ef4e10a3ac": {
+  "en": "The stock moved {0} around the report, from the last close before the results to the first close after{1}.",
+  "t": "La acción se movió {0} alrededor del informe, desde el último cierre antes de los resultados hasta el primer cierre después{1}."
+ },
+ "e5546f696509": {
+  "en": "Against the quarter just before, sales were {0} {1}, which is why the year-ago comparison is the fair one.",
+  "t": "Frente al trimestre inmediatamente anterior, las ventas {0} {1}, por eso la comparación con hace un año es la justa."
+ },
+ "e74b7ad8a5a0": {
+  "en": "From the company’s SEC filings (GAAP, as filed). The quarterly report (10-Q) usually appears a few days after the earnings release; analyst estimates and guidance are not included.{0}",
+  "t": "De los documentos de la empresa ante la SEC (GAAP, tal como se presentaron). El informe trimestral (10-Q) suele aparecer unos días después del comunicado de resultados; no se incluyen los estimados de los analistas ni las proyecciones.{0}"
+ },
+ "e7570d2f3789": {
+  "en": "If Hoppy bought back 100 of the 1,000 shares, June’s $3,040 profit would be $3.38 per share instead of $3.04.",
+  "t": "Si Hoppy recomprara 100 de las 1.000 acciones, la utilidad de junio de US$3.040 sería de US$3,38 por acción en vez de US$3,04."
+ },
+ "e8eafcda0a49": {
+  "en": "Option prices rise before a report and drop right after (IV crush). The typical past move gives a feel for how big a surprise usually is.",
+  "t": "Los precios de las opciones suben antes de un informe y caen justo después (el desplome de la IV). El movimiento típico del pasado da una idea de qué tan grande suele ser una sorpresa."
+ },
+ "eb58932378c5": {
+  "en": "The earnings reaction",
+  "t": "La reacción a los resultados"
+ },
+ "ec9710e9faec": {
+  "en": "Net income {0} {1} to <b>{2}</b>",
+  "t": "La utilidad neta {0} {1} a <b>{2}</b>"
+ },
+ "ecadb00b1142": {
+  "en": "Free cash flow over the last 12 months was {0}, {1} {2} from the 12 months before.",
+  "t": "El flujo de caja libre de los últimos 12 meses fue {0}, {1} {2} frente a los 12 meses anteriores."
+ },
+ "ed186bc89f14": {
+  "en": "Latest: {0} for the {1}{2}{3}.",
+  "t": "Lo último: {0} del {1}{2}{3}."
+ },
+ "eed69be0ad46": {
+  "en": "<dl",
+  "t": "<dl"
+ },
  "f02eece1c7ed": {
   "en": "Listen: Apple’s earnings call, explained",
   "t": "Escucha: la llamada de resultados de Apple, explicada"
+ },
+ "f0aeb059a659": {
+  "en": "Free cash flow per share",
+  "t": "Flujo de caja libre por acción"
+ },
+ "f17ad441da63": {
+  "en": " It grew faster than net income because the share count shrank.",
+  "t": " Creció más rápido que la utilidad neta porque el número de acciones se achicó."
  },
  "f30854b14455": {
   "en": "{0} in the {1}{2}. Over the last 12 months: {3}.",
   "t": "{0} en el {1}{2}. En los últimos 12 meses: {3}."
  },
+ "f5a908162407": {
+  "en": "It is the profit that belongs to shareholders. It can be reinvested, used for buybacks or paid out as dividends.",
+  "t": "Es la utilidad que les pertenece a los accionistas. Se puede reinvertir, usar para recompras o repartir como dividendos."
+ },
+ "f6f7b60ae359": {
+  "en": "Reset to the company’s history",
+  "t": "Volver al historial de la empresa"
+ },
+ "f8077cdcf39a": {
+  "en": ", filed {0}",
+  "t": ", presentado el {0}"
+ },
  "f8b9f27a2007": {
   "en": "A regular pattern through the year: retailers sell most around the holidays, travel peaks in summer, some software sells most in the last quarter of the year.",
   "t": "Un patrón regular a lo largo del año: los minoristas venden más cerca de las festividades, los viajes llegan a su pico en verano, algunos programas se venden más en el último trimestre del año."
+ },
+ "f9eb744f19f5": {
+  "en": "{0} was {1}, {2} {3} a year ago{4}.",
+  "t": "{0} fue {1}, {2} {3} hace un año{4}."
+ },
+ "fae5e258e712": {
+  "en": "How many shares exist. Buybacks (the company buying its own stock) shrink the count. Dilution (new shares for employee pay, acquisitions or raising money) grows it.",
+  "t": "Cuántas acciones existen. Las recompras (la empresa comprando sus propias acciones) achican el número. La dilución (acciones nuevas para pagarles a empleados, para adquisiciones o para conseguir dinero) lo agranda."
+ },
+ "fba4d8cb658a": {
+  "en": "{0} over the last 12 months{1}.",
+  "t": "{0} en los últimos 12 meses{1}."
+ },
+ "fbbdb9cedae9": {
+  "en": "Sales were <b>{0}</b>, {1} {2} from a year ago",
+  "t": "Las ventas fueron de <b>{0}</b>, {1} {2} frente a hace un año"
+ },
+ "fc8f2a225c03": {
+  "en": "{0} vs a year ago",
+  "t": "{0} frente a hace un año"
+ },
+ "fcf43fdd5a0a": {
+  "en": "A share count that shrinks 2% a year adds about 2% a year to EPS growth for a long-term owner, even if profit stays flat. Steady dilution does the opposite.",
+  "t": "Un número de acciones que se achica un 2 % al año le suma cerca de un 2 % al año al crecimiento de la UPA para un dueño de largo plazo, incluso si la utilidad se queda plana. Una dilución constante hace lo contrario."
+ },
+ "fd75be0547af": {
+  "en": "Diluted EPS for the last {0} quarters.",
+  "t": "UPA diluida de los últimos {0} trimestres."
+ },
+ "fd7626c279be": {
+  "en": "{0} at {1}{2}.",
+  "t": "{0} a {1}{2}."
+ },
+ "ff8470c1c4cc": {
+  "en": "net income vs a year ago",
+  "t": "utilidad neta frente a hace un año"
+ },
+ "ff94e60bca7a": {
+  "en": "SEC report forms",
+  "t": "Formularios de informes ante la SEC"
+ },
+ "ff9f764b2fc5": {
+  "en": ": {0} {1} cents of profit from each sales dollar",
+  "t": ": {0} {1} centavos de utilidad por cada dólar de ventas"
  }
 }
