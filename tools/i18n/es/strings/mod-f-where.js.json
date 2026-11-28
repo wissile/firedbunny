@@ -1,4 +1,8 @@
 {
+ "004b086cf8b8": {
+  "en": "Living costs here are a rough estimate: few people report prices for small towns.",
+  "t": "El costo de vida aquí es un estimado aproximado: poca gente reporta precios de pueblos pequeños."
+ },
  "00fc6a3a3410": {
   "en": "The same 42 days as one six-week stay needs one set of flights ($1,400) and gets a monthly rental rate about 40% off: about $9,700 a year in all.",
   "t": "Los mismos 42 días en una sola estadía de seis semanas necesitan un solo juego de vuelos (US$1.400) y consiguen una tarifa mensual de alojamiento con cerca del 40 % de descuento: cerca de US$9.700 al año en total."
@@ -6,6 +10,10 @@
  "02e5776378e8": {
   "en": "Pick a home, set its price, your miles and how often you pay for a campsite, then compare the monthly bills.",
   "t": "Escoge una vivienda, fija su precio, tus millas y qué tan seguido pagas un camping, y luego compara las cuentas mensuales."
+ },
+ "034ed18fc6f5": {
+  "en": "dollar +",
+  "t": "dólar +"
  },
  "038f5ba8c534": {
   "en": "A big city with beaches and cheap public transport.",
@@ -267,6 +275,10 @@
   "en": "Selling everything before a trial stay. Family, health care, language and loneliness send many people home within a few years.",
   "t": "Vender todo antes de una estadía de prueba. La familia, la salud, el idioma y la soledad hacen que mucha gente vuelva a casa en pocos años."
  },
+ "56b4404bdf17": {
+  "en": "Once resident you can join the national health system. Read <a href=\"#l-treaty-france\">the France example</a> for taxes.",
+  "t": "Una vez seas residente, puedes entrar al sistema nacional de salud. Lee <a href=\"#l-treaty-france\">el ejemplo de Francia</a> para los impuestos."
+ },
  "576347ec826f": {
   "en": "Europe",
   "t": "Europa"
@@ -502,6 +514,10 @@
  "915f5554c20c": {
   "en": "Numbeo: cost of living in Valencia (October 2026)",
   "t": "Numbeo: costo de vida en Valencia (octubre de 2026) (en inglés)"
+ },
+ "91c128d64083": {
+  "en": "Old houses are cheap to rent or buy, but you will need a car.",
+  "t": "Las casas viejas son baratas de arrendar o comprar, pero vas a necesitar carro."
  },
  "956911e62028": {
   "en": "At a 4% withdrawal rate that travel needs about $343,000 invested (25 × $13,700).",
@@ -906,6 +922,10 @@
  "f9939651907a": {
   "en": "Keep a repair fund and a plan for when you stop.",
   "t": "Mantén un fondo para reparaciones y un plan para cuando pares."
+ },
+ "f99b68e6da2c": {
+  "en": "A small town such as near Limoges",
+  "t": "Un pueblo, por ejemplo cerca de Limoges"
  },
  "f9e60b508698": {
   "en": "Travel mode",

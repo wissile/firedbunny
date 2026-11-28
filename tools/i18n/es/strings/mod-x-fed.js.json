@@ -7,6 +7,10 @@
   "en": "Illustrative numbers, to show how the chain plays out in one morning.",
   "t": "Números ilustrativos, para mostrar cómo se desarrolla la cadena en una mañana."
  },
+ "07b91e31aa9e": {
+  "en": "Overheating",
+  "t": "Recalentamiento"
+ },
  "083dc96ec2aa": {
   "en": "How the economy moves stocks",
   "t": "Cómo mueve la economía a las acciones"
@@ -15,9 +19,17 @@
   "en": "<span class=\"wg-title\">Markets expect</span>{0}",
   "t": "<span class=\"wg-title\">Los mercados esperan</span>{0}"
  },
+ "094afb8daeed": {
+  "en": "Oct 20, 2026",
+  "t": "20 de oct. de 2026"
+ },
  "0c505be399db": {
   "en": "Betting heavily on rate cuts while the Fed is still saying inflation is too high.",
   "t": "Apostar fuerte a recortes de tasas mientras la Fed todavía dice que la inflación está muy alta."
+ },
+ "0d8d029886e4": {
+  "en": "Rate today (top of range)",
+  "t": "Tasa hoy (tope del rango)"
  },
  "0eecf4174775": {
   "en": "Industrials",
@@ -27,9 +39,21 @@
   "en": "The yield curve",
   "t": "La curva de rendimientos"
  },
+ "117fe0b57b28": {
+  "en": "Fed cuts rates",
+  "t": "La Fed recorta las tasas"
+ },
  "1263d494da67": {
   "en": "Who sets interest rates, how a meeting works and how a decision reaches your wallet.",
   "t": "Quién fija las tasas de interés, cómo funciona una reunión y cómo llega una decisión a tu bolsillo."
+ },
+ "127dfdc918cd": {
+  "en": "Extra return investors demand from stocks",
+  "t": "Rentabilidad extra que exigen los inversionistas a las acciones"
+ },
+ "12f5c3b1bec6": {
+  "en": "Card APRs",
+  "t": "Tasas de las tarjetas"
  },
  "1399ed7245a1": {
   "en": "A long-term investor with 70% stocks and 30% bonds does nothing: the mix is still inside the 5-point band that would trigger a rebalance.",
@@ -43,17 +67,33 @@
   "en": "Pres",
   "t": "Pres"
  },
+ "17ee40511f64": {
+  "en": "Hawkish",
+  "t": "Halcón"
+ },
  "18b57199aa41": {
   "en": "<b>2:00 pm ET:</b> the statement with the decision and the vote.",
   "t": "<b>2:00 p. m., hora de Nueva York:</b> el comunicado con la decisión y la votación."
+ },
+ "1ada512d643e": {
+  "en": "The chain",
+  "t": "La cadena"
  },
  "1c61c5d02020": {
   "en": "<b>Growth:</b> GDP, retail sales and business surveys (<a href=\"#l-pmi\">PMI</a>).",
   "t": "<b>Crecimiento:</b> el PIB, las ventas minoristas y las encuestas empresariales (<a href=\"#l-pmi\">PMI</a>)."
  },
+ "1db51a0f26de": {
+  "en": "Independence",
+  "t": "Independencia"
+ },
  "1e103ea6c1e1": {
   "en": "Hot inflation report",
   "t": "Informe de inflación caliente"
+ },
+ "1f676fb861c2": {
+  "en": "Recession scare",
+  "t": "Susto de recesión"
  },
  "2000cd6576bf": {
   "en": "Prices fall",
@@ -79,6 +119,10 @@
   "en": "Traders plan around release times; investors keep their mix and rebalance.",
   "t": "Los traders planean alrededor de las horas de los datos; los inversionistas mantienen su mezcla y rebalancean."
  },
+ "258e87002897": {
+  "en": "<span><i style=\"--c:var(--accent)\"></i>Rises</span><span><i style=\"--c:var(--info)\"></i>Falls</span><span><i style=\"--c:var(--violet)\"></i>Pulled both ways</span>",
+  "t": "<span><i style=\"--c:var(--accent)\"></i>Sube</span><span><i style=\"--c:var(--info)\"></i>Baja</span><span><i style=\"--c:var(--violet)\"></i>Jalado hacia los dos lados</span>"
+ },
  "25b26276788f": {
   "en": "Usually down",
   "t": "Por lo general a la baja"
@@ -86,6 +130,10 @@
  "27fa7d07287d": {
   "en": "Small caps",
   "t": "Empresas pequeñas"
+ },
+ "28251d25ee72": {
+  "en": "10-year Treasury yield",
+  "t": "Rendimiento del bono del Tesoro a 10 años"
  },
  "282c23d6eb9d": {
   "en": "<b>Flat:</b> little extra pay for lending longer, common after the Fed has hiked.",
@@ -122,6 +170,10 @@
  "2e3df633e3a7": {
   "en": "<b>Forward guidance:</b> words about the future path, which move markets before any action.",
   "t": "<b>Las indicaciones sobre el futuro:</b> palabras sobre el camino que viene, que mueven los mercados antes de cualquier acción."
+ },
+ "2e7325c25772": {
+  "en": "A hotter-than-expected inflation morning",
+  "t": "Una mañana de inflación más caliente de lo esperado"
  },
  "2ea93266218a": {
   "en": "Stock prices follow two things: expected profits and interest rates. The economy moves both.",
@@ -171,6 +223,10 @@
   "en": "<b>As a trader:</b> know the <a href=\"#calendar\">calendar</a>. Cut size or stay flat into big 8:30 am releases, and let the first few minutes settle before you trade. <b>As an investor:</b> macro explains why markets move, but it rarely tells you when. Keep your mix, rebalance on a schedule and avoid rebuilding a portfolio around one month’s data.",
   "t": "<b>Como trader:</b> conoce el <a href=\"#calendar\">calendario</a>. Reduce el tamaño o quédate sin posición antes de los grandes datos de las 8:30 a. m., y deja que se asienten los primeros minutos antes de operar. <b>Como inversionista:</b> lo macro explica por qué se mueven los mercados, pero rara vez te dice cuándo. Mantén tu mezcla, rebalancea según un calendario y evita rearmar un portafolio por los datos de un mes."
  },
+ "3946b99f01bf": {
+  "en": "How to use this",
+  "t": "Cómo usar esto"
+ },
  "396463fc8c7e": {
   "en": "Federal Reserve H.4.1: factors affecting reserve balances",
   "t": "Reserva Federal H.4.1: factores que afectan los saldos de reservas (en inglés)"
@@ -182,6 +238,14 @@
  "3b1383278216": {
   "en": "TIME TO MATURITY →",
   "t": "PLAZO AL VENCIMIENTO →"
+ },
+ "3ba7f2d9b3d4": {
+  "en": "Inflation (core PCE, yearly)",
+  "t": "Inflación (PCE básica, anual)"
+ },
+ "3bd32832287a": {
+  "en": "Hold",
+  "t": "Mantener"
  },
  "3cb4d013d7cf": {
   "en": "Cash in a money market fund",
@@ -235,6 +299,10 @@
   "en": "7 governors (blue)",
   "t": "7 gobernadores (azul)"
  },
+ "46682ba3bf80": {
+  "en": "+1 pt yield: growth",
+  "t": "+1 pto de rendimiento: crecimiento"
+ },
  "4681196e5a8d": {
   "en": "Via 10-yr",
   "t": "Por la de 10 años"
@@ -267,9 +335,17 @@
   "en": "What markets expect",
   "t": "Lo que esperan los mercados"
  },
+ "4fee372a42ca": {
+  "en": "As expected",
+  "t": "Como se esperaba"
+ },
  "503335220a64": {
   "en": "Gov",
   "t": "Gob"
+ },
+ "516aa9c73d66": {
+  "en": "What tends to move together",
+  "t": "Lo que suele moverse junto"
  },
  "517974ddee97": {
   "en": "Congress gave the Fed two main goals, <b>maximum employment</b> and <b>stable prices</b>, known as the dual mandate. (The law also lists moderate long-term interest rates.) The Fed defines stable prices as 2% inflation a year, measured by the PCE price index (<a href=\"#l-inflation\">see inflation</a>). When the two goals pull apart, as in stagflation, the Fed has to choose which miss to fight first.",
@@ -278,6 +354,10 @@
  "55e20518ab73": {
   "en": "New York Fed president (amber)",
   "t": "Presidente de la Fed de Nueva York (ámbar)"
+ },
+ "56145eac168f": {
+  "en": "Tends to help {0}",
+  "t": "Suele ayudar a {0}"
  },
  "56f1b7f27aeb": {
   "en": "FAIR P/E",
@@ -311,6 +391,10 @@
   "en": "Freddie Mac: Primary Mortgage Market Survey",
   "t": "Freddie Mac: Primary Mortgage Market Survey (en inglés)"
  },
+ "5e8178c25aec": {
+  "en": "What the Fed is",
+  "t": "Qué es la Fed"
+ },
  "5f4dc98f0914": {
   "en": "Federal Reserve: About the FOMC (members and voting rotation)",
   "t": "Reserva Federal: sobre el FOMC (miembros y rotación de votos; en inglés)"
@@ -338,6 +422,14 @@
  "6220965a0304": {
   "en": "The Federal Reserve is the US central bank. It has three parts:",
   "t": "La Reserva Federal es el banco central de EE. UU. Tiene tres partes:"
+ },
+ "64a362f9ba58": {
+  "en": "Hike 0.25",
+  "t": "Subir 0,25"
+ },
+ "64e011cf00b6": {
+  "en": "Cut 0.50",
+  "t": "Recortar 0,50"
  },
  "64f2339687b5": {
   "en": "Play the chain",
@@ -371,17 +463,33 @@
   "en": "Usually up",
   "t": "Por lo general al alza"
  },
+ "71193bff3917": {
+  "en": "Monthly CPI comes in at 0.3%, exactly what economists expected. What usually happens to stocks?",
+  "t": "El IPC mensual sale en 0,3 %, exactamente lo que esperaban los economistas. ¿Qué suele pasarles a las acciones?"
+ },
  "716475051d80": {
   "en": "<b>Commodities and the dollar:</b> oil, metals and the dollar’s value (<a href=\"#l-oil\">oil</a>, <a href=\"#l-dollar\">the dollar</a>).",
   "t": "<b>Materias primas y el dólar:</b> el petróleo, los metales y el valor del dólar (<a href=\"#l-oil\">petróleo</a>, <a href=\"#l-dollar\">el dólar</a>)."
+ },
+ "71c0b2ffb1b0": {
+  "en": "Prime rate",
+  "t": "Tasa preferencial"
  },
  "73fda9bd215d": {
   "en": "How the Federal Reserve works",
   "t": "Cómo funciona la Reserva Federal"
  },
+ "748b89f34fe1": {
+  "en": "30-yr mortgage",
+  "t": "Hipoteca a 30 años"
+ },
  "7540d830dd04": {
   "en": "Both goals are close to met. Small moves, or none, are the usual answer.",
   "t": "Las dos metas están cerca de cumplirse. Movimientos pequeños, o ninguno, son la respuesta habitual."
+ },
+ "7667575c0aba": {
+  "en": "Cut 0.25",
+  "t": "Recortar 0,25"
  },
  "774a8de933d9": {
   "en": "Homebuilders",
@@ -398,6 +506,10 @@
  "79258977b8b4": {
   "en": "Its goals are maximum employment and 2% inflation measured by PCE.",
   "t": "Sus metas son el máximo empleo y una inflación del 2 % medida con el PCE."
+ },
+ "79468703bf5d": {
+  "en": "Treasuries",
+  "t": "Bonos del Tesoro"
  },
  "79dfea18f19e": {
   "en": "<b>Minutes</b> come out three weeks later and can move markets again.",
@@ -430,6 +542,10 @@
  "80174666589c": {
   "en": "That is <b>more hawkish</b> than the {0} markets expected: short-term yields jump, the dollar firms and stocks usually drop that afternoon.",
   "t": "Eso es <b>más halcón</b> que los {0} que esperaban los mercados: los rendimientos de corto plazo saltan, el dólar se fortalece y las acciones por lo general caen esa tarde."
+ },
+ "808cf2c8a13f": {
+  "en": "Tends to hurt {0}",
+  "t": "Suele perjudicar a {0}"
  },
  "82643e06f7c0": {
   "en": "too hot",
@@ -482,6 +598,18 @@
  "8f98e0373762": {
   "en": "Before every report, economists publish a forecast called the <b>consensus</b>. Prices already reflect it. If inflation comes in exactly as expected, little happens. The gap between actual and expected is what moves markets, often within seconds of 8:30 am Eastern time.",
   "t": "Antes de cada informe, los economistas publican un pronóstico llamado el <b>consenso</b>. Los precios ya lo reflejan. Si la inflación sale exactamente como se esperaba, pasa poco. La brecha entre lo real y lo esperado es lo que mueve los mercados, a menudo segundos después de las 8:30 a. m., hora de Nueva York."
+ },
+ "8fdabfd40daa": {
+  "en": "Savings yields",
+  "t": "Rendimientos del ahorro"
+ },
+ "936c32c4dde3": {
+  "en": "Stimulus or tax cut",
+  "t": "Estímulo o recorte de impuestos"
+ },
+ "93b7138a2d42": {
+  "en": "Longer loans pay more, the usual shape in an expansion. Banks like it: they borrow short and lend long.",
+  "t": "Los préstamos más largos pagan más, la forma habitual en una expansión. A los bancos les gusta: se endeudan a corto plazo y prestan a largo."
  },
  "946584f8ad0a": {
   "en": "Thinking the Fed controls long-term rates. It sets the overnight rate directly and only influences longer rates.",
@@ -567,6 +695,10 @@
   "en": "<b>The Federal Open Market Committee (FOMC)</b>, which sets interest rates. It has 12 voters: the 7 governors, the president of the New York Fed and 4 of the other 11 regional presidents, who rotate each year. The non-voting presidents still join the debate.",
   "t": "<b>El Comité Federal de Mercado Abierto (FOMC)</b>, que fija las tasas de interés. Tiene 12 votantes: los 7 gobernadores, el presidente de la Fed de Nueva York y 4 de los otros 11 presidentes regionales, que rotan cada año. Los presidentes sin voto igual participan en el debate."
  },
+ "add7bdcf8de5": {
+  "en": "Two levers: monetary and fiscal policy",
+  "t": "Dos palancas: política monetaria y fiscal"
+ },
  "af8502d5e17d": {
   "en": "Inflation {0}% and unemployment {1}% on the Fed's dual-mandate map",
   "t": "Inflación del {0} % y desempleo del {1} % en el mapa del doble mandato de la Fed"
@@ -619,9 +751,21 @@
   "en": "Federal Reserve: Kevin Warsh biography",
   "t": "Reserva Federal: biografía de Kevin Warsh (en inglés)"
  },
+ "b46b787277da": {
+  "en": "Markets trade surprises, not news",
+  "t": "Los mercados operan sorpresas, no noticias"
+ },
+ "b65ac398197c": {
+  "en": "Sales made abroad are worth fewer dollars, so big US multinationals report lower profits.",
+  "t": "Las ventas hechas en el exterior valen menos dólares, así que las grandes multinacionales de EE. UU. reportan utilidades más bajas."
+ },
  "b8142644b6bc": {
   "en": "TREASURY YIELD",
   "t": "RENDIMIENTO DEL TESORO"
+ },
+ "ba5d29cbb58f": {
+  "en": "Oil price spike",
+  "t": "Disparo del precio del petróleo"
  },
  "bb515337b0a1": {
   "en": "Stock prices follow expected profits and interest rates; the economy moves both.",
@@ -634,6 +778,10 @@
  "bf079c3edd20": {
   "en": "In September 2026 the Fed hiked to 3.75–4.00% because inflation was still above goal; the dot plot points to one more hike in 2026.",
   "t": "En septiembre de 2026 la Fed subió a 3,75–4,00 % porque la inflación seguía por encima de la meta; el gráfico de puntos apunta a otra subida en 2026."
+ },
+ "bf724fb7dff5": {
+  "en": "Blowout jobs report",
+  "t": "Informe de empleo arrasador"
  },
  "c09fd7fe401a": {
   "en": "Forgetting that stocks and bonds can fall together when inflation is the problem.",
@@ -663,9 +811,17 @@
   "en": "Drag the 10-year yield on each tab and watch a fair P/E, bond prices, a mortgage payment and the yield curve change.",
   "t": "Arrastra el rendimiento a 10 años en cada pestaña y mira cómo cambian un P/U justo, los precios de los bonos, una cuota hipotecaria y la curva de rendimientos."
  },
+ "c65fb35f009c": {
+  "en": "Growth company P/E",
+  "t": "P/U de una empresa de crecimiento"
+ },
  "c6eacf70bdd7": {
   "en": "Consumer staples",
   "t": "Consumo básico"
+ },
+ "c77bc0f83c80": {
+  "en": "New target range",
+  "t": "Nuevo rango objetivo"
  },
  "c80c6b172a4d": {
   "en": "When the government spends more than it collects in taxes, it borrows by selling Treasury bonds. The more bonds investors must absorb, the higher the yield they may demand for holding them for many years, often called the <b>term premium</b>. That is one reason long-term yields can rise even when the Fed is not hiking, and why Treasury auctions and budget news can move the bond market.",
@@ -674,6 +830,10 @@
  "c84cdce6b8f1": {
   "en": "Little, because the number was already expected",
   "t": "Poco, porque el número ya se esperaba"
+ },
+ "c9a666ac42e5": {
+  "en": "10y − 2y spread",
+  "t": "Diferencial 10 años − 2 años"
  },
  "cb5d43de7b87": {
   "en": "Why the 10-year yield matters, how rates move stocks and bonds, and what the curve says.",
@@ -695,6 +855,14 @@
   "en": "A stock is worth its future profits discounted back to today. A higher rate means a bigger discount. Companies whose profits are mostly far in the future, the fast growers, are hit hardest, a bit like long-term bonds. That is why tech stocks fell hardest when yields jumped in 2022. Steady companies paying profits now are hit less.",
   "t": "Una acción vale sus utilidades futuras descontadas a hoy. Una tasa más alta significa un descuento más grande. Las empresas cuyas utilidades están sobre todo muy en el futuro, las de crecimiento rápido, son las más golpeadas, un poco como los bonos de largo plazo. Por eso las acciones tecnológicas fueron las que más cayeron cuando los rendimientos saltaron en 2022. Las empresas estables que pagan utilidades hoy reciben un golpe menor."
  },
+ "cc8986e5fb56": {
+  "en": "Two numbers drive every stock",
+  "t": "Dos números mueven cada acción"
+ },
+ "cef57e52a350": {
+  "en": "Both goals are missed in opposite directions. Stagflation forces the Fed to choose which pain to fight first.",
+  "t": "Las dos metas se incumplen en direcciones opuestas. La estanflación obliga a la Fed a escoger qué dolor combatir primero."
+ },
  "cf9524468e02": {
   "en": "Most of a fast-grower’s value is in distant profits, which a higher discount rate shrinks the most. Money market funds actually earn more when rates rise.",
   "t": "La mayor parte del valor de una empresa de crecimiento rápido está en utilidades lejanas, que una tasa de descuento más alta achica más. Los fondos del mercado monetario en realidad ganan más cuando suben las tasas."
@@ -715,6 +883,10 @@
   "en": "Mortgage rates follow the 10-year plus a spread, about 2.3 points in October 2026.",
   "t": "Las tasas hipotecarias siguen el rendimiento a 10 años más un diferencial, cerca de 2,3 puntos en octubre de 2026."
  },
+ "d8241aa97626": {
+  "en": "The dual mandate",
+  "t": "El doble mandato"
+ },
  "d95120faac73": {
   "en": "INFLATION ↑",
   "t": "INFLACIÓN ↑"
@@ -726,6 +898,10 @@
  "dc8a12d0a8db": {
   "en": "<b>Jobs:</b> the monthly jobs report and weekly jobless claims (<a href=\"#l-jobs\">the jobs lesson</a>).",
   "t": "<b>Empleo:</b> el informe mensual de empleo y las solicitudes semanales de subsidio por desempleo (<a href=\"#l-jobs\">la lección de empleo</a>)."
+ },
+ "dd015331674f": {
+  "en": "Value company P/E",
+  "t": "P/U de una empresa de valor"
  },
  "df4b9ddb2262": {
   "en": "<b>The balance sheet:</b> buying bonds (<b>quantitative easing</b>) pushes long-term rates down; letting them run off (<b>quantitative tightening</b>) does the reverse. QT ran from June 2022 to December 1, 2025. Since January 2026 the Fed has bought short-term Treasury bills only to keep bank reserves ample. Total assets were about $6.76 trillion on October 14, 2026.",
@@ -775,6 +951,10 @@
   "en": "The shock: <b>{0}</b>. Press Next step to follow the chain.",
   "t": "El choque: <b>{0}</b>. Presiona Siguiente paso para seguir la cadena."
  },
+ "ebdce6a82bed": {
+  "en": "The dials to watch",
+  "t": "Los indicadores que hay que vigilar"
+ },
  "ebe90c454fe0": {
   "en": "Markets move on surprises against the consensus, not on the news itself.",
   "t": "Los mercados se mueven con las sorpresas frente al consenso, no con la noticia en sí."
@@ -806,6 +986,14 @@
  "f26b0d67548b": {
   "en": "Multinationals and exporters",
   "t": "Multinacionales y exportadores"
+ },
+ "f2e2cfbb34dc": {
+  "en": "+1 pt yield: value",
+  "t": "+1 pto de rendimiento: valor"
+ },
+ "f43978bd24d8": {
+  "en": "Oil",
+  "t": "Petróleo"
  },
  "f51b5ef5bed4": {
   "en": "Treating the dot plot as a promise. It is a forecast that changes with the data.",

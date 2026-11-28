@@ -11,6 +11,10 @@
   "en": "Not cheap enough",
   "t": "No está lo bastante barata"
  },
+ "02c54bdfb318": {
+  "en": "With no filters on, all 14 stocks look tradeable. Turn the filters on to see how few really are.",
+  "t": "Sin filtros activados, las 14 acciones parecen operables. Activa los filtros para ver qué tan pocas lo son de verdad."
+ },
  "02ccc021524a": {
   "en": "One morning, by the plan",
   "t": "Una mañana, según el plan"
@@ -187,6 +191,14 @@
   "en": "Trading without a stop, so the real risk on the trade is unknown.",
   "t": "Operar sin stop, así el riesgo real de la operación es desconocido."
  },
+ "1ab1eb9ee0c4": {
+  "en": "Sized right",
+  "t": "Tamaño correcto"
+ },
+ "1ac538d3d7b4": {
+  "en": "What is your main goal?",
+  "t": "¿Cuál es tu meta principal?"
+ },
  "1b30b15d430d": {
   "en": "9:30 to 9:45: You wait. The first candles swing between $50.40 and $51.60.",
   "t": "9:30 a 9:45: Esperas. Las primeras velas oscilan entre US$50,40 y US$51,60."
@@ -206,6 +218,10 @@
  "1bf64e290208": {
   "en": "$2 stock, 50M shares a day, no news",
   "t": "Acción de US$2, 50 millones de acciones al día, sin noticias"
+ },
+ "1c850412d693": {
+  "en": "Deep hole",
+  "t": "Hueco profundo"
  },
  "1cb20bdaa27f": {
   "en": "If the stop is hit you lose 200 × $1.25 = $250, exactly 1%. A fast drop can fill a little lower, so a bit of slippage is normal.",
@@ -267,6 +283,10 @@
   "en": "Bigger risk per trade makes the bad futures much worse.",
   "t": "Más riesgo por operación hace mucho peores los futuros malos."
  },
+ "240e874e2427": {
+  "en": "Screenshot each chart. Note the plan, what you did and the result in R. Your journal shows your edge.",
+  "t": "Toma una captura de cada gráfico. Anota el plan, lo que hiciste y el resultado en R. Tu diario muestra tu ventaja."
+ },
  "248c46b543b4": {
   "en": "Gain to get back",
   "t": "Ganancia para recuperar"
@@ -278,6 +298,10 @@
  "25673b77c4ce": {
   "en": "How many trades do I need to trust the numbers?",
   "t": "¿Cuántas operaciones necesito para confiar en los números?"
+ },
+ "256f119e01fa": {
+  "en": "A {0}% loss needs +{1}% to get back to even. The gap grows faster the deeper you fall.",
+  "t": "Una pérdida del {0} % necesita +{1} % para volver a cero. La brecha crece más rápido entre más hondo caes."
  },
  "26d0f02e20df": {
   "en": "Step {0}",
@@ -483,6 +507,10 @@
   "en": "What a losing streak costs at each risk level",
   "t": "Lo que cuesta una racha perdedora en cada nivel de riesgo"
  },
+ "4369ee24865f": {
+  "en": "Thin core",
+  "t": "Núcleo delgado"
+ },
  "43eccb30e65b": {
   "en": "Value investing: years, little screen time, lower taxes.",
   "t": "Inversión en valor: años, poco tiempo de pantalla, en EE. UU. menos impuestos."
@@ -538,6 +566,10 @@
  "4aeec19478f2": {
   "en": "Climb back",
   "t": "Recuperación"
+ },
+ "4b59261d800c": {
+  "en": "Break, retest, volume, right side of VWAP. Stop set before entry, size from your risk budget.",
+  "t": "Ruptura, retesteo, volumen, del lado correcto del VWAP. Stop fijado antes de entrar, tamaño según tu presupuesto de riesgo."
  },
  "4b94f09d6927": {
   "en": "<span class=\"note\">20 possible futures, $10,000 start. Same rules, different luck. Hover the chart to inspect a trade.</span>",
@@ -783,6 +815,10 @@
   "en": "Five trades in a row hit their stops. Each loss is 1% of what is left, so the account ends near $14,265, down about 5%.",
   "t": "Cinco operaciones seguidas tocan sus stops. Cada pérdida es el 1 % de lo que queda, así que la cuenta termina cerca de US$14.265, abajo cerca del 5 %."
  },
+ "678efd2de7e1": {
+  "en": "Account killer",
+  "t": "Destructor de cuentas"
+ },
  "67ad0f157ea5": {
   "en": "Holding a failed day trade overnight and calling it a swing trade, or a failed swing trade and calling it an investment.",
   "t": "Mantener de noche una operación intradía fallida y llamarla swing, o una operación swing fallida y llamarla inversión."
@@ -814,6 +850,10 @@
  "6e4dc5a8e181": {
   "en": "A few hours a quarter",
   "t": "Unas pocas horas por trimestre"
+ },
+ "6eb3b3a16236": {
+  "en": "YOUR LEANING SO FAR",
+  "t": "TU INCLINACIÓN HASTA AHORA"
  },
  "7158fc290f1b": {
   "en": "A bad month drops it 30% to $14,000.",
@@ -854,6 +894,10 @@
  "7849b7d9e1ab": {
   "en": "Breakeven win rate = 1 ÷ (1 + reward:risk). At 2 : 1 it's 33%.",
   "t": "Tasa de acierto de equilibrio = 1 ÷ (1 + ganancia:riesgo). Con 2 a 1 es 33 %."
+ },
+ "784dcc62ff24": {
+  "en": "At {0} risk a normal losing streak wipes out {1}. Most traders never climb out of that hole.",
+  "t": "Con un riesgo de {0}, una racha perdedora normal borra {1}. La mayoría de los traders nunca salen de ese hueco."
  },
  "78f2a121ffe8": {
   "en": "The same five losses at 10% risk per trade would leave about $8,857, down about 41%.",
@@ -1199,6 +1243,14 @@
   "en": "The <b>bid-ask spread</b> is the gap between the best price to sell and the best price to buy. A $0.10 spread costs you $10 per 100 shares the moment you enter. Day traders want a spread of a penny or two.",
   "t": "El <b>diferencial de compra-venta</b> (spread) es la brecha entre el mejor precio para vender y el mejor precio para comprar. Un diferencial de US$0,10 te cuesta US$10 por cada 100 acciones en el momento en que entras. Los day traders quieren un diferencial de uno o dos centavos."
  },
+ "a57b0ee22173": {
+  "en": "Extra monthly income",
+  "t": "Ingresos extra cada mes"
+ },
+ "a5c0ccff0921": {
+  "en": "Learn to trade actively",
+  "t": "Aprender a operar de forma activa"
+ },
  "a5e33b2f4282": {
   "en": "Measuring it",
   "t": "Cómo medirla"
@@ -1214,6 +1266,10 @@
  "a658f0cb7694": {
   "en": "An example $16,000 account and a made-up stock.",
   "t": "Una cuenta de ejemplo de US$16.000 y una acción inventada."
+ },
+ "a6baf8c452ee": {
+  "en": "No filters",
+  "t": "Sin filtros"
  },
  "a6f47e00e036": {
   "en": "Upgrade",
@@ -1362,6 +1418,10 @@
  "bd1a186db9ba": {
   "en": "Lowest stress and trading costs",
   "t": "El menor estrés y los menores costos de negociación"
+ },
+ "be8b92e9a1e3": {
+  "en": "Only {0}% is in the long-term core. The core is what compounds quietly while you learn to trade.",
+  "t": "Solo el {0} % está en el núcleo de largo plazo. El núcleo es lo que se compone calladito mientras aprendes a operar."
  },
  "bfb95cdfaa58": {
   "en": "Trades held days to weeks",
@@ -1754,6 +1814,10 @@
  "f2bf24332c27": {
   "en": "Similar steady companies trade around 16 times earnings, so a rough value is $3.00 × 16 = $48.",
   "t": "Empresas estables parecidas se negocian a unas 16 veces sus utilidades, así que un valor aproximado es US$3,00 × 16 = US$48."
+ },
+ "f2c7c84d2d6c": {
+  "en": "Grow wealth for retirement",
+  "t": "Hacer crecer la riqueza para el retiro"
  },
  "f5ae0d9640f9": {
   "en": "Your estimate will be off by some amount. A <b>margin of safety</b> protects you: only buy when the price is well below your estimate, often 20–40% below.",

@@ -119,6 +119,10 @@
   "en": "Size: $50 ÷ $0.52 = 96.2, rounded down to 96 shares.",
   "t": "Tamaño: US$50 ÷ US$0,52 = 96,2, redondeado hacia abajo a 96 acciones."
  },
+ "37d11c819079": {
+  "en": "Step ",
+  "t": "Paso "
+ },
  "394262aed687": {
   "en": "Guardrails: small account, max orders, max daily loss, stops at the broker, kill switch.",
   "t": "Barreras: cuenta pequeña, máximo de órdenes, pérdida máxima diaria, stops en el bróker, botón de apagado."
@@ -142,6 +146,10 @@
  "3ceae9985f89": {
   "en": "What you can save every month, e.g. $500",
   "t": "Lo que puedas ahorrar cada mes, p. ej. US$500"
+ },
+ "3da474537ac3": {
+  "en": "Skip",
+  "t": "Saltar"
  },
  "3e2120e3b2b1": {
   "en": "Setups worth automating",
@@ -691,6 +699,10 @@
   "en": "Your bot hits its max daily loss. What should happen?",
   "t": "Tu bot llega a su pérdida máxima diaria. ¿Qué debería pasar?"
  },
+ "e9e65b8f2a3f": {
+  "en": "Guardrails limited the damage: max drawdown {0} against {1} for the ideal bot. Read the log of each halt before you restart.",
+  "t": "Las barreras limitaron el daño: caída máxima de {0} frente a {1} del bot ideal. Lee el registro de cada detención antes de reiniciar."
+ },
  "e9f7ee92bde6": {
   "en": "Robinhood Support: Agentic Trading overview",
   "t": "Soporte de Robinhood: resumen de Agentic Trading (en inglés)"
@@ -726,6 +738,10 @@
  "fb5b206be88e": {
   "en": "Daily, end-of-day setups such as RSI(2) and DCA are the easiest to automate.",
   "t": "Las configuraciones diarias, de fin de día, como el RSI(2) y el promedio de costo, son las más fáciles de automatizar."
+ },
+ "fd6d97f374c6": {
+  "en": "Guarded",
+  "t": "Protegido"
  },
  "ff9628120886": {
   "en": "Fit ",

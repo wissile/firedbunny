@@ -79,6 +79,10 @@
   "en": "Social Security’s trust fund",
   "t": "El fondo fiduciario del Seguro Social"
  },
+ "3da869f9f070": {
+  "en": "Survives",
+  "t": "Aguanta"
+ },
  "408aeea0641b": {
   "en": "Cheapest fixes (any one is enough)",
   "t": "Los arreglos más baratos (cualquiera basta)"
@@ -167,6 +171,10 @@
   "en": "Spend {0}% less on living and travel, about {1} a year.",
   "t": "Gasta un {0} % menos en vida y viajes, cerca de {1} al año."
  },
+ "792fe4aaafb2": {
+  "en": "Margin",
+  "t": "Margen"
+ },
  "797fa319f7c1": {
   "en": "Plan for a Social Security cut of about a fifth as a stress case, not as the base case.",
   "t": "Planea un recorte del Seguro Social de cerca de una quinta parte como caso de estrés, no como caso base."
@@ -206,6 +214,10 @@
  "89ad75456c5e": {
   "en": "<b>A little income.</b> Part-time or seasonal work in the first ten years covers spending exactly when sequence risk is highest. Even modest pay can replace a lot of savings (<a href=\"#l-coast-fire\">Barista FIRE</a>).",
   "t": "<b>Un poco de ingreso.</b> El trabajo de medio tiempo o de temporada en los primeros diez años cubre el gasto justo cuando el riesgo de secuencia es más alto. Incluso un sueldo modesto puede reemplazar muchos ahorros (<a href=\"#l-coast-fire\">Barista FIRE</a>)."
+ },
+ "8a47faa9961a": {
+  "en": "$40K bill",
+  "t": "Cuenta de US$40.000"
  },
  "8b3e456974e8": {
   "en": "Fix 1, spend 10% less for a few years: $54,000 ÷ $1,008,000 = <b>5.36%</b>. Better, but still high.",
@@ -258,6 +270,10 @@
  "a322f48924ff": {
   "en": "They take $60,000 at the start of the year, leaving $1,440,000. The crash cuts it by 30%: $1,440,000 × 0.70 = <b>$1,008,000</b>.",
   "t": "Sacan US$60.000 al principio del año, y quedan US$1.440.000. El desplome lo recorta un 30 %: US$1.440.000 × 0,70 = <b>US$1.008.000</b>."
+ },
+ "a35160145937": {
+  "en": "This version of the plan holds. Money left at 95: <b style=\"color:var(--ink)\">{0}</b>. Try adding another stress to find where it breaks.",
+  "t": "Esta versión del plan aguanta. Dinero que queda a los 95: <b style=\"color:var(--ink)\">{0}</b>. Prueba agregar otro golpe para encontrar dónde se rompe."
  },
  "a370950eb0ae": {
   "en": "Waiting for the market to recover before deciding",
@@ -327,6 +343,10 @@
   "en": "Part-time $20K a year",
   "t": "Medio tiempo, US$20.000 al año"
  },
+ "ef62db43b27d": {
+  "en": "With {0}, stopping at {1} still lasts past 95 with {2} left in today's dollars.",
+  "t": "Con {0}, parar a los {1} igual dura más allá de los 95, con {2} sobrantes en dólares de hoy."
+ },
  "f080110839ed": {
   "en": "Couple in Lisbon",
   "t": "Pareja en Lisboa"
@@ -342,6 +362,10 @@
  "f4bf3f6665c7": {
   "en": "Work {0} more year{1} and stop at {2}.",
   "t": "Trabaja {0} año{1} más y para a los {2}."
+ },
+ "f76762c702c9": {
+  "en": "SS 78%",
+  "t": "SS al 78 %"
  },
  "f94610968a9f": {
   "en": "Treating one more year as free. It costs a year of your life; set a finish line before you start.",

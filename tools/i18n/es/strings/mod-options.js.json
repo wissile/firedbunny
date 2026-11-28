@@ -551,6 +551,10 @@
   "en": "Call or put",
   "t": "Call o put"
  },
+ "34d53f3ab505": {
+  "en": "Red flags",
+  "t": "Señales de alerta"
+ },
  "3526cba0f88e": {
   "en": "If DEMO is at $100 and the straddle costs $10, the options price in a move of roughly 10% either way. A bought call or put needs a move bigger than that to profit after the IV drop.",
   "t": "Si DEMO está en US$100 y el straddle cuesta US$10, las opciones descuentan un movimiento de más o menos 10 % hacia cualquier lado. Un call o un put comprado necesita un movimiento más grande que ese para ganar después de la caída de la IV."
@@ -814,6 +818,10 @@
  "4b9ddab7edff": {
   "en": "Shares you buy",
   "t": "Acciones que compras"
+ },
+ "4bf7d6d7f79d": {
+  "en": " Struggling companies often cut dividends.",
+  "t": " Las empresas con problemas a menudo recortan los dividendos."
  },
  "4c1fd321030e": {
   "en": "Choosing a broker",
@@ -1262,6 +1270,10 @@
  "74f06400e073": {
   "en": "What a payoff diagram doesn’t show",
   "t": "Lo que no muestra un diagrama de pagos"
+ },
+ "74f071d8e80e": {
+  "en": "The dividend pays you about {0} a year in cash (3% of today's price).",
+  "t": "El dividendo te paga cerca de {0} al año en efectivo (el 3 % del precio de hoy)."
  },
  "754b0d27ffff": {
   "en": "Every put you sell trades income against the chance of buying the shares. A strike close to the stock price pays more premium and is assigned more often. A strike further below pays less and is assigned less often.",

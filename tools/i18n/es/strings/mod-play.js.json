@@ -103,6 +103,10 @@
   "en": "Works offline",
   "t": "Funciona sin conexión"
  },
+ "14d39629edcd": {
+  "en": " position with stop",
+  "t": " posición con stop"
+ },
  "151ea90e8081": {
   "en": "Closest to a level",
   "t": "Más cerca de un nivel"
@@ -271,6 +275,10 @@
   "en": "Minute 10: set your limits",
   "t": "Minuto 10: fija tus límites"
  },
+ "32e4f474a1e0": {
+  "en": "This long is below VWAP. Buyers have not taken control of the day yet.",
+  "t": "Este largo está por debajo del VWAP. Los compradores todavía no han tomado el control del día."
+ },
  "332e2a0fe909": {
   "en": "The checklist",
   "t": "La lista de chequeo"
@@ -371,6 +379,10 @@
   "en": "Tools on the go, and sync with the spreadsheet templates.",
   "t": "Herramientas para llevar, y sincronización con las plantillas de hojas de cálculo."
  },
+ "437ed733f3d9": {
+  "en": "<span class=\"pill up\">Long</span>",
+  "t": "<span class=\"pill up\">Largo</span>"
+ },
  "43e90b54fcfe": {
   "en": "If these sales happen on Dec 15, 2026, do not buy the same or a substantially identical stock before Jan 15, 2027, in any account including IRAs. Otherwise the loss is deferred.{0}",
   "t": "Si estas ventas se hacen el 15 de diciembre de 2026, no compres la misma acción ni una sustancialmente idéntica antes del 15 de enero de 2027, en ninguna cuenta, incluidas las IRA. Si lo haces, la pérdida se aplaza.{0}"
@@ -414,6 +426,10 @@
  "4ba895383274": {
   "en": "<span class=\"ulink\">Read the breakdown {0}</span>",
   "t": "<span class=\"ulink\">Lee el análisis {0}</span>"
+ },
+ "4d2807661886": {
+  "en": ", open ",
+  "t": ", abierta "
  },
  "4efc8ef72caf": {
   "en": "Paste into cell A1 of an empty sheet. Calculated columns arrive as live formulas. Your edits are saved in this browser only.",
@@ -502,6 +518,10 @@
  "5e8fcf067a0b": {
   "en": "If the stock kept falling",
   "t": "Si la acción siguiera cayendo"
+ },
+ "5ec786bbf08e": {
+  "en": "Marked expired. Premium added to this year.",
+  "t": "Marcada como vencida. Prima sumada a este año."
  },
  "5f1fbc1604eb": {
   "en": "<span class=\"wg-title\">Related lessons</span>{0}",
@@ -615,9 +635,17 @@
   "en": "<b>List positions with unrealized losses.</b> Ask whether you still want to own each one. Harvesting works best on positions you would sell anyway.",
   "t": "<b>Haz una lista de las posiciones con pérdidas no realizadas.</b> Pregúntate si todavía quieres tener cada una. Cosechar funciona mejor con posiciones que igual venderías."
  },
+ "71eef15f8874": {
+  "en": "Cost and max loss: {0} for {1} contract{2}",
+  "t": "Costo y pérdida máxima: {0} por {1} contrato{2}"
+ },
  "72b86a602418": {
   "en": "<span class=\"ap-app\">Trader Toolkit</span><span class=\"ap-big\" style=\"font-size:26px\">Calculators</span>",
   "t": "<span class=\"ap-app\">Trader Toolkit</span><span class=\"ap-big\" style=\"font-size:26px\">Calculadoras</span>"
+ },
+ "737b0a120d75": {
+  "en": "Breakeven at expiry for a bought {0}",
+  "t": "Punto de equilibrio al vencimiento para un {0} comprado"
  },
  "74f35a9eae0c": {
   "en": "Win rate %",
@@ -683,6 +711,14 @@
   "en": "<a class=\"post-back\" href=\"#blog\">{0} Trade notes</a>",
   "t": "<a class=\"post-back\" href=\"#blog\">{0} Notas de trading</a>"
  },
+ "840783d053ab": {
+  "en": "Remove target",
+  "t": "Quitar objetivo"
+ },
+ "841aa16977f6": {
+  "en": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Premium by month (example)</span><span class=\"ap-big\">{0}</span>",
+  "t": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Prima por mes (ejemplo)</span><span class=\"ap-big\">{0}</span>"
+ },
  "845627e58c39": {
   "en": "Risk $",
   "t": "Riesgo US$"
@@ -727,6 +763,10 @@
   "en": "No trades yet. Wait for price to react at a level, then press Buy or Short. Size is set so the stop costs 1% of the account.",
   "t": "Todavía no hay operaciones. Espera a que el precio reaccione en un nivel y luego presiona Comprar o En corto. El tamaño se fija para que el stop cueste el 1 % de la cuenta."
  },
+ "8b23b397da43": {
+  "en": "Copied {0} rows with formulas. Paste into cell A1.",
+  "t": "Se copiaron {0} filas con fórmulas. Pégalas en la celda A1."
+ },
  "8bd7d332751b": {
   "en": "A break on weak volume.",
   "t": "Una ruptura con volumen débil."
@@ -746,6 +786,14 @@
  "8dd11c7727da": {
   "en": "Win rate and R to expectancy",
   "t": "De tasa de acierto y R a expectativa"
+ },
+ "8ee4d4e2231d": {
+  "en": "Market open. The first candles are the fastest and noisiest of the day. Many traders wait at least 5 minutes.",
+  "t": "Abrió el mercado. Las primeras velas son las más rápidas y ruidosas del día. Muchos traders esperan por lo menos 5 minutos."
+ },
+ "8f3f5f163e58": {
+  "en": "<span>Avg per month</span><span>{0}</span><span>Positions closed</span><span>{1}</span><span>Assignments</span><span>2</span>",
+  "t": "<span>Promedio por mes</span><span>{0}</span><span>Posiciones cerradas</span><span>{1}</span><span>Asignaciones</span><span>2</span>"
  },
  "8f946422501c": {
   "en": "<b>Keep records and ask a tax professional</b> before acting on large amounts.",
@@ -863,9 +911,17 @@
   "en": "On each stock, draw the previous day high and low (PDH, PDL) and the premarket high and low (PMH, PML). These are where the day’s first reactions usually happen.",
   "t": "En cada acción, dibuja el máximo y el mínimo del día anterior (PDH, PDL) y el máximo y el mínimo del premercado (PMH, PML). Ahí suelen pasar las primeras reacciones del día."
  },
+ "a3dacf32bf11": {
+  "en": "<b>How it works:</b> a bought call breaks even at strike + premium, a bought put at strike \\u2212 premium. You can lose the whole premium.",
+  "t": "<b>Cómo funciona:</b> un call comprado llega al punto de equilibrio en strike + prima, y un put comprado en strike − prima. Puedes perder toda la prima."
+ },
  "a48356e313e3": {
   "en": "Puts, calls and assignments on one timeline",
   "t": "Puts, calls y asignaciones en una sola línea de tiempo"
+ },
+ "a5b83eeef4dd": {
+  "en": "You entered in the first 5 minutes. Spreads are widest and swings are wildest right after the open.",
+  "t": "Entraste en los primeros 5 minutos. Justo después de la apertura los spreads están más anchos y los vaivenes son más bruscos."
  },
  "a8339ba075d0": {
   "en": "Bars of premium collected per month",
@@ -958,6 +1014,10 @@
  "b7fbebf2d20a": {
   "en": "Why the first five minutes are a trap",
   "t": "Por qué los primeros cinco minutos son una trampa"
+ },
+ "b8eac325f91c": {
+  "en": ", less than 1% because the size hit the practice account's {0} buying power",
+  "t": ", menos del 1 % porque el tamaño llegó al poder de compra de {0} de la cuenta de práctica"
  },
  "bb3c29d27a46": {
   "en": "Down 18% since March",
@@ -1078,6 +1138,10 @@
  "ce845bc33928": {
   "en": "The wheel is a loop of two option trades. You sell puts until you are assigned shares, then sell calls on those shares until they are sold. Each sale pays you a premium. This example follows one full turn on a made-up $40 stock with one contract (100 shares). Switch to the second scenario to see the risk.",
   "t": "La rueda es un ciclo de dos operaciones con opciones. Vendes puts hasta que te asignan acciones, y luego vendes calls sobre esas acciones hasta que te las compran. Cada venta te paga una prima. Este ejemplo sigue una vuelta completa en una acción inventada de US$40 con un contrato (100 acciones). Cambia al segundo escenario para ver el riesgo."
+ },
+ "cf0850f9c40f": {
+  "en": "{0} {1} shares at {2}. Stop {3} beyond the last 3 bars, so 1R = {4}{5}. Target set at 2R.",
+  "t": "{0} {1} acciones a {2}. Stop {3} más allá de las últimas 3 velas, así que 1R = {4}{5}. Objetivo fijado en 2R."
  },
  "d02a1e125975": {
   "en": "{0}Stats",

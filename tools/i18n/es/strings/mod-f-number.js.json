@@ -251,6 +251,10 @@
   "en": "How to raise it",
   "t": "Cómo subirla"
  },
+ "1e0dfcd904a8": {
+  "en": " yrs of spending",
+  "t": " años de gasto"
+ },
  "1e2f2598cd5f": {
   "en": "Measuring the savings rate a different way each month, so you cannot see progress.",
   "t": "Medir la tasa de ahorro de una forma distinta cada mes, así no puedes ver el avance."
@@ -487,6 +491,10 @@
   "en": "Before you quit, plan for health insurance, taxes and early access to retirement accounts.",
   "t": "Antes de renunciar, planea el seguro de salud, los impuestos y el acceso anticipado a las cuentas de retiro."
  },
+ "495254327d0e": {
+  "en": "Health insurance and care a year",
+  "t": "Seguro médico y atención al año"
+ },
  "496e80c655d0": {
   "en": "Adjust for retirement: some costs end, health insurance and taxes begin.",
   "t": "Ajusta para el retiro: algunos costos se acaban, el seguro de salud y los impuestos empiezan."
@@ -619,6 +627,10 @@
   "en": "The Motley Fool: types of FIRE and which one is right for you (2025)",
   "t": "The Motley Fool: tipos de FIRE y cuál es el adecuado para ti (2025, en inglés)"
  },
+ "5e41fdb8f57b": {
+  "en": "To coast to {0} you need {1} invested today; you have {2}. Close the {3} gap and saving becomes optional.",
+  "t": "Para ir en Coast hasta los {0} necesitas {1} invertidos hoy; tienes {2}. Cierra la brecha de {3} y ahorrar se vuelve opcional."
+ },
  "5e6c7d33d568": {
   "en": "Many planners add about 10% for things nobody can list in advance. Watch for <b>lifestyle creep</b>, where spending rises with every raise: it quietly pushes your target further away.",
   "t": "Muchos planificadores agregan cerca del 10 % para cosas que nadie puede listar por adelantado. Cuidado con la <b>inflación del estilo de vida</b>, cuando el gasto sube con cada aumento de sueldo: aleja tu meta en silencio."
@@ -682,6 +694,10 @@
  "67c236eb15bd": {
   "en": "Next car",
   "t": "El próximo carro"
+ },
+ "67e5013980b0": {
+  "en": "Taxes on withdrawals a year",
+  "t": "Impuestos sobre los retiros al año"
  },
  "6853152b34dd": {
   "en": "Saved so far",
@@ -966,6 +982,10 @@
  "9130d58dfb24": {
   "en": "<b>Coast number = FIRE number ÷ (1 + real return)<sup>years to retirement</sup>.</b> At a 5% return after inflation, money roughly doubles every 14 years (the <a href=\"#l-compound\">rule of 72</a>), so time does the heavy lifting.",
   "t": "<b>Número Coast = número FIRE ÷ (1 + rentabilidad real)<sup>años hasta el retiro</sup>.</b> Con una rentabilidad del 5 % después de inflación, el dinero se duplica más o menos cada 14 años (la <a href=\"#l-compound\">regla del 72</a>), así que el tiempo hace el trabajo pesado."
+ },
+ "9305b341ec6f": {
+  "en": "Social Security starts at age",
+  "t": "El Seguro Social empieza a los"
  },
  "940cc3ee558e": {
   "en": "A 5% return after inflation and a 4% withdrawal rate.",
@@ -1407,6 +1427,10 @@
   "en": "Counting the house is the most common way people fool themselves: you cannot buy groceries with a living room.",
   "t": "Contar la casa es la forma más común en que la gente se engaña: no puedes hacer mercado con una sala."
  },
+ "d12889c87570": {
+  "en": "Social Security a year (estimate)",
+  "t": "Seguro Social al año (estimado)"
+ },
  "d12dd80dcaec": {
   "en": "Advisor Perspectives: Bill Bengen boosts the 4% rule to 4.7% (2025)",
   "t": "Advisor Perspectives: Bill Bengen sube la regla del 4 % al 4,7 % (2025, en inglés)"
@@ -1506,6 +1530,10 @@
  "def34993e643": {
   "en": "A coast plan rests on years of returns you cannot see yet. Common ways to add safety (rules of thumb): plan at a lower return, keep saving a little, and recheck every year. If a bad decade leaves you behind, you can raise saving again while still working.",
   "t": "Un plan Coast se apoya en años de rentabilidades que todavía no puedes ver. Formas comunes de sumar seguridad (reglas prácticas): planear con una rentabilidad más baja, seguir ahorrando un poco y revisar cada año. Si una mala década te deja atrás, puedes volver a subir el ahorro mientras sigues trabajando."
+ },
+ "dfe300f168c8": {
+  "en": "What you have already saved covers your spending at this withdrawal rate.",
+  "t": "Lo que ya ahorraste cubre tu gasto con esta tasa de retiro."
  },
  "e0687ea5cc6e": {
   "en": "Spending, withdrawal rate, other income and your whole net worth in one number.",
@@ -1714,6 +1742,10 @@
  "fe4b7af6fad1": {
   "en": "Spent a year",
   "t": "Gastado al año"
+ },
+ "fe8c2e121344": {
+  "en": "Rental or part-time income, after tax",
+  "t": "Ingresos de arriendo o de medio tiempo, después de impuestos"
  },
  "fe8d1cc832df": {
   "en": "$30,000, but only in the year you buy",

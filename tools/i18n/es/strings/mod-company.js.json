@@ -71,6 +71,10 @@
   "en": "The cycle is a teaching sketch of crowd mood, not a forecast: in real time nobody knows which stage it is. The tilt meter is a simple rule of thumb you can copy into your own plan.",
   "t": "El ciclo es un esquema didáctico del ánimo de la gente, no un pronóstico: en tiempo real nadie sabe en qué etapa está. El medidor de tilt es una regla práctica simple que puedes copiar en tu propio plan."
  },
+ "0a408929a42a": {
+  "en": "\"This could work.\"",
+  "t": "\"Esto podría funcionar.\""
+ },
  "0d36ba762082": {
   "en": "Short the same stock because it owes you",
   "t": "Ir en corto en la misma acción porque te debe"
@@ -295,6 +299,10 @@
   "en": "Score {0} / {1}",
   "t": "Puntaje {0} / {1}"
  },
+ "31b2ff373097": {
+  "en": "Burning cash",
+  "t": "Quemando efectivo"
+ },
  "31bf2b951d36": {
   "en": "EPS the company reported",
   "t": "UPA que reportó la empresa"
@@ -463,6 +471,10 @@
   "en": "Recency bias",
   "t": "Sesgo de lo reciente"
  },
+ "47fa70319f71": {
+  "en": "You have hit your daily loss limit. Close the platform, write one line in your journal and come back tomorrow.",
+  "t": "Llegaste a tu límite de pérdida diaria. Cierra la plataforma, escribe una línea en tu diario y vuelve mañana."
+ },
  "493d70368a90": {
   "en": "Logging only the good trades. A journal without the losers tells a nice story and teaches you nothing.",
   "t": "Registrar solo las buenas operaciones. Un diario sin las perdedoras cuenta una historia bonita y no te enseña nada."
@@ -602,6 +614,10 @@
  "5e5a26aa41af": {
   "en": "Running the checklist on one trade",
   "t": "Pasar la lista de chequeo en una operación"
+ },
+ "5e73dce04157": {
+  "en": "Copied. Paste into Google Sheets or Excel.",
+  "t": "Copiado. Pégalo en Google Sheets o Excel."
  },
  "5e9d7ca10872": {
   "en": "Where the cash goes, such as heavy capex or customers paying late",
@@ -799,6 +815,10 @@
   "en": "under 1× is comfortable",
   "t": "menos de 1× es cómodo"
  },
+ "7d649d99f279": {
+  "en": "None today",
+  "t": "Ninguna hoy"
+ },
  "7e5dd3845e0f": {
   "en": "Buy and sell today",
   "t": "Comprar y vender hoy"
@@ -838,6 +858,10 @@
  "816c52fd2bdd": {
   "en": "No",
   "t": "No"
+ },
+ "81ce08ac970a": {
+  "en": "Follows the plan and buys setups with a defined stop.",
+  "t": "Sigue el plan y compra configuraciones con un stop definido."
  },
  "81e1e279fe98": {
   "en": "Balance sheet: assets of $900M minus debt of $400M leaves equity of $500M. Debt to equity is $400M ÷ $500M = 0.8.",
@@ -1126,6 +1150,10 @@
  "a47104eedf72": {
   "en": "Bought and sold {0} today with settled cash. The {1} from the sale settles tomorrow (T+1).",
   "t": "Compraste y vendiste {0} hoy con efectivo liquidado. Los {1} de la venta se liquidan mañana (T+1)."
+ },
+ "a4f26d3f0179": {
+  "en": "After capex the company spent {0} more cash than it brought in. It has to cover that with savings, debt or new shares.",
+  "t": "Después del capex, la empresa gastó {0} más de efectivo del que trajo. Tiene que cubrirlo con ahorros, deuda o acciones nuevas."
  },
  "a700f3c406a8": {
   "en": "Profitable",
@@ -1511,6 +1539,10 @@
   "en": "Earnings per share, yearly (EPS)",
   "t": "Utilidad por acción, anual (UPA)"
  },
+ "d3cc1e1dc668": {
+  "en": "Results matched expectations, so the forecast and revenue drive the reaction.",
+  "t": "Los resultados coincidieron con lo esperado, así que las proyecciones y los ingresos mandan en la reacción."
+ },
  "d42d1d54d63c": {
   "en": "Does my size risk 1% of the account or less?",
   "t": "¿Mi tamaño arriesga el 1 % de la cuenta o menos?"
@@ -1726,6 +1758,10 @@
  "f8f0d1a51698": {
   "en": "4 winners average +2.1R, for +8.4R. 6 losers at −1R each add up to −6R.",
   "t": "4 ganadoras promedian +2,1R, para +8,4R. 6 perdedoras de −1R cada una suman −6R."
+ },
+ "f9ff9ea16d0d": {
+  "en": "Waits for proof and misses the early, low-risk entries.",
+  "t": "Espera pruebas y se pierde las entradas tempranas y de bajo riesgo."
  },
  "fb880fa866f1": {
   "en": "Sales growth",

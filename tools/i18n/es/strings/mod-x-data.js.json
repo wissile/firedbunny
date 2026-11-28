@@ -3,6 +3,10 @@
   "en": "Consumer spending",
   "t": "Gasto de los consumidores"
  },
+ "0166889124af": {
+  "en": "Payrolls this month (drag the bar too)",
+  "t": "Nóminas de este mes (también puedes arrastrar la barra)"
+ },
  "026fbe9d56f2": {
   "en": "Same money, same safety, about $15,600 apart in buying power after ten years.",
   "t": "El mismo dinero, la misma seguridad, cerca de US$15.600 de diferencia en poder de compra después de diez años."
@@ -11,9 +15,21 @@
   "en": "Made-up numbers. The Fed has said it is watching the job market closely.",
   "t": "Números inventados. La Fed ha dicho que está mirando de cerca el mercado laboral."
  },
+ "046a65996c6e": {
+  "en": "The price basket",
+  "t": "La canasta de precios"
+ },
  "0471386edfe0": {
   "en": "Manufacturing",
   "t": "Manufactura"
+ },
+ "047206965b94": {
+  "en": "Where jobs stand now",
+  "t": "En qué va el empleo ahora"
+ },
+ "05c5806666ee": {
+  "en": "Your money",
+  "t": "Tu dinero"
  },
  "05d953385b02": {
   "en": "Reading only the headline number. Energy can swing it by a point or more; core shows the trend the Fed cares about.",
@@ -51,6 +67,10 @@
   "en": "50 = no change",
   "t": "50 = sin cambio"
  },
+ "0b42e42d8d79": {
+  "en": "Revisions to the past 2 months",
+  "t": "Revisiones de los últimos 2 meses"
+ },
  "0d3830748786": {
   "en": "Quarter",
   "t": "Trimestre"
@@ -66,6 +86,10 @@
  "0f2b3425236b": {
   "en": "The Census Bureau’s advance retail sales report comes out around the middle of the month at 8:30 am. It is an early read on consumers. Retail sales are in dollars, so part of any rise can just be higher prices; the “control group” (which leaves out cars, gas, building materials and restaurants) is the part that feeds GDP. Consumer confidence surveys from the University of Michigan (a preliminary reading mid-month and a final one late in the month) and the Conference Board show how people feel, which does not always match how they spend.",
   "t": "El informe anticipado de ventas minoristas de la Oficina del Censo sale cerca de la mitad del mes a las 8:30 a. m. Es una lectura temprana de los consumidores. Las ventas minoristas están en dólares, así que parte de cualquier subida puede ser solo precios más altos; el “grupo de control” (que deja por fuera los carros, la gasolina, los materiales de construcción y los restaurantes) es la parte que alimenta el PIB. Las encuestas de confianza del consumidor de la Universidad de Michigan (una lectura preliminar a mitad de mes y una final a finales del mes) y del Conference Board muestran cómo se siente la gente, lo que no siempre coincide con cómo gasta."
+ },
+ "108b97ca46e8": {
+  "en": "Goods price bump",
+  "t": "Repunte en los precios de los bienes"
  },
  "10baf0464490": {
   "en": "Federal Reserve: Statement on Longer-Run Goals (2% PCE inflation)",
@@ -95,6 +119,22 @@
   "en": "<b>Average hourly earnings:</b> wage growth. Fast wage gains can feed inflation, especially in services.",
   "t": "<b>Ingreso promedio por hora:</b> el crecimiento de los salarios. Las subidas rápidas de salarios pueden alimentar la inflación, sobre todo en los servicios."
  },
+ "16629b9cdf2e": {
+  "en": "Change over the year",
+  "t": "Cambio en el año"
+ },
+ "16c29722f70e": {
+  "en": "2-year Treasury yield",
+  "t": "Rendimiento del bono del Tesoro a 2 años"
+ },
+ "16e9d5fe2770": {
+  "en": "What it means for your money",
+  "t": "Qué significa para tu dinero"
+ },
+ "17bd13442f08": {
+  "en": "Job openings (JOLTS)",
+  "t": "Vacantes de empleo (JOLTS)"
+ },
  "17d05a1f92a3": {
   "en": "<b>Hotter than expected:</b> traders expect higher interest rates for longer. Bond yields rise, the dollar usually firms, and stocks tend to fall, growth stocks most, because their profits sit far in the future and are worth less when rates are high.",
   "t": "<b>Más caliente de lo esperado:</b> los traders esperan tasas de interés más altas por más tiempo. Los rendimientos de los bonos suben, el dólar por lo general se fortalece y las acciones tienden a caer, sobre todo las de crecimiento, porque sus utilidades están muy en el futuro y valen menos cuando las tasas están altas."
@@ -114,6 +154,14 @@
  "1bc715779239": {
   "en": "A strong report makes higher rates for longer more likely, so yields rise and stocks often dip at first.",
   "t": "Un informe fuerte hace más probables tasas más altas por más tiempo, así que los rendimientos suben y las acciones a menudo bajan al principio."
+ },
+ "1dcd6e704735": {
+  "en": "Consumer-led",
+  "t": "Impulsado por el consumidor"
+ },
+ "23049985830d": {
+  "en": "Blowout",
+  "t": "Arrasador"
  },
  "25003d6e7ee6": {
   "en": "GDP shrank at a {0} annual rate. Two weak quarters in a row worry markets, but the official recession call comes later, from the NBER, using jobs, income and spending too.",
@@ -139,9 +187,17 @@
   "en": "Goods",
   "t": "Bienes"
  },
+ "299a12e37773": {
+  "en": "Where inflation stands now",
+  "t": "En qué va la inflación ahora"
+ },
  "29de4e5e79b0": {
   "en": "The jobs report shows how fast the economy is hiring. Markets react to the surprise against the forecast, filtered through what the Fed is worried about.",
   "t": "El informe de empleo muestra qué tan rápido está contratando la economía. Los mercados reaccionan a la sorpresa frente al pronóstico, filtrada por lo que le preocupa a la Fed."
+ },
+ "2a493941c15b": {
+  "en": "Odds of a rate cut",
+  "t": "Probabilidad de un recorte de tasas"
  },
  "2bf2e2b3f31c": {
   "en": "Reactions are a teaching model of typical first moves, not a forecast. Payrolls come from a survey of employers; the unemployment rate comes from a separate survey of households, so they can disagree. Payroll history here is made up.",
@@ -154,6 +210,10 @@
  "2f44d75db668": {
   "en": "Core CPI",
   "t": "IPC básico"
+ },
+ "312e95b8a1ec": {
+  "en": "A soft jobs Friday",
+  "t": "Un viernes de empleo flojo"
  },
  "31fd294e8728": {
   "en": "Keep cash in places that pay close to inflation, such as high-yield savings, Treasury bills or a money market fund (see <a href=\"#l-emergency\">where to park cash</a>).",
@@ -183,6 +243,14 @@
   "en": "{0} over {1} years, in today’s dollars (after {2} inflation)",
   "t": "{0} en {1} años, en dólares de hoy (después de una inflación del {2})"
  },
+ "36b3a0814fa3": {
+  "en": "Reading the parts",
+  "t": "Leer las partes"
+ },
+ "37e227b19ff1": {
+  "en": "PCE (rough)",
+  "t": "PCE (aproximado)"
+ },
  "3816247ca0ad": {
   "en": "Assuming a strong report is always good for stocks. It depends on whether the Fed is fighting inflation or a slowdown.",
   "t": "Suponer que un informe fuerte siempre es bueno para las acciones. Depende de si la Fed está combatiendo la inflación o una desaceleración."
@@ -206,6 +274,10 @@
  "3e983ea8aa2e": {
   "en": "{0} PMI of {1} built from its parts",
   "t": "PMI {0} de {1} construido con sus partes"
+ },
+ "40aeca1254d2": {
+  "en": "Layoff wave: extra weekly claims",
+  "t": "Ola de despidos: solicitudes semanales extra"
  },
  "40fb75032b7d": {
   "en": "Claims around {0}K a week are steady. Openings per unemployed person of {1} {2}",
@@ -259,6 +331,10 @@
   "en": "The jobs report and jobless claims",
   "t": "El informe de empleo y las solicitudes de subsidio por desempleo"
  },
+ "4c1838ca4923": {
+  "en": "Other services",
+  "t": "Otros servicios"
+ },
  "4df3d0127f1b": {
   "en": "The PMI part that tracks what firms pay for inputs. An early inflation clue.",
   "t": "La parte del PMI que sigue lo que pagan las empresas por sus insumos. Una pista temprana de inflación."
@@ -271,6 +347,10 @@
   "en": "Markets react to the surprise against the forecast, not to the number alone.",
   "t": "Los mercados reaccionan a la sorpresa frente al pronóstico, no solo al número."
  },
+ "4ee5308e2e70": {
+  "en": "Boom",
+  "t": "Bonanza"
+ },
  "4f91c53a1337": {
   "en": "Jobs reports usually land on a Friday at 8:30 am ET: payrolls, unemployment rate, wages and revisions.",
   "t": "Los informes de empleo por lo general salen un viernes a las 8:30 a. m., hora de Nueva York: nóminas, tasa de desempleo, salarios y revisiones."
@@ -278,6 +358,10 @@
  "50370e7fa9d3": {
   "en": "CPI is the headline consumer measure, PCE is the Fed’s 2% target, PPI shows business costs.",
   "t": "El IPC es la medida principal del consumidor, el PCE es la meta del 2 % de la Fed, el IPP muestra los costos de las empresas."
+ },
+ "520d3b250dae": {
+  "en": "Reading an ISM morning",
+  "t": "Leer una mañana del ISM"
  },
  "52750b3e2c00": {
   "en": "The 50 line in PMI surveys, how GDP is built and what consumer spending reports say about stocks.",
@@ -299,13 +383,33 @@
   "en": "New orders",
   "t": "Pedidos nuevos"
  },
+ "54e2470ad2fe": {
+  "en": "The same $50,000, two places to park it",
+  "t": "Los mismos US$50.000, dos lugares donde guardarlos"
+ },
  "55bc86387d81": {
   "en": "Slide inflation and the years to see what your money is really worth. Then open the price basket and change one category at a time.",
   "t": "Mueve la inflación y los años para ver lo que de verdad vale tu dinero. Luego abre la canasta de precios y cambia una categoría a la vez."
  },
+ "57318e408031": {
+  "en": "$100 of shopping will cost",
+  "t": "US$100 de compras costarán"
+ },
+ "578adeca5cdc": {
+  "en": "Unemployed people (example)",
+  "t": "Personas desempleadas (ejemplo)"
+ },
  "5793698c40af": {
   "en": "Every date is on the <a href=\"#calendar\">calendar</a>.",
   "t": "Todas las fechas están en el <a href=\"#calendar\">calendario</a>."
+ },
+ "5844722c5e6b": {
+  "en": "An ISM Manufacturing PMI of 48 means…",
+  "t": "Un PMI manufacturero del ISM de 48 significa…"
+ },
+ "5a9919e26d8d": {
+  "en": "Recession quarter",
+  "t": "Trimestre de recesión"
  },
  "5ab31d17ffe3": {
   "en": "Example report",
@@ -318,6 +422,10 @@
  "5b19932a6736": {
   "en": "Core PCE",
   "t": "PCE básico"
+ },
+ "5bc3786afe2f": {
+  "en": "Inventory swing",
+  "t": "Vaivén de inventarios"
  },
  "5c9cb498f540": {
   "en": "Government",
@@ -335,6 +443,10 @@
   "en": "In the 1970s inflation climbed into double digits while growth stalled, a mix called <b>stagflation</b>. CPI inflation peaked near 15% in 1980, and Fed chair Paul Volcker pushed short-term rates close to 20% to break it, causing a deep recession. In June 2022 CPI inflation reached 9.1%, the highest in about 40 years. The Fed raised rates at the fastest pace in decades, and both stocks and bonds fell that year: an S&P 500 index fund lost about 18%. On September 13, 2022 alone, a hotter-than-expected CPI report knocked the S&P 500 down 4.3%.",
   "t": "En los años setenta la inflación subió a dos dígitos mientras el crecimiento se estancaba, una mezcla llamada <b>estanflación</b>. La inflación del IPC tocó un pico cerca del 15 % en 1980, y el presidente de la Fed, Paul Volcker, llevó las tasas de corto plazo cerca del 20 % para romperla, lo que causó una recesión profunda. En junio de 2022 la inflación del IPC llegó al 9,1 %, la más alta en unos 40 años. La Fed subió las tasas al ritmo más rápido en décadas, y tanto las acciones como los bonos cayeron ese año: un fondo indexado del S&P 500 perdió cerca del 18 %. Solo el 13 de septiembre de 2022, un IPC más caliente de lo esperado tumbó el S&P 500 un 4,3 %."
  },
+ "6086b0d08e37": {
+  "en": "The three reports traders watch",
+  "t": "Los tres informes que miran los traders"
+ },
  "60d4c408772d": {
   "en": "GDP growth of {0}% at an annual rate, built from its parts",
   "t": "Crecimiento del PIB del {0} % a tasa anualizada, construido con sus partes"
@@ -342,6 +454,10 @@
  "62aac869d5bd": {
   "en": "Inflation: CPI, PCE and PPI",
   "t": "Inflación: IPC, PCE e IPP"
+ },
+ "63296963c5aa": {
+  "en": "Look inside",
+  "t": "Mira adentro"
  },
  "648d86f66730": {
   "en": "GDP is quoted at an annual rate and revised twice; consumers are about two thirds of it.",
@@ -379,6 +495,14 @@
   "en": "Her brother puts the same $50,000 in Treasury bills paying 4.2%. After 10 years he has $75,448, or $52,464 in today’s dollars.",
   "t": "Su hermano pone los mismos US$50.000 en letras del Tesoro que pagan 4,2 %. Después de 10 años tiene US$75.448, o US$52.464 en dólares de hoy."
  },
+ "6e344d9150e5": {
+  "en": "Cash under the mattress buys",
+  "t": "El efectivo debajo del colchón compra"
+ },
+ "6e36cfd81f66": {
+  "en": "Just right",
+  "t": "Justo"
+ },
  "6e39d896c2dc": {
   "en": "BLS: Consumer Price Index news release, September 2026",
   "t": "BLS: comunicado del índice de precios al consumidor, septiembre de 2026 (en inglés)"
@@ -390,6 +514,10 @@
  "704621c50331": {
   "en": "Weak data sends money toward <b>defensives</b> such as utilities, staples and health care. See <a href=\"#l-cycle\">the business cycle</a>.",
   "t": "Los datos débiles mandan el dinero hacia los <b>defensivos</b>, como los servicios públicos, el consumo básico y la salud. Mira <a href=\"#l-cycle\">el ciclo económico</a>."
+ },
+ "709d4d91c355": {
+  "en": "Consumers add {0} of the {1}. Consumer spending is the biggest part of the US economy, which is why retail sales and confidence reports get so much attention.",
+  "t": "Los consumidores aportan {0} de los {1}. El gasto de los consumidores es la parte más grande de la economía de EE. UU., por eso los informes de ventas minoristas y de confianza reciben tanta atención."
  },
  "713815345154": {
   "en": "Drag this month’s payroll bar or pick an example report, then flip what the Fed is worried about and watch the reactions change.",
@@ -407,6 +535,10 @@
   "en": "Fed worry",
   "t": "Preocupación de la Fed"
  },
+ "7336ec73114b": {
+  "en": "Where things stand now",
+  "t": "En qué van las cosas ahora"
+ },
  "75aa7ae0aa1f": {
   "en": "BEA: Gross Domestic Product",
   "t": "BEA: producto interno bruto (en inglés)"
@@ -418,6 +550,10 @@
  "7886f6399046": {
   "en": "<b>ISM Services PMI</b>: out at 10:00 am on the third business day. Four parts: business activity, new orders, employment and supplier deliveries. Services are most of the US economy.",
   "t": "<b>PMI de servicios del ISM</b>: sale a las 10:00 a. m. el tercer día hábil. Cuatro partes: actividad del negocio, pedidos nuevos, empleo y entregas de los proveedores. Los servicios son la mayor parte de la economía de EE. UU."
+ },
+ "798ec0244fc7": {
+  "en": "Which stocks react",
+  "t": "Qué acciones reaccionan"
  },
  "79b03476f98d": {
   "en": "Both took almost no risk, but one choice kept up with inflation and the other did not.",
@@ -463,9 +599,17 @@
   "en": "Losing ground: ",
   "t": "Perdiendo terreno: "
  },
+ "8237564377fc": {
+  "en": "Headline, core and the shelter effect",
+  "t": "General, básica y el efecto de la vivienda"
+ },
  "82b3d7c1c292": {
   "en": "Just above 50: growth, but barely. Traders look at new orders{0} ({1}) for the direction of the next few months.",
   "t": "Apenas por encima de 50: crecimiento, pero raspando. Los traders miran los pedidos nuevos{0} ({1}) para ver la dirección de los próximos meses."
+ },
+ "84a9783bd04e": {
+  "en": "Biggest driver",
+  "t": "El mayor impulsor"
  },
  "84e39006613e": {
   "en": "Prices paid jumps to 62. That warns that costs are rising and could show up in inflation later.",
@@ -491,6 +635,18 @@
   "en": "PMI above 50 means growing, below 50 means shrinking; new orders lead.",
   "t": "Un PMI por encima de 50 significa que crece, por debajo de 50 que se achica; los pedidos nuevos se adelantan."
  },
+ "885402cba536": {
+  "en": "Why good news can be bad news",
+  "t": "Por qué las buenas noticias pueden ser malas noticias"
+ },
+ "888d3323c1e6": {
+  "en": "Wage pressure",
+  "t": "Presión salarial"
+ },
+ "8993c18a6bb4": {
+  "en": "Consensus forecast",
+  "t": "Pronóstico de consenso"
+ },
  "8a129b931893": {
   "en": "Move the parts of the ISM index and watch the headline and gauge. Then switch to GDP and pick an example quarter.",
   "t": "Mueve las partes del índice del ISM y mira el número principal y el medidor. Luego cambia al PIB y escoge un trimestre de ejemplo."
@@ -498,6 +654,10 @@
  "8c2cffbccaca": {
   "en": "When the Fed fights inflation, strong jobs can push yields up and stocks down.",
   "t": "Cuando la Fed combate la inflación, un empleo fuerte puede subir los rendimientos y bajar las acciones."
+ },
+ "8c948d7947e0": {
+  "en": "Hot",
+  "t": "Caliente"
  },
  "8d4456245d21": {
   "en": "PMI, GDP and retail sales",
@@ -519,17 +679,49 @@
   "en": "The <b>Employment Situation</b> report from the Bureau of Labor Statistics comes out at 8:30 am Eastern, usually on the first Friday of the month (the next ones are November 6 and December 4, 2026). Traders call it jobs Friday. It packs several numbers into one release.",
   "t": "El informe <b>Employment Situation</b> de la Oficina de Estadísticas Laborales sale a las 8:30 a. m., hora de Nueva York, por lo general el primer viernes del mes (los próximos son el 6 de noviembre y el 4 de diciembre de 2026). Los traders lo llaman el viernes de empleo. Mete varios números en un solo comunicado."
  },
+ "95075df60065": {
+  "en": "Openings per unemployed",
+  "t": "Vacantes por desempleado"
+ },
+ "95c7e9dc0ae4": {
+  "en": "Average hourly earnings, vs a year ago",
+  "t": "Salario promedio por hora, frente a hace un año"
+ },
+ "968c009e49bf": {
+  "en": "Soft",
+  "t": "Flojo"
+ },
  "98b69e58e80d": {
   "en": "The ISM Manufacturing PMI is the average of these five parts. Prices paid is published alongside it but is not in the headline. Out at 10:00 am ET on the first business day of the month.",
   "t": "El PMI manufacturero del ISM es el promedio de estas cinco partes. Los precios pagados se publican junto a él pero no están en el número principal. Sale a las 10:00 a. m., hora de Nueva York, el primer día hábil del mes."
+ },
+ "992cc1f7b205": {
+  "en": "Goods (not food or energy)",
+  "t": "Bienes (sin alimentos ni energía)"
+ },
+ "9a604744cbf8": {
+  "en": "How to use it as a trader",
+  "t": "Cómo usarlo como trader"
  },
  "9b7bc18c1a1c": {
   "en": "Strong manufacturing data tends to lift <b>industrials, materials, energy and transport</b>.",
   "t": "Los datos manufactureros fuertes tienden a subir a los <b>industriales, los materiales, la energía y el transporte</b>."
  },
+ "9d340ec6a739": {
+  "en": "How inflation moves markets",
+  "t": "Cómo la inflación mueve los mercados"
+ },
  "9d38817d7713": {
   "en": "Five parts, equal weight",
   "t": "Cinco partes, el mismo peso"
+ },
+ "9ef16f168235": {
+  "en": "Retail sales and confidence",
+  "t": "Ventas minoristas y confianza"
+ },
+ "a27f448b4d23": {
+  "en": "Calm, like 2019",
+  "t": "Tranquilo, como en 2019"
  },
  "a42ef6ebdbf1": {
   "en": "Reading payrolls and the unemployment rate as one survey. They come from different surveys and can point different ways.",
@@ -563,9 +755,25 @@
   "en": "<b>Housing starts and building permits</b> (Census, 8:30 am, mid to late month): how many new homes break ground. Housing is very sensitive to mortgage rates, so it often turns early.",
   "t": "<b>Inicios de vivienda y permisos de construcción</b> (Censo, 8:30 a. m., de mitad a finales de mes): cuántas viviendas nuevas empiezan a construirse. La vivienda es muy sensible a las tasas hipotecarias, así que a menudo cambia de dirección temprano."
  },
+ "ae7ddf5b191a": {
+  "en": "Jobs report morning",
+  "t": "Mañana del informe de empleo"
+ },
  "af5ceadd81e9": {
   "en": "Gaps happen: the October 2025 jobs report was cancelled during the 43-day government shutdown, and the household survey for that month was never collected.",
   "t": "Hay huecos: el informe de empleo de octubre de 2025 se canceló durante el cierre del gobierno de 43 días, y la encuesta de hogares de ese mes nunca se hizo."
+ },
+ "b1b18c4df1e3": {
+  "en": "CPI, headline",
+  "t": "IPC, general"
+ },
+ "b2af90354ab3": {
+  "en": "Other releases on the calendar",
+  "t": "Otros datos en el calendario"
+ },
+ "b2f9c4f3fd83": {
+  "en": "Early warnings",
+  "t": "Señales tempranas"
  },
  "b44c82c2082f": {
   "en": "The two previous months are revised down by a combined 40,000, so the total surprise is 45,000 − 110,000 − 40,000 = −105,000 jobs.",
@@ -603,6 +811,10 @@
   "en": "<b>Nonfarm payrolls:</b> how many jobs employers added or cut last month, from a survey of businesses.",
   "t": "<b>Nóminas no agrícolas:</b> cuántos empleos sumaron o recortaron los empleadores el mes pasado, según una encuesta a empresas."
  },
+ "bc7cc6bd46bc": {
+  "en": "Surprise, with revisions",
+  "t": "Sorpresa, con revisiones"
+ },
  "bd7eeccbd34c": {
   "en": "<b>Cooler than expected:</b> the opposite. Rate cuts look closer, yields fall and stocks often rally.",
   "t": "<b>Más fría de lo esperado:</b> lo contrario. Los recortes de tasas se ven más cerca, los rendimientos bajan y las acciones a menudo suben."
@@ -623,13 +835,29 @@
   "en": "Housing costs in CPI: rent and the estimated rent owners would pay. About a third of the index.",
   "t": "Los costos de vivienda en el IPC: el arriendo y el arriendo estimado que pagarían los dueños. Cerca de un tercio del índice."
  },
+ "c4bb03a3bc94": {
+  "en": "Manufacturing PMI",
+  "t": "PMI manufacturero"
+ },
  "c6c8314b6469": {
   "en": "what {0} buys today",
   "t": "lo que compran hoy {0}"
  },
+ "c7a032ab9b9c": {
+  "en": "net exports",
+  "t": "exportaciones netas"
+ },
+ "c9f3c71f356a": {
+  "en": "Lessons from the past",
+  "t": "Lecciones del pasado"
+ },
  "cad6b7643bbb": {
   "en": "Fed target 2%",
   "t": "Meta de la Fed del 2 %"
+ },
+ "cadc2b11284b": {
+  "en": "What is in the report",
+  "t": "Qué trae el informe"
  },
  "cb0551c3a7c7": {
   "en": "Job openings per unemployed person (JOLTS): {0}",
@@ -638,6 +866,10 @@
  "cbb9ced59ea5": {
   "en": "At {0}, {1} kept as cash buys only {2} of today’s goods after {3} years. {4} Stocks still grow to about {5} in today’s dollars.",
   "t": "Al {0}, {1} guardados en efectivo compran solo {2} en bienes de hoy después de {3} años. {4} Las acciones igual crecen a unos {5} en dólares de hoy."
+ },
+ "cc3072f08067": {
+  "en": "GDP: the full picture, later",
+  "t": "El PIB: el panorama completo, más tarde"
  },
  "cd268f20797b": {
   "en": "<b>Initial jobless claims</b> come out every Thursday at 8:30 am. They count new filings for unemployment benefits, so they turn before the monthly report does. Watch the 4-week average to smooth out holidays and storms.",
@@ -655,9 +887,17 @@
   "en": "Monthly payrolls: this month {0} against a forecast of {1}",
   "t": "Nóminas mensuales: este mes {0} frente a un pronóstico de {1}"
  },
+ "cfb8cb986717": {
+  "en": "A weak job market",
+  "t": "Un mercado laboral débil"
+ },
  "d0bfdaf87700": {
   "en": "Made-up numbers for one manufacturing report.",
   "t": "Números inventados para un informe manufacturero."
+ },
+ "d0e2647b3e94": {
+  "en": "Consumers’ share of growth",
+  "t": "Parte del crecimiento que viene de los consumidores"
  },
  "d0faccd7c854": {
   "en": "Inflation is the speed prices rise; money earning less than inflation loses buying power.",
@@ -679,6 +919,10 @@
   "en": "PMI is a survey index: below 50 means more firms reported declines than gains. It is not a percent change and not a recession call.",
   "t": "El PMI es un índice de encuesta: por debajo de 50 significa que más empresas reportaron caídas que subidas. No es un cambio porcentual ni un anuncio de recesión."
  },
+ "d3e70dc40ee1": {
+  "en": "The early warnings: weekly claims and JOLTS",
+  "t": "Las señales tempranas: solicitudes semanales y JOLTS"
+ },
  "d56e2c394a28": {
   "en": "Prices paid",
   "t": "Precios pagados"
@@ -695,6 +939,10 @@
   "en": "Nothing, jobs data does not move markets",
   "t": "Nada, los datos de empleo no mueven los mercados"
  },
+ "d75110ddc612": {
+  "en": "Barely growing",
+  "t": "Apenas crece"
+ },
  "d9a94c1f776a": {
   "en": "<b>CPI</b> (Consumer Price Index) from the Bureau of Labor Statistics: prices consumers pay, out around the middle of each month at 8:30 am Eastern (for example October 14 and November 10, 2026). It is the headline number on the news.",
   "t": "El <b>IPC</b> (índice de precios al consumidor) de la Oficina de Estadísticas Laborales de EE. UU.: los precios que pagan los consumidores, sale cerca de la mitad de cada mes a las 8:30 a. m., hora de Nueva York (por ejemplo el 14 de octubre y el 10 de noviembre de 2026). Es el número principal de las noticias."
@@ -707,13 +955,49 @@
   "en": "<b>Revisions:</b> the two previous months are updated. A big downward revision can matter as much as the new number.",
   "t": "<b>Revisiones:</b> se actualizan los dos meses anteriores. Una gran revisión a la baja puede importar tanto como el número nuevo."
  },
+ "dd834ba65e83": {
+  "en": "The headline is {0}, but {1} swing it by {2} points. Traders strip those out and watch consumer spending plus business investment (here {3}), which says more about real demand.",
+  "t": "El titular es {0}, pero {1} lo mueven {2} puntos. Los traders quitan eso y miran el gasto de los consumidores más la inversión de las empresas (aquí {3}), que dice más sobre la demanda real."
+ },
+ "dda8f028ef08": {
+  "en": "Same quarter, not annualized",
+  "t": "El mismo trimestre, sin anualizar"
+ },
  "df048b2b8b31": {
   "en": "Inflation from a price basket: CPI {0}, core CPI {1}, rough PCE {2}",
   "t": "Inflación a partir de una canasta de precios: IPC {0}, IPC básico {1}, PCE aproximado {2}"
  },
+ "df59c384baa1": {
+  "en": "Goldilocks",
+  "t": "Ricitos de Oro"
+ },
  "df70fc7991d3": {
   "en": "Production",
   "t": "Producción"
+ },
+ "e10deed355c2": {
+  "en": "The 4-week average jumped to {0}K. Claims come out every Thursday, weeks before the monthly jobs report, so a steady climb like this is one of the earliest recession warnings traders watch.",
+  "t": "El promedio de 4 semanas saltó a {0} mil. Las solicitudes salen cada jueves, semanas antes del informe mensual de empleo, así que una subida constante como esta es una de las primeras alertas de recesión que miran los traders."
+ },
+ "e17a46e76435": {
+  "en": "The ISM reports",
+  "t": "Los informes del ISM"
+ },
+ "e2fb28916d88": {
+  "en": "Slowing",
+  "t": "Desaceleración"
+ },
+ "e43cd6a26e23": {
+  "en": "Imports rush in",
+  "t": "Se disparan las importaciones"
+ },
+ "e4f191ce0e5e": {
+  "en": "New orders minus inventories",
+  "t": "Pedidos nuevos menos inventarios"
+ },
+ "e5714560ca67": {
+  "en": "Unemployment rate (latest report {0})",
+  "t": "Tasa de desempleo (último informe {0})"
  },
  "e5808d940691": {
   "en": "Each colored block is that category’s share of the yearly inflation number",
@@ -722,6 +1006,10 @@
  "e5c449689750": {
   "en": "The economy is officially in recession",
   "t": "La economía está oficialmente en recesión"
+ },
+ "e611a12c2de6": {
+  "en": "Jobs lost",
+  "t": "Empleos perdidos"
  },
  "e6e0b625d344": {
   "en": "Prices rose 1.037 to the 10th power, or 43.8% in total, so each of her dollars buys less.",
@@ -735,6 +1023,10 @@
   "en": "Comparing your savings rate with zero instead of with inflation. A 0.6% account loses ground when prices rise 3.7%.",
   "t": "Comparar el rendimiento de tus ahorros con cero en vez de con la inflación. Una cuenta al 0,6 % pierde terreno cuando los precios suben 3,7 %."
  },
+ "e87305f3b9d8": {
+  "en": "Prices double every",
+  "t": "Los precios se duplican cada"
+ },
  "e8dc2abce8da": {
   "en": "Treating CPI and PCE as the same number. The Fed’s 2% goal is for PCE, which usually runs a little below CPI.",
   "t": "Tratar el IPC y el PCE como el mismo número. La meta del 2 % de la Fed es para el PCE, que por lo general está un poco por debajo del IPC."
@@ -747,9 +1039,21 @@
   "en": "Watching only manufacturing. Services are the bigger part of the US economy.",
   "t": "Mirar solo la manufactura. Los servicios son la parte más grande de la economía de EE. UU."
  },
+ "e9c45563358e": {
+  "en": "Warning",
+  "t": "Advertencia"
+ },
  "eb9adbcbd046": {
   "en": "Each part adds or subtracts points; together they make GDP growth (annual rate)",
   "t": "Cada parte suma o resta puntos; juntas forman el crecimiento del PIB (tasa anualizada)"
+ },
+ "ecebab746a2f": {
+  "en": "Which inflation measure does the Federal Reserve use for its 2% goal?",
+  "t": "¿Qué medida de inflación usa la Reserva Federal para su meta del 2 %?"
+ },
+ "ed6d31f4a16d": {
+  "en": "Sticky services",
+  "t": "Servicios pegajosos"
  },
  "edb0f51932da": {
   "en": "The Fed’s 2% target is set in terms of the PCE price index, which covers a wider range of spending than CPI.",
@@ -763,6 +1067,10 @@
   "en": "Report",
   "t": "Informe"
  },
+ "ee7093fa7536": {
+  "en": "Prices paid (not in the headline)",
+  "t": "Precios pagados (no está en el titular)"
+ },
  "ef1303318d57": {
   "en": "<b>PPI</b> (Producer Price Index): prices businesses receive. Rising costs here can show up in consumer prices a few months later.",
   "t": "El <b>IPP</b> (índice de precios al productor): los precios que reciben las empresas. Los costos que suben aquí pueden aparecer en los precios al consumidor unos meses después."
@@ -771,6 +1079,10 @@
   "en": "is roughly balanced.",
   "t": "el mercado está más o menos equilibrado."
  },
+ "f01bd48e678f": {
+  "en": "{0} · {1}% of CPI",
+  "t": "{0} · {1} % del IPC"
+ },
  "f134c61219da": {
   "en": "<b>What matters is the surprise:</b> markets price in the forecast before the report. A 3% reading can lift stocks if 3.3% was expected. See <a href=\"#l-data-day\">trading data-release days</a>.",
   "t": "<b>Lo que importa es la sorpresa:</b> los mercados descuentan el pronóstico antes del informe. Una lectura del 3 % puede subir las acciones si se esperaba 3,3 %. Mira <a href=\"#l-data-day\">operar en días de datos</a>."
@@ -778,6 +1090,10 @@
  "f17bbad3fae4": {
   "en": "September 2026",
   "t": "Septiembre de 2026"
+ },
+ "f29c2f2564f8": {
+  "en": "Inflation per year",
+  "t": "Inflación por año"
  },
  "f2e43c8f44e8": {
   "en": "little change",
@@ -791,6 +1107,14 @@
   "en": "<b>Leading Economic Index</b> (Conference Board, 10:00 am, monthly): a blend of early indicators such as claims, new orders, building permits and the yield curve, built to turn before the economy does.",
   "t": "<b>Índice económico adelantado</b> (Conference Board, 10:00 a. m., mensual): una mezcla de indicadores tempranos como las solicitudes de subsidio, los pedidos nuevos, los permisos de construcción y la curva de rendimientos, hecha para cambiar de dirección antes que la economía."
  },
+ "f53469d0fc5c": {
+  "en": "The Fed is fighting inflation and payrolls beat the forecast by 150,000. What often happens first?",
+  "t": "La Fed está combatiendo la inflación y las nóminas superan el pronóstico por 150.000. ¿Qué suele pasar primero?"
+ },
+ "f689b2f30292": {
+  "en": "4-week average claims",
+  "t": "Promedio de 4 semanas de las solicitudes"
+ },
  "f8f3dbfe774a": {
   "en": "Reading retail sales without inflation in mind. Sales up 3% with prices up 3% means about the same amount of stuff.",
   "t": "Leer las ventas minoristas sin tener en cuenta la inflación. Ventas al alza 3 % con precios al alza 3 % significa más o menos la misma cantidad de cosas."
@@ -799,9 +1123,21 @@
   "en": "Traders read this as a cooling job market. The 2-year yield falls and the odds of a rate cut jump within minutes.",
   "t": "Los traders lo leen como un mercado laboral que se enfría. El rendimiento a 2 años baja y las probabilidades de un recorte de tasas saltan en minutos."
  },
+ "f9fb18f4d1d1": {
+  "en": "Energy and shortages, like 2022",
+  "t": "Energía y escasez, como en 2022"
+ },
+ "fdfc33b0a82b": {
+  "en": "Prices after {0} years",
+  "t": "Precios después de {0} años"
+ },
  "fe605fa33f63": {
   "en": "Core inflation leaves out food and energy to show the underlying trend.",
   "t": "La inflación básica deja por fuera los alimentos y la energía para mostrar la tendencia de fondo."
+ },
+ "feb5bf1a23a1": {
+  "en": "GDP growth, annual rate",
+  "t": "Crecimiento del PIB, tasa anual"
  },
  "fed88550263b": {
   "en": "Business investment",

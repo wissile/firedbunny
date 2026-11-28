@@ -1,4 +1,8 @@
 {
+ "03f9d0bdcbe0": {
+  "en": "Today’s dollars",
+  "t": "Dólares de hoy"
+ },
  "04d667ee0914": {
   "en": "Automate it",
   "t": "Automatízalo"
@@ -35,6 +39,10 @@
   "en": "How your mix of stocks, bonds and cash sets your growth and your worst years.",
   "t": "Cómo tu mezcla de acciones, bonos y efectivo fija tu crecimiento y tus peores años."
  },
+ "18b0df15de03": {
+  "en": "What a mix did in 2022",
+  "t": "Lo que hizo una mezcla en 2022"
+ },
  "1e350eebdfe1": {
   "en": "Your stock, bond and cash mix drives most of your risk and return.",
   "t": "Tu mezcla de acciones, bonos y efectivo maneja la mayor parte de tu riesgo y tu rentabilidad."
@@ -43,9 +51,21 @@
   "en": "At 65 Jordan has about $488,000. Growth is $344,000.",
   "t": "A los 65, Jordan tiene cerca de US$488.000. El crecimiento es US$344.000."
  },
+ "21f7b3da0db3": {
+  "en": "At ",
+  "t": "A los "
+ },
+ "2247466dd713": {
+  "en": "growth > saving",
+  "t": "crecimiento > ahorro"
+ },
  "2725b7d5409a": {
   "en": "Total: $96,860. Rebalancing made you buy stocks when they were cheaper, without guessing.",
   "t": "Total: US$96.860. El rebalanceo te hizo comprar acciones cuando estaban más baratas, sin adivinar."
+ },
+ "294245ab1556": {
+  "en": "Starting at 25 vs 35",
+  "t": "Empezar a los 25 frente a los 35"
  },
  "2c1ab934ba55": {
   "en": "Debt, fees and taxes compound too, against you.",
@@ -62,6 +82,10 @@
  "335d020b72d8": {
   "en": "A simple once-a-year rule kept the risk you chose and bought low automatically.",
   "t": "Una regla sencilla de una vez al año mantuvo el riesgo que escogiste y compró barato automáticamente."
+ },
+ "33d806b0ab33": {
+  "en": "Time beats amount",
+  "t": "El tiempo le gana al monto"
  },
  "38931fb25d31": {
   "en": "Forgetting inflation. A $1 million goal in 40 years buys roughly what $307,000 buys today at 3% inflation.",
@@ -99,6 +123,10 @@
   "en": "Rule of 72: years to double ≈ 72 ÷ yearly return.",
   "t": "Regla del 72: años para duplicar ≈ 72 ÷ rentabilidad anual."
  },
+ "4876f7b9e779": {
+  "en": "Drift",
+  "t": "Desviación"
+ },
  "4ab522fbbd5c": {
   "en": "Prices rise too. Consumer prices were up 3.7% in the year to September 2026. At 3% inflation, $1 million in 40 years buys what about $307,000 buys today. A 7% return with 3% inflation is roughly a 4% <b>real return</b>. Turn on “Today’s dollars” in the chart to plan in money you can picture.",
   "t": "Los precios también suben. Los precios al consumidor en EE. UU. subieron un 3,7 % en el año hasta septiembre de 2026. Con un 3 % de inflación, US$1 millón dentro de 40 años compra lo que hoy compran cerca de US$307.000. Una rentabilidad del 7 % con un 3 % de inflación es más o menos un 4 % de <b>rentabilidad real</b>. Activa “Dólares de hoy” en el gráfico para planear con dinero que te puedas imaginar."
@@ -115,9 +143,17 @@
   "en": "Glide path",
   "t": "Trayectoria de descenso"
  },
+ "4d6a2a630670": {
+  "en": "Rules of thumb",
+  "t": "Reglas prácticas"
+ },
  "4f50ff80e5dd": {
   "en": "Plan in today’s dollars by subtracting inflation from your return.",
   "t": "Planea en dólares de hoy restándole la inflación a tu rentabilidad."
+ },
+ "50532f7d3d1e": {
+  "en": "The rule of 72",
+  "t": "La regla del 72"
  },
  "514a69e0a342": {
   "en": ", far more than the {0} of saving you would skip",
@@ -139,9 +175,21 @@
   "en": "“110 minus your age” in stocks is a common starting point: about 80% at 30, 50% at 60.",
   "t": "“110 menos tu edad” en acciones es un punto de partida común: cerca del 80 % a los 30, el 50 % a los 60."
  },
+ "5f03a109b61c": {
+  "en": "Best fit",
+  "t": "Lo que mejor encaja"
+ },
+ "60141bcccd2f": {
+  "en": "Cash (rest is bonds)",
+  "t": "Efectivo (el resto son bonos)"
+ },
  "601939388d9d": {
   "en": "<b>Stocks:</b> the growth engine, with big swings. A world stock fund lost 18.0% in 2022.",
   "t": "<b>Acciones:</b> el motor del crecimiento, con grandes vaivenes. Un fondo de acciones mundiales perdió un 18,0 % en 2022."
+ },
+ "632861895c73": {
+  "en": " (today's $)",
+  "t": " (US$ de hoy)"
  },
  "637fcfa53a0f": {
   "en": "More stocks: higher middle outcome, deeper bad years.",
@@ -187,6 +235,10 @@
   "en": "Compounding is growth on growth: slow at first, then fast.",
   "t": "El interés compuesto es crecimiento sobre crecimiento: despacio al principio, luego rápido."
  },
+ "7679609ad139": {
+  "en": "Growth on growth",
+  "t": "Crecimiento sobre crecimiento"
+ },
  "76f2967b16f0": {
   "en": "Holding a target-date fund next to other funds, which undoes its careful mix.",
   "t": "Tener un fondo con fecha objetivo junto a otros fondos, lo que deshace su mezcla cuidadosa."
@@ -199,6 +251,10 @@
   "en": "MIX OVER TIME (REBALANCED)",
   "t": "MEZCLA EN EL TIEMPO (REBALANCEADA)"
  },
+ "79eaab550636": {
+  "en": "At about 8% a year, roughly how long does money take to double?",
+  "t": "Con cerca del 8 % al año, ¿más o menos cuánto tarda el dinero en duplicarse?"
+ },
  "7a4bf988276e": {
   "en": "About 5 years",
   "t": "Cerca de 5 años"
@@ -207,17 +263,45 @@
   "en": "Two friends each invest $400 a month in a low-cost stock index fund. Assume 7% a year, compounded monthly.",
   "t": "Dos amigos invierten cada uno US$400 al mes en un fondo indexado de acciones de bajo costo. Supón un 7 % al año, con capitalización mensual."
  },
+ "7e34d8f7ca4f": {
+  "en": "Money you start with",
+  "t": "Dinero con el que empiezas"
+ },
  "7f052c94aad7": {
   "en": "Pick the mix you will hold in a crash.",
   "t": "Escoge la mezcla que vas a aguantar en un desplome."
+ },
+ "819fa9e2b2d2": {
+  "en": "Bad case (1 in 10)",
+  "t": "Caso malo (1 de cada 10)"
  },
  "829254af5193": {
   "en": "<b>Cash:</b> savings, money market funds, T-bills. Steady, and in October 2026 paying about 3.8% to 4.3%, roughly the 3.7% inflation rate.",
   "t": "<b>Efectivo:</b> ahorros, fondos del mercado monetario, letras del Tesoro. Estable, y en octubre de 2026 pagaba entre el 3,8 % y el 4,3 % en EE. UU., más o menos la inflación del 3,7 %."
  },
+ "84299d4bc74e": {
+  "en": "What breaks the snowball",
+  "t": "Lo que rompe la bola de nieve"
+ },
+ "865d11dd825d": {
+  "en": "The mix you can live with",
+  "t": "La mezcla con la que puedes vivir"
+ },
+ "896e9967c55c": {
+  "en": "MIX DRIFTS WITHOUT REBALANCING",
+  "t": "LA MEZCLA SE DESVÍA SIN REBALANCEO"
+ },
+ "8b95f4c32840": {
+  "en": "Rebalance every year",
+  "t": "Rebalancear cada año"
+ },
  "8d27f63c32ba": {
   "en": "When stocks race ahead, they become a bigger slice than you chose, and your risk rises without you deciding it. Once a year (or when a slice is 5 points off), sell some of what grew and buy what lagged. Do it inside retirement accounts or with new money to avoid taxes. A target-date fund rebalances itself.",
   "t": "Cuando las acciones se disparan, se vuelven una tajada más grande de la que escogiste, y tu riesgo sube sin que lo decidas. Una vez al año (o cuando una tajada se desvíe 5 puntos), vende parte de lo que creció y compra lo que se quedó atrás. Hazlo dentro de las cuentas de retiro o con dinero nuevo para evitar impuestos. Un fondo con fecha objetivo se rebalancea solo."
+ },
+ "8d6da51f46c0": {
+  "en": "Without rebalancing, stocks grow to about {0}% of the mix on a typical path, so your risk creeps up without you choosing it. Rebalancing once a year puts it back.",
+  "t": "Sin rebalanceo, las acciones crecen a cerca del {0} % de la mezcla en un camino típico, así que tu riesgo sube sin que lo escojas. Rebalancear una vez al año lo devuelve a su lugar."
  },
  "9040eef81812": {
   "en": "Target-date funds do it for you. Vanguard’s 2060 fund is about 90% stocks today. It stays near that level until roughly 25 years before 2060, then shifts toward bonds each year as the date gets closer. That schedule is called the <b>glide path</b>.",
@@ -239,6 +323,18 @@
   "en": "Jordan starts at 35 and invests until 65: 30 years × 12 × $400 = $144,000.",
   "t": "Jordan empieza a los 35 e invierte hasta los 65: 30 años × 12 × US$400 = US$144.000."
  },
+ "99fa4c933ad4": {
+  "en": "Good case (1 in 10)",
+  "t": "Caso bueno (1 de cada 10)"
+ },
+ "9d49f1b333d4": {
+  "en": "In a 2022-type year",
+  "t": "En un año tipo 2022"
+ },
+ "a4c5216490ab": {
+  "en": "Three ingredients",
+  "t": "Tres ingredientes"
+ },
  "a4cfcf296421": {
   "en": "Ten more years of compounding more than doubled the result. Rule of 72: at 7% money doubles about every 10 years, so the first decade’s dollars double one extra time.",
   "t": "Diez años más de interés compuesto duplicaron de sobra el resultado. Regla del 72: al 7 % el dinero se duplica más o menos cada 10 años, así que los dólares de la primera década se duplican una vez más."
@@ -246,6 +342,26 @@
  "a74828a53015": {
   "en": "AAII: Vanguard Total Bond Market Index Admiral (VBTLX)",
   "t": "AAII: Vanguard Total Bond Market Index Admiral (VBTLX) (en inglés)"
+ },
+ "a7607e32c0e1": {
+  "en": "Start 10 years later",
+  "t": "Empezar 10 años después"
+ },
+ "abecb3e42b61": {
+  "en": "Years until you need it",
+  "t": "Años hasta que lo necesites"
+ },
+ "b08f8e04821f": {
+  "en": "Rebalancing a 60/40 mix after 2022",
+  "t": "Rebalancear una mezcla 60/40 después de 2022"
+ },
+ "b4d73c05c6a6": {
+  "en": "In a year when stocks fall 18% and bonds fall 13%, a 60/40 mix loses about…",
+  "t": "En un año en que las acciones caen un 18 % y los bonos un 13 %, una mezcla 60/40 pierde cerca de…"
+ },
+ "b5902894e1e0": {
+  "en": "Cost of waiting 10 yrs",
+  "t": "Costo de esperar 10 años"
  },
  "b97aa07fcf6a": {
   "en": "MIX OVER TIME (GLIDE PATH)",
@@ -303,6 +419,10 @@
   "en": "Pick a mix or build your own, change the years, then turn off rebalancing and watch the mix drift.",
   "t": "Escoge una mezcla o arma la tuya, cambia los años, y luego apaga el rebalanceo y mira cómo se desvía la mezcla."
  },
+ "d7808e054fb1": {
+  "en": "Target-date",
+  "t": "Fecha objetivo"
+ },
  "db6006dd57d1": {
   "en": "A 60/40 mix (60% stocks, 40% bonds) lost about 0.6 × 18.0% + 0.4 × 13.2% ≈ 16.1% in 2022. That year was unusual: bonds usually cushion a stock crash, but rates rose so fast that both fell together. The “In a 2022-type year” tile shows what your mix would have done.",
   "t": "Una mezcla 60/40 (60 % acciones, 40 % bonos) perdió cerca de 0,6 × 18,0 % + 0,4 × 13,2 % ≈ 16,1 % en 2022. Ese año fue inusual: los bonos por lo general amortiguan un desplome de las acciones, pero las tasas subieron tan rápido que los dos cayeron juntos. La ficha “En un año tipo 2022” muestra lo que habría hecho tu mezcla."
@@ -323,6 +443,10 @@
   "en": "AAII: Vanguard Target Retirement 2060 (VTTSX)",
   "t": "AAII: Vanguard Target Retirement 2060 (VTTSX) (en inglés)"
  },
+ "e02c81aa8ea5": {
+  "en": "Time horizon beats age",
+  "t": "El horizonte de tiempo le gana a la edad"
+ },
  "e394f6d3ceb9": {
   "en": "A target-date fund starts near 90% stocks and shifts toward bonds as the target year nears (this model reaches about 50% at the target year). Today that means {0}% stocks. In a year like 2022 your mix would move about {1} ({2}).",
   "t": "Un fondo con fecha objetivo empieza cerca del 90 % en acciones y se va pasando a bonos a medida que se acerca el año objetivo (este modelo llega a cerca del 50 % en el año objetivo). Hoy eso significa un {0} % en acciones. En un año como 2022, tu mezcla se movería cerca de {1} ({2})."
@@ -339,6 +463,10 @@
   "en": "At 65 Maya has about $1,049,900. Growth is $857,900 of it, more than four times what she put in.",
   "t": "A los 65, Maya tiene cerca de US$1.049.900. El crecimiento es US$857.900 de eso, más de cuatro veces lo que puso."
  },
+ "e8dc2fc0550f": {
+  "en": "Mid-career",
+  "t": "Mitad de carrera"
+ },
  "f1dad0933910": {
   "en": "Keeping 30-year money in cash, or next year’s money in stocks.",
   "t": "Tener en efectivo dinero para dentro de 30 años, o en acciones dinero para el próximo año."
@@ -351,9 +479,17 @@
   "en": "The best allocation is the one you will not abandon in a crash. A 90/10 mix that you sell in a panic does worse than a 60/40 mix you hold. Picture a 30% to 50% drop in your stock money and ask what you would do (see <a href=\"#l-drawdowns\">drawdowns</a>).",
   "t": "La mejor asignación es la que no vas a abandonar en un desplome. Una mezcla 90/10 que vendes en pánico rinde peor que una 60/40 que aguantas. Imagina una caída del 30 % al 50 % en tu dinero en acciones y pregúntate qué harías (mira <a href=\"#l-drawdowns\">caídas desde el máximo</a>)."
  },
+ "f522d90d0007": {
+  "en": "Late start",
+  "t": "Empezó tarde"
+ },
  "f6e9dfa6c3fa": {
   "en": "Expecting a steady 7% every year. Real returns jump around, and a crash right before you retire hurts most (see <a href=\"#l-sequence\">sequence risk</a>).",
   "t": "Esperar un 7 % parejo todos los años. Las rentabilidades reales saltan, y un desplome justo antes de retirarte es lo que más duele (mira <a href=\"#l-sequence\">el riesgo de secuencia</a>)."
+ },
+ "f9add7abc6cb": {
+  "en": "What return should you use?",
+  "t": "¿Qué rentabilidad deberías usar?"
  },
  "fc8e01e146aa": {
   "en": "Stocks fall 18.0% to $49,200. Bonds fall 13.2% to $34,720. Total: $83,920, down 16.1%.",
@@ -362,5 +498,13 @@
  "fd7391b6720b": {
   "en": "Mix",
   "t": "Mezcla"
+ },
+ "fdbc4131d200": {
+  "en": "Middle outcome",
+  "t": "Resultado intermedio"
+ },
+ "ff1bac5ad29c": {
+  "en": "Doubles every",
+  "t": "Se duplica cada"
  }
 }

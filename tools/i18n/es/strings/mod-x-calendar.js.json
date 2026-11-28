@@ -7,6 +7,18 @@
   "en": "Every week",
   "t": "Cada semana"
  },
+ "058f06d5dd84": {
+  "en": "Nothing matches these filters from here on.",
+  "t": "Nada coincide con estos filtros de aquí en adelante."
+ },
+ "0b0c4a51a640": {
+  "en": "Nothing big in the next seven days with these filters.",
+  "t": "Nada grande en los próximos siete días con estos filtros."
+ },
+ "0d54e27e6e14": {
+  "en": "Every date that <em>moves</em> your money",
+  "t": "Cada fecha que <em>mueve</em> tu dinero"
+ },
  "1094fc6130a6": {
   "en": "<b>Filing deadline:</b> mid-April, or mid-October with an extension. An extension gives more time to file, not to pay.",
   "t": "<b>Plazo para declarar:</b> mediados de abril, o mediados de octubre con prórroga. Una prórroga da más tiempo para declarar, no para pagar."
@@ -27,6 +39,14 @@
   "en": "Pick a month to see the real dates on the usual rhythm, then switch to the year view and tap a month.",
   "t": "Escoge un mes para ver las fechas reales sobre el ritmo habitual, y luego cambia a la vista del año y toca un mes."
  },
+ "1e1b77841027": {
+  "en": "The Fed’s eight meetings",
+  "t": "Las ocho reuniones de la Fed"
+ },
+ "1e722881d1d0": {
+  "en": "10:30 am ET",
+  "t": "10:30 a. m., hora de Nueva York"
+ },
  "2177e018d51f": {
   "en": "The monthly rhythm of data, the Fed’s meetings and the tax year in dates.",
   "t": "El ritmo mensual de los datos, las reuniones de la Fed y el año tributario, en fechas."
@@ -39,6 +59,10 @@
   "en": "She normally risks 1% per trade: 1% of $25,000 is $250. On December 4, 9 and 10 she halves that to $125 and waits 15 minutes after each release before entering.",
   "t": "Normalmente arriesga el 1 % por operación: el 1 % de US$25.000 son US$250. El 4, el 9 y el 10 de diciembre lo baja a la mitad, US$125, y espera 15 minutos después de cada dato antes de entrar."
  },
+ "2352230ae436": {
+  "en": "Estimate",
+  "t": "Estimada"
+ },
  "2648593d3384": {
   "en": "<b>December 31:</b> last day to harvest losses or gains (the trade date counts), make Roth conversions, defer pay into a 401(k) and take required minimum distributions. Your very first RMD can wait until April 1 of the next year. See <a href=\"#l-tax-loss\">tax-loss harvesting</a>.",
   "t": "<b>31 de diciembre:</b> último día para cosechar pérdidas o ganancias (cuenta la fecha de la operación), hacer conversiones a Roth, diferir sueldo a un 401(k) y tomar las distribuciones mínimas obligatorias. Tu primerísima RMD puede esperar hasta el 1 de abril del año siguiente. Mira <a href=\"#l-tax-loss\">cosechar pérdidas fiscales</a>."
@@ -47,9 +71,17 @@
   "en": "Estimated taxes",
   "t": "Impuestos estimados"
  },
+ "2bc5455292b5": {
+  "en": "Next tax date",
+  "t": "Próxima fecha tributaria"
+ },
  "2e5625477a48": {
   "en": "<b>W-2s and many 1099s</b> arrive by the end of January; broker 1099-B forms by mid-February, often with corrections later. Heavy traders often wait before filing.",
   "t": "<b>Los W-2 y muchos 1099</b> llegan a finales de enero; los formularios 1099-B del bróker a mediados de febrero, a menudo con correcciones después. Quienes operan mucho a menudo esperan antes de declarar."
+ },
+ "3068bd09d48b": {
+  "en": "Monthly rhythm",
+  "t": "Ritmo mensual"
  },
  "3548b061e61d": {
   "en": "Fed meetings, inflation and jobs reports, PMI, options expiration, market holidays, tax deadlines and open enrollment, from October 2026 through December 2027. Tap any date to see why it matters.",
@@ -74,6 +106,10 @@
  "38e5f33350c6": {
   "en": "Benefits & retirement",
   "t": "Beneficios y retiro"
+ },
+ "3d2a96d2a2e2": {
+  "en": "The rhythm behind the dates",
+  "t": "El ritmo detrás de las fechas"
  },
  "3f04cbac288c": {
   "en": "BLS: Consumer Price Index release schedule",
@@ -115,6 +151,10 @@
   "en": "weekly: claims • oil",
   "t": "semanal: subsidios • petróleo"
  },
+ "539c093bbf37": {
+  "en": "By rule",
+  "t": "Por regla"
+ },
  "555f0c99dc35": {
   "en": "8:30 am Eastern, before the stock market opens",
   "t": "8:30 a. m., hora de Nueva York, antes de que abra la bolsa"
@@ -126,6 +166,18 @@
  "56c0b44ab15c": {
   "en": "Federal Reserve: FOMC meeting calendars",
   "t": "Reserva Federal: calendario de reuniones del FOMC (en inglés)"
+ },
+ "5bc77e11f71b": {
+  "en": "Planning December 2026",
+  "t": "Planear diciembre de 2026"
+ },
+ "5c4e39980fa6": {
+  "en": "Weekly releases",
+  "t": "Datos semanales"
+ },
+ "5d76bcb18f79": {
+  "en": "Next CPI",
+  "t": "Próximo IPC"
  },
  "5f3d904ff609": {
   "en": "JOLTS openings",
@@ -151,6 +203,10 @@
   "en": "Export to calendar (.ics)",
   "t": "Exportar al calendario (.ics)"
  },
+ "6ff2bcbf33b2": {
+  "en": "Fed",
+  "t": "Fed"
+ },
  "7276b8febc32": {
   "en": "The tax year runs on quarterly estimated payments, a mid-April filing deadline and a hard December 31 for year-end moves.",
   "t": "El año tributario de EE. UU. funciona con pagos estimados trimestrales, un plazo de declaración a mediados de abril y un 31 de diciembre inamovible para las movidas de fin de año."
@@ -163,6 +219,18 @@
   "en": "The Fed decides eight times a year at 2:00 pm ET; four of those meetings come with a dot plot.",
   "t": "La Fed decide ocho veces al año a las 2:00 p. m., hora de Nueva York; cuatro de esas reuniones vienen con gráfico de puntos."
  },
+ "750c2096f3be": {
+  "en": "Why it matters",
+  "t": "Por qué importa"
+ },
+ "752b71a63ab9": {
+  "en": "Weekly jobless claims",
+  "t": "Solicitudes semanales de subsidio por desempleo"
+ },
+ "780b2eb08d06": {
+  "en": "No events match your filters.",
+  "t": "Ningún evento coincide con tus filtros."
+ },
  "7b6c5bb7679e": {
   "en": "9:30 am Eastern, at the opening bell",
   "t": "9:30 a. m., hora de Nueva York, con la campana de apertura"
@@ -170,6 +238,10 @@
  "7ed2d496fd78": {
   "en": "ISM Manufacturing",
   "t": "ISM manufacturero"
+ },
+ "7ffbbfbf01e1": {
+  "en": "The monthly rhythm",
+  "t": "El ritmo mensual"
  },
  "825dec744bd8": {
   "en": "CPI and PPI inflation, then retail sales, all at 8:30 am ET.",
@@ -195,6 +267,10 @@
   "en": "Forgetting estimated taxes after a big trading year, then owing an underpayment penalty on top of the tax.",
   "t": "Olvidar los impuestos estimados después de un gran año de trading, y luego deber una multa por pago insuficiente además del impuesto."
  },
+ "891e9d6d47f1": {
+  "en": "Agenda",
+  "t": "Agenda"
+ },
  "894112169c24": {
   "en": "Typical release windows and the real dates in {0} {1}",
   "t": "Ventanas habituales de publicación y fechas reales en {0} de {1}"
@@ -203,9 +279,17 @@
   "en": "Next month",
   "t": "Mes siguiente"
  },
+ "8aef3830ca44": {
+  "en": "Expiration days and earnings seasons",
+  "t": "Días de vencimiento y temporadas de resultados"
+ },
  "8bd81c3fbcbe": {
   "en": "ISM Manufacturing PMI",
   "t": "PMI manufacturero del ISM"
+ },
+ "8cc7acb8f360": {
+  "en": "Confirmed",
+  "t": "Confirmada"
  },
  "92ccb59535cb": {
   "en": "The jobs report at 8:30 am ET (moved when the schedule needs it).",
@@ -235,6 +319,10 @@
   "en": "Every quarter",
   "t": "Cada trimestre"
  },
+ "99d02c6447ba": {
+  "en": "EIA oil inventories",
+  "t": "Inventarios de petróleo de la EIA"
+ },
  "9a2fae45503f": {
   "en": "ISM Manufacturing PMI at 10:00 am ET. ISM Services follows on the third business day.",
   "t": "PMI manufacturero del ISM a las 10:00 a. m., hora de Nueva York. El de servicios del ISM sale el tercer día hábil."
@@ -254,6 +342,10 @@
  "9f9aeb9a76e4": {
   "en": "Bands show the usual window for each release; dots are the real dates for the month you pick. Tap a row or a month for details. Full list on the <a href=\"#calendar\">calendar page</a>.",
   "t": "Las bandas muestran la ventana habitual de cada dato; los puntos son las fechas reales del mes que escojas. Toca una fila o un mes para ver los detalles. La lista completa está en la <a href=\"#calendar\">página del calendario</a>."
+ },
+ "a0422974d3d1": {
+  "en": "Next Fed decision",
+  "t": "Próxima decisión de la Fed"
  },
  "a199dab7c5f4": {
   "en": "The FOMC meets eight times a year, roughly every six weeks. Each meeting runs two days and ends with a statement at 2:00 pm ET and the chair’s press conference at 2:30 pm ET. The March, June, September and December meetings also publish the dot plot, each official’s rate forecast. Minutes follow three weeks after every meeting. More in <a href=\"#l-fed\">how the Federal Reserve works</a>.",
@@ -291,6 +383,10 @@
   "en": "PCE inflation, and GDP in the month after each quarter ends.",
   "t": "La inflación PCE, y el PIB en el mes siguiente al cierre de cada trimestre."
  },
+ "b0ef62241509": {
+  "en": "<span>Hollow dot = by rule or estimate</span>",
+  "t": "<span>Punto hueco = por regla o estimada</span>"
+ },
  "b62b29363ef7": {
   "en": "Social Security paydays",
   "t": "Días de pago del Seguro Social"
@@ -319,6 +415,14 @@
   "en": "<b>First business day:</b> ISM Manufacturing PMI at 10:00 am ET. <b>Third business day:</b> ISM Services PMI.",
   "t": "<b>Primer día hábil:</b> PMI manufacturero del ISM a las 10:00 a. m., hora de Nueva York. <b>Tercer día hábil:</b> PMI de servicios del ISM."
  },
+ "bff02705b6a5": {
+  "en": "What time are the CPI and jobs reports released?",
+  "t": "¿A qué hora salen los informes del IPC y del empleo?"
+ },
+ "c52311119ffd": {
+  "en": "Early close",
+  "t": "Cierre temprano"
+ },
  "c541fa6e3502": {
   "en": "PPI inflation",
   "t": "Inflación del IPP"
@@ -326,6 +430,10 @@
  "c612c5762521": {
   "en": "ISM Services",
   "t": "ISM de servicios"
+ },
+ "c715bb2885b9": {
+  "en": "Rhythm",
+  "t": "Ritmo"
  },
  "c76ffe4fa977": {
   "en": "Both come out at 8:30 am ET, an hour before stocks open, so futures, yields and the dollar react first.",
@@ -351,6 +459,10 @@
   "en": "Monthly options expire; in March, June, September and December it is quad witching.",
   "t": "Vencen las opciones mensuales; en marzo, junio, septiembre y diciembre es el cuádruple vencimiento (quad witching)."
  },
+ "d51a5dbca2e3": {
+  "en": "8:30 am ET",
+  "t": "8:30 a. m., hora de Nueva York"
+ },
  "d814385ee883": {
   "en": "<b>Early in the month:</b> JOLTS job openings (10:00 am ET), then the <b>jobs report</b>, usually the first Friday at 8:30 am ET.",
   "t": "<b>A principios de mes:</b> las vacantes de empleo JOLTS (10:00 a. m., hora de Nueva York), y luego el <b>informe de empleo</b>, por lo general el primer viernes a las 8:30 a. m., hora de Nueva York."
@@ -363,6 +475,10 @@
   "en": "2:00 pm Eastern, with Fed decisions",
   "t": "2:00 p. m., hora de Nueva York, con las decisiones de la Fed"
  },
+ "da5fc83a0d5e": {
+  "en": "<span>How to use it</span>",
+  "t": "<span>Cómo usarlo</span>"
+ },
  "da8f522d904c": {
   "en": "Inflation (CPI)",
   "t": "Inflación (IPC)"
@@ -370,6 +486,14 @@
  "dc7e2c268bff": {
   "en": "<b>Late in the month:</b> flash PMIs, consumer confidence, PCE inflation, and GDP in the month after each quarter ends.",
   "t": "<b>A finales de mes:</b> los PMI preliminares, la confianza del consumidor, la inflación PCE y el PIB en el mes siguiente al cierre de cada trimestre."
+ },
+ "e13e18f3a4a5": {
+  "en": "How to use it",
+  "t": "Cómo usarlo"
+ },
+ "e38b36266513": {
+  "en": "The tax year in dates",
+  "t": "El año tributario en fechas"
  },
  "e4ed1063a63e": {
   "en": "Estimated taxes in mid-January, April, June and September; filing in mid-April; year-end moves by December 31.",
@@ -383,9 +507,17 @@
   "en": "Export the dates you care about to your phone’s calendar so the reminders come to you.",
   "t": "Exporta las fechas que te importan al calendario de tu celular para que los recordatorios te lleguen solos."
  },
+ "ea4e0b40bbbe": {
+  "en": "Year at a glance",
+  "t": "El año de un vistazo"
+ },
  "eb3f42f34681": {
   "en": "Economic data",
   "t": "Datos económicos"
+ },
+ "ec9a2248c775": {
+  "en": "<span>Next 7 days</span><span class=\"note\" style=\"letter-spacing:.08em\">{0} →</span>",
+  "t": "<span>Próximos 7 días</span><span class=\"note\" style=\"letter-spacing:.08em\">{0} →</span>"
  },
  "ecaa9b8fa7d4": {
   "en": "<b>Third Friday:</b> monthly options expiration.",
@@ -427,9 +559,21 @@
   "en": "Flash PMI",
   "t": "PMI preliminar"
  },
+ "f8c94a3b4b1e": {
+  "en": "What it is",
+  "t": "Qué es"
+ },
+ "faffc59a0601": {
+  "en": "Benefits windows",
+  "t": "Ventanas de beneficios"
+ },
  "fd34b2f6fbe4": {
   "en": "<span></span><span><a href=\"#calendar\">{0} more on the calendar page</a></span>",
   "t": "<span></span><span><a href=\"#calendar\">{0} más en la página del calendario</a></span>"
+ },
+ "fe6bd7ed9ca6": {
+  "en": "Market &amp; tax calendar",
+  "t": "Calendario de mercados e impuestos"
  },
  "fffee976daff": {
   "en": "Nothing scheduled in your filters. Pick another day.",

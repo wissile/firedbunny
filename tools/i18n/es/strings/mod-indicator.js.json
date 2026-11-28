@@ -55,6 +55,10 @@
   "en": "On, 1.5×",
   "t": "Activado, 1,5×"
  },
+ "1fc5316c4ce8": {
+  "en": "No level broke on strong volume yet. Price is {0} VWAP and the ribbon is {1}.",
+  "t": "Todavía no se ha roto ningún nivel con volumen fuerte. El precio está {0} el VWAP y la cinta está {1}."
+ },
  "2346a18ea300": {
   "en": "Signals",
   "t": "Señales"
@@ -147,6 +151,10 @@
   "en": "Level breaks, VWAP reclaims and losses, and EMA crosses, ready to pick in the alert dialog.",
   "t": "Rupturas de niveles, recuperaciones y pérdidas del VWAP, y cruces de EMA, listas para escoger en el cuadro de alertas."
  },
+ "5ba07a31df23": {
+  "en": "Below",
+  "t": "Por debajo"
+ },
  "5cd45090bcc8": {
   "en": "<span class=\"stat-l\">Breaks up</span><span class=\"stat-v up\">{0}</span>",
   "t": "<span class=\"stat-l\">Rupturas al alza</span><span class=\"stat-v up\">{0}</span>"
@@ -207,6 +215,10 @@
   "en": "Default",
   "t": "Incumplimiento"
  },
+ "8261c159929d": {
+  "en": "No. It draws the map the lessons teach and tells you when price reaches a spot worth watching. Your plan, your confirmation checklist and your stop still decide the trade.",
+  "t": "No. Dibuja el mapa que enseñan las lecciones y te avisa cuando el precio llega a un punto que vale la pena vigilar. Tu plan, tu lista de chequeo de confirmación y tu stop siguen decidiendo la operación."
+ },
  "87f6e7890464": {
   "en": "Reclaimed VWAP",
   "t": "Recuperó el VWAP (Reclaimed VWAP)"
@@ -230,6 +242,10 @@
  "90e3ef85d8db": {
   "en": "Open the Pine Editor",
   "t": "Abre el Pine Editor"
+ },
+ "91d5f533da7f": {
+  "en": "The levels and VWAP work on any intraday timeframe. The lessons use the 15-minute chart to find levels and the 2-minute chart to time entries. On a daily chart the premarket lines and VWAP have no meaning.",
+  "t": "Los niveles y el VWAP funcionan en cualquier marco temporal intradía. Las lecciones usan el gráfico de 15 minutos para encontrar niveles y el de 2 minutos para escoger el momento de entrada. En un gráfico diario, las líneas del premercado y el VWAP no tienen sentido."
  },
  "940eef897246": {
   "en": "How to install",
@@ -327,6 +343,14 @@
   "en": "Dots when RSI crosses its overbought or oversold line.",
   "t": "Puntos cuando el RSI cruza su línea de sobrecompra o de sobreventa."
  },
+ "cb2828b50989": {
+  "en": "No alerts would have fired yet. Lower the strong-volume setting or move the time slider.",
+  "t": "Todavía no se habría disparado ninguna alerta. Baja el ajuste de volumen fuerte o mueve el control del tiempo."
+ },
+ "cb42369ec3f4": {
+  "en": "TradingView only shows premarket bars when extended trading hours are turned on for the chart. Turn them on in chart settings. Symbols with no premarket session, like most futures and crypto, will not show PMH or PML.",
+  "t": "TradingView solo muestra las velas del premercado cuando el horario extendido está activado en el gráfico. Actívalo en la configuración del gráfico. Los símbolos sin sesión de premercado, como la mayoría de los futuros y las cripto, no mostrarán PMH ni PML."
+ },
  "cd34e96ff160": {
   "en": "Name tags",
   "t": "Etiquetas con nombre"
@@ -367,6 +391,10 @@
   "en": "On",
   "t": "Activado"
  },
+ "e205916ec06e": {
+  "en": "The previous day high and low come from the prior finished day, so those lines never move. Premarket levels finish forming at 9:30. Signals are decided at the close of each bar, so set alerts to fire once per bar close and a mark never disappears after it fires.",
+  "t": "El máximo y el mínimo del día anterior salen del último día terminado, así que esas líneas nunca se mueven. Los niveles del premercado terminan de formarse a las 9:30. Las señales se deciden al cierre de cada vela, así que configura las alertas para que se disparen una vez por cierre de vela y una marca nunca desaparezca después de dispararse."
+ },
  "e265f4ebe9b4": {
   "en": "Works in any browser or the TradingView desktop app.",
   "t": "Funciona en cualquier navegador o en la app de escritorio de TradingView."
@@ -402,6 +430,10 @@
  "fd07c65cc7bf": {
   "en": "Set your alerts",
   "t": "Configura tus alertas"
+ },
+ "fe73d79fdc84": {
+  "en": "Quiet",
+  "t": "Tranquilo"
  },
  "fe8d98db9df8": {
   "en": "Fast, medium and slow averages. Stacked in order means a clean trend; tangled means chop.",

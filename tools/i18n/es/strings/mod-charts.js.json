@@ -19,6 +19,10 @@
   "en": "Price change",
   "t": "Cambio de precio"
  },
+ "02d2e090d5ab": {
+  "en": "Turn the levels back on. Without them every move looks random.",
+  "t": "Vuelve a activar los niveles. Sin ellos, cada movimiento parece aleatorio."
+ },
  "02d81def2cb1": {
   "en": "Drag the amber line (or its round handle) up and down, or use the slider. A touch counts when a candle comes within $0.18.",
   "t": "Arrastra la línea ámbar (o su manija redonda) hacia arriba y hacia abajo, o usa el deslizador. Cuenta como toque cuando una vela llega a menos de US$0,18."
@@ -46,6 +50,10 @@
  "0493472f11c3": {
   "en": "Volatility & expected move",
   "t": "Volatilidad y movimiento esperado"
+ },
+ "060924ba395b": {
+  "en": "On VWAP",
+  "t": "Sobre el VWAP"
  },
  "0613ef3f9291": {
   "en": "Engulfing",
@@ -127,6 +135,10 @@
   "en": "Example",
   "t": "Ejemplo"
  },
+ "0f37624e9718": {
+  "en": "No touches",
+  "t": "Sin toques"
+ },
  "0f86b17f3428": {
   "en": "Back to the open",
   "t": "Volver a la apertura"
@@ -198,6 +210,10 @@
  "1480a0c5ec9f": {
   "en": "PDH, PDL, PMH, PML",
   "t": "PDH, PDL, PMH, PML"
+ },
+ "14e7fd078c23": {
+  "en": "Stacked down",
+  "t": "Apiladas a la baja"
  },
  "14fda6ea29b5": {
   "en": "Why 13, 48, 200",
@@ -499,6 +515,10 @@
   "en": "Using the stack on more than one timeframe",
   "t": "Usar el apilamiento en más de un marco temporal"
  },
+ "3928013db50e": {
+  "en": "Price is {0} below VWAP. Today's average buyer is losing, so sellers are in control. Avoid longs until price reclaims it.",
+  "t": "El precio está {0} por debajo del VWAP. El comprador promedio de hoy va perdiendo, así que mandan los vendedores. Evita los largos hasta que el precio lo recupere."
+ },
  "3958a43e871c": {
   "en": "grey line = price",
   "t": "línea gris = precio"
@@ -534,6 +554,10 @@
  "3b36da34cf4b": {
   "en": "SEC Investor.gov: Extended-hours trading, investor bulletin (June 2022)",
   "t": "SEC Investor.gov: Extended-hours trading, boletín para inversionistas (junio de 2022, en inglés)"
+ },
+ "3ba224735d03": {
+  "en": "Turn on an average to compare.",
+  "t": "Activa un promedio para comparar."
  },
  "3c810dcd3b67": {
   "en": "Line price",
@@ -943,6 +967,10 @@
   "en": "What RSI setting should I use?",
   "t": "¿Qué configuración de RSI debo usar?"
  },
+ "60be54a6afc6": {
+  "en": "Nothing on",
+  "t": "Nada activado"
+ },
  "61a0ae3b849d": {
   "en": "Limits",
   "t": "Límites"
@@ -1035,6 +1063,10 @@
   "en": "Clean downtrend",
   "t": "Tendencia bajista limpia"
  },
+ "6afc5c9c7ee8": {
+  "en": "No levels",
+  "t": "Sin niveles"
+ },
  "6c23f906a2ed": {
   "en": "Does VWAP work on daily charts?",
   "t": "¿El VWAP funciona en gráficos diarios?"
@@ -1042,6 +1074,10 @@
  "6cbf6b9b49a7": {
   "en": "Trust a candle signal more when it appears at support or resistance.",
   "t": "Confía más en la señal de una vela cuando aparece en un soporte o una resistencia."
+ },
+ "6cd2cca33524": {
+  "en": "13 below 48 below 200: all three agree on down. {0} Favor shorts or stay out.",
+  "t": "13 por debajo de 48 por debajo de 200: las tres coinciden en bajista. {0} Favorece los cortos o quédate por fuera."
  },
  "6d55d6884c67": {
   "en": "Placing the stop exactly on the level, where normal noise will hit it.",
@@ -1191,6 +1227,10 @@
   "en": "Retest of the level holds",
   "t": "El retesteo del nivel se sostiene"
  },
+ "8034d148e819": {
+  "en": "Price is below the 200 EMA, so the big trend is down.",
+  "t": "El precio está por debajo de la EMA de 200, así que la tendencia grande es bajista."
+ },
  "80506e0b6bb6": {
   "en": "Stops and targets",
   "t": "Stops y objetivos"
@@ -1206,6 +1246,10 @@
  "812f1a2248d4": {
   "en": "ATR = the typical range in dollars. Use it to size stops.",
   "t": "ATR = el rango típico en dólares. Úsalo para dimensionar los stops."
+ },
+ "8291cec03900": {
+  "en": "Red candle",
+  "t": "Vela roja"
  },
  "82a44f45fd3d": {
   "en": "StockCharts ChartSchool: Relative Strength Index (RSI)",
@@ -1270,6 +1314,10 @@
  "861f3b10b9fc": {
   "en": "News from overnight is traded at the open, and many funds place orders near the close, which sets the day’s official price.",
   "t": "Las noticias de la noche se negocian en la apertura, y muchos fondos ponen órdenes cerca del cierre, que fija el precio oficial del día."
+ },
+ "86d15ca807c3": {
+  "en": "Price is sitting right on VWAP ({0}). This is a decision point: watch which side it closes on.",
+  "t": "El precio está justo sobre el VWAP ({0}). Es un punto de decisión: mira de qué lado cierra."
  },
  "8744c4e41d64": {
   "en": "Treat levels as zones a few cents wide, not exact pennies.",
@@ -1490,6 +1538,10 @@
  "9978cbf4ca47": {
   "en": "Often, because many orders sit at prices like $50 or $100. Treat them like any other level and look for reactions.",
   "t": "A menudo, porque hay muchas órdenes en precios como US$50 o US$100. Trátalos como cualquier otro nivel y busca reacciones."
+ },
+ "9afdb636b01a": {
+  "en": "❚❚ Pause",
+  "t": "❚❚ Pausa"
  },
  "9b88d3549721": {
   "en": "Three averages for the fast, medium and big trend.",
@@ -1751,6 +1803,10 @@
   "en": "Rising price on fading volume = weakening.",
   "t": "Precio al alza con volumen que se apaga = se está debilitando."
  },
+ "b5dc3906652c": {
+  "en": "Close below open: sellers won this period by {0}.",
+  "t": "Cierre por debajo de la apertura: los vendedores ganaron este periodo por {0}."
+ },
  "b64f25b98bd5": {
   "en": "A <b class=\"up\">green</b> candle closed higher than it opened, so buyers won that period. A <b class=\"dn\">red</b> candle closed lower, so sellers won.",
   "t": "Una vela <b class=\"up\">verde</b> cerró más alto de lo que abrió, así que los compradores ganaron ese periodo. Una vela <b class=\"dn\">roja</b> cerró más bajo, así que ganaron los vendedores."
@@ -1794,6 +1850,10 @@
  "b921f5b3a6aa": {
   "en": "Just beyond the zone, where the idea is clearly wrong, not on the line where many other stops sit.",
   "t": "Un poco más allá de la zona, donde la idea claramente está equivocada, no sobre la línea donde están muchos otros stops."
+ },
+ "b95d0429b6e3": {
+  "en": "No candle reaches this line. Drag it to a price where the chart turned.",
+  "t": "Ninguna vela llega a esta línea. Arrástrala a un precio donde el gráfico haya girado."
  },
  "ba0c7a8145fd": {
   "en": "Longest overbought run",
@@ -2430,6 +2490,10 @@
  "fac3afc60931": {
   "en": "Typical price",
   "t": "Precio típico"
+ },
+ "fb20eb9e610d": {
+  "en": "lost VWAP",
+  "t": "perdió el VWAP"
  },
  "fb5284965ef8": {
   "en": "RSI in trends",

@@ -1,4 +1,8 @@
 {
+ "017ccc2da417": {
+  "en": "14 nights or fewer",
+  "t": "14 noches o menos"
+ },
  "04b236f748e2": {
   "en": "Cash each month after all costs, by month, with occupancy",
   "t": "Efectivo cada mes después de todos los costos, por mes, con la ocupación"
@@ -27,6 +31,18 @@
   "en": "Change the season, the manager fee and the tax chips, then switch to By month to see the slow season.",
   "t": "Cambia la temporada, la comisión del administrador y las fichas de impuestos, y luego cambia a Por mes para ver la temporada baja."
  },
+ "10e096313f39": {
+  "en": "Why gross bookings mislead",
+  "t": "Por qué engañan las reservas brutas"
+ },
+ "12fee595dabc": {
+  "en": "By month",
+  "t": "Por mes"
+ },
+ "135229c7bead": {
+  "en": "Bookings",
+  "t": "Reservas"
+ },
  "14e351e1b01b": {
   "en": "Supplies",
   "t": "Insumos"
@@ -34,6 +50,10 @@
  "14e96ceb120e": {
   "en": "Forgetting that cost segregation is a deferral. The early deductions come back as recapture when you sell.",
   "t": "Olvidar que la segregación de costos es un aplazamiento. Las deducciones tempranas vuelven como recuperación cuando vendes."
+ },
+ "15020cd36905": {
+  "en": "Cleaning, supplies, bills and taxes collected",
+  "t": "Limpieza, insumos, cuentas e impuestos cobrados"
  },
  "16c946d71366": {
   "en": "FIRST YEAR",
@@ -55,9 +75,21 @@
   "en": "Airbnb fee structure",
   "t": "Estructura de comisiones de Airbnb"
  },
+ "1a7893b37564": {
+  "en": "Nights booked",
+  "t": "Noches reservadas"
+ },
+ "1ec472c1c4de": {
+  "en": "Ski",
+  "t": "Esquí"
+ },
  "2054650ce92c": {
   "en": "% of nights",
   "t": "% de noches"
+ },
+ "21b4c083a6ed": {
+  "en": "Utilities, internet, streaming",
+  "t": "Servicios, internet, streaming"
  },
  "2426b8a24a18": {
   "en": "Occupancy tax",
@@ -83,6 +115,10 @@
   "en": "Payment platforms send a 1099-K only above $20,000 and 200 transactions, but all rental income is taxable either way.",
   "t": "Las plataformas de pago envían un 1099-K solo por encima de US$20.000 y 200 transacciones, pero todos los ingresos de arriendo pagan impuesto de cualquier forma."
  },
+ "3303d73106dd": {
+  "en": "Guests stay 4 nights on average, and a co-host works more hours on the property than you. Can the tax loss offset your salary?",
+  "t": "Los huéspedes se quedan 4 noches en promedio, y un coanfitrión trabaja más horas que tú en la propiedad. ¿La pérdida tributaria puede compensar tu sueldo?"
+ },
  "336566b326ab": {
   "en": "Guests paid $81,620. You keep about $1,469, less than $2 of every $100 booked.",
   "t": "Los huéspedes pagaron US$81.620. Te quedan cerca de US$1.469, menos de US$2 de cada US$100 reservados."
@@ -103,6 +139,14 @@
   "en": "<b>Cleaning</b> after every stay, plus laundry and supplies (coffee, soap, paper goods).",
   "t": "<b>Limpieza</b> después de cada estadía, más lavandería e insumos (café, jabón, papel)."
  },
+ "3c19f80c3526": {
+  "en": "Real profit",
+  "t": "Utilidad real"
+ },
+ "4271627f4f0b": {
+  "en": "City",
+  "t": "Ciudad"
+ },
  "444d26410e78": {
   "en": "Occupancy tax (passed on)",
   "t": "Impuesto de ocupación (trasladado)"
@@ -118,6 +162,10 @@
  "4824f3dd3055": {
   "en": "<b>Platform fees:</b> since late 2025 Airbnb has moved US hosts to a <b>host-only fee</b> of about 15.5% of the booking subtotal (nightly price plus cleaning and other fees, not taxes). Guests then pay no separate Airbnb service fee. The older split fee charged hosts 3% and guests about 14% to 16.5%. Under the split fee a host kept 97% of the subtotal; under host-only it keeps 84.5%, so netting the same takes prices about 15% higher (0.97 ÷ 0.845). Guests end up paying about the same all-in, because they no longer pay the old 14% to 16.5% guest fee.",
   "t": "<b>Comisiones de la plataforma:</b> desde finales de 2025, Airbnb ha pasado a los anfitriones de EE. UU. a una <b>comisión solo para el anfitrión</b> de cerca del 15,5 % del subtotal de la reserva (precio por noche más limpieza y otros cargos, sin impuestos). Así los huéspedes no pagan una comisión de servicio de Airbnb aparte. La comisión dividida anterior les cobraba un 3 % a los anfitriones y entre un 14 % y un 16,5 % a los huéspedes. Con la comisión dividida, el anfitrión se quedaba con el 97 % del subtotal; con la de solo anfitrión se queda con el 84,5 %, así que para recibir lo mismo los precios tienen que subir cerca de un 15 % (0,97 ÷ 0,845). Los huéspedes terminan pagando más o menos lo mismo en total, porque ya no pagan la vieja comisión de huésped del 14 % al 16,5 %."
+ },
+ "4be79dba44ea": {
+  "en": "Host-only ({0}%)",
+  "t": "Solo anfitrión ({0} %)"
  },
  "4d743557ba3f": {
   "en": "<b>Furniture and replacements</b>, maintenance, software, permits, property tax and the mortgage.",
@@ -147,17 +195,37 @@
   "en": "Average stays of 7 days or less plus material participation can let losses offset your pay; keep an hours log and use a CPA.",
   "t": "Las estadías promedio de 7 días o menos más la participación material pueden dejar que las pérdidas compensen tu sueldo; lleva un registro de horas y usa un contador."
  },
+ "61902d129015": {
+  "en": "% a year",
+  "t": "% al año"
+ },
+ "62ee0fb4146e": {
+  "en": "Your taxes",
+  "t": "Tus impuestos"
+ },
  "63a8eda1e909": {
   "en": "What you keep",
   "t": "Lo que te queda"
+ },
+ "63b5c6c64dfc": {
+  "en": " losing months",
+  "t": " meses con pérdida"
  },
  "63d2da9f526a": {
   "en": "Counting on the short-term rental loophole while a manager or cleaner works more hours on the property than you do.",
   "t": "Contar con el vacío del arriendo de corto plazo mientras un administrador o quien limpia trabaja más horas en la propiedad que tú."
  },
+ "64f5e332e51e": {
+  "en": "Local occupancy tax",
+  "t": "Impuesto local de ocupación"
+ },
  "6730d3000817": {
   "en": "<b>Cost segregation</b> moves part of the cost into 5-, 7- and 15-year parts. For homes bought and placed in service after January 19, 2025, 100% bonus depreciation lets you write those parts off in year one. It is a deferral: those deductions come back at ordinary rates when you sell. Some states do not follow bonus depreciation.",
   "t": "<b>La segregación de costos</b> pasa parte del costo a componentes de 5, 7 y 15 años. Para viviendas compradas y puestas en servicio después del 19 de enero de 2025, la depreciación adicional del 100 % te deja deducir esos componentes en el primer año. Es un aplazamiento: esas deducciones vuelven a tasas ordinarias cuando vendes. Algunos estados no siguen la depreciación adicional."
+ },
+ "6edb7e390635": {
+  "en": "Kept per $100 booked",
+  "t": "Lo que queda por cada US$100 reservados"
  },
  "72475cb87f08": {
   "en": "Airbnb Help: Occupancy tax collection and remittance",
@@ -175,9 +243,21 @@
   "en": "<b>Cleaning fees</b> mostly pay the cleaner.",
   "t": "<b>Las tarifas de limpieza</b> pagan sobre todo a quien limpia."
  },
+ "75c2ad2eb668": {
+  "en": "The costs that eat the rest",
+  "t": "Los costos que se comen el resto"
+ },
  "774967d36293": {
   "en": "<b>Personal use:</b> use the place yourself more than the greater of 14 days or 10% of rented days and your rental deductions are limited to rental income.",
   "t": "<b>Uso personal:</b> si usas el lugar tú mismo más que el mayor entre 14 días y el 10 % de los días arrendados, tus deducciones del arriendo quedan limitadas a los ingresos del arriendo."
+ },
+ "78c82b777b3c": {
+  "en": "Furnishing (replaced every 7 years)",
+  "t": "Muebles (se reemplazan cada 7 años)"
+ },
+ "7d00778097ec": {
+  "en": "Even the slowest month covers fixed costs of {0}.",
+  "t": "Incluso el mes más flojo cubre los costos fijos de {0}."
  },
  "7d3c3e97c438": {
   "en": "Guests paid",
@@ -191,6 +271,14 @@
   "en": "<span class=\"ctl-lab\">Bracket</span>{0}",
   "t": "<span class=\"ctl-lab\">Franja</span>{0}"
  },
+ "8181881a5b3d": {
+  "en": "I materially participate",
+  "t": "Tengo participación material"
+ },
+ "88ad10cd7bea": {
+  "en": "Occupancy (year average)",
+  "t": "Ocupación (promedio anual)"
+ },
  "88f125bc84b7": {
   "en": "Tax pros disagree on some short-term rental points. One example: some CPAs treat a home rented mostly by the night as nonresidential property, depreciated over 39 years instead of 27.5. For a $280,000 building that is $7,179 a year instead of $10,182. The IRS watches these returns closely, so use a CPA who handles them.",
   "t": "Los profesionales tributarios no se ponen de acuerdo en algunos puntos del arriendo de corto plazo. Un ejemplo: algunos contadores tratan una vivienda arrendada sobre todo por noche como propiedad no residencial, depreciada a 39 años en vez de 27,5. Para un edificio de US$280.000 son US$7.179 al año en vez de US$10.182. El IRS revisa de cerca estas declaraciones, así que usa un contador que las maneje."
@@ -199,9 +287,25 @@
   "en": "<b>Hotel-like services</b> such as daily cleaning or meals make it a business on Schedule C with 15.3% self-employment tax. Cleaning between guests does not count.",
   "t": "<b>Los servicios de tipo hotel</b>, como la limpieza diaria o las comidas, lo convierten en un negocio en el Anexo C con un 15,3 % de impuesto de trabajo independiente. Limpiar entre huéspedes no cuenta."
  },
+ "8d105cf44d39": {
+  "en": "Compare",
+  "t": "Comparar"
+ },
+ "8f997250f8d2": {
+  "en": "Rule of thumb",
+  "t": "Regla práctica"
+ },
+ "911fbb653350": {
+  "en": "Beach",
+  "t": "Playa"
+ },
  "9224e81e4d9b": {
   "en": "Your federal tax bracket",
   "t": "Tu franja del impuesto federal"
+ },
+ "928fe62bf202": {
+  "en": "Cleaning fee you charge",
+  "t": "Tarifa de limpieza que cobras"
  },
  "950d58ac112a": {
   "en": "Treating gross bookings, including occupancy taxes and cleaning fees, as your income.",
@@ -219,13 +323,29 @@
   "en": "<b>Utilities, internet and streaming</b>, which you pay instead of a tenant.",
   "t": "<b>Servicios, internet y streaming</b>, que pagas tú en vez de un inquilino."
  },
+ "9ccbb0c38414": {
+  "en": "How short-term rental income is taxed",
+  "t": "Cómo pagan impuestos los ingresos de arriendo de corto plazo"
+ },
  "9ffe67264a0a": {
   "en": "Airbnb’s single service fee charged to the host, about 15.5% of the booking subtotal for most US hosts in 2026. Guests pay no separate service fee.",
   "t": "La comisión de servicio única de Airbnb que se le cobra al anfitrión, cerca del 15,5 % del subtotal de la reserva para la mayoría de los anfitriones de EE. UU. en 2026. Los huéspedes no pagan una comisión de servicio aparte."
  },
+ "a09cb484b62a": {
+  "en": "3× fund",
+  "t": "Fondo 3×"
+ },
+ "a11b27b8eb26": {
+  "en": "Average stay",
+  "t": "Estadía promedio"
+ },
  "a63bfb29a481": {
   "en": "Host-only fee",
   "t": "Comisión solo para el anfitrión"
+ },
+ "aa0c14d8f4c8": {
+  "en": "Average nightly rate",
+  "t": "Tarifa promedio por noche"
  },
  "acfbc7b193b1": {
   "en": "Take off the tax you pass on, Airbnb’s 15.5% host fee ($11,296), cleaning at $110 a stay ($6,050) and the co-host’s 20% ($13,200). $42,329 is left.",
@@ -243,6 +363,14 @@
   "en": "Index",
   "t": "Índice"
  },
+ "c4f46a4b0615": {
+  "en": "Short-term rental insurance",
+  "t": "Seguro para arriendo de corto plazo"
+ },
+ "c58da3137f4a": {
+  "en": "The home and the loan",
+  "t": "La vivienda y el préstamo"
+ },
  "c64f7a8c5eec": {
   "en": "Rent your own home for 14 nights or fewer and the income is tax-free.",
   "t": "Si arriendas tu propia vivienda 14 noches o menos, el ingreso está libre de impuestos."
@@ -250,6 +378,26 @@
  "c9124b77b825": {
   "en": "Platform fee",
   "t": "Comisión de la plataforma"
+ },
+ "cb2245e31774": {
+  "en": "Cleaning cost per stay",
+  "t": "Costo de limpieza por estadía"
+ },
+ "cb40c88fdd2d": {
+  "en": "Gross bookings",
+  "t": "Reservas brutas"
+ },
+ "ce2ba1e65613": {
+  "en": "Your income (MAGI)",
+  "t": "Tus ingresos (MAGI)"
+ },
+ "d8921a73be00": {
+  "en": "Check the rules before you buy",
+  "t": "Revisa las reglas antes de comprar"
+ },
+ "dec259dbc597": {
+  "en": "Supplies per stay",
+  "t": "Insumos por estadía"
  },
  "e1ebb5b88187": {
   "en": "Fixed costs run every month, so plan for the slow season, not the yearly average.",
@@ -259,6 +407,14 @@
   "en": "Insurance",
   "t": "Seguro"
  },
+ "e50580c99e2b": {
+  "en": "Old split ({0}%)",
+  "t": "Dividida anterior ({0} %)"
+ },
+ "e5316d41af3b": {
+  "en": "Every month pays",
+  "t": "Todos los meses dejan dinero"
+ },
  "e7adba609e64": {
   "en": "Waterfall from what guests paid to what you keep",
   "t": "Cascada desde lo que pagaron los huéspedes hasta lo que te queda"
@@ -266,6 +422,10 @@
  "e97713f97c96": {
   "en": "AirDNA’s mid-2026 outlook put average US occupancy near 57%, about where it was before 2020. Beach and ski homes swing hard by season, while the mortgage, insurance and internet bills arrive every month. Plan with monthly numbers and a cash cushion, not the yearly average.",
   "t": "El pronóstico de AirDNA de mediados de 2026 puso la ocupación promedio en EE. UU. cerca del 57 %, más o menos donde estaba antes de 2020. Las casas de playa y de esquí cambian mucho según la temporada, mientras que la hipoteca, el seguro y el internet llegan cada mes. Planea con números mensuales y un colchón de efectivo, no con el promedio anual."
+ },
+ "edb664de7c47": {
+  "en": "Hotel-like services",
+  "t": "Servicios de tipo hotel"
  },
  "edc8aa05ced8": {
   "en": "CASH EACH MONTH AFTER ALL COSTS",
@@ -291,13 +451,29 @@
   "en": "Yes, as long as you use cost segregation",
   "t": "Sí, siempre que uses segregación de costos"
  },
+ "f117c6dde202": {
+  "en": "14-night income",
+  "t": "Ingresos de 14 noches"
+ },
+ "f265571363e8": {
+  "en": "Waterfall",
+  "t": "Cascada"
+ },
  "f4d36d1139c0": {
   "en": "Follow the money from what guests pay down to what you keep; taxes and cleaning fees are not yours.",
   "t": "Sigue el dinero desde lo que pagan los huéspedes hasta lo que te queda; los impuestos y las tarifas de limpieza no son tuyos."
  },
+ "f5235943b195": {
+  "en": "A beach house, first year",
+  "t": "Una casa de playa, primer año"
+ },
  "f7c6865838e3": {
   "en": "Nights earn 220 × $300 = $66,000 and 55 stays pay $125 cleaning fees ($6,875): a $72,875 subtotal. Guests also pay 12% occupancy tax ($8,745), so they pay $81,620 in total.",
   "t": "Las noches dan 220 × US$300 = US$66.000 y 55 estadías pagan tarifas de limpieza de US$125 (US$6.875): un subtotal de US$72.875. Los huéspedes además pagan un 12 % de impuesto de ocupación (US$8.745), así que pagan US$81.620 en total."
+ },
+ "f9385fe105f2": {
+  "en": "Seasons and occupancy",
+  "t": "Temporadas y ocupación"
  },
  "fad3ced28cef": {
   "en": "Gross bookings are not income. Fees, cleaning, management and the mortgage can eat most of it before tax.",

@@ -1,4 +1,8 @@
 {
+ "00a33eca72fc": {
+  "en": " and rsiOk",
+  "t": " and rsiOk"
+ },
  "00f30570266e": {
   "en": "Material non-public information",
   "t": "Información material no pública"
@@ -23,9 +27,17 @@
   "en": "Trusting a line because it compiles, without checking it against bars you marked by hand.",
   "t": "Confiar en una línea porque compila, sin compararla con barras que marcaste a mano."
  },
+ "04ada5c6d9fb": {
+  "en": "    alert(\"Long entry on \" + syminfo.ticker, alert.freq_once_per_bar_close)",
+  "t": "    alert(\"Long entry on \" + syminfo.ticker, alert.freq_once_per_bar_close)"
+ },
  "067f102b9255": {
   "en": "<b>AI:</b> describe the rules and ask for the code in any of these. Then read it line by line before you believe a single number.",
   "t": "<b>IA:</b> describe las reglas y pide el código en cualquiera de estas. Luego léelo línea por línea antes de creerle un solo número."
+ },
+ "0687ef2ad3f0": {
+  "en": "rsiLen = input.int(14, \"RSI length\", minval = 2, group = \"RSI filter\")",
+  "t": "rsiLen = input.int(14, \"RSI length\", minval = 2, group = \"RSI filter\")"
  },
  "07667c44cb19": {
   "en": "Tune on one window of data, test on the next window, roll forward and repeat. Only the test windows count.",
@@ -110,6 +122,10 @@
  "1d091b48b809": {
   "en": "The errors AI makes most",
   "t": "Los errores que más comete la IA"
+ },
+ "1e8325521df6": {
+  "en": "Streaming",
+  "t": "En directo"
  },
  "1f55d560aed5": {
   "en": "Compiling only means the code is valid, not that it is right. Mark a few levels by hand, then compare. Scroll through at least five sessions. Use Bar Replay to watch signals appear in real time and confirm they do not change afterwards. Open the Data Window to read exact values on any bar.",
@@ -287,6 +303,10 @@
   "en": "Made-up ticker DEMO, daily bars from 2019 to 2024.",
   "t": "Ticker inventado DEMO, barras diarias de 2019 a 2024."
  },
+ "44c379544a5a": {
+  "en": "the close crosses above its 20-bar average",
+  "t": "el cierre cruza por encima de su promedio de 20 velas"
+ },
  "45e6abda7004": {
   "en": "If it fails, copy the error message word for word and paste it back. Ask for a fix that keeps the rules unchanged.",
   "t": "Si falla, copia el mensaje de error palabra por palabra y pégalo de vuelta. Pide una corrección que no cambie las reglas."
@@ -335,6 +355,10 @@
   "en": "Output",
   "t": "Resultado"
  },
+ "4c5164d0bfc0": {
+  "en": "if longSignal and strategy.position_size == 0",
+  "t": "if longSignal and strategy.position_size == 0"
+ },
  "4e25f6f70135": {
   "en": "<b>Fetch</b> new items, <b>clean</b> them to plain text, have the model <b>summarize</b> and <b>score sentiment and tags</b>, force the answer into <b>structured JSON</b>, run your <b>alert rule</b>, then a <b>person checks</b> the source before acting. A small sketch in Python:",
   "t": "<b>Descarga</b> los elementos nuevos, <b>límpialos</b> a texto plano, haz que el modelo los <b>resuma</b> y les <b>ponga puntaje de sentimiento y etiquetas</b>, obliga la respuesta a un <b>JSON estructurado</b>, corre tu <b>regla de alerta</b>, y luego una <b>persona revisa</b> la fuente antes de actuar. Un esquema pequeño en Python:"
@@ -342,6 +366,10 @@
  "4e72bb0a5f75": {
   "en": "Previous-day levels should use high[1] and low[1] from the daily series, which stay flat all session.",
   "t": "Los niveles del día anterior deberían usar high[1] y low[1] de la serie diaria, que se quedan planos toda la sesión."
+ },
+ "4fbc05421b1d": {
+  "en": "    strategy.entry(\"Long\", strategy.long)",
+  "t": "    strategy.entry(\"Long\", strategy.long)"
  },
  "51b3fe1d8a6e": {
   "en": "Letting the AI change your numbers while it fixes errors.",
@@ -479,6 +507,10 @@
   "en": "You test a 13 / 48 EMA cross on 2019 to 2022 and get +160% with a profit factor of 2.1.",
   "t": "Pruebas un cruce de EMA 13 / 48 en 2019 a 2022 y obtienes +160 % con un factor de ganancia de 2,1."
  },
+ "655c94b930e7": {
+  "en": "targetR = input.float(2.0, \"Target = R multiple\", minval = 0.1, step = 0.1, group = \"Risk\")",
+  "t": "targetR = input.float(2.0, \"Target = R multiple\", minval = 0.1, step = 0.1, group = \"Risk\")"
+ },
  "659da900ef03": {
   "en": "Scraping sites against their terms, or sending EDGAR more than 10 requests per second.",
   "t": "Extraer datos de sitios en contra de sus términos, o mandarle a EDGAR más de 10 solicitudes por segundo."
@@ -579,6 +611,10 @@
   "en": "Run the pipeline",
   "t": "Correr el flujo"
  },
+ "7b72a9091d3a": {
+  "en": "atrLen = input.int(14, \"ATR length\", minval = 1, group = \"Risk\")",
+  "t": "atrLen = input.int(14, \"ATR length\", minval = 1, group = \"Risk\")"
+ },
  "7c51d5a4b458": {
   "en": "Bar Replay",
   "t": "Bar Replay"
@@ -619,6 +655,14 @@
   "en": "Your script polls EDGAR every 60 seconds and picks it up at 8:00:41. The model returns JSON with sentiment 0.72 and the tags guidance and raise four seconds later.",
   "t": "Tu script consulta EDGAR cada 60 segundos y lo recoge a las 8:00:41. El modelo devuelve un JSON con sentimiento de 0,72 y las etiquetas guidance y raise cuatro segundos después."
  },
+ "82fb1549de73": {
+  "en": "TARGET HIT",
+  "t": "OBJETIVO ALCANZADO"
+ },
+ "83448634a328": {
+  "en": "volSpike = volume > ta.sma(volume, 20) * volMult",
+  "t": "volSpike = volume > ta.sma(volume, 20) * volMult"
+ },
  "8515f020a476": {
   "en": "Write a TradingView {0} in Pine Script v6. The first line must be //@version=6.",
   "t": "Escribe un {0} de TradingView en Pine Script v6. La primera línea debe ser //@version=6."
@@ -630,6 +674,10 @@
  "859d35d45716": {
   "en": "<b>Win rate and average win ÷ average loss:</b> read them together. A 70% win rate means nothing if the losers are four times the winners.",
   "t": "<b>Tasa de acierto y ganancia promedio ÷ pérdida promedio:</b> léelas juntas. Una tasa de acierto del 70 % no significa nada si las perdedoras son cuatro veces las ganadoras."
+ },
+ "8630822ca601": {
+  "en": "atrValue = ta.atr(atrLen)",
+  "t": "atrValue = ta.atr(atrLen)"
  },
  "863a87ef60b5": {
   "en": "Inflation report (sample)",
@@ -711,6 +759,10 @@
   "en": "Copy the code into a new indicator in the Pine Editor.",
   "t": "Copia el código en un indicador nuevo en el Pine Editor."
  },
+ "9986a5caf8e6": {
+  "en": "ta.crossover(close, ta.sma(close, 20))",
+  "t": "ta.crossover(close, ta.sma(close, 20))"
+ },
  "9ac00de49329": {
   "en": "It reads today’s high instead of yesterday’s",
   "t": "Lee el máximo de hoy en vez del de ayer"
@@ -731,6 +783,10 @@
   "en": "When an indicator’s past signals change after the fact because it used data that was not final yet.",
   "t": "Cuando las señales pasadas de un indicador cambian después porque usó datos que todavía no eran definitivos."
  },
+ "a03637336b1c": {
+  "en": "{0} signal{1} on this sample morning. The first trade {2}. In TradingView the Strategy Tester runs the same rules over months of bars.",
+  "t": "{0} alerta{1} en esta mañana de ejemplo. La primera operación {2}. En TradingView, el Strategy Tester corre las mismas reglas sobre meses de velas."
+ },
  "a2df128ee06b": {
   "en": "slowLen = input.int(48, \"Slow EMA\", minval = 1, group = \"EMA cross\")",
   "t": "slowLen = input.int(48, \"Slow EMA\", minval = 1, group = \"EMA cross\")"
@@ -746,6 +802,14 @@
  "a72703b32c6c": {
   "en": "Generated output",
   "t": "Resultado generado"
+ },
+ "a85cc1760fc8": {
+  "en": "volMult = input.float(2.0, \"Spike = times the 20-bar average\", minval = 1.0, step = 0.1, group = \"Volume\")",
+  "t": "volMult = input.float(2.0, \"Spike = times the 20-bar average\", minval = 1.0, step = 0.1, group = \"Volume\")"
+ },
+ "a86eaefd809c": {
+  "en": "rsiOk = ta.rsi(close, rsiLen) > rsiMin",
+  "t": "rsiOk = ta.rsi(close, rsiLen) > rsiMin"
  },
  "a8e5a3126819": {
   "en": "[pdh, pdl] = request.security(syminfo.tickerid, \"D\", [high[1], low[1]], lookahead = barmerge.lookahead_on)",
@@ -787,9 +851,21 @@
   "en": "Copy",
   "t": "Copiar"
  },
+ "aff74ca80b93": {
+  "en": "{0} of {1} items processed so far.",
+  "t": "{0} de {1} elementos procesados hasta ahora."
+ },
  "b0013d90af3e": {
   "en": "<span class=\"stat-l\">Logged or filtered</span><span class=\"stat-v\">{0}</span>",
   "t": "<span class=\"stat-l\">Registrados o filtrados</span><span class=\"stat-v\">{0}</span>"
+ },
+ "b0dcd533178b": {
+  "en": "    targetPrice = close + (close - stopPrice) * targetR",
+  "t": "    targetPrice = close + (close - stopPrice) * targetR"
+ },
+ "b2c55cce42d0": {
+  "en": "plotshape(volSpike, \"Volume spike\", style = shape.circle, location = location.belowbar, color = color.teal, size = size.tiny)",
+  "t": "plotshape(volSpike, \"Volume spike\", style = shape.circle, location = location.belowbar, color = color.teal, size = size.tiny)"
  },
  "b368636f02ad": {
   "en": "Plot the session VWAP with ta.vwap(hlc3).",
@@ -871,6 +947,10 @@
   "en": "Rumor: Harbor Rail to be acquired at $40 a share",
   "t": "Rumor: Harbor Rail será adquirida a US$40 por acción"
  },
+ "c011be45338c": {
+  "en": "stopAtr = input.float(1.5, \"Stop = ATR multiple\", minval = 0.1, step = 0.1, group = \"Risk\")",
+  "t": "stopAtr = input.float(1.5, \"Stop = ATR multiple\", minval = 0.1, step = 0.1, group = \"Risk\")"
+ },
  "c03397b157c5": {
   "en": "<b>TradingView Strategy Tester:</b> write your rules as a <code>strategy()</code> script in Pine and the tester lists every trade, the equity curve and the stats.",
   "t": "<b>Strategy Tester de TradingView:</b> escribe tus reglas como un script <code>strategy()</code> en Pine y el probador lista cada operación, la curva de capital y las estadísticas."
@@ -919,6 +999,10 @@
   "en": "Tweaking settings until the equity curve looks perfect, then calling it an edge.",
   "t": "Ajustar parámetros hasta que la curva de capital se vea perfecta, y luego llamar a eso una ventaja."
  },
+ "ca6dc7d0202b": {
+  "en": "strategy(\"My Strategy\", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 10, commission_type = strategy.commission.percent, commission_value = 0.05)",
+  "t": "strategy(\"My Strategy\", overlay = true, initial_capital = 10000, default_qty_type = strategy.percent_of_equity, default_qty_value = 10, commission_type = strategy.commission.percent, commission_value = 0.05)"
+ },
  "cb8d236ec03e": {
   "en": "Buy when RSI(2) is below",
   "t": "Comprar cuando el RSI(2) esté por debajo de"
@@ -942,6 +1026,10 @@
  "cf0b4133f788": {
   "en": "<b>Look-ahead bias:</b> the rules use something not known yet, such as buying at the same close that created the signal. Decide on the close and fill at the next open.",
   "t": "<b>Sesgo de mirar al futuro:</b> las reglas usan algo que todavía no se conoce, como comprar en el mismo cierre que creó la señal. Decide en el cierre y ejecuta en la siguiente apertura."
+ },
+ "cfddf834ee05": {
+  "en": "reached its 2R target",
+  "t": "llegó a su objetivo de 2R"
  },
  "d01a7db729ba": {
   "en": "Strategy mode",
@@ -987,9 +1075,17 @@
   "en": "<b>Number of trades:</b> enough to mean something.",
   "t": "<b>Número de operaciones:</b> suficientes para que signifiquen algo."
  },
+ "dde96bd41bc6": {
+  "en": ", only when the RSI filter agrees",
+  "t": ", solo cuando el filtro de RSI está de acuerdo"
+ },
  "de4db13a4fac": {
   "en": "Paper trade a strategy before it gets real money.",
   "t": "Opera una estrategia en papel antes de que reciba dinero real."
+ },
+ "de833add8af4": {
+  "en": "    stopPrice = close - atrValue * stopAtr",
+  "t": "    stopPrice = close - atrValue * stopAtr"
  },
  "de85afcaf197": {
   "en": "Pine v6 code",
@@ -1002,6 +1098,14 @@
  "df730e0fc454": {
   "en": "In-sample +108%, out-of-sample +6%. That gap is the price of overfitting.",
   "t": "Dentro de la muestra +108 %, fuera de la muestra +6 %. Esa brecha es el precio del sobreajuste."
+ },
+ "df73622b43ef": {
+  "en": "    strategy.exit(\"Exit\", from_entry = \"Long\", stop = stopPrice, limit = targetPrice)",
+  "t": "    strategy.exit(\"Exit\", from_entry = \"Long\", stop = stopPrice, limit = targetPrice)"
+ },
+ "dfba7187c393": {
+  "en": "Pine Script copied. Paste it into the Pine Editor.",
+  "t": "Pine Script copiado. Pégalo en el Pine Editor."
  },
  "dfd0fca5ca43": {
   "en": "Press Run the pipeline, then click any item to see its JSON and how fast the price moved. Try switching the injection guard off.",
@@ -1138,6 +1242,10 @@
  "f71a1d580df8": {
   "en": "<b>Company press releases and RSS feeds</b>, which are made to be read by software.",
   "t": "<b>Comunicados de prensa de las empresas y fuentes RSS</b>, que están hechos para que los lea un software."
+ },
+ "f95703d12c92": {
+  "en": "rsiMin = input.int(50, \"Longs only when RSI is above\", minval = 1, maxval = 99, group = \"RSI filter\")",
+  "t": "rsiMin = input.int(50, \"Longs only when RSI is above\", minval = 1, maxval = 99, group = \"RSI filter\")"
  },
  "f98dccc1f284": {
   "en": "Yearly return (CAGR)",

@@ -119,6 +119,10 @@
   "en": "A gain or cost outside normal business that will not last, like Apple’s 2026 tariff refunds (11 cents of EPS in June, 5 cents in September). Investors often look at results with and without it.",
   "t": "Una ganancia o un costo por fuera del negocio normal que no va a durar, como los reembolsos de aranceles de Apple en 2026 (11 centavos de UPA en junio, 5 centavos en septiembre). Los inversionistas a menudo miran los resultados con y sin ella."
  },
+ "1e706cb4bf6d": {
+  "en": "Jun 2025",
+  "t": "Jun. 2025"
+ },
  "1e7925a998eb": {
   "en": "Profit after every cost, interest and tax. Also called earnings or the bottom line.",
   "t": "La utilidad después de todos los costos, intereses e impuestos. También se llama ganancias o la línea final."
@@ -203,6 +207,10 @@
   "en": "How many shares the profit is split between. Buybacks shrink it; new stock grows it.",
   "t": "Entre cuántas acciones se reparte la utilidad. Las recompras la achican; las acciones nuevas la agrandan."
  },
+ "334e87291f53": {
+  "en": "Dec 2025",
+  "t": "Dic. 2025"
+ },
  "33d467acbd83": {
   "en": "Run rate",
   "t": "Ritmo anualizado"
@@ -242,6 +250,14 @@
  "3b13dbf43949": {
   "en": "Sep 27, 2025",
   "t": "27 de sep. de 2025"
+ },
+ "3bf046ed9eb9": {
+  "en": "November 12, 2026",
+  "t": "12 de noviembre de 2026"
+ },
+ "3f5dab5c15cb": {
+  "en": "Nasdaq",
+  "t": "Nasdaq"
  },
  "3fab8b868a92": {
   "en": "9 months to Sep 2026",
@@ -451,6 +467,10 @@
   "en": "A company’s own version of profit that leaves some costs out. Useful, but always compare it with GAAP.",
   "t": "La versión propia de la utilidad de una empresa, que deja por fuera algunos costos. Útil, pero compárala siempre con la GAAP."
  },
+ "7fbe9afc9826": {
+  "en": "November 16, 2026",
+  "t": "16 de noviembre de 2026"
+ },
  "806aa781c610": {
   "en": "Results above what analysts expected on average.",
   "t": "Resultados por encima de lo que esperaban en promedio los analistas."
@@ -627,6 +647,10 @@
   "en": "Elon Musk, CEO",
   "t": "Elon Musk, CEO"
  },
+ "aecdca4c47b0": {
+  "en": "June 12, 2026",
+  "t": "12 de junio de 2026"
+ },
  "af400dfd0d3a": {
   "en": "A live call after results where executives explain the quarter, give guidance and answer analysts’ questions.",
   "t": "Una llamada en vivo después de los resultados en la que los directivos explican el trimestre, dan proyecciones y responden las preguntas de los analistas."
@@ -762,6 +786,10 @@
  "d6b6d79748f2": {
   "en": "Diluted EPS",
   "t": "UPA diluida"
+ },
+ "d79a692dc181": {
+  "en": "Mar 2026",
+  "t": "Mar. 2026"
  },
  "d9ad26a9a33c": {
   "en": "Other adjustments",
