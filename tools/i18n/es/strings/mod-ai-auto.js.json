@@ -1,23 +1,283 @@
 {
+ "02c78e2ae880": {
+  "en": "Letting an AI model decide entries freely instead of following fixed, testable rules.",
+  "t": "Dejar que un modelo de IA decida las entradas libremente en vez de seguir reglas fijas y comprobables."
+ },
+ "065dda2e7204": {
+  "en": "Automating a setup you have never traded by hand or backtested.",
+  "t": "Automatizar una configuración que nunca has operado a mano ni probado con backtest."
+ },
+ "07094ad40f64": {
+  "en": "A common pattern: a TradingView alert fires when your conditions are met and sends a webhook, a short message, to a service you control. Your code checks the rules again, sizes the trade and places the order through a broker API, or an AI agent prepares the order and waits for your approval. Each link in that chain can fail, so log every step.",
+  "t": "Un patrón común: una alerta de TradingView se dispara cuando se cumplen tus condiciones y manda un webhook, un mensaje corto, a un servicio que tú controlas. Tu código vuelve a revisar las reglas, calcula el tamaño y envía la orden a través de la API de un bróker, o un agente de IA prepara la orden y espera tu aprobación. Cada eslabón de esa cadena puede fallar, así que registra cada paso."
+ },
+ "0aec26f758e6": {
+  "en": "<b>Speed and reach.</b> A bot can watch many tickers at once and act in a second.",
+  "t": "<b>Velocidad y alcance.</b> Un bot puede vigilar muchos tickers a la vez y actuar en un segundo."
+ },
+ "0cf811ad9fb6": {
+  "en": "It switches to a different strategy",
+  "t": "Cambia a otra estrategia"
+ },
+ "0d0fb5cba874": {
+  "en": "Entries before 11:00 ET; flat by 15:55 ET",
+  "t": "Entradas antes de las 11:00, hora de Nueva York; todo cerrado a las 15:55"
+ },
+ "10932655ce61": {
+  "en": "Fast intraday setups need clean data, low delays and slippage in the backtest.",
+  "t": "Las configuraciones intradía rápidas necesitan datos limpios, poco retraso y deslizamiento en el backtest."
+ },
+ "10ea8a35b5c4": {
+  "en": "Pick a setup to see its exact rules, pseudo-code and how well it suits automation.",
+  "t": "Escoge una configuración para ver sus reglas exactas, su pseudocódigo y qué tan apta es para automatizar."
+ },
+ "1188677810f8": {
+  "en": "Normally each signal risks 0.5% of $10,000, which is $50.",
+  "t": "Normalmente cada señal arriesga el 0,5 % de US$10.000, o sea US$50."
+ },
+ "147c8aec8f7b": {
+  "en": "<b>PMH break and retest</b> with a VWAP filter, from <a href=\"#l-levels\">key levels</a> and <a href=\"#l-breakouts\">breakouts</a>.",
+  "t": "<b>Ruptura y retesteo del PMH</b> con un filtro de VWAP, de <a href=\"#l-levels\">niveles clave</a> y <a href=\"#l-breakouts\">rupturas</a>."
+ },
+ "16477cc8da99": {
+  "en": "Buy when the chart looks strong",
+  "t": "Comprar cuando el gráfico se ve fuerte"
+ },
  "19172e9e47fe": {
   "en": "Entry",
   "t": "Entrada"
+ },
+ "1a03d62b31ba": {
+  "en": "A broad, low-cost index fund or ETF",
+  "t": "Un fondo indexado o ETF amplio y de bajo costo"
+ },
+ "1cea7b3f83c8": {
+  "en": "1 a month",
+  "t": "1 al mes"
+ },
+ "1e7bcb2e2e83": {
+  "en": "8 to 15 a month",
+  "t": "De 8 a 15 al mes"
+ },
+ "203051b1a35f": {
+  "en": "Benefits and risks of trading bots",
+  "t": "Beneficios y riesgos de los bots de trading"
+ },
+ "2121f5af8a85": {
+  "en": "Running a bot with no daily loss limit, no order cap and no kill switch.",
+  "t": "Correr un bot sin límite de pérdida diaria, sin tope de órdenes y sin botón de apagado."
+ },
+ "26aa85749099": {
+  "en": "<span class=\"stat-l\">Orders placed</span><span class=\"stat-v\">{0}</span>",
+  "t": "<span class=\"stat-l\">Órdenes enviadas</span><span class=\"stat-v\">{0}</span>"
+ },
+ "26d75b6bc6a2": {
+  "en": "Slow by design",
+  "t": "Lento a propósito"
+ },
+ "2a7063cc2fae": {
+  "en": "Example numbers for a made-up stock, DEMO, with $50 of risk per trade.",
+  "t": "Números de ejemplo para una acción inventada, DEMO, con US$50 de riesgo por operación."
+ },
+ "3112ebc64e79": {
+  "en": "<span class=\"stat-l\">Halted</span><span class=\"stat-v\">{0}</span>",
+  "t": "<span class=\"stat-l\">Detenido</span><span class=\"stat-v\">{0}</span>"
+ },
+ "33f8bcf6fae7": {
+  "en": "<b>EMA pullback</b> in an uptrend, from <a href=\"#l-ema-stack\">13, 48 &amp; 200 EMA</a>.",
+  "t": "<b>Retroceso a la EMA</b> en una tendencia alcista, de <a href=\"#l-ema-stack\">EMA de 13, 48 y 200</a>."
+ },
+ "34e8239d9d86": {
+  "en": "The first two doubled trades both lose: −$200, which is 2% of the account.",
+  "t": "Las dos primeras operaciones duplicadas pierden: −US$200, el 2 % de la cuenta."
+ },
+ "36418896d15c": {
+  "en": "<span>Guardrails</span>{0}",
+  "t": "<span>Barreras de protección</span>{0}"
+ },
+ "368eaed0c31b": {
+  "en": "Size: $50 ÷ $0.52 = 96.2, rounded down to 96 shares.",
+  "t": "Tamaño: US$50 ÷ US$0,52 = 96,2, redondeado hacia abajo a 96 acciones."
+ },
+ "394262aed687": {
+  "en": "Guardrails: small account, max orders, max daily loss, stops at the broker, kill switch.",
+  "t": "Barreras: cuenta pequeña, máximo de órdenes, pérdida máxima diaria, stops en el bróker, botón de apagado."
+ },
+ "3a047a917685": {
+  "en": "Purely time and price based",
+  "t": "Basado solo en tiempo y precio"
+ },
+ "3ad116f19731": {
+  "en": "<span class=\"stat-l\">Automation fit</span><span class=\"stat-v\">{0} / 5<span class=\"sr-dots\" aria-hidden=\"true\">{1}</span></span>",
+  "t": "<span class=\"stat-l\">Aptitud para automatizar</span><span class=\"stat-v\">{0} / 5<span class=\"sr-dots\" aria-hidden=\"true\">{1}</span></span>"
+ },
+ "3b43d67590e6": {
+  "en": "No judgment at all",
+  "t": "Nada de criterio"
+ },
+ "3ceae9985f89": {
+  "en": "What you can save every month, e.g. $500",
+  "t": "Lo que puedas ahorrar cada mes, p. ej. US$500"
+ },
+ "3e2120e3b2b1": {
+  "en": "Setups worth automating",
+  "t": "Configuraciones que vale la pena automatizar"
+ },
+ "3fd8255f6fc9": {
+  "en": "Use AI for research and checks; use fixed rules for execution.",
+  "t": "Usa la IA para investigar y revisar; usa reglas fijas para ejecutar."
+ },
+ "4070068e3b98": {
+  "en": "Feels bad in long drops, which is when it works",
+  "t": "Se siente mal en las caídas largas, que es justo cuando funciona"
+ },
+ "4077d0075a3e": {
+  "en": "<b>A record.</b> Every decision is logged, and rules written as code can be <a href=\"#l-backtest\">backtested</a>.",
+  "t": "<b>Un registro.</b> Cada decisión queda registrada, y las reglas escritas como código se pueden <a href=\"#l-backtest\">probar con backtest</a>."
+ },
+ "42c82788b941": {
+  "en": "A bot can only follow rules a computer can check, so “looks strong” has to become a number.",
+  "t": "Un bot solo puede seguir reglas que un computador pueda verificar, así que “se ve fuerte” tiene que volverse un número."
  },
  "44c57abd888a": {
   "en": "Reset",
   "t": "Reiniciar"
  },
+ "44d978171875": {
+  "en": "Monthly DCA",
+  "t": "Promedio de costo mensual"
+ },
+ "45250d3de37b": {
+  "en": "The daily loss stop halts the bot for the rest of the day, and the 6-order cap was ready to block the rest anyway.",
+  "t": "El tope de pérdida diaria detiene el bot el resto del día, y el límite de 6 órdenes igual estaba listo para bloquear las demás."
+ },
+ "45834ac3d63f": {
+  "en": "Rule: buy when a 5-minute candle closes above $40.90 on volume above 1.5 times its 20-bar average, before 11:00 ET.",
+  "t": "Regla: compra cuando una vela de 5 minutos cierre por encima de US$40,90 con un volumen superior a 1,5 veces su promedio de 20 velas, antes de las 11:00, hora de Nueva York."
+ },
+ "4645b89b565d": {
+  "en": "A kill switch you can reach from your phone, and logs you actually read.",
+  "t": "Un botón de apagado que puedas usar desde el celular, y registros que de verdad leas."
+ },
+ "4923a4b753f7": {
+  "en": "<span>Failures</span>{0}",
+  "t": "<span>Fallas</span>{0}"
+ },
+ "4a037966667c": {
+  "en": "At 9:55 a candle closes at $41.02 on 2.1 times normal volume. Entry $41.02, stop at the range midpoint, $40.50: risk $0.52 a share.",
+  "t": "A las 9:55 una vela cierra en US$41,02 con 2,1 veces el volumen normal. Entrada en US$41,02, stop en el punto medio del rango, US$40,50: riesgo de US$0,52 por acción."
+ },
+ "4aa1de3292df": {
+  "en": "Never reading the logs until something has already gone badly wrong.",
+  "t": "No leer nunca los registros hasta que algo ya salió muy mal."
+ },
+ "4d13d8cc57c8": {
+  "en": "Never skip after a drop; that is when the buy is cheapest",
+  "t": "Nunca te la saltes después de una caída; ahí es cuando la compra sale más barata"
+ },
+ "4de77a98c982": {
+  "en": "Example numbers. A $10,000 account, 0.5% risk per order, guardrails of 6 orders a day and a 2% daily loss stop.",
+  "t": "Números de ejemplo. Una cuenta de US$10.000, 0,5 % de riesgo por orden, barreras de 6 órdenes al día y un tope de pérdida diaria del 2 %."
+ },
+ "4e13e3f04d80": {
+  "en": "<span class=\"stat-l\">Ideal bot</span><span class=\"stat-v\">{0}</span>",
+  "t": "<span class=\"stat-l\">Bot ideal</span><span class=\"stat-v\">{0}</span>"
+ },
+ "4e8a131bcf05": {
+  "en": "<b>Different answers.</b> An AI model can respond differently to the same request. Keep entries and exits as fixed rules; use the AI for research and checks.",
+  "t": "<b>Respuestas distintas.</b> Un modelo de IA puede responder distinto a la misma solicitud. Mantén las entradas y salidas como reglas fijas; usa la IA para investigar y revisar."
+ },
+ "51f3eabdf00a": {
+  "en": "<b>The wheel</b> on a stock you want to own, from <a href=\"#l-wheel\">the wheel strategy</a>.",
+  "t": "<b>La rueda</b> en una acción que quieres tener, de <a href=\"#l-wheel\">la estrategia de la rueda</a>."
+ },
  "5500eef9fdb1": {
   "en": "Next step",
   "t": "Siguiente paso"
+ },
+ "55e1586379fc": {
+  "en": "The bug costs $200. Without guardrails, four doubled losing trades would have cost $400, and the bug might have run for days.",
+  "t": "El error cuesta US$200. Sin barreras, cuatro operaciones perdedoras duplicadas habrían costado US$400, y el error podría haber seguido durante días."
+ },
+ "582f6e53b90f": {
+  "en": "After the regime change the strategy stopped working, but the bot keeps firing every signal. Only a drawdown rule or a human review stops this.",
+  "t": "Después del cambio de régimen la estrategia dejó de funcionar, pero el bot sigue disparando cada señal. Solo una regla de caída máxima o una revisión humana frenan esto."
+ },
+ "5934fdb691a1": {
+  "en": "<b>Opening range breakout</b>: the first 15 minutes set a box; trade the close above it.",
+  "t": "<b>Ruptura del rango de apertura</b>: los primeros 15 minutos fijan una caja; opera el cierre por encima."
+ },
+ "5aecfb859781": {
+  "en": "One decision per day",
+  "t": "Una decisión al día"
  },
  "5b13eac7ed3a": {
   "en": "Exchange",
   "t": "Exchange"
  },
+ "5b1869c3e48c": {
+  "en": "Max daily loss, after which the bot stops until tomorrow.",
+  "t": "Pérdida máxima diaria, después de la cual el bot se detiene hasta mañana."
+ },
  "5bdcb64905fd": {
   "en": "SEC Investor.gov: Types of orders",
   "t": "SEC Investor.gov: Types of orders (en inglés)"
+ },
+ "5cd68a1a183b": {
+  "en": "Run again with new luck",
+  "t": "Correr otra vez con otra suerte"
+ },
+ "5dd9290d5f1d": {
+  "en": "<b>Monthly dollar-cost averaging</b> into an index fund, from <a href=\"#l-blend\">blending styles</a>.",
+  "t": "<b>Promedio de costo mensual</b> en un fondo indexado, de <a href=\"#l-blend\">combinar estilos</a>."
+ },
+ "5e3ecb0d6534": {
+  "en": "<b>Bugs.</b> A retry that sends an order twice doubles your risk without warning.",
+  "t": "<b>Errores.</b> Un reintento que manda una orden dos veces duplica tu riesgo sin avisar."
+ },
+ "63016c546dc3": {
+  "en": "Using words a computer cannot check, like “strong”, “clean” or “looks ready”.",
+  "t": "Usar palabras que un computador no puede verificar, como “fuerte”, “limpio” o “se ve listo”."
+ },
+ "649191242a33": {
+  "en": "Trusting a backtest that ignored slippage, fees and outages.",
+  "t": "Confiar en un backtest que ignoró el deslizamiento, las comisiones y las caídas del servicio."
+ },
+ "659575a5d7e8": {
+  "en": "Buy when it feels like the bottom",
+  "t": "Comprar cuando se sienta como el piso"
+ },
+ "67a3c0dd9922": {
+  "en": "The point of a daily loss limit is to stop, alert you and let you review the log before the next session.",
+  "t": "El sentido de un límite de pérdida diaria es parar, avisarte y dejarte revisar el registro antes de la siguiente sesión."
+ },
+ "6a6ea1540ed7": {
+  "en": "<span class=\"af-h\">Pseudo-code</span>",
+  "t": "<span class=\"af-h\">Pseudocódigo</span>"
+ },
+ "6ce2f6d7b95f": {
+  "en": "Every rule needs a number: price, volume, time and size.",
+  "t": "Cada regla necesita un número: precio, volumen, hora y tamaño."
+ },
+ "6d21685691ef": {
+  "en": "<b>RSI(2) dip</b> on a broad index ETF above its 200-day average, from <a href=\"#l-rsi\">RSI</a>.",
+  "t": "<b>Caída del RSI(2)</b> en un ETF de índice amplio por encima de su promedio de 200 días, de <a href=\"#l-rsi\">RSI</a>."
+ },
+ "6d2bbcb7f77a": {
+  "en": "Equity of a simulated trading bot over 30 days compared with an ideal bot, showing the effect of failures and guardrails",
+  "t": "Patrimonio de un bot de trading simulado durante 30 días comparado con un bot ideal, mostrando el efecto de las fallas y las barreras"
+ },
+ "6ded10a19c29": {
+  "en": "Target 2R: $41.02 + 2 × $0.52 = $42.06. Anything still open is closed at 15:55 ET.",
+  "t": "Objetivo 2R: US$41,02 + 2 × US$0,52 = US$42,06. Lo que siga abierto se cierra a las 15:55, hora de Nueva York."
+ },
+ "6e5a7b6a7e8a": {
+  "en": "IRS Publication 550: Investment income and expenses (wash sales)",
+  "t": "Publicación 550 del IRS: ingresos y gastos de inversión (ventas ficticias) (en inglés)"
+ },
+ "6e92349232a3": {
+  "en": "Backtest and paper trade every setup before real money.",
+  "t": "Prueba con backtest y opera en papel cada configuración antes de usar dinero real."
  },
  "6eef6648406c": {
   "en": "None",
@@ -27,25 +287,157 @@
   "en": "13, 48 & 200 EMA",
   "t": "EMA de 13, 48 y 200"
  },
+ "6fec259c9530": {
+  "en": "regime change: the edge is gone",
+  "t": "cambio de régimen: la ventaja desapareció"
+ },
+ "73c4dc49a410": {
+  "en": "Range midpoint",
+  "t": "Punto medio del rango"
+ },
  "788f398e1cf3": {
   "en": "SEC, NASAA and FINRA: Artificial intelligence and investment fraud (investor alert, Jan. 2024)",
   "t": "SEC, NASAA y FINRA: inteligencia artificial y fraude de inversión (alerta para inversionistas, enero de 2024, en inglés)"
+ },
+ "78ca84bcfde1": {
+  "en": "Many false breakouts in choppy markets",
+  "t": "Muchas rupturas falsas en mercados agitados"
+ },
+ "7ac9efaba8da": {
+  "en": "On Tuesday a retry bug sends every order twice, so each signal now risks $100.",
+  "t": "El martes un error de reintento manda cada orden dos veces, así que ahora cada señal arriesga US$100."
+ },
+ "7db9e48d5e5c": {
+  "en": "Running fast intraday setups without counting slippage at the open.",
+  "t": "Correr configuraciones intradía rápidas sin contar el deslizamiento en la apertura."
+ },
+ "807ff3274ae6": {
+  "en": "If the target fills: 96 × $1.04 = $99.84, about 2R. If the stop fills: −$49.92.",
+  "t": "Si se llena el objetivo: 96 × US$1,04 = US$99,84, cerca de 2R. Si se llena el stop: −US$49,92."
  },
  "80c3052d33cc": {
   "en": "Never",
   "t": "Nunca"
  },
+ "875041d291ef": {
+  "en": "Forgetting exit rules: the time stop, the end-of-day close and what happens on a gap.",
+  "t": "Olvidar las reglas de salida: el stop por tiempo, el cierre al final del día y qué pasa con un gap."
+ },
+ "8bf4b3843004": {
+  "en": " setup drawn on an example chart",
+  "t": " configuración dibujada en un gráfico de ejemplo"
+ },
+ "8fc202ac2180": {
+  "en": "<span class=\"af-h\">Exact rules</span>",
+  "t": "<span class=\"af-h\">Reglas exactas</span>"
+ },
  "905cb326c779": {
   "en": "You",
   "t": "Tú"
+ },
+ "9062cd8d9072": {
+  "en": "It doubles size to win it back",
+  "t": "Duplica el tamaño para recuperar lo perdido"
+ },
+ "90fcb69da48b": {
+  "en": "The simplest automation there is, and you do not need AI for it: a recurring buy in your broker app does the job.",
+  "t": "La automatización más sencilla que hay, y no necesitas IA para ella: una compra recurrente en la app de tu bróker hace el trabajo."
+ },
+ "926e141ae594": {
+  "en": "Max orders per day and max open positions.",
+  "t": "Máximo de órdenes al día y máximo de posiciones abiertas."
  },
  "95d0cad23e2b": {
   "en": "Robinhood newsroom: Robinhood is now open to agents (May 27, 2026)",
   "t": "Sala de prensa de Robinhood: Robinhood ya está abierto a los agentes (27 de mayo de 2026, en inglés)"
  },
+ "983f23a3d3fd": {
+  "en": "Six rule-based setups from the course, written exactly enough for a bot to follow.",
+  "t": "Seis configuraciones basadas en reglas del curso, escritas con la precisión suficiente para que un bot las siga."
+ },
+ "988c89b0c6e0": {
+  "en": "<span class=\"br-legend\"><span><i class=\"d\"></i>Ideal bot (nothing breaks)</span><span><i class=\"y\"></i>Your bot</span><span><b></b>Day halted by a guardrail</span></span>",
+  "t": "<span class=\"br-legend\"><span><i class=\"d\"></i>Bot ideal (nada falla)</span><span><i class=\"y\"></i>Tu bot</span><span><b></b>Día detenido por una barrera</span></span>"
+ },
+ "9b6677ebf648": {
+  "en": "A heartbeat check that alerts you if the bot goes quiet.",
+  "t": "Una señal de vida que te avise si el bot se queda callado."
+ },
+ "9b9da83ff360": {
+  "en": "What automation does well, how it breaks, and the guardrails that keep a bug small.",
+  "t": "Lo que la automatización hace bien, cómo se rompe y las barreras que mantienen pequeño un error."
+ },
+ "9c15ca48b229": {
+  "en": "Switch failures on, then add guardrails one at a time and compare your bot with the ideal one.",
+  "t": "Activa las fallas, luego agrega barreras de a una y compara tu bot con el ideal."
+ },
+ "9f24ef68e2fe": {
+  "en": "<b>Rate limits and costs.</b> APIs throttle heavy use, and data feeds and AI usage cost money that has to come out of your edge.",
+  "t": "<b>Límites de uso y costos.</b> Las API frenan el uso intenso, y los datos y el uso de IA cuestan dinero que tiene que salir de tu ventaja."
+ },
+ "9fffa87799dd": {
+  "en": "It stops trading for the day and alerts you",
+  "t": "Deja de operar ese día y te avisa"
+ },
+ "a018af12a316": {
+  "en": "Opening range",
+  "t": "Rango de apertura"
+ },
  "a124947cbd2d": {
   "en": "Low",
   "t": "Mínimo"
+ },
+ "a3338fec54cc": {
+  "en": "A separate, small account as the hard budget.",
+  "t": "Una cuenta aparte y pequeña como presupuesto fijo."
+ },
+ "a4859a2a638a": {
+  "en": "<b>Taxes.</b> Buying back the same ticker within 30 days of a loss creates <a href=\"#l-wash-sale\">wash sales</a>, and bots do this constantly.",
+  "t": "<b>Impuestos.</b> En EE. UU., volver a comprar el mismo ticker dentro de los 30 días siguientes a una pérdida crea <a href=\"#l-wash-sale\">ventas ficticias</a>, y los bots lo hacen todo el tiempo."
+ },
+ "a497db4082d7": {
+  "en": "9:30 to 9:45 sets the range · 1 close above it on volume",
+  "t": "de 9:30 a 9:45 se fija el rango · 1 cierre por encima con volumen"
+ },
+ "a6205a451b2b": {
+  "en": "Liquid stock or index ETF",
+  "t": "Acción líquida o ETF de índice"
+ },
+ "a6e45e77611d": {
+  "en": "From 9:30 to 9:45 ET, DEMO trades between $40.10 and $40.90. That is the opening range.",
+  "t": "De 9:30 a 9:45, hora de Nueva York, DEMO se negocia entre US$40,10 y US$40,90. Ese es el rango de apertura."
+ },
+ "a6f9b8ff65bc": {
+  "en": "<b>Slippage.</b> Real fills are worse than the backtest, most of all at the open.",
+  "t": "<b>Deslizamiento.</b> Los llenados reales son peores que en el backtest, sobre todo en la apertura."
+ },
+ "a8b883afab33": {
+  "en": "A 5-min candle closes above the range high on volume above 1.5× its 20-bar average",
+  "t": "Una vela de 5 min cierra por encima del máximo del rango con un volumen superior a 1,5× su promedio de 20 velas"
+ },
+ "a97e3077471f": {
+  "en": "Any time on the chosen day",
+  "t": "Cualquier hora del día escogido"
+ },
+ "a98fcde10c77": {
+  "en": "Every rule needs four things: a market, an entry condition, an exit (stop, target and time) and a size. Filters, such as trading only above VWAP or only above the 200 EMA, cut down the bad signals.",
+  "t": "Cada regla necesita cuatro cosas: un mercado, una condición de entrada, una salida (stop, objetivo y tiempo) y un tamaño. Los filtros, como operar solo por encima del VWAP o solo por encima de la EMA de 200, reducen las malas señales."
+ },
+ "aa37439f3f30": {
+  "en": "Your log shows two fills for every signal, so you pause the bot and fix the retry logic before Wednesday.",
+  "t": "Tu registro muestra dos llenados por cada señal, así que pausas el bot y arreglas la lógica de reintento antes del miércoles."
+ },
+ "abc0c3a129a6": {
+  "en": "TradingView: About webhooks",
+  "t": "TradingView: sobre los webhooks (en inglés)"
+ },
+ "aee6c74d35a8": {
+  "en": "● $500 bought every month for 24 months",
+  "t": "● US$500 comprados cada mes durante 24 meses"
+ },
+ "b33a11a4c14a": {
+  "en": "Gap days need extra rules",
+  "t": "Los días con gap necesitan reglas extra"
  },
  "b52b36b7269f": {
   "en": "Back",
@@ -55,25 +447,133 @@
   "en": "Rules",
   "t": "Reglas"
  },
+ "bb646eedf294": {
+  "en": "Bots remove emotion, not risk.",
+  "t": "Los bots quitan la emoción, no el riesgo."
+ },
+ "bb6aad8d5d09": {
+  "en": "Allowed tickers and allowed hours.",
+  "t": "Tickers permitidos y horarios permitidos."
+ },
+ "bca5e468f6f6": {
+  "en": "<b>No emotions.</b> No fear after a loss, no revenge trade, no hesitation.",
+  "t": "<b>Sin emociones.</b> Sin miedo después de una pérdida, sin operaciones de venganza, sin dudas."
+ },
  "bd2ab9779fe1": {
   "en": "Model Context Protocol: What is MCP?",
   "t": "Model Context Protocol: What is MCP? (en inglés)"
+ },
+ "bd408f165cdb": {
+  "en": "<span class=\"stat-l\">Signals</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>",
+  "t": "<span class=\"stat-l\">Señales</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>"
  },
  "befd0bcd0c93": {
   "en": "Breakouts & fakeouts",
   "t": "Rupturas y rupturas falsas"
  },
+ "c0e11202bcac": {
+  "en": "Simulation: a $10,000 account, 4 signals a day for 30 trading days, 0.5% risk per order, 47% winners at +1.8R. Bug: days 8 to 10. Outage: day 21. Regime change: from day 16 the win rate falls to 30%.",
+  "t": "Simulación: una cuenta de US$10.000, 4 señales al día durante 30 días de mercado, 0,5 % de riesgo por orden, 47 % de ganadoras a +1,8R. Error: días 8 a 10. Caída del servicio: día 21. Cambio de régimen: desde el día 16 la tasa de acierto cae al 30 %."
+ },
+ "c1f6746c9008": {
+  "en": "Only the second rule is made of numbers a computer can check on every bar.",
+  "t": "Solo la segunda regla está hecha de números que un computador puede verificar en cada vela."
+ },
+ "c26237c63c73": {
+  "en": "<span class=\"stat-l\">Judgment needed</span><span class=\"stat-v\">{0}</span>",
+  "t": "<span class=\"stat-l\">Criterio necesario</span><span class=\"stat-v\">{0}</span>"
+ },
+ "c2aa004f0f44": {
+  "en": "Most brokers have built-in recurring buys; no AI needed",
+  "t": "La mayoría de los brókers tienen compras recurrentes incorporadas; no hace falta IA"
+ },
+ "c2ad9a612046": {
+  "en": "Risk 0.5% of the account",
+  "t": "Arriesgar el 0,5 % de la cuenta"
+ },
+ "c403e480bbd7": {
+  "en": "“Buy when it breaks out strongly” means something to you and nothing to a computer. “Buy when a 5-minute candle closes above $40.90 on volume above 1.5 times its 20-bar average, before 11:00 ET” can be checked on every bar, tested on past data and followed the same way every time.",
+  "t": "“Compra cuando rompa con fuerza” significa algo para ti y nada para un computador. “Compra cuando una vela de 5 minutos cierre por encima de US$40,90 con un volumen superior a 1,5 veces su promedio de 20 velas, antes de las 11:00, hora de Nueva York” se puede verificar en cada vela, probar con datos pasados y seguir igual todas las veces."
+ },
+ "c415f4aa3e28": {
+  "en": "Teaching examples, not recommendations. Every setup needs a backtest with costs and a paper-trading run first: <a href=\"#l-backtest\">Backtest before you trust</a>.",
+  "t": "Ejemplos didácticos, no recomendaciones. Cada configuración necesita primero un backtest con costos y una prueba en papel: <a href=\"#l-backtest\">Haz un backtest antes de confiar</a>."
+ },
+ "c6d8d264bd7a": {
+  "en": "Stop orders resting at the broker, so protection works even if your bot is offline.",
+  "t": "Órdenes stop puestas en el bróker, para que la protección funcione aunque tu bot esté desconectado."
+ },
+ "c9b5a4729a27": {
+  "en": "High and low from 9:30 to 9:45 ET",
+  "t": "Máximo y mínimo de 9:30 a 9:45, hora de Nueva York"
+ },
  "cdd7bb2816b7": {
   "en": "Setup",
   "t": "Configuración"
+ },
+ "cf4c27a55d2d": {
+  "en": "<span class=\"stat-l\">Timeframe</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>",
+  "t": "<span class=\"stat-l\">Marco temporal</span><span class=\"stat-v\" style=\"font-size:22px\">{0}</span>"
+ },
+ "d13f5529db13": {
+  "en": "Buy a fixed dollar amount on the same day each month",
+  "t": "Compra un monto fijo en dólares el mismo día cada mes"
+ },
+ "d41e105db92c": {
+  "en": "Turn on every guardrail",
+  "t": "Activar todas las barreras"
+ },
+ "d58c924e2946": {
+  "en": "<b>Outages.</b> Your internet, the broker or the AI service can drop while you hold a position.",
+  "t": "<b>Caídas del servicio.</b> Tu internet, el bróker o el servicio de IA se pueden caer mientras tienes una posición abierta."
  },
  "d8b7c55f1d86": {
   "en": "Blending styles",
   "t": "Combinar estilos"
  },
+ "d9d5aa2b4f1f": {
+  "en": "A TradingView alert plus a webhook can trigger your own order code or an agent that asks first.",
+  "t": "Una alerta de TradingView más un webhook pueden disparar tu propio código de órdenes o un agente que pregunta primero."
+ },
+ "dab98d2a8542": {
+  "en": "Plan for bugs, outages, slippage and regime change before they happen.",
+  "t": "Planea para los errores, las caídas del servicio, el deslizamiento y el cambio de régimen antes de que pasen."
+ },
+ "dbaffcf71cbb": {
+  "en": "None; rebalance once a year",
+  "t": "Ninguna; rebalancea una vez al año"
+ },
+ "dc7be9e36dee": {
+  "en": "<b>Regime change.</b> A strategy that worked in a calm trend can stop working in a choppy or crashing market, and the bot keeps trading it.",
+  "t": "<b>Cambio de régimen.</b> Una estrategia que funcionó en una tendencia tranquila puede dejar de funcionar en un mercado agitado o en desplome, y el bot la sigue operando."
+ },
+ "de70fc993201": {
+  "en": "Brokers already automate it",
+  "t": "Los brókers ya lo automatizan"
+ },
+ "dfd6e7086066": {
+  "en": "A bot follows its rules perfectly, including broken ones, so guardrails matter more than the strategy.",
+  "t": "Un bot sigue sus reglas a la perfección, incluidas las que están dañadas, así que las barreras importan más que la estrategia."
+ },
+ "e05a11f3a41a": {
+  "en": "<span class=\"stat-l\">Max drawdown</span><span class=\"stat-v dn\">{0}</span>",
+  "t": "<span class=\"stat-l\">Caída máxima</span><span class=\"stat-v dn\">{0}</span>"
+ },
+ "e131b08f9bef": {
+  "en": "Slow, end-of-day setups are the easiest to automate and to check. Fast intraday setups need clean data and realistic slippage. Whatever you pick, <a href=\"#l-backtest\">backtest it with costs</a>, paper trade it, then start tiny.",
+  "t": "Las configuraciones lentas, de fin de día, son las más fáciles de automatizar y de revisar. Las intradía rápidas necesitan datos limpios y un deslizamiento realista. Escojas la que escojas, <a href=\"#l-backtest\">pruébala con costos</a>, opérala en papel y luego empieza diminuto."
+ },
  "e24e824b6811": {
   "en": "Assigned",
   "t": "Asignado"
+ },
+ "e4c13c8a6e44": {
+  "en": "<b>Discipline.</b> Every signal gets the same rules, the same size and the same stop.",
+  "t": "<b>Disciplina.</b> Cada señal recibe las mismas reglas, el mismo tamaño y el mismo stop."
+ },
+ "e52b8b4b39bc": {
+  "en": "<b>Over-trading.</b> Cheap signals turn into dozens of small losses and fees.",
+  "t": "<b>Exceso de operaciones.</b> Las señales baratas se convierten en docenas de pequeñas pérdidas y comisiones."
  },
  "e622d6d01b83": {
   "en": "The wheel",
@@ -83,8 +583,28 @@
   "en": "Robinhood Support: Agentic Trading overview",
   "t": "Soporte de Robinhood: resumen de Agentic Trading (en inglés)"
  },
+ "ee007b5a1b29": {
+  "en": "One of the easiest intraday setups to automate: every rule is a time, a price or a volume number. Backtest it on the tickers you trade before you trust it.",
+  "t": "Una de las configuraciones intradía más fáciles de automatizar: cada regla es una hora, un precio o un número de volumen. Haz un backtest en los tickers que operas antes de confiar en ella."
+ },
+ "ee982c0cedf9": {
+  "en": "Buy when a 5-minute candle closes above $40.90 on volume above 1.5 times the 20-bar average",
+  "t": "Comprar cuando una vela de 5 minutos cierre por encima de US$40,90 con un volumen superior a 1,5 veces el promedio de 20 velas"
+ },
+ "f00c03b19307": {
+  "en": "Run every bot on paper first, then at tiny size. Scale up only after its live results match its backtest for a few months.",
+  "t": "Corre cada bot primero en papel, luego con un tamaño diminuto. Súbelo solo cuando sus resultados en vivo coincidan con su backtest durante unos meses."
+ },
+ "f5f5583ecc3e": {
+  "en": "opening range",
+  "t": "rango de apertura"
+ },
  "f83b6fe3aebf": {
   "en": "Exit",
   "t": "Salida"
+ },
+ "fb5b206be88e": {
+  "en": "Daily, end-of-day setups such as RSI(2) and DCA are the easiest to automate.",
+  "t": "Las configuraciones diarias, de fin de día, como el RSI(2) y el promedio de costo, son las más fáciles de automatizar."
  }
 }
