@@ -1,5 +1,5 @@
 {
-  "_about": "Languages of FiredBunny besides English (docs/i18n/README.md). 'paused' languages are never built. 'live': false keeps a language out of search (noindex, no sitemap, no hreflang) and its menu entry visible only in browsers that opened ?preview=languages. pages: the address of each named page under the prefix; sections: the folder of each kind of page. countries: locale and currency per country; tz: time zones that pick the country on a first visit; scale: rough local money per US dollar, used only to size calculator defaults (not a live rate).",
+  "_about": "Languages of FiredBunny besides English (docs/i18n/README.md). 'paused' languages are never built. 'live': false keeps a language out of search (noindex, no sitemap, no hreflang) and its menu entry visible only in browsers that opened ?preview=languages. pages: the address of each named page under the prefix; sections: the folder of each kind of page. beta: true shows a notice on every page of the language that it is a beta (AI-assisted translation; the help chat and lesson audio still in English) with a link to the English page (betaNote, betaLink); English pages offer a live language once, in its own words, to browsers set to it (hint, hintGo, hintClose). countries: locale and currency per country; tz: time zones that pick the country on a first visit; scale: rough local money per US dollar, used only to size calculator defaults (not a live rate).",
   "es": {
     "name": "Español",
     "htmlLang": "es",
@@ -58,7 +58,7 @@
       "terms": "terminos",
       "contact": "contacto"
     },
-    "live": false,
+    "live": true,
     "and": "y",
     "countriesLater": {
       "MX": {
@@ -82,7 +82,13 @@
         "scale": 20
       }
     },
-    "_why": "Colombia first (owner, 28 Nov 2026): Colombian Spanish, pesos and Colombian rules. Mexico (countriesLater) joins later and turns on the country picker; hreflang then becomes es-419."
+    "_why": "Colombia first (owner, 28 Nov 2026): Colombian Spanish, pesos and Colombian rules. Mexico (countriesLater) joins later and turns on the country picker; hreflang then becomes es-419.",
+    "beta": true,
+    "betaNote": "Versión beta en español, traducida con ayuda de IA. El chat de ayuda y el audio de las lecciones siguen en inglés.",
+    "betaLink": "Ver esta página en inglés",
+    "hint": "Esta página también está en español (beta).",
+    "hintGo": "Ver en español",
+    "hintClose": "Cerrar"
   },
   "pt": {
     "name": "Português",

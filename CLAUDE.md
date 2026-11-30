@@ -194,6 +194,16 @@ Every page has a permanent address (`/lessons/wheel-strategy/`) and a pre-built 
 - Test with `python3 tools/build.py --no-prerender && python3 tools/planstest.py` (stand-in Supabase, including
   "table missing").
 
+## Other languages (see docs/i18n/README.md)
+
+- Colombian Spanish is live as a beta under `/es/` (`tools/i18n/langs.json`). Translations are in
+  `tools/i18n/es/strings/*.json`, keyed by the English text: when English text changes, its Spanish entry no longer
+  applies and that text shows in English on the Spanish page until it is translated again (`node tools/i18n/make.js todo
+  es <file> --seen`, then `add`). Never change an address in `tools/i18n/es/frozen.json`; freeze new ones in the same change.
+- The Spanish pages say they are a beta with the help chat and lesson audio still in English; keep that note true. The
+  Spanish legal pages say the English version prevails, and both editorial standards pages say the Spanish was translated
+  with AI tools.
+
 ## Things to keep in mind
 
 - The deploy needs two GitHub repository secrets, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`, which only the

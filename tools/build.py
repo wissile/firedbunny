@@ -28,7 +28,7 @@ if LANG and not L:
     sys.exit(f'unknown or paused language: {LANG}')
 # every build knows the languages (the language menu, links to the same page in another language)
 LANGS_JS = '/* languages */\n(function () { const SML = (window.SML = window.SML || {}); SML.LANGS = ' + json.dumps(
-    {k: {'name': v['name'], 'prefix': v['prefix'], 'htmlLang': v['htmlLang'], 'hreflang': v['hreflang'], 'live': bool(v.get('live'))} for k, v in ACTIVE.items()},
+    {k: {'name': v['name'], 'prefix': v['prefix'], 'htmlLang': v['htmlLang'], 'hreflang': v['hreflang'], 'live': bool(v.get('live')), **{f: v[f] for f in ('beta', 'betaNote', 'betaLink', 'hint', 'hintGo', 'hintClose') if f in v}} for k, v in ACTIVE.items()},
     ensure_ascii=False, separators=(',', ':')) + '; })();\n'
 read = lambda f: open(os.path.join(SRC, f), encoding='utf-8').read()
 if '--no-mods' in sys.argv:

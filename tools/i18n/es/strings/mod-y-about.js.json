@@ -319,6 +319,10 @@
   "en": "<b>Facts</b>, like a contribution limit, a formula or a rule, come with their source.",
   "t": "<b>Los hechos</b>, como un límite de aportes, una fórmula o una regla, vienen con su fuente."
  },
+ "a05f21b992e7": {
+  "en": "Lessons, examples and calculator guides are <b>drafted with AI tools</b> and <b>checked against the primary sources cited on each page</b>. The numbers in worked examples are recalculated, not copied. The Spanish version (a beta) is translated from English with AI tools.",
+  "t": "Las lecciones, los ejemplos y las guías de las calculadoras se <b>redactan con herramientas de IA</b> y se <b>verifican con las fuentes primarias citadas en cada página</b>. Los números de los ejemplos resueltos se recalculan, no se copian. La versión en español (una beta) se tradujo del inglés con herramientas de IA."
+ },
  "a107e646f10b": {
   "en": "Tax limits, rates and rules change every year. If a number looks off or a lesson is out of date, I would rather fix it today than have you act on it.",
   "t": "Los límites, las tasas y las reglas tributarias cambian cada año. Si un número se ve raro o una lección está desactualizada, prefiero arreglarlo hoy a que actúes con base en eso."

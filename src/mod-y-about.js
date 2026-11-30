@@ -425,7 +425,7 @@
         <p><b>FiredBunny is a pen name.</b> It is the name the person who writes and runs this site publishes under. The site is published by <b>FluidWeb LLC</b>, the company responsible for it (see the <a href="#terms">terms</a> and the <a href="#privacy">privacy policy</a>). The story behind the site is on the <a href="#about">About page</a>.</p>
         <p>FiredBunny does not claim professional credentials, and no page claims to have been reviewed by a licensed financial adviser, CPA or attorney.</p>`)}
       ${sec('02', 'How pages are made', 'AI-assisted drafting, checked against sources.', 'ed-how', `
-        <p>Lessons, examples and calculator guides are <b>drafted with AI tools</b> and <b>checked against the primary sources cited on each page</b>. The numbers in worked examples are recalculated, not copied.</p>
+        <p>Lessons, examples and calculator guides are <b>drafted with AI tools</b> and <b>checked against the primary sources cited on each page</b>. The numbers in worked examples are recalculated, not copied. The Spanish version (a beta) is translated from English with AI tools.</p>
         <p>Where a calculator has a <b>How this calculator works</b> section, its formulas, assumptions and example were checked against the calculator’s own code, so what the page says is what the tool does.</p>
         <p>Not every lesson lists its sources yet. Lessons that are pure arithmetic show the formula so you can check it yourself, and sources are being added to the rest.</p>`)}
       ${sec('03', 'Sources and dates', 'Official and original sources first.', 'ed-src', `

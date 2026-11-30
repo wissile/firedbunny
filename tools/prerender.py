@@ -164,9 +164,9 @@ p{margin-top:22px;font-size:30px;line-height:1.35;color:#c4cad5;max-width:980px;
 .foot{margin-top:auto;display:flex;justify-content:space-between;font:600 20px/1 'Mono',monospace;color:#8b95a8;letter-spacing:.06em}
 .foot i{font-style:normal;color:#e8edf5}
 </style></head><body><div class="c"><div class="brand"><img src="/favicon.svg" alt=""><span>Fired<b>Bunny</b></span></div>
-<div class="kind" id="k"></div><h1 id="t"></h1><p id="s"></p><div class="foot"><span><i>firedbunny.com</i></span><span>Free lessons and tools</span></div></div></body></html>"""
+<div class="kind" id="k"></div><h1 id="t"></h1><p id="s"></p><div class="foot"><span><i>firedbunny.com</i></span><span id="g">Free lessons and tools</span></div></div></body></html>"""
 FILL_JS = """(c) => { const t = document.getElementById('t'); document.getElementById('k').textContent = c.kind;
-  t.textContent = c.title; document.getElementById('s').textContent = c.sub || '';
+  t.textContent = c.title; document.getElementById('s').textContent = c.sub || ''; if (c.tag) document.getElementById('g').textContent = c.tag;
   for (let fs = 112; fs >= 64; fs -= 4) { t.style.fontSize = fs + 'px'; if (t.scrollHeight <= fs * 0.92 * 2 + 6 && t.scrollWidth <= 1000) break; }
   return document.fonts.ready.then(() => true); }"""
 

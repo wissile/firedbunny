@@ -37,6 +37,18 @@ Install the parser once: `cd tools/i18n && npm ci`.
   `make.js build` writes the translated copy, and build.py runs again with `FB_LANG` into `dist/<prefix>/`
   (`app-<lang>.<hash>.js`, its own 404 page, its pre-built pages). `FB_LANGS=es,pt` limits the languages,
   `FB_LANGS=none` skips them, `FB_PSEUDO=1` fills untranslated text with pseudo-text (testing).
+- Spanish (Colombia) is live as a beta since Nov 30 2026 (`live: true`, `beta: true`): its pages are indexed, listed in
+  `/es/sitemap.xml` (named in robots.txt, read by `tools/seo_check.py`, announced to IndexNow by the deploy) and joined to
+  the English pages by hreflang. Every Spanish page shows a slim note under the header (`langNote` in `src/pages.js`,
+  words in `langs.json`: `betaNote`, `betaLink`) saying it is a beta translated with AI, that the help chat and lesson
+  audio are still in English, with a link to the English page. English pages offer the Spanish page once to browsers whose
+  first language is Spanish (`hint`, `hintGo`, `hintClose`; dismissed for good with its ✕, `fb-lang-hint`). Remove
+  `beta` when the chat and audio are in Spanish. The deploy installs the parser with `npm ci --prefix tools/i18n`.
+- Spanish addresses are frozen in `tools/i18n/es/frozen.json`: never change one. A new page gets an automatic address and
+  the build lists it ("freeze them in tools/i18n/es/frozen.json"): add it there in the same change.
+- Words built in code from pieces ("FIRE" + " lessons") can't be translated: write whole phrases (`TRACK_WORDS` in
+  `src/seo.js`), or pass one-word labels through `SML.tr`. Property names that look like code (`tools:`, `kind:`; see
+  `CODE_KEYS` in `tools/i18n/segments.js`) are never extracted: bracket the key (`['tools']: ...`).
 - Until a language is `live`: every page is noindex, it has no sitemap, lastmod record, preview images or hreflang, and
   the footer language menu shows only in a browser that opened `?preview=languages`.
 - Addresses: `/es/lecciones/<slug>/` etc., made from the translated titles (accents removed). They are frozen into

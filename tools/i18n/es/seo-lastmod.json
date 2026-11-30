@@ -1,0 +1,952 @@
+{
+"/es/": {
+"d": "2026-11-30",
+"h": "1933d7f9577f61a2",
+"p": "2026-11-30"
+},
+"/es/acerca-de/": {
+"d": "2026-11-30",
+"h": "9fb37cff403b978e",
+"p": "2026-11-30"
+},
+"/es/apoyo/": {
+"d": "2026-11-30",
+"h": "ec807a14abce6940",
+"p": "2026-11-30"
+},
+"/es/apps/": {
+"d": "2026-11-30",
+"h": "b76ba93caeb371ce",
+"p": "2026-11-30"
+},
+"/es/calendario/": {
+"d": "2026-11-30",
+"h": "82f1937e2b1ba39b",
+"p": "2026-11-30"
+},
+"/es/contacto/": {
+"d": "2026-11-30",
+"h": "c5d7d3856be0563d",
+"p": "2026-11-30"
+},
+"/es/cursos/": {
+"d": "2026-11-30",
+"h": "f430de825f5b5b96",
+"p": "2026-11-30"
+},
+"/es/cursos/bases-del-dinero/": {
+"d": "2026-11-30",
+"h": "8d332d40184ebdf6",
+"p": "2026-11-30"
+},
+"/es/cursos/bases-del-mercado/": {
+"d": "2026-11-30",
+"h": "103bd291f29da66c",
+"p": "2026-11-30"
+},
+"/es/cursos/cripto-y-blockchain/": {
+"d": "2026-11-30",
+"h": "03923c7c3373c451",
+"p": "2026-11-30"
+},
+"/es/cursos/datos-economicos-y-el-calendario/": {
+"d": "2026-11-30",
+"h": "5b507b8b8f963046",
+"p": "2026-11-30"
+},
+"/es/cursos/deudas-y-credito/": {
+"d": "2026-11-30",
+"h": "07a8690050ed2462",
+"p": "2026-11-30"
+},
+"/es/cursos/donde-vas-a-vivir/": {
+"d": "2026-11-30",
+"h": "478b1a48795905f9",
+"p": "2026-11-30"
+},
+"/es/cursos/ejecucion-y-habitos/": {
+"d": "2026-11-30",
+"h": "c377bec3411dfc23",
+"p": "2026-11-30"
+},
+"/es/cursos/estilos-de-trading/": {
+"d": "2026-11-30",
+"h": "73fb6a9380b33812",
+"p": "2026-11-30"
+},
+"/es/cursos/fundamentales-de-una-empresa/": {
+"d": "2026-11-30",
+"h": "281672e40cf707b0",
+"p": "2026-11-30"
+},
+"/es/cursos/indicadores/": {
+"d": "2026-11-30",
+"h": "c706bf40fda8e5c3",
+"p": "2026-11-30"
+},
+"/es/cursos/invertir-por-decadas/": {
+"d": "2026-11-30",
+"h": "27b4ce51e840127b",
+"p": "2026-11-30"
+},
+"/es/cursos/la-fed-y-las-tasas-de-interes/": {
+"d": "2026-11-30",
+"h": "a9b5719050742f11",
+"p": "2026-11-30"
+},
+"/es/cursos/lee-una-empresa-real/": {
+"d": "2026-11-30",
+"h": "6054e33b7f92564f",
+"p": "2026-11-30"
+},
+"/es/cursos/leer-graficos/": {
+"d": "2026-11-30",
+"h": "6399d5afca4b4000",
+"p": "2026-11-30"
+},
+"/es/cursos/opciones-y-la-rueda/": {
+"d": "2026-11-30",
+"h": "8838a865cfc8b70a",
+"p": "2026-11-30"
+},
+"/es/cursos/petroleo-metales-y-geopolitica/": {
+"d": "2026-11-30",
+"h": "4f369e6115eb3057",
+"p": "2026-11-30"
+},
+"/es/cursos/pon-a-prueba-tu-plan/": {
+"d": "2026-11-30",
+"h": "95bba093a741261c",
+"p": "2026-11-30"
+},
+"/es/cursos/protege-lo-que-construyes/": {
+"d": "2026-11-30",
+"h": "3a3c0bcbe0200a76",
+"p": "2026-11-30"
+},
+"/es/cursos/riesgo-y-tamano-de-posicion/": {
+"d": "2026-11-30",
+"h": "97b2212055b56fc6",
+"p": "2026-11-30"
+},
+"/es/cursos/trading-con-ia/": {
+"d": "2026-11-30",
+"h": "8f246952dbd31092",
+"p": "2026-11-30"
+},
+"/es/cursos/tu-numero-fire/": {
+"d": "2026-11-30",
+"h": "6f1a7f2c8543e4af",
+"p": "2026-11-30"
+},
+"/es/cursos/vivienda-y-finca-raiz/": {
+"d": "2026-11-30",
+"h": "8aa66d27104ce790",
+"p": "2026-11-30"
+},
+"/es/evaluacion-del-inversionista/": {
+"d": "2026-11-30",
+"h": "a3af5dd69c00375d",
+"p": "2026-11-30"
+},
+"/es/glosario/": {
+"d": "2026-11-30",
+"h": "28e00bf54c2569b9",
+"p": "2026-11-30"
+},
+"/es/herramientas/": {
+"d": "2026-11-30",
+"h": "e71b1cae53cb2c65",
+"p": "2026-11-30"
+},
+"/es/herramientas/anos-hasta-la-libertad/": {
+"d": "2026-11-30",
+"h": "985ce59936d73de4",
+"p": "2026-11-30"
+},
+"/es/herramientas/apalancamiento-y-liquidacion-en-cripto/": {
+"d": "2026-11-30",
+"h": "beea46e3de661763",
+"p": "2026-11-30"
+},
+"/es/herramientas/arrendar-o-comprar/": {
+"d": "2026-11-30",
+"h": "01acf77734fcd99f",
+"p": "2026-11-30"
+},
+"/es/herramientas/call-cubierta/": {
+"d": "2026-11-30",
+"h": "d4b26801e9ddf4e4",
+"p": "2026-11-30"
+},
+"/es/herramientas/carro-de-contado-o-a-credito/": {
+"d": "2026-11-30",
+"h": "dff89dd35bfc26ab",
+"p": "2026-11-30"
+},
+"/es/herramientas/consulta-de-resultados/": {
+"d": "2026-11-30",
+"h": "0712daa2bfa539e3",
+"p": "2026-11-30"
+},
+"/es/herramientas/costo-de-los-cobros-en-el-exterior/": {
+"d": "2026-11-30",
+"h": "fc63a94250d53459",
+"p": "2026-11-30"
+},
+"/es/herramientas/costo-de-vida-por-lugar/": {
+"d": "2026-11-30",
+"h": "a1b8d1422d805261",
+"p": "2026-11-30"
+},
+"/es/herramientas/credito-de-vivienda/": {
+"d": "2026-11-30",
+"h": "48db23cab1a8ba12",
+"p": "2026-11-30"
+},
+"/es/herramientas/explorador-de-estados-reales/": {
+"d": "2026-11-30",
+"h": "40ed56e1df0b45e7",
+"p": "2026-11-30"
+},
+"/es/herramientas/ganancia-de-una-opcion/": {
+"d": "2026-11-30",
+"h": "539b62786668b4ab",
+"p": "2026-11-30"
+},
+"/es/herramientas/ganancia-real-de-airbnb/": {
+"d": "2026-11-30",
+"h": "e023cefd046187a8",
+"p": "2026-11-30"
+},
+"/es/herramientas/ingresos-de-la-rueda/": {
+"d": "2026-11-30",
+"h": "f9e483fa8a588819",
+"p": "2026-11-30"
+},
+"/es/herramientas/interes-compuesto/": {
+"d": "2026-11-30",
+"h": "ddc0048a6cf45cd8",
+"p": "2026-11-30"
+},
+"/es/herramientas/la-inflacion-y-tu-dinero/": {
+"d": "2026-11-30",
+"h": "a63f594e3afafbf5",
+"p": "2026-11-30"
+},
+"/es/herramientas/lo-que-de-verdad-cuestan-los-habitos/": {
+"d": "2026-11-30",
+"h": "6ab2f9fb300697e0",
+"p": "2026-11-30"
+},
+"/es/herramientas/los-resultados-y-el-precio-de-la-accion/": {
+"d": "2026-11-30",
+"h": "c808955adb828611",
+"p": "2026-11-30"
+},
+"/es/herramientas/margen-de-seguridad/": {
+"d": "2026-11-30",
+"h": "a7946ab111d72837",
+"p": "2026-11-30"
+},
+"/es/herramientas/movimiento-en-dias-de-datos/": {
+"d": "2026-11-30",
+"h": "8551d8e5dceb1d72",
+"p": "2026-11-30"
+},
+"/es/herramientas/movimiento-esperado/": {
+"d": "2026-11-30",
+"h": "e94a2fa5fa7bb29f",
+"p": "2026-11-30"
+},
+"/es/herramientas/numero-fire/": {
+"d": "2026-11-30",
+"h": "e2956ff57ba1e871",
+"p": "2026-11-30"
+},
+"/es/herramientas/oro-plata-y-cobre/": {
+"d": "2026-11-30",
+"h": "b9d74e2e50eb5505",
+"p": "2026-11-30"
+},
+"/es/herramientas/plan-para-pagar-deudas/": {
+"d": "2026-11-30",
+"h": "50bdcb72ea6bdd24",
+"p": "2026-11-30"
+},
+"/es/herramientas/presupuesto-mensual/": {
+"d": "2026-11-30",
+"h": "878382c082d5989b",
+"p": "2026-11-30"
+},
+"/es/herramientas/put-garantizada-con-efectivo/": {
+"d": "2026-11-30",
+"h": "4474455a55e91437",
+"p": "2026-11-30"
+},
+"/es/herramientas/que-estilo-te-va/": {
+"d": "2026-11-30",
+"h": "b0dbc951e977fe9b",
+"p": "2026-11-30"
+},
+"/es/herramientas/recuperacion-de-una-caida/": {
+"d": "2026-11-30",
+"h": "9bcdc93d92908b46",
+"p": "2026-11-30"
+},
+"/es/herramientas/renovacion-de-opciones/": {
+"d": "2026-11-30",
+"h": "2ef16bd2aed5eef4",
+"p": "2026-11-30"
+},
+"/es/herramientas/reproductor-de-llamadas-de-resultados/": {
+"d": "2026-11-30",
+"h": "516103181f4c1edb",
+"p": "2026-11-30"
+},
+"/es/herramientas/revision-de-cinco-numeros/": {
+"d": "2026-11-30",
+"h": "8c4319125a059a7f",
+"p": "2026-11-30"
+},
+"/es/herramientas/riesgo-de-asignacion-anticipada/": {
+"d": "2026-11-30",
+"h": "b59fe24c3b3a9ed0",
+"p": "2026-11-30"
+},
+"/es/herramientas/simulador-de-la-rueda/": {
+"d": "2026-11-30",
+"h": "d1ed76c7d32fe2bc",
+"p": "2026-11-30"
+},
+"/es/herramientas/simulador-de-tasa-de-acierto-y-r/": {
+"d": "2026-11-30",
+"h": "d13edd14af1015ab",
+"p": "2026-11-30"
+},
+"/es/herramientas/tamano-de-posicion/": {
+"d": "2026-11-30",
+"h": "a889f47dbf02e9a5",
+"p": "2026-11-30"
+},
+"/es/herramientas/tasa-de-retiro-segura/": {
+"d": "2026-11-30",
+"h": "69bd3355c7ca00ce",
+"p": "2026-11-30"
+},
+"/es/herramientas/tasas-y-valor-de-las-acciones/": {
+"d": "2026-11-30",
+"h": "be2b4b2fd5ec3a03",
+"p": "2026-11-30"
+},
+"/es/hojas-de-calculo/": {
+"d": "2026-11-30",
+"h": "585bc28d2d06e6c1",
+"p": "2026-11-30"
+},
+"/es/indicador-tradingview/": {
+"d": "2026-11-30",
+"h": "d3ac952dd2edb428",
+"p": "2026-11-30"
+},
+"/es/lecciones/": {
+"d": "2026-11-30",
+"h": "ad7ae0bfe3731bc7",
+"p": "2026-11-30"
+},
+"/es/lecciones/2-min-frente-a-15-min/": {
+"d": "2026-11-30",
+"h": "98de736d9e00749c",
+"p": "2026-11-30"
+},
+"/es/lecciones/acciones-bonos-y-tu-edad/": {
+"d": "2026-11-30",
+"h": "6314003d6055bff0",
+"p": "2026-11-30"
+},
+"/es/lecciones/airbnb-ingresos-brutos-frente-a-ingresos-reales/": {
+"d": "2026-11-30",
+"h": "85aa2195b8170f49",
+"p": "2026-11-30"
+},
+"/es/lecciones/arma-un-presupuesto-mensual/": {
+"d": "2026-11-30",
+"h": "4e972518d4d32a77",
+"p": "2026-11-30"
+},
+"/es/lecciones/arrendar-o-comprar/": {
+"d": "2026-11-30",
+"h": "02cc5e5a5b0c8013",
+"p": "2026-11-30"
+},
+"/es/lecciones/asignacion-y-ejercicio-anticipado/": {
+"d": "2026-11-30",
+"h": "70a480c83f3d239b",
+"p": "2026-11-30"
+},
+"/es/lecciones/beneficios-y-riesgos-de-los-bots-de-trading/": {
+"d": "2026-11-30",
+"h": "29ab85a5f26747f6",
+"p": "2026-11-30"
+},
+"/es/lecciones/billeteras-claves-exchanges-y-etf/": {
+"d": "2026-11-30",
+"h": "7d9212185f793829",
+"p": "2026-11-30"
+},
+"/es/lecciones/bitcoin-ethereum-stablecoins-y-altcoins/": {
+"d": "2026-11-30",
+"h": "9138620bbc9a9e6e",
+"p": "2026-11-30"
+},
+"/es/lecciones/bonos-y-tasas-de-interes/": {
+"d": "2026-11-30",
+"h": "8a95b16bf0913d6b",
+"p": "2026-11-30"
+},
+"/es/lecciones/calls-y-puts/": {
+"d": "2026-11-30",
+"h": "89450b585e4ddd98",
+"p": "2026-11-30"
+},
+"/es/lecciones/carro-pagar-en-efectivo-o-tomar-el-prestamo/": {
+"d": "2026-11-30",
+"h": "aa10fed9f8bf8ed2",
+"p": "2026-11-30"
+},
+"/es/lecciones/cinco-numeros-para-revisar/": {
+"d": "2026-11-30",
+"h": "9b3a2d2bb738d541",
+"p": "2026-11-30"
+},
+"/es/lecciones/claves-privacidad-y-las-reglas/": {
+"d": "2026-11-30",
+"h": "1e5fedd5923fdbc0",
+"p": "2026-11-30"
+},
+"/es/lecciones/coast-fire-y-barista-fire/": {
+"d": "2026-11-30",
+"h": "acf3f0dcccdec796",
+"p": "2026-11-30"
+},
+"/es/lecciones/cobre-y-metales-industriales/": {
+"d": "2026-11-30",
+"h": "4383459ae4ff9616",
+"p": "2026-11-30"
+},
+"/es/lecciones/combinar-estilos/": {
+"d": "2026-11-30",
+"h": "4b4328a0447e70ed",
+"p": "2026-11-30"
+},
+"/es/lecciones/como-funciona-la-reserva-federal/": {
+"d": "2026-11-30",
+"h": "31519764f0b5d119",
+"p": "2026-11-30"
+},
+"/es/lecciones/como-funciona-una-blockchain/": {
+"d": "2026-11-30",
+"h": "ede6202d55c6a543",
+"p": "2026-11-30"
+},
+"/es/lecciones/como-los-resultados-mueven-el-precio-de-la-accion/": {
+"d": "2026-11-30",
+"h": "c35128fdc727f4b6",
+"p": "2026-11-30"
+},
+"/es/lecciones/como-mueve-la-economia-a-las-acciones/": {
+"d": "2026-11-30",
+"h": "089b88964fa37ba3",
+"p": "2026-11-30"
+},
+"/es/lecciones/como-operar-cripto/": {
+"d": "2026-11-30",
+"h": "b79e1d4ab81286fd",
+"p": "2026-11-30"
+},
+"/es/lecciones/configuraciones-que-vale-la-pena-automatizar/": {
+"d": "2026-11-30",
+"h": "0c58431a204011c9",
+"p": "2026-11-30"
+},
+"/es/lecciones/construye-un-indicador-de-tradingview-con-ia/": {
+"d": "2026-11-30",
+"h": "7471ef95175fee11",
+"p": "2026-11-30"
+},
+"/es/lecciones/contratos-y-moneyness/": {
+"d": "2026-11-30",
+"h": "d52514c4b98792ff",
+"p": "2026-11-30"
+},
+"/es/lecciones/covered-calls/": {
+"d": "2026-11-30",
+"h": "19318a5290744ae2",
+"p": "2026-11-30"
+},
+"/es/lecciones/day-trading-swing-rueda-y-valor/": {
+"d": "2026-11-30",
+"h": "912fe4acc90792ea",
+"p": "2026-11-30"
+},
+"/es/lecciones/delta-y-gamma/": {
+"d": "2026-11-30",
+"h": "b38bc60ec355e3e3",
+"p": "2026-11-30"
+},
+"/es/lecciones/deuda-de-tarjeta-de-credito-sal-y-no-vuelvas-a-entrar/": {
+"d": "2026-11-30",
+"h": "aa05dd7bae77f4ff",
+"p": "2026-11-30"
+},
+"/es/lecciones/diagramas-de-pago/": {
+"d": "2026-11-30",
+"h": "e1eb038528b3976e",
+"p": "2026-11-30"
+},
+"/es/lecciones/donde-rinde-mas-tu-dinero/": {
+"d": "2026-11-30",
+"h": "8ce04742139b96b1",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-balance-de-apple-linea-por-linea/": {
+"d": "2026-11-30",
+"h": "58d71e46d5d17d21",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-calendario-del-inversionista/": {
+"d": "2026-11-30",
+"h": "c78640151ff66ae1",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-ciclo-economico-los-sectores-y-las-recesiones/": {
+"d": "2026-11-30",
+"h": "98d868c5697007f2",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-dolar-y-el-dinero-global/": {
+"d": "2026-11-30",
+"h": "fbad6b3977a8ab72",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-flujo-de-caja-de-apple-a-donde-se-fue-el-dinero/": {
+"d": "2026-11-30",
+"h": "24944c5549d6e488",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-informe-de-empleo-y-las-solicitudes-de-subsidio-por/": {
+"d": "2026-11-30",
+"h": "32d5683e858c4e3a",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-poder-del-interes-compuesto/": {
+"d": "2026-11-30",
+"h": "6872de340370ab5e",
+"p": "2026-11-30"
+},
+"/es/lecciones/el-presupuesto-para-una-vida-de-viajes/": {
+"d": "2026-11-30",
+"h": "09d4cf92f7ae0ad9",
+"p": "2026-11-30"
+},
+"/es/lecciones/ema-de-13-48-y-200/": {
+"d": "2026-11-30",
+"h": "ab7e2ca8de921649",
+"p": "2026-11-30"
+},
+"/es/lecciones/encuentra-tu-gasto-real/": {
+"d": "2026-11-30",
+"h": "fa0a02898905b12e",
+"p": "2026-11-30"
+},
+"/es/lecciones/errores-con-la-ia-que-debes-evitar/": {
+"d": "2026-11-30",
+"h": "5513e09ddd499019",
+"p": "2026-11-30"
+},
+"/es/lecciones/escucha-la-llamada-de-resultados-de-apple-explicada/": {
+"d": "2026-11-30",
+"h": "1f64c7ee730241b0",
+"p": "2026-11-30"
+},
+"/es/lecciones/escucha-la-llamada-del-tercer-trimestre-de-spacex/": {
+"d": "2026-11-30",
+"h": "38a56d508613c11e",
+"p": "2026-11-30"
+},
+"/es/lecciones/estafas-que-apuntan-a-los-ahorradores/": {
+"d": "2026-11-30",
+"h": "712472cfb960ba89",
+"p": "2026-11-30"
+},
+"/es/lecciones/fondos-indexados-y-etf/": {
+"d": "2026-11-30",
+"h": "67f09107196b2692",
+"p": "2026-11-30"
+},
+"/es/lecciones/gasto-flexible-con-barandas/": {
+"d": "2026-11-30",
+"h": "8b658feabd241dd8",
+"p": "2026-11-30"
+},
+"/es/lecciones/habitos-pequenos-numeros-grandes/": {
+"d": "2026-11-30",
+"h": "0bf68addeb358f2c",
+"p": "2026-11-30"
+},
+"/es/lecciones/haz-backtesting-antes-de-confiar/": {
+"d": "2026-11-30",
+"h": "7ddfdffd5eb123c7",
+"p": "2026-11-30"
+},
+"/es/lecciones/inflacion-ipc-pce-e-ipp/": {
+"d": "2026-11-30",
+"h": "e9ebffe204af493c",
+"p": "2026-11-30"
+},
+"/es/lecciones/informes-de-resultados/": {
+"d": "2026-11-30",
+"h": "13cb3514794937fb",
+"p": "2026-11-30"
+},
+"/es/lecciones/inversion-en-valor/": {
+"d": "2026-11-30",
+"h": "4937f059bf39be99",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-escalera-de-riesgo/": {
+"d": "2026-11-30",
+"h": "85b7397cd998bcd2",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-estrategia-de-la-rueda/": {
+"d": "2026-11-30",
+"h": "31e371a8f6526ed2",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-ia-como-tu-asistente-de-investigacion/": {
+"d": "2026-11-30",
+"h": "aa0ee56b300c7df7",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-ia-como-tu-coach-de-trading/": {
+"d": "2026-11-30",
+"h": "78108e3baa60fae1",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-iv-y-los-resultados/": {
+"d": "2026-11-30",
+"h": "14d3dc0fe7785fec",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-regla-del-1-percent/": {
+"d": "2026-11-30",
+"h": "abfc96f5db2662ed",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-regla-del-4-percent-y-sus-limites/": {
+"d": "2026-11-30",
+"h": "370f30f4b9356020",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-tasa-de-ahorro-es-la-palanca/": {
+"d": "2026-11-30",
+"h": "d498dfce255ad02f",
+"p": "2026-11-30"
+},
+"/es/lecciones/la-temporada-de-resultados-y-la-economia/": {
+"d": "2026-11-30",
+"h": "8d0918167f365754",
+"p": "2026-11-30"
+},
+"/es/lecciones/las-palabras-de-los-resultados-en-lenguaje-sencillo/": {
+"d": "2026-11-30",
+"h": "25d49052cfdb533f",
+"p": "2026-11-30"
+},
+"/es/lecciones/las-perdidas-son-desiguales/": {
+"d": "2026-11-30",
+"h": "e6e2cb39f6026d51",
+"p": "2026-11-30"
+},
+"/es/lecciones/las-reglas-del-day-trading-en-2026/": {
+"d": "2026-11-30",
+"h": "b16617ac3e5fef9d",
+"p": "2026-11-30"
+},
+"/es/lecciones/lleva-la-cuenta-de-tus-gastos/": {
+"d": "2026-11-30",
+"h": "4e78fb53ef865457",
+"p": "2026-11-30"
+},
+"/es/lecciones/lleva-un-diario/": {
+"d": "2026-11-30",
+"h": "b708ba2bdc2a5b17",
+"p": "2026-11-30"
+},
+"/es/lecciones/lo-basico-de-la-hipoteca/": {
+"d": "2026-11-30",
+"h": "8896bf65f438886f",
+"p": "2026-11-30"
+},
+"/es/lecciones/lo-que-la-ia-puede-y-no-puede-hacer/": {
+"d": "2026-11-30",
+"h": "bd726ebdd1c58502",
+"p": "2026-11-30"
+},
+"/es/lecciones/los-resultados-de-apple-linea-por-linea/": {
+"d": "2026-11-30",
+"h": "0977f7df6baceeee",
+"p": "2026-11-30"
+},
+"/es/lecciones/los-tres-estados-financieros/": {
+"d": "2026-11-30",
+"h": "4a68822b17e90fbc",
+"p": "2026-11-30"
+},
+"/es/lecciones/miedo-codicia-y-tilt/": {
+"d": "2026-11-30",
+"h": "18797bb157a5d87b",
+"p": "2026-11-30"
+},
+"/es/lecciones/operar-en-dias-de-datos/": {
+"d": "2026-11-30",
+"h": "4339cae25ab434b6",
+"p": "2026-11-30"
+},
+"/es/lecciones/oro-y-plata/": {
+"d": "2026-11-30",
+"h": "eb2f5eac2ae6691e",
+"p": "2026-11-30"
+},
+"/es/lecciones/pdh-pdl-pmh-pml/": {
+"d": "2026-11-30",
+"h": "fd19d465d0f496ab",
+"p": "2026-11-30"
+},
+"/es/lecciones/petroleo-precios-opep-y-la-economia/": {
+"d": "2026-11-30",
+"h": "9e0290f146c8d31e",
+"p": "2026-11-30"
+},
+"/es/lecciones/pmi-pib-y-ventas-minoristas/": {
+"d": "2026-11-30",
+"h": "8cbd3076bd06c840",
+"p": "2026-11-30"
+},
+"/es/lecciones/psicologia-del-trading/": {
+"d": "2026-11-30",
+"h": "e50b1e5b4cec2205",
+"p": "2026-11-30"
+},
+"/es/lecciones/puts-asegurados-con-efectivo/": {
+"d": "2026-11-30",
+"h": "64a40e1f3a92d996",
+"p": "2026-11-30"
+},
+"/es/lecciones/que-acciones-operar/": {
+"d": "2026-11-30",
+"h": "af1b31ad1b347680",
+"p": "2026-11-30"
+},
+"/es/lecciones/que-es-una-accion/": {
+"d": "2026-11-30",
+"h": "11b552b7d613f736",
+"p": "2026-11-30"
+},
+"/es/lecciones/que-mueve-los-precios-de-las-cripto/": {
+"d": "2026-11-30",
+"h": "28516a902cd0b526",
+"p": "2026-11-30"
+},
+"/es/lecciones/que-significa-de-verdad-fire/": {
+"d": "2026-11-30",
+"h": "deab83ca7c1a23be",
+"p": "2026-11-30"
+},
+"/es/lecciones/renovar-opciones/": {
+"d": "2026-11-30",
+"h": "0c2884648b75dbd7",
+"p": "2026-11-30"
+},
+"/es/lecciones/riesgo-de-secuencia-de-rentabilidades/": {
+"d": "2026-11-30",
+"h": "90b29d159ab5476e",
+"p": "2026-11-30"
+},
+"/es/lecciones/rsi/": {
+"d": "2026-11-30",
+"h": "4c5c0c3a44e9017e",
+"p": "2026-11-30"
+},
+"/es/lecciones/rupturas-y-rupturas-falsas/": {
+"d": "2026-11-30",
+"h": "f7d5bfedd6e6cbed",
+"p": "2026-11-30"
+},
+"/es/lecciones/sma-frente-a-ema/": {
+"d": "2026-11-30",
+"h": "cdbfc143af68421b",
+"p": "2026-11-30"
+},
+"/es/lecciones/soporte-y-resistencia/": {
+"d": "2026-11-30",
+"h": "0206d40f74256620",
+"p": "2026-11-30"
+},
+"/es/lecciones/spacex-de-la-perdida-a-la-utilidad/": {
+"d": "2026-11-30",
+"h": "98cd40069ebb812d",
+"p": "2026-11-30"
+},
+"/es/lecciones/tamano-de-la-posicion/": {
+"d": "2026-11-30",
+"h": "7f3caf000a9a4e29",
+"p": "2026-11-30"
+},
+"/es/lecciones/tasa-de-acierto-y-r/": {
+"d": "2026-11-30",
+"h": "eade51138acfc083",
+"p": "2026-11-30"
+},
+"/es/lecciones/tasas-rendimientos-y-la-curva-de-rendimientos/": {
+"d": "2026-11-30",
+"h": "2e4cb211e8fa8449",
+"p": "2026-11-30"
+},
+"/es/lecciones/tensiones-guerras-sanciones-y-aranceles/": {
+"d": "2026-11-30",
+"h": "d0a6c4a133dfae39",
+"p": "2026-11-30"
+},
+"/es/lecciones/theta-el-desgaste-por-el-tiempo/": {
+"d": "2026-11-30",
+"h": "8f23ffaff07743be",
+"p": "2026-11-30"
+},
+"/es/lecciones/tipos-de-ordenes/": {
+"d": "2026-11-30",
+"h": "e6a13637e98b5dbf",
+"p": "2026-11-30"
+},
+"/es/lecciones/tu-numero-fire/": {
+"d": "2026-11-30",
+"h": "79e1231b348a1684",
+"p": "2026-11-30"
+},
+"/es/lecciones/un-plan-de-juego-para-el-day-trading/": {
+"d": "2026-11-30",
+"h": "6b64ee61fdc073e1",
+"p": "2026-11-30"
+},
+"/es/lecciones/una-casa-es-una-inversion/": {
+"d": "2026-11-30",
+"h": "3b1ab5a2e8c0156f",
+"p": "2026-11-30"
+},
+"/es/lecciones/usa-la-ia-para-leer-noticias-y-datos/": {
+"d": "2026-11-30",
+"h": "979a10b2d61fa968",
+"p": "2026-11-30"
+},
+"/es/lecciones/van-casa-rodante-trailer-o-casa/": {
+"d": "2026-11-30",
+"h": "f4175d62dc89cd7d",
+"p": "2026-11-30"
+},
+"/es/lecciones/velas-japonesas/": {
+"d": "2026-11-30",
+"h": "374128880f3c3d9e",
+"p": "2026-11-30"
+},
+"/es/lecciones/volatilidad-y-movimiento-esperado/": {
+"d": "2026-11-30",
+"h": "d393d109a5df67e2",
+"p": "2026-11-30"
+},
+"/es/lecciones/volumen/": {
+"d": "2026-11-30",
+"h": "071f2233eb92e9f1",
+"p": "2026-11-30"
+},
+"/es/lecciones/vwap/": {
+"d": "2026-11-30",
+"h": "9a014ebc73445bd1",
+"p": "2026-11-30"
+},
+"/es/lecciones/y-si-pon-a-prueba-el-plan/": {
+"d": "2026-11-30",
+"h": "9ca463e4cf644c6b",
+"p": "2026-11-30"
+},
+"/es/normas-editoriales/": {
+"d": "2026-11-30",
+"h": "8b3fbe1cd842972e",
+"p": "2026-11-30"
+},
+"/es/notas/": {
+"d": "2026-11-30",
+"h": "fe875e96bf77cc45",
+"p": "2026-11-30"
+},
+"/es/notas/analisis-ruptura-y-retesteo-del-maximo-del-premercado/": {
+"d": "2026-11-30",
+"h": "b96207f0196448f9",
+"p": "2026-11-30"
+},
+"/es/notas/lista-de-diciembre-para-cosechar-perdidas-fiscales/": {
+"d": "2026-11-30",
+"h": "de96b78ae4476e76",
+"p": "2026-11-30"
+},
+"/es/notas/por-que-los-primeros-cinco-minutos-son-una-trampa/": {
+"d": "2026-11-30",
+"h": "e575493de6cfd25a",
+"p": "2026-11-30"
+},
+"/es/notas/una-rutina-de-premercado-de-10-minutos/": {
+"d": "2026-11-30",
+"h": "488f1322da2b923c",
+"p": "2026-11-30"
+},
+"/es/notas/una-vuelta-completa-de-la-rueda-en-una-accion-de-us-40/": {
+"d": "2026-11-30",
+"h": "a4070e651ed3a54d",
+"p": "2026-11-30"
+},
+"/es/planes/": {
+"d": "2026-11-30",
+"h": "a9162c2ed2ae77ad",
+"p": "2026-11-30"
+},
+"/es/practica/": {
+"d": "2026-11-30",
+"h": "017ceb63129faeb4",
+"p": "2026-11-30"
+},
+"/es/privacidad/": {
+"d": "2026-11-30",
+"h": "5384f8a6d74ffaa0",
+"p": "2026-11-30"
+},
+"/es/rutas/fire/": {
+"d": "2026-11-30",
+"h": "27cf34fb8011e119",
+"p": "2026-11-30"
+},
+"/es/rutas/retiro-y-patrimonio/": {
+"d": "2026-11-30",
+"h": "727da18340401f48",
+"p": "2026-11-30"
+},
+"/es/rutas/trading/": {
+"d": "2026-11-30",
+"h": "06589ec1b867c530",
+"p": "2026-11-30"
+},
+"/es/terminos/": {
+"d": "2026-11-30",
+"h": "5ae8203e266b5baf",
+"p": "2026-11-30"
+}
+}

@@ -103,6 +103,10 @@
   "en": "Seven short parts, about 7 minutes: get your investor type, a risk profile, a starting mix, your FIRE number and a learning path. Answers stay in your browser.",
   "t": "Siete partes cortas, unos 7 minutos: recibe tu tipo de inversionista, un perfil de riesgo, una mezcla para empezar, tu número FIRE y una ruta de aprendizaje. Tus respuestas se quedan en tu navegador."
  },
+ "22f466c59e96": {
+  "en": "Free calculator",
+  "t": "Calculadora gratis"
+ },
  "22f738f15134": {
   "en": "AI trading mistakes to avoid: trusting it too much",
   "t": "Errores de trading con IA que debes evitar: confiar demasiado"
@@ -174,6 +178,10 @@
  "3b8b6914f654": {
   "en": "Five-number stock check: P/E, growth, margins and debt",
   "t": "Revisión de cinco números de una acción: P/E, crecimiento, márgenes y deuda"
+ },
+ "3bb84c6cafe5": {
+  "en": "Free lessons and tools",
+  "t": "Lecciones y herramientas gratis"
  },
  "3c2d6a2c3489": {
   "en": "Sequence of returns risk: why the order of returns matters",
@@ -291,6 +299,10 @@
   "en": "What moves crypto prices: money flows, leverage and mood",
   "t": "Qué mueve los precios de las criptomonedas: flujos de dinero, apalancamiento y ánimo"
  },
+ "70a4e33ebed8": {
+  "en": "Trading track",
+  "t": "Ruta de trading"
+ },
  "71607ba0ea29": {
   "en": "Wheel strategy simulator",
   "t": "Simulador de la estrategia de la rueda"
@@ -318,6 +330,10 @@
  "82f12641cfe9": {
   "en": "Expected move calculator for options",
   "t": "Calculadora del movimiento esperado para opciones"
+ },
+ "8417c819cb79": {
+  "en": "Retirement & Wealth lessons",
+  "t": "Lecciones de retiro y patrimonio"
  },
  "862c7ef259c2": {
   "en": "{0} 1 interactive lesson.",
@@ -399,9 +415,17 @@
   "en": "AI as a trading coach: find the leaks in your journal",
   "t": "La IA como coach de trading: encuentra las fugas en tu diario"
  },
+ "a46df86cb80e": {
+  "en": "Free financial calculators and trading tools",
+  "t": "Calculadoras financieras y herramientas de trading gratis"
+ },
  "aa72ef620501": {
   "en": "All FiredBunny lessons: trading, retirement and FIRE",
   "t": "Todas las lecciones de FiredBunny: trading, retiro y FIRE"
+ },
+ "af23c8b49765": {
+  "en": "FIRE track",
+  "t": "Ruta FIRE"
  },
  "afc74076f9ff": {
   "en": "All {0} FiredBunny courses in {1} tracks: trading, retirement and wealth, and FIRE. Open a course to see its lessons, level and reading time.",
@@ -530,6 +554,10 @@
  "c6e485aa7ccd": {
   "en": "Inflation explained: CPI, PCE and PPI",
   "t": "La inflación explicada: IPC, PCE e IPP"
+ },
+ "c8c6c08e5105": {
+  "en": "FIRE lessons",
+  "t": "Lecciones de FIRE"
  },
  "caeecb75442a": {
   "en": "The investment risk ladder: more reward, bigger and faster losses",
@@ -670,6 +698,10 @@
  "fa6088955aff": {
   "en": "Gold and silver: what moves precious metal prices",
   "t": "Oro y plata: qué mueve los precios de los metales preciosos"
+ },
+ "fb65366b2778": {
+  "en": "Trading lessons",
+  "t": "Lecciones de trading"
  },
  "fbdcfe682532": {
   "en": "Option contracts and moneyness: in, at and out of the money",
