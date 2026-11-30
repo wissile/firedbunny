@@ -1,0 +1,442 @@
+{
+ "03f32d8a435d": {
+  "en": "Every lesson, <em>on your chart</em>.",
+  "t": "Todas las lecciones, <em>en tu gráfico</em>."
+ },
+ "081d3e8e7c8c": {
+  "en": "VWAP",
+  "t": "VWAP"
+ },
+ "0aed4a60a7dd": {
+  "en": "Lost premarket low",
+  "t": "Perdió el mínimo del premercado (Lost premarket low)"
+ },
+ "0b96a0ce7ac7": {
+  "en": "Pick any of these in TradingView’s alert dialog. Each one sends the ticker and what happened.",
+  "t": "Escoge cualquiera de estas en el cuadro de alertas de TradingView (allá aparecen con su nombre en inglés). Cada una envía el ticker y lo que pasó."
+ },
+ "0bf243b42976": {
+  "en": "Medium EMA length",
+  "t": "Longitud de la EMA media"
+ },
+ "0c08cb049196": {
+  "en": "Breaks on volume",
+  "t": "Rupturas con volumen"
+ },
+ "0fa70b4a8be7": {
+  "en": "Install in two minutes",
+  "t": "Instálalo en dos minutos"
+ },
+ "13092874021e": {
+  "en": "Is it a buy and sell system?",
+  "t": "¿Es un sistema de compra y venta?"
+ },
+ "1364b5019aa4": {
+  "en": "Simulated 2-minute chart with the indicator drawn: key levels, VWAP, three EMAs, volume and signal markers",
+  "t": "Gráfico simulado de 2 minutos con el indicador dibujado: niveles clave, VWAP, tres EMA, volumen y marcas de señales"
+ },
+ "137b1b08d762": {
+  "en": "{0} at {1}. The lessons say: wait for a retest that holds before you buy.",
+  "t": "{0} a las {1}. Las lecciones dicen: espera un retesteo que aguante antes de comprar."
+ },
+ "17fb6b40ee85": {
+  "en": "PDH and PDL",
+  "t": "PDH y PDL"
+ },
+ "1b5972d7848a": {
+  "en": "Indicator settings",
+  "t": "Configuración del indicador"
+ },
+ "1da1333b0465": {
+  "en": "<span class=\"wg-title\">Alert log</span><span class=\"note\">What your alerts would have sent</span>",
+  "t": "<span class=\"wg-title\">Registro de alertas</span><span class=\"note\">Lo que habrían enviado tus alertas</span>"
+ },
+ "1eda2d207d35": {
+  "en": "On, 1.5×",
+  "t": "Activado, 1,5×"
+ },
+ "1fc5316c4ce8": {
+  "en": "No level broke on strong volume yet. Price is {0} VWAP and the ribbon is {1}.",
+  "t": "Todavía no se ha roto ningún nivel con volumen fuerte. El precio está {0} el VWAP y la cinta está {1}."
+ },
+ "2346a18ea300": {
+  "en": "Signals",
+  "t": "Señales"
+ },
+ "23712f7bc4f4": {
+  "en": "Paste and add",
+  "t": "Pega y agrega"
+ },
+ "26358edbd066": {
+  "en": "Open a stock on a 1, 2 or 5-minute chart. In chart settings turn on extended trading hours so the premarket lines can draw.",
+  "t": "Abre una acción en un gráfico de 1, 2 o 5 minutos. En la configuración del gráfico, activa el horario extendido para que se puedan dibujar las líneas del premercado."
+ },
+ "27a01d477203": {
+  "en": "Amber",
+  "t": "Ámbar"
+ },
+ "2803828380a7": {
+  "en": "Moving averages",
+  "t": "Promedios móviles"
+ },
+ "2b72ddea9176": {
+  "en": "{0}<span>FiredBunny is not affiliated with or endorsed by TradingView. TradingView is a trademark of its owner. The indicator is for education and is not financial advice.</span>",
+  "t": "{0}<span>FiredBunny no está afiliado con TradingView ni tiene su respaldo. TradingView es una marca de su dueño. El indicador es educativo y no es asesoría financiera.</span>"
+ },
+ "301b127d568b": {
+  "en": "RSI marks",
+  "t": "Marcas de RSI"
+ },
+ "33362f29d339": {
+  "en": "Color of the four level lines and their tags.",
+  "t": "Color de las cuatro líneas de nivel y sus etiquetas."
+ },
+ "346369eb42dd": {
+  "en": "<span class=\"stat-l\">RSI marks</span><span class=\"stat-v\">{0}</span>",
+  "t": "<span class=\"stat-l\">Marcas de RSI</span><span class=\"stat-v\">{0}</span>"
+ },
+ "3479ad907264": {
+  "en": "13 / 48 / 200 EMA",
+  "t": "EMA de 13 / 48 / 200"
+ },
+ "36c0154f176d": {
+  "en": "<span class=\"ip-sym\">DEMO · 2m</span><span class=\"pill acc\">SML Levels</span><span class=\"note\">simulated prices</span><span class=\"grow\"></span>",
+  "t": "<span class=\"ip-sym\">DEMO · 2m</span><span class=\"pill acc\">SML Levels</span><span class=\"note\">precios simulados</span><span class=\"grow\"></span>"
+ },
+ "39dfe054fec3": {
+  "en": "Why are the premarket lines empty?",
+  "t": "¿Por qué están vacías las líneas del premercado?"
+ },
+ "3b4516c76810": {
+  "en": "{0}<span>Fast EMA</span>",
+  "t": "{0}<span>EMA rápida</span>"
+ },
+ "3da21fba841b": {
+  "en": "Level color",
+  "t": "Color de los niveles (Level color)"
+ },
+ "3e3aa98747ec": {
+  "en": "Session VWAP",
+  "t": "VWAP de la sesión"
+ },
+ "4919febf8a26": {
+  "en": "PMH and PML",
+  "t": "PMH y PML"
+ },
+ "4ae551557cbc": {
+  "en": "Eight alerts",
+  "t": "Ocho alertas"
+ },
+ "4c9fc86a0a34": {
+  "en": "Lost VWAP",
+  "t": "Perdió el VWAP (Lost VWAP)"
+ },
+ "53d3a0243a6f": {
+  "en": "Play the day",
+  "t": "Reproducir el día"
+ },
+ "544da67d8689": {
+  "en": "Version 5, {0} lines. Free to use and change.",
+  "t": "Versión 5, {0} líneas. Gratis para usar y cambiar."
+ },
+ "55cf2846c6c9": {
+  "en": "RSI extremes",
+  "t": "Extremos del RSI"
+ },
+ "5679c4e32e1c": {
+  "en": "<time>{0}</time>{1}<span>DEMO: {2}</span>",
+  "t": "<time>{0}</time>{1}<span>DEMO: {2}</span>"
+ },
+ "5b2227f81176": {
+  "en": "Level breaks, VWAP reclaims and losses, and EMA crosses, ready to pick in the alert dialog.",
+  "t": "Rupturas de niveles, recuperaciones y pérdidas del VWAP, y cruces de EMA, listas para escoger en el cuadro de alertas."
+ },
+ "5ba07a31df23": {
+  "en": "Below",
+  "t": "Por debajo"
+ },
+ "5cd45090bcc8": {
+  "en": "<span class=\"stat-l\">Breaks up</span><span class=\"stat-v up\">{0}</span>",
+  "t": "<span class=\"stat-l\">Rupturas al alza</span><span class=\"stat-v up\">{0}</span>"
+ },
+ "5e3ea435f697": {
+  "en": "Resets every session. With extended hours on, it starts at the 4:00 ET premarket open.",
+  "t": "Se reinicia cada sesión. Con el horario extendido activado, empieza con la apertura del premercado a las 4:00, hora de Nueva York."
+ },
+ "5ee896b4f99f": {
+  "en": "Off, 14 · 70 · 30",
+  "t": "Desactivado, 14 · 70 · 30"
+ },
+ "6007c709fa41": {
+  "en": "Marks a close through a level when volume beats this multiple of the 20-bar average.",
+  "t": "Marca un cierre que atraviesa un nivel cuando el volumen supera este múltiplo del promedio de 20 velas."
+ },
+ "6370c271df2a": {
+  "en": "Above",
+  "t": "Por encima"
+ },
+ "64e883c4831b": {
+  "en": "Fast / medium / slow EMA",
+  "t": "EMA rápida / media / lenta"
+ },
+ "6af6f4dd40a6": {
+  "en": "Level breaks on volume",
+  "t": "Rupturas de niveles con volumen"
+ },
+ "6c10692719e6": {
+  "en": "Copy code",
+  "t": "Copiar código"
+ },
+ "6dae4d052f15": {
+  "en": "Slow EMA length",
+  "t": "Longitud de la EMA lenta"
+ },
+ "7073777193a9": {
+  "en": "{0}<span>Slow EMA</span>",
+  "t": "{0}<span>EMA lenta</span>"
+ },
+ "70fe5b7afe6a": {
+  "en": "Lost previous day low",
+  "t": "Perdió el mínimo del día anterior (Lost previous day low)"
+ },
+ "71305faeb706": {
+  "en": "Which chart timeframe should I use?",
+  "t": "¿Qué marco temporal del gráfico debería usar?"
+ },
+ "73c93ced6415": {
+  "en": "<span class=\"tag\" style=\"align-self:flex-start\">Alert {0}</span><span class=\"tile-t\">{1}</span>",
+  "t": "<span class=\"tag\" style=\"align-self:flex-start\">Alerta {0}</span><span class=\"tile-t\">{1}</span>"
+ },
+ "7d443bf35744": {
+  "en": "Broke premarket high",
+  "t": "Rompió el máximo del premercado (Broke premarket high)"
+ },
+ "808d7dca8a74": {
+  "en": "Default",
+  "t": "Incumplimiento"
+ },
+ "8261c159929d": {
+  "en": "No. It draws the map the lessons teach and tells you when price reaches a spot worth watching. Your plan, your confirmation checklist and your stop still decide the trade.",
+  "t": "No. Dibuja el mapa que enseñan las lecciones y te avisa cuando el precio llega a un punto que vale la pena vigilar. Tu plan, tu lista de chequeo de confirmación y tu stop siguen decidiendo la operación."
+ },
+ "87f6e7890464": {
+  "en": "Reclaimed VWAP",
+  "t": "Recuperó el VWAP (Reclaimed VWAP)"
+ },
+ "8a3afc1a4a8d": {
+  "en": "Previous day high and low from the regular session. Uses the prior day only, so the lines never repaint.",
+  "t": "Máximo y mínimo del día anterior de la sesión regular. Usa solo el día anterior, así que las líneas nunca se redibujan."
+ },
+ "8bfb02937514": {
+  "en": "Small labels at the right edge so you can read each line at a glance.",
+  "t": "Etiquetas pequeñas en el borde derecho para que leas cada línea de un vistazo."
+ },
+ "8d26604b678f": {
+  "en": "{0}<span>Medium EMA</span>",
+  "t": "{0}<span>EMA media</span>"
+ },
+ "905b00561ed5": {
+  "en": "What it draws",
+  "t": "Lo que dibuja"
+ },
+ "90e3ef85d8db": {
+  "en": "Open the Pine Editor",
+  "t": "Abre el Pine Editor"
+ },
+ "91d5f533da7f": {
+  "en": "The levels and VWAP work on any intraday timeframe. The lessons use the 15-minute chart to find levels and the 2-minute chart to time entries. On a daily chart the premarket lines and VWAP have no meaning.",
+  "t": "Los niveles y el VWAP funcionan en cualquier marco temporal intradía. Las lecciones usan el gráfico de 15 minutos para encontrar niveles y el de 2 minutos para escoger el momento de entrada. En un gráfico diario, las líneas del premercado y el VWAP no tienen sentido."
+ },
+ "940eef897246": {
+  "en": "How to install",
+  "t": "Cómo instalarlo"
+ },
+ "944bbd8eb10b": {
+  "en": "× avg",
+  "t": "× prom."
+ },
+ "953de3df0fdf": {
+  "en": "Six things from the lessons, in one indicator.",
+  "t": "Seis cosas de las lecciones, en un solo indicador."
+ },
+ "96717a16a2c6": {
+  "en": "Alerts you can set",
+  "t": "Alertas que puedes configurar"
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "Preguntas"
+ },
+ "a17e8115012f": {
+  "en": "Fast EMA length",
+  "t": "Longitud de la EMA rápida"
+ },
+ "a1a5e60c2b8e": {
+  "en": "Open a chart",
+  "t": "Abre un gráfico"
+ },
+ "a288a810e582": {
+  "en": "Pine Script source code",
+  "t": "Código fuente en Pine Script"
+ },
+ "a30e915d7c79": {
+  "en": "A green or red triangle when price closes through a level on volume above your multiple of the 20-bar average.",
+  "t": "Un triángulo verde o rojo cuando el precio cierra atravesando un nivel con un volumen por encima de tu múltiplo del promedio de 20 velas."
+ },
+ "a503612aaa5a": {
+  "en": "A free Pine Script indicator that draws what the lessons teach: the four key levels, VWAP, the 13 / 48 / 200 EMA ribbon, volume breaks and alerts. Paste it into TradingView in two minutes.",
+  "t": "Un indicador gratuito en Pine Script que dibuja lo que enseñan las lecciones: los cuatro niveles clave, el VWAP, la cinta de EMA de 13 / 48 / 200, las rupturas con volumen y las alertas. Pégalo en TradingView en dos minutos."
+ },
+ "a57d92682184": {
+  "en": "RSI 70 / 30 marks",
+  "t": "Marcas de RSI 70 / 30"
+ },
+ "a58a52a815e0": {
+  "en": "Broke the previous day high on {0}× volume",
+  "t": "Rompió el máximo del día anterior con {0}× el volumen"
+ },
+ "a779aab41672": {
+  "en": "<span class=\"stat-l\">Breaks down</span><span class=\"stat-v dn\">{0}</span>",
+  "t": "<span class=\"stat-l\">Rupturas a la baja</span><span class=\"stat-v dn\">{0}</span>"
+ },
+ "b0cf4ba5cfc4": {
+  "en": "Paste the script below, press Save, then Add to chart. The levels, VWAP and EMAs appear right away.",
+  "t": "Pega el script de abajo, presiona Save y luego Add to chart. Los niveles, el VWAP y las EMA aparecen de inmediato."
+ },
+ "b5ea6e814cb6": {
+  "en": "Break up",
+  "t": "Ruptura al alza"
+ },
+ "ba451d29cdd1": {
+  "en": "Click Pine Editor at the bottom of the chart. Start a new blank indicator and delete the sample code.",
+  "t": "Haz clic en Pine Editor en la parte de abajo del gráfico. Empieza un indicador nuevo en blanco y borra el código de ejemplo."
+ },
+ "bb03b3af163c": {
+  "en": "Fast EMA crossed above medium",
+  "t": "La EMA rápida cruzó por encima de la media (Fast EMA crossed above medium)"
+ },
+ "bed59ce43649": {
+  "en": "Turn each one on or off and change its length.",
+  "t": "Activa o desactiva cada una y cambia su longitud."
+ },
+ "c4e1d2ea4899": {
+  "en": "Everything you can change from the indicator’s settings panel.",
+  "t": "Todo lo que puedes cambiar desde el panel de configuración del indicador."
+ },
+ "c763e73cd26b": {
+  "en": "Copy the Pine Script",
+  "t": "Copiar el Pine Script"
+ },
+ "c91f1a206c23": {
+  "en": "Broke the premarket high on {0}× volume",
+  "t": "Rompió el máximo del premercado con {0}× el volumen"
+ },
+ "ca032b5844df": {
+  "en": "What it does",
+  "t": "Qué hace"
+ },
+ "ca2e729dadb4": {
+  "en": "A simulated morning with the indicator on. Flip the settings, press Play the day and watch the alert log fill.",
+  "t": "Una mañana simulada con el indicador activado. Cambia la configuración, presiona Reproducir el día y mira cómo se llena el registro de alertas."
+ },
+ "cab1259739b0": {
+  "en": "Dots when RSI crosses its overbought or oversold line.",
+  "t": "Puntos cuando el RSI cruza su línea de sobrecompra o de sobreventa."
+ },
+ "cb2828b50989": {
+  "en": "No alerts would have fired yet. Lower the strong-volume setting or move the time slider.",
+  "t": "Todavía no se habría disparado ninguna alerta. Baja el ajuste de volumen fuerte o mueve el control del tiempo."
+ },
+ "cb42369ec3f4": {
+  "en": "TradingView only shows premarket bars when extended trading hours are turned on for the chart. Turn them on in chart settings. Symbols with no premarket session, like most futures and crypto, will not show PMH or PML.",
+  "t": "TradingView solo muestra las velas del premercado cuando el horario extendido está activado en el gráfico. Actívalo en la configuración del gráfico. Los símbolos sin sesión de premercado, como la mayoría de los futuros y las cripto, no mostrarán PMH ni PML."
+ },
+ "cd34e96ff160": {
+  "en": "Name tags",
+  "t": "Etiquetas con nombre"
+ },
+ "cd6de0708bd4": {
+  "en": "The Pine Script",
+  "t": "El Pine Script"
+ },
+ "ce1c9f8ad986": {
+  "en": "Miniature of what the indicator draws",
+  "t": "Miniatura de lo que dibuja el indicador"
+ },
+ "cf9231308cdc": {
+  "en": "High and low traded before 9:30 ET. Shows only when extended trading hours are on for the chart.",
+  "t": "Máximo y mínimo negociados antes de las 9:30, hora de Nueva York. Solo aparece cuando el horario extendido está activado en el gráfico."
+ },
+ "cfa95629a693": {
+  "en": "Broke PMH, 2.4× vol",
+  "t": "Rompió el PMH, 2,4× vol."
+ },
+ "d615ebe8a1df": {
+  "en": "See it before you install it",
+  "t": "Míralo antes de instalarlo"
+ },
+ "d762062b668d": {
+  "en": "Broke previous day high",
+  "t": "Rompió el máximo del día anterior (Broke previous day high)"
+ },
+ "d81e683bfef8": {
+  "en": "Fast EMA crossed below medium",
+  "t": "La EMA rápida cruzó por debajo de la media (Fast EMA crossed below medium)"
+ },
+ "d9f39935b1c6": {
+  "en": "Optional dots when RSI crosses above 70 or below 30. A warning, never a trigger on its own.",
+  "t": "Puntos opcionales cuando el RSI cruza por encima de 70 o por debajo de 30. Una advertencia, nunca un disparador por sí sola."
+ },
+ "e0049a66519c": {
+  "en": "On",
+  "t": "Activado"
+ },
+ "e205916ec06e": {
+  "en": "The previous day high and low come from the prior finished day, so those lines never move. Premarket levels finish forming at 9:30. Signals are decided at the close of each bar, so set alerts to fire once per bar close and a mark never disappears after it fires.",
+  "t": "El máximo y el mínimo del día anterior salen del último día terminado, así que esas líneas nunca se mueven. Los niveles del premercado terminan de formarse a las 9:30. Las señales se deciden al cierre de cada vela, así que configura las alertas para que se disparen una vez por cierre de vela y una marca nunca desaparezca después de dispararse."
+ },
+ "e265f4ebe9b4": {
+  "en": "Works in any browser or the TradingView desktop app.",
+  "t": "Funciona en cualquier navegador o en la app de escritorio de TradingView."
+ },
+ "e2f188801d2b": {
+  "en": "Strong volume",
+  "t": "Volumen fuerte"
+ },
+ "e41b47e2db39": {
+  "en": "ALERT · 9:52",
+  "t": "ALERTA · 9:52"
+ },
+ "fb449f71834c": {
+  "en": "Setting",
+  "t": "Ajuste"
+ },
+ "fb5174873e1c": {
+  "en": "Click Alert, choose SML Levels as the condition, pick one of the eight alerts and set it to fire once per bar close.",
+  "t": "Haz clic en Alert, escoge SML Levels como condición, escoge una de las ocho alertas y configúrala para que se dispare una vez por cierre de vela."
+ },
+ "fb5b04b8b019": {
+  "en": "PDH and PDL from the regular session, plus the premarket high and low. Name tags sit on the right edge.",
+  "t": "El PDH y el PDL de la sesión regular, más el máximo y el mínimo del premercado. Las etiquetas con nombre van en el borde derecho."
+ },
+ "fc4b91ddd2ab": {
+  "en": "Does it repaint?",
+  "t": "¿Se redibuja?"
+ },
+ "fcad4fc9754d": {
+  "en": "The volume-weighted average price for the day, so you always know which side buyers and sellers are on.",
+  "t": "El precio promedio ponderado por volumen del día, para que siempre sepas de qué lado están los compradores y los vendedores."
+ },
+ "fd07c65cc7bf": {
+  "en": "Set your alerts",
+  "t": "Configura tus alertas"
+ },
+ "fe73d79fdc84": {
+  "en": "Quiet",
+  "t": "Tranquilo"
+ },
+ "fe8d98db9df8": {
+  "en": "Fast, medium and slow averages. Stacked in order means a clean trend; tangled means chop.",
+  "t": "Promedios rápido, medio y lento. Apilados en orden significa una tendencia limpia; enredados significa un mercado agitado."
+ }
+}

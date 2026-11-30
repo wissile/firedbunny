@@ -1,0 +1,1394 @@
+{
+ "00207dea9105": {
+  "en": "Paste into A1",
+  "t": "Pega en A1"
+ },
+ "01a94b01d8ee": {
+  "en": "Wheel Tracker beta",
+  "t": "Beta de Wheel Tracker"
+ },
+ "0395884c9fa7": {
+  "en": "This checklist is general education about US rules as of 2026, not tax advice.",
+  "t": "Esta lista es educación general sobre las reglas de EE. UU. vigentes en 2026, no asesoría tributaria."
+ },
+ "03b5d468e4a7": {
+  "en": "Try the web version",
+  "t": "Prueba la versión web"
+ },
+ "042cc6679070": {
+  "en": "Still holding at $31",
+  "t": "Todavía con las acciones a US$31"
+ },
+ "06ea52a5e7c6": {
+  "en": "A day-trade game plan",
+  "t": "Un plan de juego para el day trading"
+ },
+ "06fd33f603a2": {
+  "en": "<span class=\"tr-h\">Trade log</span>",
+  "t": "<span class=\"tr-h\">Registro de operaciones</span>"
+ },
+ "074014ac8bcc": {
+  "en": "<b>Swap, do not repurchase.</b> If you want to stay invested, buy something similar but not substantially identical for 31 days.",
+  "t": "<b>Cambia, no vuelvas a comprar.</b> Si quieres seguir invertido, compra algo parecido pero no sustancialmente idéntico durante 31 días."
+ },
+ "07977c170d9b": {
+  "en": "Edit the example",
+  "t": "Edita el ejemplo"
+ },
+ "090d4907f763": {
+  "en": "Sell a cash-secured put",
+  "t": "Vende un put asegurado con efectivo"
+ },
+ "0a97c54cda02": {
+  "en": "Selling losers before December 31 can cut this year’s tax bill. Use this checklist, and toggle positions in the example to see how gains, losses and the $3,000 limit interact.",
+  "t": "En EE. UU., vender las perdedoras antes del 31 de diciembre puede recortar los impuestos de este año. Usa esta lista y activa o desactiva posiciones en el ejemplo para ver cómo interactúan las ganancias, las pérdidas y el límite de US$3.000."
+ },
+ "0b90d02199d4": {
+  "en": "Plan contributions and see your runway in today’s dollars.",
+  "t": "Planea tus aportes y mira tu pista de despegue en dólares de hoy."
+ },
+ "0bbf5536b115": {
+  "en": "Copy for Google Sheets / Excel",
+  "t": "Copiar para Google Sheets / Excel"
+ },
+ "0e4f63df6af8": {
+  "en": "The most common day-trade setup, one candle at a time: a clean break of the premarket high, a retest that holds, and a stop that defines the risk before the trade starts.",
+  "t": "La configuración de day trading más común, una vela a la vez: una ruptura limpia del máximo del premercado, un retesteo que aguanta y un stop que define el riesgo antes de que empiece la operación."
+ },
+ "0f4b0ae5c55e": {
+  "en": "Taxable gain",
+  "t": "Ganancia gravable"
+ },
+ "10c13c0bb699": {
+  "en": "One line per scenario. If price holds above PMH, look for a long on a retest. If it loses PML, look for a short. If it stays between, do nothing.",
+  "t": "Una línea por escenario. Si el precio se mantiene por encima del PMH, busca un largo en un retesteo. Si pierde el PML, busca un corto. Si se queda en medio, no hagas nada."
+ },
+ "1121f7a7dfb7": {
+  "en": ", premarket",
+  "t": ", premercado"
+ },
+ "113f87f29bef": {
+  "en": "A cash-secured put, an assignment, two covered calls and a called-away exit: every step of the wheel with example numbers, plus what happens when the stock keeps falling.",
+  "t": "Un put asegurado con efectivo, una asignación, dos calls cubiertos y una salida por ejercicio del call: cada paso de la rueda con números de ejemplo, más lo que pasa cuando la acción sigue cayendo."
+ },
+ "11eda67f9b15": {
+  "en": "Long",
+  "t": "Largo"
+ },
+ "12e11d912304": {
+  "en": "Reminders before expiration and earnings dates",
+  "t": "Recordatorios antes de los vencimientos y las fechas de resultados"
+ },
+ "131e6da8d290": {
+  "en": "Mark the previous day high (PDH, {0}) and low (PDL, {1}). These are the prices where yesterday’s buyers and sellers gave up.",
+  "t": "Marca el máximo del día anterior (PDH, {0}) y el mínimo (PDL, {1}). Son los precios donde los compradores y vendedores de ayer se rindieron."
+ },
+ "13d7ee06d23c": {
+  "en": "Range low",
+  "t": "Mínimo del rango"
+ },
+ "142142eaab72": {
+  "en": "Finish a day with every rule check green",
+  "t": "Termina un día con todas las reglas en verde"
+ },
+ "14534a8dd060": {
+  "en": "Premarket. Find PDH, PDL, PMH and PML on the chart and decide what you would do at each. Then press Next bar to open the market.",
+  "t": "Premercado. Encuentra PDH, PDL, PMH y PML en el gráfico y decide qué harías en cada uno. Luego presiona Siguiente vela para abrir el mercado."
+ },
+ "149a87c2d88a": {
+  "en": "<b>Add up gains you already realized this year.</b> Your broker’s realized gain/loss report shows them, split into short-term and long-term.",
+  "t": "<b>Suma las ganancias que ya realizaste este año.</b> El informe de ganancias y pérdidas realizadas de tu bróker las muestra, divididas en corto y largo plazo."
+ },
+ "14c6ece20713": {
+  "en": "Works offline",
+  "t": "Funciona sin conexión"
+ },
+ "14d39629edcd": {
+  "en": " position with stop",
+  "t": " posición con stop"
+ },
+ "151ea90e8081": {
+  "en": "Closest to a level",
+  "t": "Más cerca de un nivel"
+ },
+ "164072318a5c": {
+  "en": "Copy-ready <em>trading</em> sheets.",
+  "t": "Hojas de <em>trading</em> listas para copiar."
+ },
+ "16b6e0c696af": {
+  "en": "Calculator",
+  "t": "Calculadora"
+ },
+ "1743cd4a1028": {
+  "en": "Mark yesterday\\u2019s range",
+  "t": "Marca el rango del día anterior"
+ },
+ "175bb51f5cd8": {
+  "en": "Contribution, return and retirement-age sliders",
+  "t": "Controles de aporte, rentabilidad y edad de retiro"
+ },
+ "1793afbfbb4d": {
+  "en": "Day P/L",
+  "t": "G/P del día"
+ },
+ "18074d3dab74": {
+  "en": "Most intraday setups are versions of one idea. Price leaves a level, comes back to test it, and the level holds. This breakdown walks through that idea on a 2-minute chart, one candle at a time. Step through the chart, then read the notes below it.",
+  "t": "La mayoría de las configuraciones intradía son versiones de una misma idea. El precio se aleja de un nivel, vuelve a probarlo y el nivel aguanta. Este análisis recorre esa idea en un gráfico de 2 minutos, una vela a la vez. Avanza por el gráfico y luego lee las notas de abajo."
+ },
+ "1a60e869694d": {
+  "en": "The other path",
+  "t": "El otro camino"
+ },
+ "1a9219572818": {
+  "en": "<a class=\"ap-btn\" href=\"#tools\">Use the web tools <span class=\"circ\">{0}</span></a>",
+  "t": "<a class=\"ap-btn\" href=\"#tools\">Usa las herramientas web <span class=\"circ\">{0}</span></a>"
+ },
+ "1d98c54f265b": {
+  "en": "<b>How it works:</b> expectancy = win rate \\u00d7 average win \\u2212 loss rate \\u00d7 average loss. Above zero, the strategy makes money over many trades.",
+  "t": "<b>Cómo funciona:</b> expectativa = tasa de acierto × ganancia promedio − tasa de pérdida × pérdida promedio. Por encima de cero, la estrategia gana dinero a lo largo de muchas operaciones."
+ },
+ "1e49a0adaead": {
+  "en": "Wk ",
+  "t": "Sem "
+ },
+ "1e4abfd4009b": {
+  "en": "Press Next bar (or N) to reveal one 2-minute candle. Press Play to run it. The coach narrates level tests, VWAP crosses and volume spikes.",
+  "t": "Presiona Siguiente vela (o N) para mostrar una vela de 2 minutos. Presiona Reproducir para que avance sola. El entrenador narra las pruebas de niveles, los cruces del VWAP y los picos de volumen."
+ },
+ "1f2d0618d3f0": {
+  "en": "The order may change as we learn what traders use most.",
+  "t": "El orden puede cambiar a medida que aprendamos qué usan más los traders."
+ },
+ "1fb05bc64276": {
+  "en": "Losses harvested",
+  "t": "Pérdidas cosechadas"
+ },
+ "20c408249361": {
+  "en": "Trader Toolkit",
+  "t": "Trader Toolkit"
+ },
+ "20d934337207": {
+  "en": "Set a starting balance and age, then edit the yearly contribution and return for any year. Growth assumes contributions arrive evenly through the year.",
+  "t": "Fija un saldo inicial y una edad, y luego edita el aporte anual y la rentabilidad de cualquier año. El crecimiento supone que los aportes llegan de forma pareja durante el año."
+ },
+ "21244e2dd5a4": {
+  "en": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Premium this year (example)</span><span class=\"ap-big\">{0}</span><span class=\"ap-sub\">{1} open position{2} · {3} pending</span>",
+  "t": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Prima de este año (ejemplo)</span><span class=\"ap-big\">{0}</span><span class=\"ap-sub\">{1} abierto{2} · pendientes: {3}</span>"
+ },
+ "229154f56c04": {
+  "en": "Avg annualized",
+  "t": "Anualizada prom."
+ },
+ "231e7579d62b": {
+  "en": "Wheel tracker",
+  "t": "Seguimiento de la rueda"
+ },
+ "24b553238411": {
+  "en": ", your shares are sold at $",
+  "t": ", tus acciones se venden a US$"
+ },
+ "24c8da4a438d": {
+  "en": "{0} in today’s dollars (3% inflation)",
+  "t": "{0} en dólares de hoy (inflación del 3 %)"
+ },
+ "24f096b221f9": {
+  "en": "Return",
+  "t": "Rentabilidad"
+ },
+ "252817a624f1": {
+  "en": "Breakdown: a premarket-high break and retest",
+  "t": "Análisis: ruptura y retesteo del máximo del premercado"
+ },
+ "2570d87e6fef": {
+  "en": "The open",
+  "t": "La apertura"
+ },
+ "2577ff5996ec": {
+  "en": "Try it in the replay",
+  "t": "Pruébalo en la repetición"
+ },
+ "26528381ea05": {
+  "en": "Side",
+  "t": "Lado"
+ },
+ "26c2971e890a": {
+  "en": "Example chart, step {0}: {1}",
+  "t": "Gráfico de ejemplo, paso {0}: {1}"
+ },
+ "26f1e7d065e9": {
+  "en": "Avoid selling through earnings unless you accept a big gap.",
+  "t": "Evita vender a través de los resultados, a menos que aceptes un gap grande."
+ },
+ "295c4a7708d3": {
+  "en": "<b>Wide spreads.</b> The gap between the bid and the ask is often several times its midday size, so a market order fills at a worse price.",
+  "t": "<b>Spreads anchos.</b> La diferencia entre el precio de compra y el de venta a menudo es varias veces la del mediodía, así que una orden a mercado se llena a un peor precio."
+ },
+ "29ed3b1a76de": {
+  "en": "<span class=\"pill acc\" style=\"align-self:flex-start;margin-top:12px\">In development</span>",
+  "t": "<span class=\"pill acc\" style=\"align-self:flex-start;margin-top:12px\">En desarrollo</span>"
+ },
+ "2a42e8643b8b": {
+  "en": "Risk %",
+  "t": "Riesgo %"
+ },
+ "2b4fd66416da": {
+  "en": "Saving per month",
+  "t": "Ahorro mensual"
+ },
+ "2bd8d2658cb4": {
+  "en": "Capital",
+  "t": "Capital"
+ },
+ "2cd445756c8a": {
+  "en": "December tax-loss harvesting checklist",
+  "t": "Lista de diciembre para cosechar pérdidas fiscales"
+ },
+ "2d243704f3b0": {
+  "en": "Cost basis / share",
+  "t": "Costo base / acción"
+ },
+ "2d4ffc5a6fa4": {
+  "en": "At {0} you could have",
+  "t": "A los {0} podrías tener"
+ },
+ "2dc474757796": {
+  "en": "{0}Positions",
+  "t": "{0}Posiciones"
+ },
+ "2e4190b79e93": {
+  "en": "Contribution $",
+  "t": "Aporte US$"
+ },
+ "2f04eb152234": {
+  "en": "Next →",
+  "t": "Siguiente →"
+ },
+ "304818f7c882": {
+  "en": "How to play a session.",
+  "t": "Cómo jugar una sesión."
+ },
+ "31215e3b061a": {
+  "en": "Distance %",
+  "t": "Distancia %"
+ },
+ "3257d5e9ffd9": {
+  "en": "Minute 10: set your limits",
+  "t": "Minuto 10: fija tus límites"
+ },
+ "32e4f474a1e0": {
+  "en": "This long is below VWAP. Buyers have not taken control of the day yet.",
+  "t": "Este largo está por debajo del VWAP. Los compradores todavía no han tomado el control del día."
+ },
+ "332e2a0fe909": {
+  "en": "The checklist",
+  "t": "La lista de chequeo"
+ },
+ "33720a527729": {
+  "en": "If the stock is above $",
+  "t": "Si la acción está por encima de US$"
+ },
+ "33d32cd29bc5": {
+  "en": "Write your maximum loss for the day, for example 3% of the account or three losing trades. When you hit it, you stop. You can copy a ready-made watchlist and levels sheet from the <a href=\"#sheets\">spreadsheets page</a>.",
+  "t": "Escribe tu pérdida máxima del día, por ejemplo el 3 % de la cuenta o tres operaciones perdedoras. Cuando llegues a ella, paras. Puedes copiar una lista de seguimiento y una hoja de niveles listas desde la <a href=\"#sheets\">página de hojas de cálculo</a>."
+ },
+ "34067636b437": {
+  "en": "The opening spike",
+  "t": "El pico de la apertura"
+ },
+ "3580686a31f0": {
+  "en": "Each trade in R, and the running total",
+  "t": "Cada operación en R, y el total acumulado"
+ },
+ "36201970d4e5": {
+  "en": "Down 9% since August",
+  "t": "Baja 9 % desde agosto"
+ },
+ "367cd4450178": {
+  "en": "<b>Remember the $3,000 limit.</b> Net losses beyond your gains reduce ordinary income by up to $3,000 a year ($1,500 if married filing separately). The rest carries forward.",
+  "t": "<b>Recuerda el límite de US$3.000.</b> Las pérdidas netas que superan tus ganancias reducen el ingreso ordinario hasta en US$3.000 al año (US$1.500 si eres casado y declaras por separado). El resto pasa a años siguientes."
+ },
+ "37a66a108a96": {
+  "en": "Example rows",
+  "t": "Filas de ejemplo"
+ },
+ "3868fe5f7761": {
+  "en": "A simple rule: let a range form",
+  "t": "Una regla sencilla: deja que se forme un rango"
+ },
+ "389638c12dfb": {
+  "en": "Watchlist & levels",
+  "t": "Lista de seguimiento y niveles"
+ },
+ "38d01a7e2b95": {
+  "en": "<span class=\"ap-tip\"><b>Next expiry:</b> {0} {1} in {2} days. {3}</span>",
+  "t": "<span class=\"ap-tip\"><b>Próximo vencimiento:</b> {0} {1} en {2} días. {3}</span>"
+ },
+ "396355446c3b": {
+  "en": "Inside premarket range",
+  "t": "Dentro del rango del premercado"
+ },
+ "39e7b99c5964": {
+  "en": "Wheel example on a $40 stock, step {0}: {1}",
+  "t": "Ejemplo de la rueda en una acción de US$40, paso {0}: {1}"
+ },
+ "3acbb38652d8": {
+  "en": "Sample data with made-up tickers. Assumes all gains and losses are short-term and taxed at your bracket. Not tax advice.",
+  "t": "Datos de ejemplo con tickers inventados. Supone que todas las ganancias y pérdidas son de corto plazo y pagan impuesto según tu franja de EE. UU. No es asesoría tributaria."
+ },
+ "3b180070c057": {
+  "en": "Which stocks to trade",
+  "t": "Qué acciones operar"
+ },
+ "3bc6c42d50d0": {
+  "en": "Forty minutes later price reaches the previous day high (PDH) near $103.00. The position closes at $102.90: $1.50 a share, or 2.7 times the risk (+2.7R).",
+  "t": "Cuarenta minutos después el precio llega al máximo del día anterior (PDH), cerca de US$103,00. La posición se cierra en US$102,90: US$1,50 por acción, o 2,7 veces el riesgo (+2,7R)."
+ },
+ "3cd7a08373c9": {
+  "en": "Copy or download",
+  "t": "Copia o descarga"
+ },
+ "3d0a2e0353c6": {
+  "en": "Yearly return",
+  "t": "Rentabilidad anual"
+ },
+ "3d31d4c64d9c": {
+  "en": "Current age",
+  "t": "Edad actual"
+ },
+ "3ddd7e51aecf": {
+  "en": "Avg win R",
+  "t": "Ganancia prom. en R"
+ },
+ "3deb74565196": {
+  "en": "Type",
+  "t": "Tipo"
+ },
+ "3f498f677fc5": {
+  "en": "Closed early",
+  "t": "Cerrada antes"
+ },
+ "4032de73b015": {
+  "en": "Rules that keep the wheel safe",
+  "t": "Reglas que mantienen segura la rueda"
+ },
+ "41268bf46ed3": {
+  "en": "Buy or Short at the latest close. A stop goes beyond the last 3 candles and the size is set so that stop costs 1% of the account. Drag the stop or target if you need to.",
+  "t": "Compra o vende en corto al último cierre. El stop va más allá de las últimas 3 velas y el tamaño se fija para que ese stop cueste el 1 % de la cuenta. Arrastra el stop o el objetivo si lo necesitas."
+ },
+ "4132782b81e7": {
+  "en": "Tools on the go, and sync with the spreadsheet templates.",
+  "t": "Herramientas para llevar, y sincronización con las plantillas de hojas de cálculo."
+ },
+ "437ed733f3d9": {
+  "en": "<span class=\"pill up\">Long</span>",
+  "t": "<span class=\"pill up\">Largo</span>"
+ },
+ "43e90b54fcfe": {
+  "en": "If these sales happen on Dec 15, 2026, do not buy the same or a substantially identical stock before Jan 15, 2027, in any account including IRAs. Otherwise the loss is deferred.{0}",
+  "t": "Si estas ventas se hacen el 15 de diciembre de 2026, no compres la misma acción ni una sustancialmente idéntica antes del 15 de enero de 2027, en ninguna cuenta, incluidas las IRA. Si lo haces, la pérdida se aplaza.{0}"
+ },
+ "442de642562a": {
+  "en": "At expiry the stock is $36.60. You buy 100 shares at $38. Your effective cost is $38 minus the $0.85 you already collected: $37.15 a share. The shares are worth less than you paid today, which is the trade-off you accepted when you sold the put.",
+  "t": "Al vencimiento la acción está en US$36,60. Compras 100 acciones a US$38. Tu costo efectivo es US$38 menos los US$0,85 que ya recibiste: US$37,15 por acción. Hoy las acciones valen menos de lo que pagaste, que es el costo que aceptaste cuando vendiste el put."
+ },
+ "44e0ece6e92d": {
+  "en": "Price sitting below VWAP at the time of entry.",
+  "t": "El precio por debajo del VWAP en el momento de la entrada."
+ },
+ "45bac74c4feb": {
+  "en": "Bars for each trade in R with a line for the running total",
+  "t": "Barras de cada operación en R con una línea para el total acumulado"
+ },
+ "4718c99a338a": {
+  "en": "Not every retest works. The stop exists so the losers stay small, which lets a handful of clean winners like this one carry the month. Practise spotting this pattern in the <a href=\"#play\">trade replay</a>.",
+  "t": "No todos los retesteos funcionan. El stop existe para que las pérdidas sean pequeñas, lo que deja que un puñado de ganadoras limpias como esta carguen el mes. Practica cómo detectar este patrón en la <a href=\"#play\">repetición de operaciones</a>."
+ },
+ "4749ab5a9813": {
+  "en": "Size it so one assignment is a small part of your account.",
+  "t": "Ajusta el tamaño para que una asignación sea una parte pequeña de tu cuenta."
+ },
+ "475c848673a3": {
+  "en": "Not found",
+  "t": "No encontrada"
+ },
+ "47990c4e6771": {
+  "en": "At 9:30 every overnight order hits at once. The first 2-minute candle jumps 1.7% on more than four times normal volume. It looks like a breakout.",
+  "t": "A las 9:30 entran al tiempo todas las órdenes de la noche. La primera vela de 2 minutos salta un 1,7 % con más de cuatro veces el volumen normal. Parece una ruptura."
+ },
+ "498878044e53": {
+  "en": "Retire at",
+  "t": "Retiro a los"
+ },
+ "4b46350f622b": {
+  "en": "average result per trade",
+  "t": "resultado promedio por operación"
+ },
+ "4ba895383274": {
+  "en": "<span class=\"ulink\">Read the breakdown {0}</span>",
+  "t": "<span class=\"ulink\">Lee el análisis {0}</span>"
+ },
+ "4d2807661886": {
+  "en": ", open ",
+  "t": ", abierta "
+ },
+ "4efc8ef72caf": {
+  "en": "Paste into cell A1 of an empty sheet. Calculated columns arrive as live formulas. Your edits are saved in this browser only.",
+  "t": "Pega en la celda A1 de una hoja vacía. Las columnas calculadas llegan como fórmulas vivas. Tus cambios se guardan solo en este navegador."
+ },
+ "4f030a10fc2f": {
+  "en": "TODAY · OPENS 9:30",
+  "t": "HOY · ABRE 9:30"
+ },
+ "501d36519f95": {
+  "en": "The premarket high (PMH) is $101.00. In the first twenty minutes price tests it twice and gets pushed back both times. Sellers are defending it.",
+  "t": "El máximo del premercado (PMH) es US$101,00. En los primeros veinte minutos el precio lo prueba dos veces y lo devuelven las dos veces. Los vendedores lo están defendiendo."
+ },
+ "504496315981": {
+  "en": "Bars showing how far each stock is above or below its nearest level",
+  "t": "Barras que muestran qué tan por encima o por debajo de su nivel más cercano está cada acción"
+ },
+ "5053ca5ed105": {
+  "en": "2. The break",
+  "t": "2. La ruptura"
+ },
+ "508874251ea9": {
+  "en": "Entry $",
+  "t": "Entrada US$"
+ },
+ "51a8b3a10d70": {
+  "en": "One row per trade. Risk, P/L and the R multiple fill in by themselves, so you can see whether your winners pay for your losers and whether you followed your plan.",
+  "t": "Una fila por operación. El riesgo, la G/P y el múltiplo R se llenan solos, para que veas si tus ganadoras pagan tus perdedoras y si seguiste tu plan."
+ },
+ "534698789f3d": {
+  "en": "Website, lessons and tools",
+  "t": "Sitio web, lecciones y herramientas"
+ },
+ "53822489fea1": {
+  "en": "How to use them",
+  "t": "Cómo usarlas"
+ },
+ "53c197056788": {
+  "en": "Step through the open",
+  "t": "Avanza por la apertura"
+ },
+ "54daf095abbd": {
+  "en": "← Prev",
+  "t": "← Anterior"
+ },
+ "5506a0b9525a": {
+  "en": "Now you sell a $39 call for $0.70. If the stock ends above $39, your shares are sold at $39. It ends at $38.60, so the call expires and you keep both the shares and the $70. You sell another $39 call for $0.65. Each premium lowers your cost basis: $36.45, then $35.80.",
+  "t": "Ahora vendes un call de US$39 por US$0,70. Si la acción termina por encima de US$39, tus acciones se venden a US$39. Termina en US$38,60, así que el call vence y te quedas con las acciones y con los US$70. Vendes otro call de US$39 por US$0,65. Cada prima baja tu costo base: US$36,45 y luego US$35,80."
+ },
+ "56e2f5d3634e": {
+  "en": "Later",
+  "t": "Más adelante"
+ },
+ "579c531155a4": {
+  "en": "<span><kbd>N</kbd>next bar</span><span><kbd>Space</kbd>play / pause</span><span><kbd>B</kbd>buy</span><span><kbd>S</kbd>short</span><span><kbd>C</kbd>close</span><span>Drag the stop or target handle on the chart to move it. Hover a candle for its prices.</span>",
+  "t": "<span><kbd>N</kbd>siguiente vela</span><span><kbd>Space</kbd>reproducir / pausar</span><span><kbd>B</kbd>comprar</span><span><kbd>S</kbd>en corto</span><span><kbd>C</kbd>cerrar</span><span>Arrastra el control del stop o del objetivo en el gráfico para moverlo. Pasa el cursor sobre una vela para ver sus precios.</span>"
+ },
+ "58286676a129": {
+  "en": "Log real positions and see cost basis and annualized return.",
+  "t": "Registra posiciones reales y mira el costo base y la rentabilidad anualizada."
+ },
+ "591337b714f4": {
+  "en": "You put in",
+  "t": "Lo que pusiste"
+ },
+ "59428253c0a2": {
+  "en": "Minutes 5 to 7: pick two to four stocks",
+  "t": "Minutos 5 a 7: escoge de dos a cuatro acciones"
+ },
+ "597de8f19c98": {
+  "en": "Pick put strikes at or below support, where you would want to buy anyway.",
+  "t": "Escoge strikes de los puts en el soporte o por debajo, donde igual querrías comprar."
+ },
+ "5b3aec6b2c5d": {
+  "en": "Tools for your <em>pocket</em>.",
+  "t": "Herramientas para tu <em>bolsillo</em>."
+ },
+ "5b63eb597a20": {
+  "en": "Lesson: The wheel strategy",
+  "t": "Lección: la estrategia de la rueda"
+ },
+ "5e38884d5004": {
+  "en": "if you withdraw 4% of it a year",
+  "t": "si retiras el 4 % al año"
+ },
+ "5e8fcf067a0b": {
+  "en": "If the stock kept falling",
+  "t": "Si la acción siguiera cayendo"
+ },
+ "5ec786bbf08e": {
+  "en": "Marked expired. Premium added to this year.",
+  "t": "Marcada como vencida. Prima sumada a este año."
+ },
+ "5f1fbc1604eb": {
+  "en": "<span class=\"wg-title\">Related lessons</span>{0}",
+  "t": "<span class=\"wg-title\">Lecciones relacionadas</span>{0}"
+ },
+ "5f8023962540": {
+  "en": "Log every put and call you sell. Premium, capital tied up, return and annualized return fill in by themselves, and the chart groups premium by month.",
+  "t": "Registra cada put y cada call que vendes. La prima, el capital comprometido, la rentabilidad y la rentabilidad anualizada se llenan solos, y el gráfico agrupa la prima por mes."
+ },
+ "5f8eac7d9f7c": {
+  "en": "holding 100 shares",
+  "t": "con 100 acciones"
+ },
+ "61c8322ffa33": {
+  "en": "Over 100 trades: {0}. Breakeven win rate: {1}",
+  "t": "En 100 operaciones: {0}. Tasa de acierto de equilibrio: {1}"
+ },
+ "621e1a6a8581": {
+  "en": "<b>Fast reversals.</b> When that rush is done, price often snaps back, stopping out whoever chased it.",
+  "t": "<b>Reversiones rápidas.</b> Cuando termina esa avalancha, el precio a menudo se devuelve de golpe y saca por stop a quien lo persiguió."
+ },
+ "635dcf848ca2": {
+  "en": "If the stock had kept falling to $31, you would still own shares bought at $38. Call premiums shrink as the price drops away from your strike, and selling calls below your cost basis risks locking in a loss. Premiums of $115 would soften a $700 drop. The wheel turns a falling stock into a slower loss, not into a gain.",
+  "t": "Si la acción hubiera seguido cayendo hasta US$31, todavía tendrías acciones compradas a US$38. Las primas de los calls se achican a medida que el precio se aleja de tu strike, y vender calls por debajo de tu costo base puede dejar amarrada una pérdida. Unas primas de US$115 suavizarían una caída de US$700. La rueda convierte una acción que cae en una pérdida más lenta, no en una ganancia."
+ },
+ "640a69236eef": {
+  "en": "Price breaks the premarket high on 2.4 times normal volume, then retests it and holds. The plan already said what to do, so there is nothing to decide in a rush.",
+  "t": "El precio rompe el máximo del premercado con 2,4 veces el volumen normal, luego lo vuelve a probar y aguanta. El plan ya decía qué hacer, así que no hay nada que decidir a la carrera."
+ },
+ "64af942756e5": {
+  "en": "Taxable gain left",
+  "t": "Ganancia gravable que queda"
+ },
+ "64b6794113b7": {
+  "en": "3. The retest",
+  "t": "3. El retesteo"
+ },
+ "64d3202f6884": {
+  "en": "Good trading days are mostly decided before the bell. A routine turns the open from a scramble into a checklist. This one takes about ten minutes. Step through the chart to see what each part adds.",
+  "t": "Los buenos días de trading se deciden casi siempre antes de la campana. Una rutina convierte la apertura de un corre-corre en una lista de chequeo. Esta toma unos diez minutos. Avanza por el gráfico para ver qué agrega cada parte."
+ },
+ "65364d7de408": {
+  "en": "Return %",
+  "t": "Rentabilidad %"
+ },
+ "665402ce78cd": {
+  "en": "Retirement Runway",
+  "t": "Retirement Runway"
+ },
+ "681c7e51d917": {
+  "en": "<i></i><span>Apps · In development</span>",
+  "t": "<i></i><span>Apps · En desarrollo</span>"
+ },
+ "694d0f3f2fb9": {
+  "en": "1. Mark the level before the open",
+  "t": "1. Marca el nivel antes de la apertura"
+ },
+ "69dfbdc676a7": {
+  "en": "Practice goals",
+  "t": "Metas de práctica"
+ },
+ "6ade503a82b3": {
+  "en": "Or run the wheel simulator",
+  "t": "O usa el simulador de la rueda"
+ },
+ "6b084cc56b8e": {
+  "en": "Reps build pattern memory. Each replay is a new random day.",
+  "t": "Las repeticiones construyen memoria de patrones. Cada repetición es un día nuevo al azar."
+ },
+ "6b41ac1b70f4": {
+  "en": "Risking {0} · position {1}",
+  "t": "Arriesgas {0} · posición {1}"
+ },
+ "6bba82b3ec93": {
+  "en": "The calculators from this site in your pocket: position size from entry and stop, option breakeven, and the expectancy of your strategy.",
+  "t": "Las calculadoras de este sitio en tu bolsillo: tamaño de posición a partir de la entrada y el stop, punto de equilibrio de opciones y la expectativa de tu estrategia."
+ },
+ "6d9453272d02": {
+  "en": "Steps 3 and 4: covered calls",
+  "t": "Pasos 3 y 4: calls cubiertos"
+ },
+ "6e3be3c2d342": {
+  "en": "Total P/L so far",
+  "t": "G/P total hasta ahora"
+ },
+ "6e54caf88ea6": {
+  "en": "Return and annualized return per position and per year",
+  "t": "Rentabilidad y rentabilidad anualizada por posición y por año"
+ },
+ "6e5998bf3c67": {
+  "en": "Inflation-adjusted view so the number means something",
+  "t": "Vista ajustada por inflación para que el número signifique algo"
+ },
+ "6e9262817922": {
+  "en": "2R target: {0}",
+  "t": "Objetivo 2R: {0}"
+ },
+ "6ea0c487d2f6": {
+  "en": "Cash $3,800",
+  "t": "Efectivo US$3.800"
+ },
+ "7024c0090f7c": {
+  "en": "Export to the Wheel tracker spreadsheet",
+  "t": "Exporta a la hoja de cálculo de seguimiento de la rueda"
+ },
+ "70d3e52e8076": {
+  "en": "Step 1: the cash-secured put",
+  "t": "Paso 1: el put asegurado con efectivo"
+ },
+ "715e40896239": {
+  "en": "<b>List positions with unrealized losses.</b> Ask whether you still want to own each one. Harvesting works best on positions you would sell anyway.",
+  "t": "<b>Haz una lista de las posiciones con pérdidas no realizadas.</b> Pregúntate si todavía quieres tener cada una. Cosechar funciona mejor con posiciones que igual venderías."
+ },
+ "71eef15f8874": {
+  "en": "Cost and max loss: {0} for {1} contract{2}",
+  "t": "Costo y pérdida máxima: {0} por {1} contrato{2}"
+ },
+ "72b86a602418": {
+  "en": "<span class=\"ap-app\">Trader Toolkit</span><span class=\"ap-big\" style=\"font-size:26px\">Calculators</span>",
+  "t": "<span class=\"ap-app\">Trader Toolkit</span><span class=\"ap-big\" style=\"font-size:26px\">Calculadoras</span>"
+ },
+ "737b0a120d75": {
+  "en": "Breakeven at expiry for a bought {0}",
+  "t": "Punto de equilibrio al vencimiento para un {0} comprado"
+ },
+ "74f35a9eae0c": {
+  "en": "Win rate %",
+  "t": "Tasa de acierto %"
+ },
+ "75d764c48ce2": {
+  "en": "Play five sessions",
+  "t": "Juega cinco sesiones"
+ },
+ "75d9b3003063": {
+  "en": "The range high holds as support on the pullback and price trends to $52.40. Waiting fifteen minutes cost nothing and replaced a coin flip with a plan.",
+  "t": "El máximo del rango aguanta como soporte en el retroceso y el precio sube en tendencia hasta US$52,40. Esperar quince minutos no costó nada y cambió una moneda al aire por un plan."
+ },
+ "76b1ebc80aa9": {
+  "en": "Nearest",
+  "t": "Más cercano"
+ },
+ "78118a517208": {
+  "en": "Down 31% since January",
+  "t": "Baja 31 % desde enero"
+ },
+ "78c97beec944": {
+  "en": "above level",
+  "t": "por encima del nivel"
+ },
+ "794f7b416e44": {
+  "en": "Many day traders do nothing for the first 5 to 15 minutes. They let the opening range form, mark its high and low, and only trade a break of that range with volume and price on the right side of VWAP. You give up a few cents of the move and gain a clear level to put your stop behind.",
+  "t": "Muchos day traders no hacen nada en los primeros 5 a 15 minutos. Dejan que se forme el rango de apertura, marcan su máximo y su mínimo, y solo operan una ruptura de ese rango con volumen y con el precio del lado correcto del VWAP. Renuncias a unos centavos del movimiento y ganas un nivel claro detrás del cual poner tu stop."
+ },
+ "7a4cf7ebe7ed": {
+  "en": "<span class=\"wg-title\">Your year so far</span><span class=\"grow\"></span><span class=\"tr-grp-l\">Tax bracket</span>{0}",
+  "t": "<span class=\"wg-title\">Tu año hasta ahora</span><span class=\"grow\"></span><span class=\"tr-grp-l\">Franja de impuestos</span>{0}"
+ },
+ "7b2ea84568e9": {
+  "en": "Bars comparing gains taken, losses harvested and what is left to tax",
+  "t": "Barras que comparan las ganancias tomadas, las pérdidas cosechadas y lo que queda por pagar de impuestos"
+ },
+ "7c182f88319c": {
+  "en": "<span class=\"tr-h\">Coach</span>",
+  "t": "<span class=\"tr-h\">Entrenador</span>"
+ },
+ "7e91c7da4fa8": {
+  "en": "<span class=\"tr-grp-l\">Replay</span>",
+  "t": "<span class=\"tr-grp-l\">Repetición</span>"
+ },
+ "7f0c7486efa3": {
+  "en": "At 9:52 a candle closed at $101.45, above the level, on about three times the recent volume. A close above the level matters more than a wick above it: it shows buyers held the price there for the full two minutes.",
+  "t": "A las 9:52 una vela cerró en US$101,45, por encima del nivel, con cerca de tres veces el volumen reciente. Un cierre por encima del nivel importa más que una mecha por encima: muestra que los compradores sostuvieron el precio ahí los dos minutos completos."
+ },
+ "811f9fe15e9d": {
+  "en": "PDH, PMH, PML, PDL levels",
+  "t": "niveles PDH, PMH, PML y PDL"
+ },
+ "81715764468e": {
+  "en": "Reset example",
+  "t": "Restablecer el ejemplo"
+ },
+ "8305e8c3d77d": {
+  "en": "Lesson: Keep a journal",
+  "t": "Lección: lleva un diario"
+ },
+ "834f77b2580d": {
+  "en": "<a class=\"post-back\" href=\"#blog\">{0} Trade notes</a>",
+  "t": "<a class=\"post-back\" href=\"#blog\">{0} Notas de trading</a>"
+ },
+ "840783d053ab": {
+  "en": "Remove target",
+  "t": "Quitar objetivo"
+ },
+ "841aa16977f6": {
+  "en": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Premium by month (example)</span><span class=\"ap-big\">{0}</span>",
+  "t": "<span class=\"ap-app\">Wheel Tracker</span><span class=\"ap-sub\">Prima por mes (ejemplo)</span><span class=\"ap-big\">{0}</span>"
+ },
+ "845627e58c39": {
+  "en": "Risk $",
+  "t": "Riesgo US$"
+ },
+ "84c08a80ebbf": {
+  "en": "Playground · fake money",
+  "t": "Zona de juego · dinero de mentiras"
+ },
+ "84c391f84e07": {
+  "en": "More posts",
+  "t": "Más entradas"
+ },
+ "852b438f91ad": {
+  "en": "Read",
+  "t": "Lectura"
+ },
+ "85dfa32c97d8": {
+  "en": "Account",
+  "t": "Cuenta"
+ },
+ "8610e3e26dd7": {
+  "en": "Charts",
+  "t": "Gráficos"
+ },
+ "879e32326c52": {
+  "en": "Year",
+  "t": "Año"
+ },
+ "87b239d30773": {
+  "en": "Next bar",
+  "t": "Siguiente vela"
+ },
+ "88986d334649": {
+  "en": "End balance",
+  "t": "Saldo final"
+ },
+ "88d86b7721d5": {
+  "en": "Closed",
+  "t": "Cerradas"
+ },
+ "89fb26fc9629": {
+  "en": "No trades yet. Wait for price to react at a level, then press Buy or Short. Size is set so the stop costs 1% of the account.",
+  "t": "Todavía no hay operaciones. Espera a que el precio reaccione en un nivel y luego presiona Comprar o En corto. El tamaño se fija para que el stop cueste el 1 % de la cuenta."
+ },
+ "8b23b397da43": {
+  "en": "Copied {0} rows with formulas. Paste into cell A1.",
+  "t": "Se copiaron {0} filas con fórmulas. Pégalas en la celda A1."
+ },
+ "8bd7d332751b": {
+  "en": "A break on weak volume.",
+  "t": "Una ruptura con volumen débil."
+ },
+ "8c5273e83e4b": {
+  "en": "Week 0",
+  "t": "Semana 0"
+ },
+ "8c99b308edcf": {
+  "en": "<b>Order imbalance.</b> A rush of buy or sell orders can push price far in one direction before the other side shows up.",
+  "t": "<b>Desbalance de órdenes.</b> Una avalancha de órdenes de compra o de venta puede empujar el precio lejos en una dirección antes de que aparezca el otro lado."
+ },
+ "8d1ff146e032": {
+  "en": "Four steps per day",
+  "t": "Cuatro pasos por día"
+ },
+ "8dd11c7727da": {
+  "en": "Win rate and R to expectancy",
+  "t": "De tasa de acierto y R a expectativa"
+ },
+ "8ee4d4e2231d": {
+  "en": "Market open. The first candles are the fastest and noisiest of the day. Many traders wait at least 5 minutes.",
+  "t": "Abrió el mercado. Las primeras velas son las más rápidas y ruidosas del día. Muchos traders esperan por lo menos 5 minutos."
+ },
+ "8f3f5f163e58": {
+  "en": "<span>Avg per month</span><span>{0}</span><span>Positions closed</span><span>{1}</span><span>Assignments</span><span>2</span>",
+  "t": "<span>Promedio por mes</span><span>{0}</span><span>Posiciones cerradas</span><span>{1}</span><span>Asignaciones</span><span>2</span>"
+ },
+ "8f946422501c": {
+  "en": "<b>Keep records and ask a tax professional</b> before acting on large amounts.",
+  "t": "<b>Guarda los registros y consulta a un profesional tributario</b> antes de actuar con montos grandes."
+ },
+ "8fcd938a52ac": {
+  "en": "Premium $",
+  "t": "Prima US$"
+ },
+ "90ff6d9efe45": {
+  "en": "Reach +3R in one session",
+  "t": "Llega a +3R en una sesión"
+ },
+ "914eb04fb347": {
+  "en": "The stock is at $40. Sell one put with a $38 strike that expires in about 20 trading days, for $0.85 a share. You collect $85 and set aside $3,800 in case you must buy 100 shares.",
+  "t": "La acción está en US$40. Vende un put con strike de US$38 que vence en unos 20 días de mercado, por US$0,85 por acción. Recibes US$85 y separas US$3.800 por si tienes que comprar 100 acciones."
+ },
+ "919a9438cc24": {
+  "en": "The first minutes after 9:30 ET are the busiest of the day. Orders that piled up overnight all execute at once, market makers widen their bid-ask spreads to protect themselves, and news from the night before is still being priced in. The result is big candles that look like breakouts and often are not.",
+  "t": "Los primeros minutos después de las 9:30, hora de Nueva York, son los más agitados del día. Las órdenes que se acumularon durante la noche se ejecutan todas al tiempo, los creadores de mercado amplían sus spreads entre compra y venta para protegerse, y las noticias de la noche anterior todavía se están incorporando al precio. El resultado son velas grandes que parecen rupturas y a menudo no lo son."
+ },
+ "91dc9b20a87b": {
+  "en": "<span id=\"ap-line\">The lineup</span>",
+  "t": "<span id=\"ap-line\">La alineación</span>"
+ },
+ "9317de4df609": {
+  "en": "Profit in a replay means little. Following the rules every time is the skill that carries over to real money. Progress is saved in this browser.",
+  "t": "La ganancia en una repetición significa poco. Seguir las reglas cada vez es la habilidad que pasa al dinero real. El progreso se guarda en este navegador."
+ },
+ "9369abef828b": {
+  "en": "A retest candle that closed back below $101.00.",
+  "t": "Una vela de retesteo que cerró de nuevo por debajo de US$101,00."
+ },
+ "93780ba88292": {
+  "en": "Step {0} of {1}",
+  "t": "Paso {0} de {1}"
+ },
+ "93df71d3179c": {
+  "en": "Choose stocks that trade millions of shares a day, have a tight bid-ask spread and a reason to move today. Fewer stocks means you actually watch them.",
+  "t": "Escoge acciones que negocien millones de acciones al día, con un spread estrecho entre compra y venta y una razón para moverse hoy. Menos acciones significa que de verdad las miras."
+ },
+ "9400fb765a5a": {
+  "en": "Cost basis that updates after every premium",
+  "t": "Costo base que se actualiza después de cada prima"
+ },
+ "94da1d2c5142": {
+  "en": "A 10-minute premarket routine",
+  "t": "Una rutina de premercado de 10 minutos"
+ },
+ "95d878799b0a": {
+  "en": "<span class=\"note\">Interactive preview with example data</span>",
+  "t": "<span class=\"note\">Vista previa interactiva con datos de ejemplo</span>"
+ },
+ "96171605c8c3": {
+  "en": "One full turn of the wheel on a $40 stock",
+  "t": "Una vuelta completa de la rueda en una acción de US$40"
+ },
+ "98005461fbcc": {
+  "en": "Step 5: called away",
+  "t": "Paso 5: te ejercen las acciones"
+ },
+ "98fcc3d251e8": {
+  "en": "Range high",
+  "t": "Máximo del rango"
+ },
+ "9a83f1b0cd55": {
+  "en": "Balance growing until retirement",
+  "t": "Saldo que crece hasta el retiro"
+ },
+ "9afb53144b92": {
+  "en": "Interactive courses, the trade replay, tools, the TradingView indicator and spreadsheets.",
+  "t": "Cursos interactivos, la repetición de operaciones, herramientas, el indicador de TradingView y hojas de cálculo."
+ },
+ "9c4398001903": {
+  "en": "Side-by-side scenarios",
+  "t": "Escenarios lado a lado"
+ },
+ "9c8b0add2459": {
+  "en": "Age now",
+  "t": "Edad hoy"
+ },
+ "9c8c6dfb6f39": {
+  "en": "Three clean days in total",
+  "t": "Tres días limpios en total"
+ },
+ "9de039e12466": {
+  "en": "Target {0}",
+  "t": "Objetivo {0}"
+ },
+ "9dff15996755": {
+  "en": "Spreads are wide, overnight orders all hit at once and the first candle often reverses. Here is what happens at 9:30 and a simple way to wait it out.",
+  "t": "Los spreads están anchos, todas las órdenes de la noche entran al tiempo y la primera vela a menudo se devuelve. Esto es lo que pasa a las 9:30 y una forma sencilla de esperar."
+ },
+ "9e3833153da1": {
+  "en": "One or two clean trades at levels usually get you there.",
+  "t": "Una o dos operaciones limpias en niveles por lo general te llevan ahí."
+ },
+ "9f3e37896794": {
+  "en": "Read the scorecard",
+  "t": "Lee el resultado"
+ },
+ "9f51f651de59": {
+  "en": "Wheel Tracker",
+  "t": "Wheel Tracker"
+ },
+ "a082d5a628bf": {
+  "en": "Above PMH",
+  "t": "Por encima del PMH"
+ },
+ "a0a275fbe589": {
+  "en": "As it played out",
+  "t": "Como pasó"
+ },
+ "a3b6425a92df": {
+  "en": "On each stock, draw the previous day high and low (PDH, PDL) and the premarket high and low (PMH, PML). These are where the day’s first reactions usually happen.",
+  "t": "En cada acción, dibuja el máximo y el mínimo del día anterior (PDH, PDL) y el máximo y el mínimo del premercado (PMH, PML). Ahí suelen pasar las primeras reacciones del día."
+ },
+ "a3dacf32bf11": {
+  "en": "<b>How it works:</b> a bought call breaks even at strike + premium, a bought put at strike \\u2212 premium. You can lose the whole premium.",
+  "t": "<b>Cómo funciona:</b> un call comprado llega al punto de equilibrio en strike + prima, y un put comprado en strike − prima. Puedes perder toda la prima."
+ },
+ "a48356e313e3": {
+  "en": "Puts, calls and assignments on one timeline",
+  "t": "Puts, calls y asignaciones en una sola línea de tiempo"
+ },
+ "a5b83eeef4dd": {
+  "en": "You entered in the first 5 minutes. Spreads are widest and swings are wildest right after the open.",
+  "t": "Entraste en los primeros 5 minutos. Justo después de la apertura los spreads están más anchos y los vaivenes son más bruscos."
+ },
+ "a8339ba075d0": {
+  "en": "Bars of premium collected per month",
+  "t": "Barras de la prima recibida por mes"
+ },
+ "a89f9400c71e": {
+  "en": "What makes the open so noisy",
+  "t": "Qué hace tan ruidosa la apertura"
+ },
+ "a9e444403659": {
+  "en": "Minutes 3 to 5: mark the four levels",
+  "t": "Minutos 3 a 5: marca los cuatro niveles"
+ },
+ "aaffb94acd1e": {
+  "en": "Where price sits",
+  "t": "Dónde está el precio"
+ },
+ "ab8db6898470": {
+  "en": "Area chart of balance growth versus money contributed over the years",
+  "t": "Gráfico de área del crecimiento del saldo frente al dinero aportado a lo largo de los años"
+ },
+ "ac2377c0dd8a": {
+  "en": "Replay speed",
+  "t": "Velocidad de repetición"
+ },
+ "ad5c7c426192": {
+  "en": "The entry came on the green candle that confirmed the retest, at $101.40. The stop went just under the level at $100.85, because a close back below $101.00 would mean the idea was wrong. That is $0.55 of risk per share. Risking 1% of a $25,000 account ($250) allows 454 shares.",
+  "t": "La entrada llegó en la vela verde que confirmó el retesteo, en US$101,40. El stop fue justo debajo del nivel, en US$100,85, porque un cierre de nuevo por debajo de US$101,00 significaría que la idea estaba equivocada. Son US$0,55 de riesgo por acción. Arriesgar el 1 % de una cuenta de US$25.000 (US$250) permite 454 acciones."
+ },
+ "ada91af50336": {
+  "en": "Move a few sliders and see what your saving rate becomes by the time you want to stop working, in future dollars and in today’s.",
+  "t": "Mueve unos controles y mira en qué se convierte tu ahorro para cuando quieras dejar de trabajar, en dólares futuros y en dólares de hoy."
+ },
+ "adc8b19d70a7": {
+  "en": "Tax-loss harvesting means selling investments that are worth less than you paid to realize the loss, so it can cancel out gains you have already taken. It does not make the loss go away. It moves a tax benefit into this year. Toggle the positions below to see the effect.",
+  "t": "Cosechar pérdidas fiscales es vender inversiones que valen menos de lo que pagaste para realizar la pérdida, de modo que compense ganancias que ya tomaste. No hace desaparecer la pérdida. Trae un beneficio tributario a este año. Activa o desactiva las posiciones de abajo para ver el efecto."
+ },
+ "adfcbbda7bf1": {
+  "en": "<b>Sell by the last trading day of the year.</b> For losses, the trade date counts, so a sale on December 31, 2026 counts for 2026.",
+  "t": "<b>Vende a más tardar el último día de mercado del año.</b> Para las pérdidas cuenta la fecha de la operación, así que una venta el 31 de diciembre de 2026 cuenta para 2026."
+ },
+ "ae215a8725ab": {
+  "en": "Type over the example rows or add your own. Calculated columns are marked \"formula\" and update as you type.",
+  "t": "Escribe encima de las filas de ejemplo o agrega las tuyas. Las columnas calculadas están marcadas como \"fórmula\" y se actualizan mientras escribes."
+ },
+ "aef70ba27f1f": {
+  "en": "With the stock at $40, you sell one put with a $38 strike for $0.85 a share, which is $85 for the contract. In exchange you promise to buy 100 shares at $38 if the stock is below $38 at expiry, so you keep $3,800 in cash set aside. That cash is what makes the put \"cash-secured\".",
+  "t": "Con la acción en US$40, vendes un put con strike de US$38 por US$0,85 por acción, o sea US$85 por el contrato. A cambio prometes comprar 100 acciones a US$38 si la acción está por debajo de US$38 al vencimiento, así que mantienes US$3.800 en efectivo separados. Ese efectivo es lo que hace que el put sea \"asegurado con efectivo\"."
+ },
+ "b0b06e274a65": {
+  "en": "Three steps, about a minute.",
+  "t": "Tres pasos, cerca de un minuto."
+ },
+ "b0ddccffa8c1": {
+  "en": "Sample post with example numbers. Educational only, not advice.",
+  "t": "Entrada de ejemplo con números de ejemplo. Solo educativa, no es asesoría."
+ },
+ "b12ce6413ff9": {
+  "en": "Carried to next year",
+  "t": "Pasa al próximo año"
+ },
+ "b15649f70641": {
+  "en": "Example numbers on a made-up $40 stock, one contract (100 shares). Hover the chart to read any day.",
+  "t": "Números de ejemplo en una acción inventada de US$40, un contrato (100 acciones). Pasa el cursor sobre el gráfico para leer cualquier día."
+ },
+ "b27f06546d55": {
+  "en": "Age at the end",
+  "t": "Edad al final"
+ },
+ "b3cb218d7fe8": {
+  "en": "<b>How it works:</b> shares = (account \\u00d7 risk %) \\u00f7 (entry \\u2212 stop). The stop decides the size, not the other way round.",
+  "t": "<b>Cómo funciona:</b> acciones = (cuenta × % de riesgo) ÷ (entrada − stop). El stop decide el tamaño, no al revés."
+ },
+ "b5545ee382c6": {
+  "en": "The next level above was the previous day high (PDH) near $103.00. Price reached it forty minutes later and the position was closed at $102.90. That is $1.50 per share, or 2.7 times the amount risked (+2.7R).",
+  "t": "El siguiente nivel por encima era el máximo del día anterior (PDH), cerca de US$103,00. El precio llegó allá cuarenta minutos después y la posición se cerró en US$102,90. Son US$1,50 por acción, o 2,7 veces lo arriesgado (+2,7R)."
+ },
+ "b787eaefb789": {
+  "en": "Gains taken",
+  "t": "Ganancias tomadas"
+ },
+ "b79a1d6799ec": {
+  "en": "Example prices for teaching. Hover or tap a candle to read its open, high, low and close.",
+  "t": "Precios de ejemplo para enseñar. Pasa el cursor o toca una vela para leer su apertura, máximo, mínimo y cierre."
+ },
+ "b7d93209feaa": {
+  "en": "Then",
+  "t": "Después"
+ },
+ "b7fbebf2d20a": {
+  "en": "Why the first five minutes are a trap",
+  "t": "Por qué los primeros cinco minutos son una trampa"
+ },
+ "b8eac325f91c": {
+  "en": ", less than 1% because the size hit the practice account's {0} buying power",
+  "t": ", menos del 1 % porque el tamaño llegó al poder de compra de {0} de la cuenta de práctica"
+ },
+ "bb3c29d27a46": {
+  "en": "Down 18% since March",
+  "t": "Baja 18 % desde marzo"
+ },
+ "bbbb0c41cb10": {
+  "en": "Filter by topic",
+  "t": "Filtra por tema"
+ },
+ "bc981983e7f5": {
+  "en": "Next",
+  "t": "Siguiente"
+ },
+ "bd58e2fd703c": {
+  "en": "Before 9:30 the chart shows yesterday and the premarket. The amber lines are PDH, PMH, PML and PDL. Decide what you would do at each one.",
+  "t": "Antes de las 9:30, el gráfico muestra el día anterior y el premercado. Las líneas ámbar son PDH, PMH, PML y PDL. Decide qué harías en cada una."
+ },
+ "bf9b0b6e7e98": {
+  "en": "Consistency beats one lucky day.",
+  "t": "La constancia le gana a un día de suerte."
+ },
+ "c0155cd32517": {
+  "en": "Trade <em>notes</em>",
+  "t": "<em>Notas</em> de trading"
+ },
+ "c2520cc0dd84": {
+  "en": ", VWAP",
+  "t": ", VWAP"
+ },
+ "c2525d32a035": {
+  "en": "Distance to the nearest level",
+  "t": "Distancia al nivel más cercano"
+ },
+ "c3a66ef8d1d5": {
+  "en": "5. The exit",
+  "t": "5. La salida"
+ },
+ "c4901ec60f6e": {
+  "en": "Candles breaking above a dashed premarket-high line, retesting it, then rising",
+  "t": "Velas que rompen por encima de una línea punteada del máximo del premercado, la vuelven a probar y luego suben"
+ },
+ "c4f1f5b1d49f": {
+  "en": "Opened",
+  "t": "Abierta"
+ },
+ "c5667171425f": {
+  "en": "Replay chart{0}: candles with {1}{2}{3}{4}.",
+  "t": "Gráfico de repetición{0}: velas con {1}{2}{3}{4}."
+ },
+ "c585e21e3a68": {
+  "en": "Open P/L",
+  "t": "G/P abierta"
+ },
+ "c5883d534837": {
+  "en": "Trade journal",
+  "t": "Diario de trading"
+ },
+ "c6752eca86b4": {
+  "en": "{0} of 3",
+  "t": "{0} de 3"
+ },
+ "c753d826c955": {
+  "en": "The day-trade game plan",
+  "t": "El plan de juego del day trading"
+ },
+ "c7fd49b18c22": {
+  "en": "Exit at the next level",
+  "t": "Sal en el siguiente nivel"
+ },
+ "c9280e97995a": {
+  "en": "Four levels, one if-then plan and a daily loss limit. A short routine that means you never make a decision in a rush at 9:30.",
+  "t": "Cuatro niveles, un plan de si-entonces y un límite diario de pérdida. Una rutina corta para que nunca tomes una decisión a la carrera a las 9:30."
+ },
+ "c948e0affa90": {
+  "en": "The <a href=\"#play\">trade replay</a> scorecard checks whether you waited out the first 5 minutes. Play a few sessions both ways and compare your results.",
+  "t": "El resultado de la <a href=\"#play\">repetición de operaciones</a> revisa si esperaste los primeros 5 minutos. Juega unas sesiones de las dos formas y compara tus resultados."
+ },
+ "c9ef488e5119": {
+  "en": "Trade <em>replay</em>",
+  "t": "<em>Repetición</em> de operaciones"
+ },
+ "ca19aee7ebec": {
+  "en": "<span class=\"t\">{0} · {1} ${2}</span><span class=\"v\">+{3}</span><span class=\"s\">{4} days left · {5} contract{6}</span><span class=\"s\" style=\"text-align:right\">tap</span>",
+  "t": "<span class=\"t\">{0} · {1} US${2}</span><span class=\"v\">+{3}</span><span class=\"s\">quedan {4} días · {5} contrato{6}</span><span class=\"s\" style=\"text-align:right\">toca</span>"
+ },
+ "ca6e7f849d83": {
+  "en": "Monthly income at a chosen withdrawal rate",
+  "t": "Ingreso mensual con la tasa de retiro que escojas"
+ },
+ "ca9e21ff4682": {
+  "en": "Option breakeven, cost and max loss",
+  "t": "Punto de equilibrio, costo y pérdida máxima de una opción"
+ },
+ "caafd67bb218": {
+  "en": "Wheel Strategy Tracker and Retirement Planner app screens on two phones",
+  "t": "Pantallas de las apps Wheel Strategy Tracker y Retirement Planner en dos celulares"
+ },
+ "cb2e46ade0b4": {
+  "en": "{0} templates you can edit right here. The formulas work as you type, and one click copies the whole sheet, formulas included, into Google Sheets or Excel.",
+  "t": "{0} plantillas que puedes editar aquí mismo. Las fórmulas funcionan mientras escribes, y un clic copia toda la hoja, fórmulas incluidas, a Google Sheets o Excel."
+ },
+ "cb9ce97bfc9a": {
+  "en": "Lessons",
+  "t": "Lecciones"
+ },
+ "cbb8db273093": {
+  "en": "Three months later you still own shares worth $3,100 that cost $3,800. Premiums of $115 soften the $700 drop. The wheel does not protect you from a falling stock.",
+  "t": "Tres meses después todavía tienes acciones que valen US$3.100 y que costaron US$3.800. Las primas de US$115 suavizan la caída de US$700. La rueda no te protege de una acción que se cae."
+ },
+ "cc359ff95a63": {
+  "en": "Position size from account, risk %, entry and stop",
+  "t": "Tamaño de posición a partir de la cuenta, el % de riesgo, la entrada y el stop"
+ },
+ "cd4683fadf70": {
+  "en": "Positions",
+  "t": "Posiciones"
+ },
+ "ce845bc33928": {
+  "en": "The wheel is a loop of two option trades. You sell puts until you are assigned shares, then sell calls on those shares until they are sold. Each sale pays you a premium. This example follows one full turn on a made-up $40 stock with one contract (100 shares). Switch to the second scenario to see the risk.",
+  "t": "La rueda es un ciclo de dos operaciones con opciones. Vendes puts hasta que te asignan acciones, y luego vendes calls sobre esas acciones hasta que te las compran. Cada venta te paga una prima. Este ejemplo sigue una vuelta completa en una acción inventada de US$40 con un contrato (100 acciones). Cambia al segundo escenario para ver el riesgo."
+ },
+ "cf0850f9c40f": {
+  "en": "{0} {1} shares at {2}. Stop {3} beyond the last 3 bars, so 1R = {4}{5}. Target set at 2R.",
+  "t": "{0} {1} acciones a {2}. Stop {3} más allá de las últimas 3 velas, así que 1R = {4}{5}. Objetivo fijado en 2R."
+ },
+ "d02a1e125975": {
+  "en": "{0}Stats",
+  "t": "{0}Estadísticas"
+ },
+ "d12db88ebf17": {
+  "en": ", volume",
+  "t": ", volumen"
+ },
+ "d16eb6cdaf62": {
+  "en": "Read the premarket",
+  "t": "Lee el premercado"
+ },
+ "d199bea679bd": {
+  "en": "Minutes 7 to 9: write the if-then plan",
+  "t": "Minutos 7 a 9: escribe el plan de si-entonces"
+ },
+ "d1c69a859a96": {
+  "en": "Last",
+  "t": "Último"
+ },
+ "d242beb22f6e": {
+  "en": "Check the economic calendar and any earnings reports for the stocks you follow. A scheduled number at 8:30 or 10:00 can move everything at once.",
+  "t": "Revisa el calendario económico y los informes de resultados de las acciones que sigues. Un dato programado a las 8:30 o a las 10:00 puede mover todo al tiempo."
+ },
+ "d4926f6b50d4": {
+  "en": "<span class=\"nm\">Sell {0} at a loss<small>{1}</small></span><span class=\"num dn\">{2}</span>",
+  "t": "<span class=\"nm\">Vender {0} con pérdida<small>{1}</small></span><span class=\"num dn\">{2}</span>"
+ },
+ "d74e437dfd7d": {
+  "en": "Breakouts often pull back. Over the next four candles price dipped as low as $100.98, but every candle closed back above $101.00. The old ceiling was now acting as a floor.",
+  "t": "Las rupturas a menudo retroceden. En las siguientes cuatro velas el precio bajó hasta US$100,98, pero todas las velas cerraron de nuevo por encima de US$101,00. El viejo techo ahora funcionaba como piso."
+ },
+ "d7a05e657a65": {
+  "en": "Open now",
+  "t": "Abiertas ahora"
+ },
+ "d817dd13ed65": {
+  "en": "Lesson: PDH, PDL, PMH, PML",
+  "t": "Lección: PDH, PDL, PMH, PML"
+ },
+ "d93c8fd676e3": {
+  "en": "The stock finishes at $40.20 and your shares are sold at $39. Add it up: $85 + $70 + $65 = $220 of premium, plus $100 of share gain ($38 to $39). That is $320 on $3,800 of capital in about three months, roughly 8.4%. Simply holding 100 shares from $40 would have made $20.",
+  "t": "La acción termina en US$40,20 y tus acciones se venden a US$39. Haz la suma: US$85 + US$70 + US$65 = US$220 de prima, más US$100 de ganancia en las acciones (de US$38 a US$39). Son US$320 sobre US$3.800 de capital en unos tres meses, más o menos un 8,4 %. Simplemente tener 100 acciones desde US$40 habría dado US$20."
+ },
+ "da3ab563b0fe": {
+  "en": "Three mobile apps are in development. Until launch, every tool is free on the web, and each preview below works: tap the positions, move the sliders, run the numbers.",
+  "t": "Hay tres apps móviles en desarrollo. Hasta el lanzamiento, todas las herramientas son gratis en la web, y cada vista previa de abajo funciona: toca las posiciones, mueve los controles, haz los números."
+ },
+ "da57050ad0b6": {
+  "en": "Previous step",
+  "t": "Paso anterior"
+ },
+ "db0a732e9a0a": {
+  "en": "Estimated tax saved",
+  "t": "Impuesto ahorrado estimado"
+ },
+ "db9e04850123": {
+  "en": "Balance over time: what you put in vs growth",
+  "t": "Saldo en el tiempo: lo que pusiste frente al crecimiento"
+ },
+ "dbd15e5245eb": {
+  "en": "Log every put and call you sell. See premium collected, your real cost basis after each roll, and the annualized return on the cash you tied up.",
+  "t": "Registra cada put y cada call que vendes. Mira la prima recibida, tu costo base real después de cada roll y la rentabilidad anualizada sobre el efectivo que comprometiste."
+ },
+ "dc416e1088e4": {
+  "en": "Step",
+  "t": "Paso"
+ },
+ "dfd06216ee1e": {
+  "en": "A random trading morning, one 2-minute candle at a time. Mark your levels, wait for a setup, then buy or short with a $25,000 practice account. Every trade risks 1%, and the coach tells you what just happened.",
+  "t": "Una mañana de mercado al azar, una vela de 2 minutos a la vez. Marca tus niveles, espera una configuración y luego compra o vende en corto con una cuenta de práctica de US$25.000. Cada operación arriesga el 1 %, y el entrenador te dice qué acaba de pasar."
+ },
+ "e05777f43504": {
+  "en": "Open a blank Google Sheet or Excel workbook, click cell A1 and paste. Format the percent columns as percentages if you like.",
+  "t": "Abre una hoja de Google Sheets o un libro de Excel en blanco, haz clic en la celda A1 y pega. Si quieres, da formato de porcentaje a las columnas de porcentajes."
+ },
+ "e0e09822590e": {
+  "en": "Trade breakdowns, wheel logs, checklists and routines. Every post has an interactive chart you can step through.",
+  "t": "Análisis de operaciones, registros de la rueda, listas de chequeo y rutinas. Cada entrada tiene un gráfico interactivo que puedes recorrer paso a paso."
+ },
+ "e1cf10def1d0": {
+  "en": "{0} strike ${1}",
+  "t": "{0} strike US${1}"
+ },
+ "e33b5233eb49": {
+  "en": "Step 2: assignment",
+  "t": "Paso 2: la asignación"
+ },
+ "e367d8499347": {
+  "en": "Only wheel stocks you would be happy to own for years.",
+  "t": "Haz la rueda solo con acciones que tendrías con gusto durante años."
+ },
+ "e548707f8825": {
+  "en": "Minutes 0 to 3: news and calendar",
+  "t": "Minutos 0 a 3: noticias y calendario"
+ },
+ "e5d7369752ac": {
+  "en": "Reset demo",
+  "t": "Restablecer la demo"
+ },
+ "e666cefe34c0": {
+  "en": "Stop {0}",
+  "t": "Stop {0}"
+ },
+ "e85103fc706d": {
+  "en": "4. Entry, stop and size",
+  "t": "4. Entrada, stop y tamaño"
+ },
+ "e8e36616dfd5": {
+  "en": "Below PML",
+  "t": "Por debajo del PML"
+ },
+ "e9b75f326207": {
+  "en": "Mark the level",
+  "t": "Marca el nivel"
+ },
+ "ea39ad6bb95d": {
+  "en": "Ending balance",
+  "t": "Saldo final"
+ },
+ "ebad1f5d0883": {
+  "en": "At 12:50 the session ends. You get your win rate, total R and three rule checks. Then play another random day.",
+  "t": "A las 12:50 termina la sesión. Recibes tu tasa de acierto, tu R total y tres chequeos de reglas. Luego juega otro día al azar."
+ },
+ "ebbdd2eaa196": {
+  "en": "{0} of 5",
+  "t": "{0} de 5"
+ },
+ "ec5e149779bc": {
+  "en": "Press \"Copy for Google Sheets / Excel\" to copy the headers, your rows and the formulas as tab-separated text. Where your browser allows it, Download .csv saves a file instead.",
+  "t": "Presiona \"Copiar para Google Sheets / Excel\" para copiar los encabezados, tus filas y las fórmulas como texto separado por tabulaciones. Donde tu navegador lo permita, Descargar .csv guarda un archivo en su lugar."
+ },
+ "ecbd93cf4cc5": {
+  "en": "These are sample posts with example numbers, written to show the format. Replace them with your own.",
+  "t": "Estas son entradas de ejemplo con números de ejemplo, escritas para mostrar el formato. Reemplázalas con las tuyas."
+ },
+ "ed47f098118b": {
+  "en": "Levels",
+  "t": "Niveles"
+ },
+ "edc8db85e220": {
+  "en": "Sheet {0} · live formulas",
+  "t": "Hoja {0} · fórmulas vivas"
+ },
+ "ee60472dbe2d": {
+  "en": "Position sizing",
+  "t": "Tamaño de la posición"
+ },
+ "ee62f38572b2": {
+  "en": "<span class=\"tr-grp-l\">Trade</span>",
+  "t": "<span class=\"tr-grp-l\">Operar</span>"
+ },
+ "f22c92092111": {
+  "en": "Distance $",
+  "t": "Distancia US$"
+ },
+ "f2b34bd300d1": {
+  "en": "Stop $",
+  "t": "Stop US$"
+ },
+ "f37e0d1dbffd": {
+  "en": "Respect stops, skip the first 5 minutes, trade with VWAP.",
+  "t": "Respeta los stops, sáltate los primeros 5 minutos, opera a favor del VWAP."
+ },
+ "f3b21e049fad": {
+  "en": "Growth",
+  "t": "Crecimiento"
+ },
+ "f3bb928f816c": {
+  "en": "Trader Toolkit and sheet sync",
+  "t": "Trader Toolkit y sincronización con las hojas"
+ },
+ "f648af13b3a1": {
+  "en": "Add row",
+  "t": "Agregar fila"
+ },
+ "f648cb93061a": {
+  "en": "Pre",
+  "t": "Pre"
+ },
+ "f67174acbd8b": {
+  "en": "The premarket high (PMH) at $101.00 is the highest price traded before 9:30. Traders who bought there and traders who sold there both remember it, so price often reacts at it. In the first twenty minutes price tested $101.00 twice and was turned away both times.",
+  "t": "El máximo del premercado (PMH) en US$101,00 es el precio más alto negociado antes de las 9:30. Los traders que compraron ahí y los que vendieron ahí lo recuerdan, así que el precio a menudo reacciona en él. En los primeros veinte minutos el precio probó US$101,00 dos veces y lo devolvieron las dos veces."
+ },
+ "f6bb0f468a85": {
+  "en": "Days",
+  "t": "Días"
+ },
+ "f6ce238a04d7": {
+  "en": "Compounding tool",
+  "t": "Herramienta de interés compuesto"
+ },
+ "f6e642a05ac5": {
+  "en": "Avg loss R",
+  "t": "Pérdida prom. en R"
+ },
+ "f6fdbe48dc54": {
+  "en": "Delete",
+  "t": "Borrar"
+ },
+ "f9bdb95e50c8": {
+  "en": "Premium collected by month",
+  "t": "Prima recibida por mes"
+ },
+ "fb650623c799": {
+  "en": "Starting balance $",
+  "t": "Saldo inicial US$"
+ },
+ "fb801dd05d92": {
+  "en": "Take a trade",
+  "t": "Haz una operación"
+ },
+ "fb9aab1f3e0d": {
+  "en": "Fill in the last price and the four daily levels for each stock. The sheet finds the nearest level, how far away it is and where price sits in the day’s map.",
+  "t": "Llena el último precio y los cuatro niveles diarios de cada acción. La hoja encuentra el nivel más cercano, qué tan lejos está y dónde queda el precio en el mapa del día."
+ },
+ "fc4080c4af07": {
+  "en": "Total P/L",
+  "t": "G/P total"
+ },
+ "fc4b42c1f4b4": {
+  "en": "<b>Respect the wash sale window.</b> Buying the same or a substantially identical security 30 days before or after the sale defers the loss. Purchases in IRAs and a spouse’s accounts count too.",
+  "t": "<b>Respeta la ventana de la venta ficticia (wash sale).</b> Comprar el mismo valor o uno sustancialmente idéntico 30 días antes o después de la venta aplaza la pérdida. Las compras en cuentas IRA y en las cuentas de tu cónyuge también cuentan."
+ },
+ "fd277765b846": {
+  "en": "<span>Tickers like DEMO-A are made up. Replace them with your own trades. Edits stay in this browser and are never uploaded.</span>",
+  "t": "<span>Los tickers como DEMO-A son inventados. Reemplázalos con tus propias operaciones. Los cambios se quedan en este navegador y nunca se suben.</span>"
+ },
+ "fd4fa04dafc2": {
+  "en": "<span class=\"ap-sub\">Starts from $25,000 saved. Example math, not a forecast.</span>",
+  "t": "<span class=\"ap-sub\">Parte de US$25.000 ahorrados. Cuentas de ejemplo, no un pronóstico.</span>"
+ },
+ "fd7ff4478247": {
+  "en": "What comes next",
+  "t": "Lo que viene"
+ },
+ "febe11c4e9cd": {
+  "en": "What would have cancelled the trade",
+  "t": "Lo que habría cancelado la operación"
+ },
+ "ff2d031661df": {
+  "en": "<span class=\"pill up\">Gain</span><span class=\"nm\">Short-term gains already taken<small>Sold earlier in the year</small></span><span class=\"num up\">{0}</span>",
+  "t": "<span class=\"pill up\">Ganancia</span><span class=\"nm\">Ganancias de corto plazo ya tomadas<small>Vendidas antes en el año</small></span><span class=\"num up\">{0}</span>"
+ },
+ "ffe6b1aac2c5": {
+  "en": "Account $",
+  "t": "Cuenta US$"
+ }
+}

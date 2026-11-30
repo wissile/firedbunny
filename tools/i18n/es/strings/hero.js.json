@@ -1,0 +1,34 @@
+{
+ "439322f0d545": {
+  "en": "9:30 open",
+  "t": "apertura 9:30"
+ },
+ "5d12bd53552c": {
+  "en": "Play",
+  "t": "Reproducir"
+ },
+ "6677aad0c98b": {
+  "en": "EMA cross",
+  "t": "Cruce de EMA"
+ },
+ "6a7dbc139792": {
+  "en": "Key levels",
+  "t": "Niveles clave"
+ },
+ "781961bc81c2": {
+  "en": "Pause",
+  "t": "Pausa"
+ },
+ "d7d7e898bc2a": {
+  "en": "Above VWAP",
+  "t": "Por encima del VWAP"
+ },
+ "d9b77686c271": {
+  "en": "New day",
+  "t": "Nuevo día"
+ },
+ "fdabdefc2867": {
+  "en": "Below VWAP",
+  "t": "Por debajo del VWAP"
+ }
+}

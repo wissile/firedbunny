@@ -1,0 +1,950 @@
+{
+ "011fa1a21ef1": {
+  "en": "Gross profit",
+  "t": "Utilidad bruta"
+ },
+ "01bccd97d287": {
+  "en": "Apple Newsroom: Apple reports third quarter results (July 30, 2026)",
+  "t": "Apple Newsroom: Apple reporta los resultados del tercer trimestre (30 de julio de 2026) (en inglés)"
+ },
+ "02184cc89c14": {
+  "en": "Revenue minus cost of sales. Apple’s income statement calls this line \"gross margin\" in dollars.",
+  "t": "Los ingresos menos el costo de ventas. El estado de resultados de Apple llama a esta línea \"margen bruto\" en dólares."
+ },
+ "044a18794e80": {
+  "en": "Sep 2026",
+  "t": "Sep. 2026"
+ },
+ "055e89e4c091": {
+  "en": "Paying employees in shares. It costs no cash today but creates new shares later.",
+  "t": "Pagarles a los empleados en acciones. No cuesta efectivo hoy, pero crea acciones nuevas más adelante."
+ },
+ "067d25e45e74": {
+  "en": "Motley Fool: Stock market today, Oct. 21 (SPCX after Q3)",
+  "t": "Motley Fool: la bolsa hoy, 21 de oct. (SPCX después del Q3) (en inglés)"
+ },
+ "069178935dd3": {
+  "en": "How many dollars investors pay per dollar of earnings or sales, like a P/E of 35. When it shrinks, the price falls even if profits hold.",
+  "t": "Cuántos dólares pagan los inversionistas por cada dólar de utilidad o de ventas, como un P/U de 35. Cuando se achica, el precio cae aunque las utilidades se mantengan."
+ },
+ "08d5a8c29d96": {
+  "en": "Marketable securities (current)",
+  "t": "Valores negociables (corrientes)"
+ },
+ "092687ba7951": {
+  "en": "Jun 2026",
+  "t": "Jun. 2026"
+ },
+ "0a86903d0a2e": {
+  "en": "SpaceX: Third Quarter 2026 results release (SEC filing)",
+  "t": "SpaceX: comunicado de resultados del tercer trimestre de 2026 (documento ante la SEC) (en inglés)"
+ },
+ "0adc9b7354a8": {
+  "en": "Everything a company owns or is owed that has value: cash, investments, inventory, buildings.",
+  "t": "Todo lo que una empresa tiene o le deben y que tiene valor: efectivo, inversiones, inventario, edificios."
+ },
+ "0d19a75027ad": {
+  "en": "Gross profit minus operating expenses: the profit from the core business before interest and taxes.",
+  "t": "La utilidad bruta menos los gastos operativos: la ganancia del negocio principal antes de intereses e impuestos."
+ },
+ "0f0aef5ea9a2": {
+  "en": "When one company buys another, the extra it pays above the fair value of what it gets (assets minus debts). SpaceX’s jumped after it bought Cursor.",
+  "t": "Cuando una empresa compra otra, lo que paga de más por encima del valor razonable de lo que recibe (activos menos deudas). El de SpaceX saltó después de que compró Cursor."
+ },
+ "0f4311a6b9b5": {
+  "en": "Term debt (due within a year)",
+  "t": "Deuda a plazo (que vence dentro de un año)"
+ },
+ "1087e31d7779": {
+  "en": "MacDailyNews: Analysts split on Apple after strong Q3 beat overshadowed by soft Q4 guidance",
+  "t": "MacDailyNews: analistas divididos sobre Apple tras un Q3 fuerte opacado por unas proyecciones flojas para el Q4 (en inglés)"
+ },
+ "10e0dff4cfdf": {
+  "en": "Motley Fool: SpaceX (SPCX) Q3 2026 earnings call transcript",
+  "t": "Motley Fool: transcripción de la llamada de resultados del Q3 2026 de SpaceX (SPCX) (en inglés)"
+ },
+ "11e28226218a": {
+  "en": "Working capital",
+  "t": "Capital de trabajo"
+ },
+ "13232dcd1b2c": {
+  "en": "Negative retained earnings: total past losses (or payouts) are bigger than total past profits.",
+  "t": "Utilidades retenidas negativas: el total de pérdidas (o repartos) pasados es más grande que el total de utilidades pasadas."
+ },
+ "133230309649": {
+  "en": "Listen to Apple’s or SpaceX’s latest earnings call, retold in plain words, while each number lights up and gets explained.",
+  "t": "Escucha la última llamada de resultados de Apple o de SpaceX, contada en palabras sencillas, mientras cada número se ilumina y se explica."
+ },
+ "13e9a9ce086f": {
+  "en": "Operating cash flow",
+  "t": "Flujo de caja operativo"
+ },
+ "15c43d242a0b": {
+  "en": "Deferred revenue",
+  "t": "Ingresos diferidos"
+ },
+ "169daa3659ce": {
+  "en": "Bret Johnsen, CFO",
+  "t": "Bret Johnsen, director financiero"
+ },
+ "16dcba340bf6": {
+  "en": "Non-recurring item",
+  "t": "Partida no recurrente"
+ },
+ "174394d451d6": {
+  "en": "Additional paid-in capital",
+  "t": "Prima en colocación de acciones"
+ },
+ "180aaeccd709": {
+  "en": "Whisper number",
+  "t": "Número susurrado"
+ },
+ "18b86644c1fe": {
+  "en": "Net margin",
+  "t": "Margen neto"
+ },
+ "19633817b04f": {
+  "en": "Nasdaq / Zacks: SpaceX beats Q2 estimates, shares fall",
+  "t": "Nasdaq / Zacks: SpaceX supera las estimaciones del Q2, la acción cae (en inglés)"
+ },
+ "19a978a47a6e": {
+  "en": "Jun 2026 qtr",
+  "t": "Trim. jun. 2026"
+ },
+ "1d4bc96a9055": {
+  "en": "Research and development",
+  "t": "Investigación y desarrollo"
+ },
+ "1d778d86a7e1": {
+  "en": "A gain or cost outside normal business that will not last, like Apple’s 2026 tariff refunds (11 cents of EPS in June, 5 cents in September). Investors often look at results with and without it.",
+  "t": "Una ganancia o un costo por fuera del negocio normal que no va a durar, como los reembolsos de aranceles de Apple en 2026 (11 centavos de UPA en junio, 5 centavos en septiembre). Los inversionistas a menudo miran los resultados con y sin ella."
+ },
+ "1e706cb4bf6d": {
+  "en": "Jun 2025",
+  "t": "Jun. 2025"
+ },
+ "1e7925a998eb": {
+  "en": "Profit after every cost, interest and tax. Also called earnings or the bottom line.",
+  "t": "La utilidad después de todos los costos, intereses e impuestos. También se llama ganancias o la línea final."
+ },
+ "1fe3af46d323": {
+  "en": "Backlog",
+  "t": "Cartera de pedidos"
+ },
+ "1fe941e8b11d": {
+  "en": "Investments a company can sell quickly, mostly bonds. Apple keeps over $100 billion in them.",
+  "t": "Inversiones que una empresa puede vender rápido, sobre todo bonos. Apple mantiene más de US$100.000 millones en ellas."
+ },
+ "20e338624cee": {
+  "en": "Assets",
+  "t": "Activos"
+ },
+ "21599891164b": {
+  "en": "Jun 27, 2026",
+  "t": "27 de jun. de 2026"
+ },
+ "23bdb359022f": {
+  "en": "QoQ, sequential",
+  "t": "Trimestre contra trimestre, secuencial"
+ },
+ "244769c175f7": {
+  "en": "October 20, 2026 (after the close)",
+  "t": "20 de octubre de 2026 (después del cierre)"
+ },
+ "2448c6450735": {
+  "en": "Tap any line of Apple’s or SpaceX’s income statement, balance sheet or cash flow to see what it means and why it matters.",
+  "t": "Toca cualquier línea del estado de resultados, el balance o el flujo de caja de Apple o de SpaceX para ver qué significa y por qué importa."
+ },
+ "24e9f05ccdb3": {
+  "en": "Apple Newsroom: Apple reports fourth quarter results (November 2, 2026)",
+  "t": "Apple Newsroom: Apple reporta los resultados del cuarto trimestre (2 de noviembre de 2026) (en inglés)"
+ },
+ "25fda0a59c49": {
+  "en": "Revenue, the first line of the income statement. \"Top-line growth\" means sales growth.",
+  "t": "Los ingresos, la primera línea del estado de resultados. \"Crecimiento de la línea superior\" significa crecimiento de las ventas."
+ },
+ "260d3501c71e": {
+  "en": "A recent month or quarter of revenue scaled to a full year, like one month × 12.",
+  "t": "Un mes o un trimestre reciente de ingresos llevado a un año completo, como un mes × 12."
+ },
+ "27385ef15650": {
+  "en": "StartupHub: SPCX falls after Q2 as AI spending and lockup expiry hit",
+  "t": "StartupHub: SPCX cae después del Q2 por el gasto en IA y el fin del periodo de bloqueo (en inglés)"
+ },
+ "274d5e545e9e": {
+  "en": "A company buying its own stock. Fewer shares means each remaining share gets a bigger slice.",
+  "t": "Una empresa que compra sus propias acciones. Menos acciones significa que a cada acción restante le toca una tajada más grande."
+ },
+ "2b1ab3e857d8": {
+  "en": "Lockup",
+  "t": "Periodo de bloqueo"
+ },
+ "2eac40bfbfb1": {
+  "en": "Quarter over quarter",
+  "t": "Frente al trimestre anterior"
+ },
+ "2f2c9024fd23": {
+  "en": "Assets minus liabilities: what would be left for shareholders on paper.",
+  "t": "Activos menos pasivos: lo que quedaría en el papel para los accionistas."
+ },
+ "2fb4d7181b16": {
+  "en": "Bills the company owes its suppliers.",
+  "t": "Cuentas que la empresa les debe a sus proveedores."
+ },
+ "300d29fd5f32": {
+  "en": "Inventory",
+  "t": "Inventario"
+ },
+ "310758fe9f01": {
+  "en": "November 2, 2026 (after the close)",
+  "t": "2 de noviembre de 2026 (después del cierre)"
+ },
+ "3298d69d1064": {
+  "en": "Compares a quarter with the same quarter a year earlier. It removes seasons: holiday quarters against holiday quarters.",
+  "t": "Compara un trimestre con el mismo trimestre de un año antes. Elimina las temporadas: trimestres de fin de año contra trimestres de fin de año."
+ },
+ "32bf3975b5a4": {
+  "en": "How many shares the profit is split between. Buybacks shrink it; new stock grows it.",
+  "t": "Entre cuántas acciones se reparte la utilidad. Las recompras la achican; las acciones nuevas la agrandan."
+ },
+ "334e87291f53": {
+  "en": "Dec 2025",
+  "t": "Dic. 2025"
+ },
+ "33d467acbd83": {
+  "en": "Run rate",
+  "t": "Ritmo anualizado"
+ },
+ "349422dd7c45": {
+  "en": "Market capitalization",
+  "t": "Capitalización de mercado"
+ },
+ "3529a061e1f0": {
+  "en": "A company’s own 12-month accounting year. Apple’s ends in late September, so its \"Q1\" is October to December and its \"Q4\" is July to September.",
+  "t": "El año contable de 12 meses propio de una empresa. El de Apple termina a finales de septiembre, así que su \"Q1\" va de octubre a diciembre y su \"Q4\" de julio a septiembre."
+ },
+ "35797170989a": {
+  "en": "Apple 8-K, Exhibit 99.1: Q3 FY2026 results and statements (SEC)",
+  "t": "Apple 8-K, anexo 99.1: resultados y estados del Q3 del año fiscal 2026 (SEC) (en inglés)"
+ },
+ "36d1a06ea087": {
+  "en": "Inventories",
+  "t": "Inventarios"
+ },
+ "37f083fb5f6c": {
+  "en": "Intangible assets, net",
+  "t": "Activos intangibles, netos"
+ },
+ "37f7814a4cb3": {
+  "en": "Current ratio",
+  "t": "Razón corriente"
+ },
+ "3814480a61ea": {
+  "en": "Operating loss",
+  "t": "Pérdida operativa"
+ },
+ "39c038724f5c": {
+  "en": "Operating income",
+  "t": "Utilidad operativa"
+ },
+ "3b13dbf43949": {
+  "en": "Sep 27, 2025",
+  "t": "27 de sep. de 2025"
+ },
+ "3bf046ed9eb9": {
+  "en": "November 12, 2026",
+  "t": "12 de noviembre de 2026"
+ },
+ "3f5dab5c15cb": {
+  "en": "Nasdaq",
+  "t": "Nasdaq"
+ },
+ "3fab8b868a92": {
+  "en": "9 months to Sep 2026",
+  "t": "9 meses hasta sep. 2026"
+ },
+ "3feba10ac822": {
+  "en": "Gross margin",
+  "t": "Margen bruto"
+ },
+ "40650a860242": {
+  "en": "Installed base",
+  "t": "Base instalada"
+ },
+ "40a9b34177c4": {
+  "en": "Current assets minus current liabilities: the short-term cushion for paying the bills.",
+  "t": "Los activos corrientes menos los pasivos corrientes: el colchón de corto plazo para pagar las cuentas."
+ },
+ "43da0c7702c1": {
+  "en": "Opex",
+  "t": "Gastos operativos"
+ },
+ "44986cef8a39": {
+  "en": "Segment",
+  "t": "Segmento"
+ },
+ "452031688e5b": {
+  "en": "See how EPS, growth, guidance and the P/E multiple combine into a share price, with Apple’s real numbers.",
+  "t": "Mira cómo la UPA, el crecimiento, las proyecciones y el múltiplo P/U se combinan en un precio por acción, con los números reales de Apple."
+ },
+ "45c4e10472f1": {
+  "en": "Other non-current liabilities",
+  "t": "Otros pasivos no corrientes"
+ },
+ "476432a3e85a": {
+  "en": "Apple",
+  "t": "Apple"
+ },
+ "4881e6bbc086": {
+  "en": "SpaceX: Second Quarter 2026 Results (earnings release)",
+  "t": "SpaceX: resultados del segundo trimestre de 2026 (comunicado de resultados) (en inglés)"
+ },
+ "49bfe69b776d": {
+  "en": "Accumulated other comprehensive income",
+  "t": "Otro resultado integral acumulado"
+ },
+ "4a9afffc374b": {
+  "en": "Other current liabilities",
+  "t": "Otros pasivos corrientes"
+ },
+ "4c565a915bc4": {
+  "en": "Operating expenses",
+  "t": "Gastos operativos"
+ },
+ "5045dc377704": {
+  "en": "September 26, 2026",
+  "t": "26 de septiembre de 2026"
+ },
+ "51cf135bd25a": {
+  "en": "What is due within a year.",
+  "t": "Lo que vence dentro de un año."
+ },
+ "54d315cb202a": {
+  "en": "Archyde: SpaceX Q3 2026 earnings call results",
+  "t": "Archyde: resultados de la llamada de resultados del Q3 2026 de SpaceX (en inglés)"
+ },
+ "556a420333dd": {
+  "en": "Liabilities",
+  "t": "Pasivos"
+ },
+ "55ce343cf5a2": {
+  "en": "Goodwill",
+  "t": "Crédito mercantil"
+ },
+ "571285c93abd": {
+  "en": "Retained earnings",
+  "t": "Utilidades retenidas"
+ },
+ "57617c43ae5f": {
+  "en": "TradingView News: Apple stock slides 3% after Ternus’ first earnings beat, holiday margins disappoint",
+  "t": "TradingView News: la acción de Apple baja un 3 % tras los primeros resultados de Ternus por encima de lo esperado; los márgenes de fin de año decepcionan (en inglés)"
+ },
+ "5ae5b1b411b3": {
+  "en": "Crypto Briefing: SpaceX shares rise after first earnings call (Aug 4 close, capex estimate)",
+  "t": "Crypto Briefing: las acciones de SpaceX suben después de su primera llamada de resultados (cierre del 4 de ago., estimado de capex) (en inglés)"
+ },
+ "5b62f56ee81a": {
+  "en": "Investing.com: Earnings call transcript, Apple tops Q4 2026 estimates but shares fall after hours",
+  "t": "Investing.com: transcripción de la llamada de resultados, Apple supera las estimaciones del Q4 2026 pero la acción cae después del cierre (en inglés)"
+ },
+ "5d8a02e856f2": {
+  "en": "Dec 31, 2025",
+  "t": "31 de dic. de 2025"
+ },
+ "5e67a1a66c59": {
+  "en": "Accumulated other comprehensive loss",
+  "t": "Otra pérdida integral acumulada"
+ },
+ "5e9b730e307e": {
+  "en": "Assets that turn into cash within a year: cash, short-term investments, receivables, inventory.",
+  "t": "Los activos que se convierten en efectivo dentro de un año: efectivo, inversiones de corto plazo, cuentas por cobrar, inventario."
+ },
+ "5ff83bde26a1": {
+  "en": "Price divided by the EPS analysts expect over the next 12 months.",
+  "t": "El precio dividido entre la UPA que esperan los analistas en los próximos 12 meses."
+ },
+ "60b29e44beaa": {
+  "en": "One-time item",
+  "t": "Partida única"
+ },
+ "60dd69839351": {
+  "en": "Market value divided by a year of revenue. Used when a company has no profit yet.",
+  "t": "El valor de mercado dividido entre un año de ingresos. Se usa cuando una empresa todavía no tiene utilidades."
+ },
+ "62c1dc9257ca": {
+  "en": "Cash customers paid in advance for something not yet delivered, like a subscription or a launch contract.",
+  "t": "Efectivo que los clientes pagaron por adelantado por algo que todavía no se ha entregado, como una suscripción o un contrato de lanzamiento."
+ },
+ "63b99db94d98": {
+  "en": "Accounts payable",
+  "t": "Cuentas por pagar"
+ },
+ "6764bef04aa0": {
+  "en": "Initial public offering",
+  "t": "Oferta pública inicial (OPI)"
+ },
+ "690d2fadac07": {
+  "en": "Market cap",
+  "t": "Capitalización bursátil"
+ },
+ "6a552a449526": {
+  "en": "Andrea Williams, investor relations",
+  "t": "Andrea Williams, relación con inversionistas"
+ },
+ "6aa8ed0e2916": {
+  "en": "Adjusted EBITDA",
+  "t": "EBITDA ajustado"
+ },
+ "6afee6f79f52": {
+  "en": "Non-GAAP",
+  "t": "No GAAP"
+ },
+ "6cd80a0d27ad": {
+  "en": "Other non-current assets",
+  "t": "Otros activos no corrientes"
+ },
+ "6ce9c8453938": {
+  "en": "Fiscal year",
+  "t": "Año fiscal"
+ },
+ "6e76015a7c5b": {
+  "en": "The Tech Portal: Apple stock falls nearly 4% as Ternus guides margin to 45–46% on rising memory costs",
+  "t": "The Tech Portal: la acción de Apple cae casi un 4 % mientras Ternus proyecta un margen del 45–46 % por el alza en los costos de memoria (en inglés)"
+ },
+ "6ea7a043ff3a": {
+  "en": "Revenue divided by customers, usually per month. Starlink’s consumer ARPU was $69 in the September 2026 quarter.",
+  "t": "Los ingresos divididos entre los clientes, por lo general por mes. El ARPU de consumo de Starlink fue de US$69 en el trimestre de septiembre de 2026."
+ },
+ "6ef16c311865": {
+  "en": "The last four reported quarters added together.",
+  "t": "Los últimos cuatro trimestres reportados sumados."
+ },
+ "715f3838a01a": {
+  "en": "What it cost to make or deliver what was sold: parts, factories, data centers, support.",
+  "t": "Lo que costó hacer o entregar lo que se vendió: partes, fábricas, centros de datos, soporte."
+ },
+ "740922ac20ba": {
+  "en": "Multiple",
+  "t": "Múltiplo"
+ },
+ "74ec6a649087": {
+  "en": "Marketing, sales staff, stores, executives, legal and office costs.",
+  "t": "Mercadeo, personal de ventas, tiendas, directivos, gastos legales y de oficina."
+ },
+ "78b3518011d0": {
+  "en": "Compares a quarter with the one right before it. Useful for fast growers, but seasons can make it misleading.",
+  "t": "Compara un trimestre con el inmediatamente anterior. Útil para empresas que crecen rápido, pero las temporadas pueden hacerlo engañoso."
+ },
+ "7ae214fa56e7": {
+  "en": "Top line",
+  "t": "Línea superior"
+ },
+ "7ae71c40d786": {
+  "en": "Everything a company owes: bills to suppliers, debt, taxes, customer prepayments.",
+  "t": "Todo lo que debe una empresa: cuentas de proveedores, deuda, impuestos, pagos anticipados de los clientes."
+ },
+ "7b68a5639517": {
+  "en": "Stock-based compensation",
+  "t": "Pago basado en acciones"
+ },
+ "7bba98e4ebc7": {
+  "en": "Adjusted",
+  "t": "Ajustado"
+ },
+ "7bd1d27000d2": {
+  "en": "Term debt (long-term)",
+  "t": "Deuda a plazo (de largo plazo)"
+ },
+ "7c300941ea55": {
+  "en": "YoY",
+  "t": "Anual"
+ },
+ "7d064668433f": {
+  "en": "Operating income as a percent of revenue. Apple kept about 31 cents of each sales dollar in its September 2026 quarter.",
+  "t": "La utilidad operativa como porcentaje de los ingresos. Apple se quedó con cerca de 31 centavos de cada dólar de ventas en su trimestre de septiembre de 2026."
+ },
+ "7dee76dcc9cd": {
+  "en": "A company’s own version of profit that leaves some costs out. Useful, but always compare it with GAAP.",
+  "t": "La versión propia de la utilidad de una empresa, que deja por fuera algunos costos. Útil, pero compárala siempre con la GAAP."
+ },
+ "7fbe9afc9826": {
+  "en": "November 16, 2026",
+  "t": "16 de noviembre de 2026"
+ },
+ "806aa781c610": {
+  "en": "Results above what analysts expected on average.",
+  "t": "Resultados por encima de lo que esperaban en promedio los analistas."
+ },
+ "80b1038db883": {
+  "en": "Shareholders’ equity",
+  "t": "Patrimonio de los accionistas"
+ },
+ "82ffc47b5460": {
+  "en": "Accounts receivable, net",
+  "t": "Cuentas por cobrar, netas"
+ },
+ "831741ea1469": {
+  "en": "Bottom line",
+  "t": "Línea final"
+ },
+ "84c5b876462a": {
+  "en": "Net income",
+  "t": "Utilidad neta"
+ },
+ "87896cd3e5a3": {
+  "en": "Apple 8-K, Exhibit 99.1: Q4 FY2025 results (SEC)",
+  "t": "Apple 8-K, anexo 99.1: resultados del Q4 del año fiscal 2025 (SEC) (en inglés)"
+ },
+ "889f00e8157f": {
+  "en": "MacRumors: Apple reports 4Q 2026 results",
+  "t": "MacRumors: Apple reporta los resultados del 4T 2026 (en inglés)"
+ },
+ "891ed2e9698b": {
+  "en": "XTB: SpaceX shares drop after earnings (Q2 estimates)",
+  "t": "XTB: las acciones de SpaceX caen después de los resultados (estimaciones del Q2) (en inglés)"
+ },
+ "8a1a2b5224cc": {
+  "en": "Kevan Parekh, CFO",
+  "t": "Kevan Parekh, director financiero"
+ },
+ "8b14e8e38c57": {
+  "en": "When operating expenses are bigger than gross profit, so the core business loses money before interest and taxes.",
+  "t": "Cuando los gastos operativos son más grandes que la utilidad bruta, así que el negocio principal pierde dinero antes de intereses e impuestos."
+ },
+ "8b5c51b29641": {
+  "en": "Current assets divided by current liabilities. Around 1 or above means the next year’s bills are covered.",
+  "t": "Los activos corrientes divididos entre los pasivos corrientes. Cerca de 1 o más significa que las cuentas del próximo año están cubiertas."
+ },
+ "8d334c817d85": {
+  "en": "TIKR: SpaceX Q3 earnings, AI now brings in half the revenue",
+  "t": "TIKR: resultados del Q3 de SpaceX, la IA ya trae la mitad de los ingresos (en inglés)"
+ },
+ "8e10bfd0ef0f": {
+  "en": "Marketable securities",
+  "t": "Valores negociables"
+ },
+ "8ed0121478e2": {
+  "en": "Connectivity (Starlink)",
+  "t": "Conectividad (Starlink)"
+ },
+ "8ee4857ecec0": {
+  "en": "Acquisition-related stock compensation",
+  "t": "Pago en acciones relacionado con adquisiciones"
+ },
+ "8fd8d3a4d689": {
+  "en": "A negative bottom line: the company spent more than it earned in the period.",
+  "t": "Una línea final negativa: la empresa gastó más de lo que ganó en el periodo."
+ },
+ "90b1efe35b19": {
+  "en": "SiliconANGLE: Apple’s stock drops as new CEO John Ternus delivers his first earnings call",
+  "t": "SiliconANGLE: la acción de Apple cae mientras el nuevo CEO John Ternus da su primera llamada de resultados (en inglés)"
+ },
+ "92db85bf4808": {
+  "en": "Dilution",
+  "t": "Dilución"
+ },
+ "933676151a8d": {
+  "en": "Results below what analysts expected on average.",
+  "t": "Resultados por debajo de lo que esperaban en promedio los analistas."
+ },
+ "9384d1a18540": {
+  "en": "Operating margin",
+  "t": "Margen operativo"
+ },
+ "93abca0c3351": {
+  "en": "Apple: Q4 FY2026 condensed consolidated financial statements (PDF)",
+  "t": "Apple: estados financieros consolidados condensados del Q4 del año fiscal 2026 (PDF) (en inglés)"
+ },
+ "94247fd435ff": {
+  "en": "Kiplinger: Nasdaq bounces as chips lead AI revival, stock market today (November 3, 2026 close)",
+  "t": "Kiplinger: el Nasdaq rebota con los chips liderando el renacer de la IA, la bolsa hoy (cierre del 3 de noviembre de 2026) (en inglés)"
+ },
+ "986453cd878b": {
+  "en": "An unofficial estimate traders expect, often higher than the published consensus.",
+  "t": "Un estimado no oficial que esperan los traders, a menudo más alto que el consenso publicado."
+ },
+ "9bbcad9bec5c": {
+  "en": "Price to book",
+  "t": "Precio sobre valor en libros"
+ },
+ "9be28f69804f": {
+  "en": "Price to sales",
+  "t": "Precio sobre ventas"
+ },
+ "9bf7617bbe18": {
+  "en": "Earnings per share counting the extra shares that stock awards and options would add, when they would lower EPS. The EPS headlines quote.",
+  "t": "La utilidad por acción contando las acciones extra que sumarían los pagos en acciones y las opciones, cuando bajarían la UPA. Es la UPA que citan los titulares."
+ },
+ "9c5285e31350": {
+  "en": "Common stock and paid-in capital",
+  "t": "Acciones comunes y capital aportado"
+ },
+ "9d9aef842ca3": {
+  "en": "EBITDA with more items removed, often stock pay and one-time costs. Popular with growth companies that show a GAAP loss.",
+  "t": "EBITDA con más partidas quitadas, a menudo el pago en acciones y los costos de una sola vez. Popular entre las empresas de crecimiento que muestran una pérdida GAAP."
+ },
+ "9eb09b3e0a6c": {
+  "en": "Other income",
+  "t": "Otros ingresos"
+ },
+ "9ef2c89af5ee": {
+  "en": "Signed orders not yet delivered or billed. A sign of future revenue.",
+  "t": "Pedidos firmados que todavía no se han entregado ni facturado. Una señal de ingresos futuros."
+ },
+ "9fc3fe344283": {
+  "en": "Trailing twelve months",
+  "t": "Últimos doce meses"
+ },
+ "a1a6cd89dd4f": {
+  "en": "Beat",
+  "t": "Supera"
+ },
+ "a1b15e1c1587": {
+  "en": "Share price times the number of shares: what the market values the whole company at.",
+  "t": "El precio de la acción por el número de acciones: lo que el mercado dice que vale toda la empresa."
+ },
+ "a222f5157e8b": {
+  "en": "Share price divided by book value (equity) per share.",
+  "t": "El precio de la acción dividido entre el valor en libros (patrimonio) por acción."
+ },
+ "a32b009dd2d1": {
+  "en": "Gwynne Shotwell, President and COO",
+  "t": "Gwynne Shotwell, presidenta y directora de operaciones"
+ },
+ "a33ff1b88764": {
+  "en": "Accumulated deficit",
+  "t": "Pérdidas acumuladas"
+ },
+ "a38216a8f9a4": {
+  "en": "Retained earnings / (accumulated deficit)",
+  "t": "Utilidades retenidas / (déficit acumulado)"
+ },
+ "a6d754d4031e": {
+  "en": "Depreciation and amortization",
+  "t": "Depreciación y amortización"
+ },
+ "a6dbc8878920": {
+  "en": "Products and parts waiting to be sold.",
+  "t": "Productos y partes esperando a ser vendidos."
+ },
+ "acdc7f82d69d": {
+  "en": "Fiscal Q4 2026",
+  "t": "Q4 fiscal de 2026"
+ },
+ "acfecf85e0c6": {
+  "en": "Space (launch, Starship, Dragon)",
+  "t": "Space (lanzamientos, Starship, Dragon)"
+ },
+ "ad3d7b91dbef": {
+  "en": "Share count",
+  "t": "Número de acciones"
+ },
+ "ad531e40d4dc": {
+  "en": "Current assets",
+  "t": "Activos corrientes"
+ },
+ "ae7d2bc2112b": {
+  "en": "Elon Musk, CEO",
+  "t": "Elon Musk, CEO"
+ },
+ "aecdca4c47b0": {
+  "en": "June 12, 2026",
+  "t": "12 de junio de 2026"
+ },
+ "af400dfd0d3a": {
+  "en": "A live call after results where executives explain the quarter, give guidance and answer analysts’ questions.",
+  "t": "Una llamada en vivo después de los resultados en la que los directivos explican el trimestre, dan proyecciones y responden las preguntas de los analistas."
+ },
+ "b3c845c155a4": {
+  "en": "Real statement explorer",
+  "t": "Explorador de estados reales"
+ },
+ "b4358e97d132": {
+  "en": "Net income, the last line of the income statement: what is left after every cost and tax.",
+  "t": "La utilidad neta, la última línea del estado de resultados: lo que queda después de todos los costos e impuestos."
+ },
+ "b4e6d68d70c1": {
+  "en": "Hargreaves Lansdown / Sharecast: Apple tops Q3 forecasts, but shares sink on weak Q4 guidance",
+  "t": "Hargreaves Lansdown / Sharecast: Apple supera los pronósticos del Q3, pero la acción se hunde por unas proyecciones débiles para el Q4 (en inglés)"
+ },
+ "b5b50a171333": {
+  "en": "Earnings call",
+  "t": "Llamada de resultados"
+ },
+ "b606238284bd": {
+  "en": "The quarterly report US companies file with the SEC. The 10-K is the yearly one; an 8-K covers news like results.",
+  "t": "El informe trimestral que las empresas de EE. UU. presentan ante la SEC. El 10-K es el anual; un 8-K cubre noticias como los resultados."
+ },
+ "b8b9ce9f3d55": {
+  "en": "Costs of running the company that are not tied to each unit sold, mainly R&D and SG&A.",
+  "t": "Los costos de manejar la empresa que no están amarrados a cada unidad vendida, sobre todo I+D y gastos de ventas, generales y administrativos."
+ },
+ "b8bb047db189": {
+  "en": "Other current assets",
+  "t": "Otros activos corrientes"
+ },
+ "b90cc6941825": {
+  "en": "Earnings before interest, taxes, depreciation and amortization",
+  "t": "Utilidad antes de intereses, impuestos, depreciación y amortización"
+ },
+ "b97766244288": {
+  "en": "Share repurchase",
+  "t": "Recompra de acciones"
+ },
+ "b98df7d6d2e5": {
+  "en": "Other liabilities",
+  "t": "Otros pasivos"
+ },
+ "ba1f93d2e4b8": {
+  "en": "Property, plant and equipment, net",
+  "t": "Propiedad, planta y equipo, netos"
+ },
+ "babbd8256383": {
+  "en": "Apple’s and SpaceX’s real balance sheets, earnings and earnings calls, line by line, and how each number moves the stock.",
+  "t": "Los balances, resultados y llamadas de resultados reales de Apple y SpaceX, línea por línea, y cómo cada número mueve la acción."
+ },
+ "bb3ef16d9c88": {
+  "en": "Cash and investments minus all debt. Positive means the company could pay off every loan today.",
+  "t": "El efectivo y las inversiones menos toda la deuda. Positiva significa que la empresa podría pagar hoy todos sus préstamos."
+ },
+ "be1d891b2274": {
+  "en": "Capital expenditures",
+  "t": "Gastos de capital"
+ },
+ "bf13c7a84222": {
+  "en": "Fiscal 2026",
+  "t": "Año fiscal 2026"
+ },
+ "bfc06b98caac": {
+  "en": "Marketable securities (non-current)",
+  "t": "Valores negociables (no corrientes)"
+ },
+ "c0a3d683d1ab": {
+  "en": "Net loss",
+  "t": "Pérdida neta"
+ },
+ "c608f55a9d6b": {
+  "en": "Jun 30, 2026",
+  "t": "30 de jun. de 2026"
+ },
+ "c6a272c37b87": {
+  "en": "Earnings call player",
+  "t": "Reproductor de llamadas de resultados"
+ },
+ "c7e20d42ad42": {
+  "en": "Money spent on long-lasting things: buildings, machines, satellites, data centers.",
+  "t": "El dinero gastado en cosas que duran: edificios, máquinas, satélites, centros de datos."
+ },
+ "c8817bb31eb6": {
+  "en": "Sep 2025",
+  "t": "Sep. 2025"
+ },
+ "c8ed3c8a0059": {
+  "en": "Accounts receivable",
+  "t": "Cuentas por cobrar"
+ },
+ "c9b46ec0c71e": {
+  "en": "MacDailyNews: Despite posting record earnings, Apple stock swoons (November 3, 2026)",
+  "t": "MacDailyNews: pese a utilidades récord, la acción de Apple se desploma (3 de noviembre de 2026) (en inglés)"
+ },
+ "cc3640c51519": {
+  "en": "Nasdaq: SpaceX Q2 earnings call highlights",
+  "t": "Nasdaq: lo más destacado de la llamada de resultados del Q2 de SpaceX (en inglés)"
+ },
+ "ce9b9ec7f5ff": {
+  "en": "The official US accounting rules every public company must report under.",
+  "t": "Las reglas contables oficiales de EE. UU. con las que debe reportar toda empresa que cotiza en bolsa."
+ },
+ "cf15e8eb9738": {
+  "en": "Forward P/E",
+  "t": "P/U futuro"
+ },
+ "d13ac332f615": {
+  "en": "Sep 26, 2026",
+  "t": "26 de sep. de 2026"
+ },
+ "d190d9c611b5": {
+  "en": "Earnings with interest, taxes and the wear-and-tear cost of equipment added back. A rough view of cash earnings before investment, not a profit figure.",
+  "t": "La utilidad con los intereses, los impuestos y el costo del desgaste de los equipos sumados de vuelta. Una visión aproximada de la utilidad en efectivo antes de inversiones, no una cifra de utilidad."
+ },
+ "d221cf0b3ef7": {
+  "en": "Spending on inventing and improving products: engineers, chips, software, AI.",
+  "t": "El gasto en inventar y mejorar productos: ingenieros, chips, software, IA."
+ },
+ "d3a5d50dac3d": {
+  "en": "Other assets",
+  "t": "Otros activos"
+ },
+ "d57e5ac459d4": {
+  "en": "Cost of sales",
+  "t": "Costo de ventas"
+ },
+ "d68dbb544c7b": {
+  "en": "Generally accepted accounting principles",
+  "t": "Principios de contabilidad generalmente aceptados (GAAP)"
+ },
+ "d6b6d79748f2": {
+  "en": "Diluted EPS",
+  "t": "UPA diluida"
+ },
+ "d79a692dc181": {
+  "en": "Mar 2026",
+  "t": "Mar. 2026"
+ },
+ "d9ad26a9a33c": {
+  "en": "Other adjustments",
+  "t": "Otros ajustes"
+ },
+ "daa863711549": {
+  "en": "August 14, 2026",
+  "t": "14 de agosto de 2026"
+ },
+ "db753a79bcdb": {
+  "en": "Current liabilities",
+  "t": "Pasivos corrientes"
+ },
+ "dbc2c2998dbc": {
+  "en": "A part of the business a company reports on its own, like Apple’s regions (Americas, Europe, Greater China…) or SpaceX’s Starlink. Apple also breaks sales down by product: iPhone, Mac, Services and more.",
+  "t": "Una parte del negocio que una empresa reporta por separado, como las regiones de Apple (Américas, Europa, Gran China…) o Starlink en SpaceX. Apple también desglosa las ventas por producto: iPhone, Mac, Servicios y más."
+ },
+ "dbd729da8dd9": {
+  "en": "Vendor non-trade receivables",
+  "t": "Cuentas por cobrar a proveedores no comerciales"
+ },
+ "dbffb4794069": {
+  "en": "Apple’s fiscal year ends in late September, so the July–September quarter is its fiscal fourth quarter (Q4) and closes the fiscal year.",
+  "t": "El año fiscal de Apple termina a finales de septiembre, así que el trimestre de julio a septiembre es su cuarto trimestre fiscal (Q4) y cierra el año fiscal."
+ },
+ "def5211e576c": {
+  "en": "Apple usually reports its December quarter in late January; the date for the fiscal Q1 2027 report had not been announced as of November 3, 2026.",
+  "t": "Apple por lo general reporta su trimestre de diciembre a finales de enero; la fecha del informe del Q1 fiscal de 2027 no se había anunciado al 3 de noviembre de 2026."
+ },
+ "df61f0dce140": {
+  "en": "Very short-term IOUs big companies sell to borrow cash for a few weeks or months.",
+  "t": "Pagarés de muy corto plazo que venden las grandes empresas para conseguir efectivo prestado por unas semanas o meses."
+ },
+ "dfdcb6bbc9f0": {
+  "en": "Net income as a percent of revenue.",
+  "t": "La utilidad neta como porcentaje de los ingresos."
+ },
+ "e05d9e310bd9": {
+  "en": "All the profit a company has earned since it started, minus the dividends it paid (and, at companies like Apple that retire the shares, buybacks). Big buybacks can push it below zero.",
+  "t": "Toda la utilidad que ha ganado una empresa desde que empezó, menos los dividendos que pagó (y, en empresas como Apple que retiran las acciones, las recompras). Las recompras grandes pueden llevarla por debajo de cero."
+ },
+ "e14eca38e1d9": {
+  "en": "Fiscal 2025",
+  "t": "Año fiscal 2025"
+ },
+ "e27256a258a9": {
+  "en": "Cash and cash equivalents",
+  "t": "Efectivo y equivalentes de efectivo"
+ },
+ "e398a43f4fb7": {
+  "en": "A period after an IPO, often months, when insiders may not sell. Releases can come in steps; each one lets more shares hit the market.",
+  "t": "Un periodo después de una OPI, a menudo de meses, en el que los internos no pueden vender. Las liberaciones pueden llegar por etapas; cada una deja que más acciones lleguen al mercado."
+ },
+ "e4062ee5a2c0": {
+  "en": "Capex",
+  "t": "Capex"
+ },
+ "e41a743d4c8b": {
+  "en": "Cash the business itself brought in during the period, after paying suppliers, staff and taxes.",
+  "t": "El efectivo que trajo el propio negocio durante el periodo, después de pagar proveedores, personal e impuestos."
+ },
+ "e49799e89b43": {
+  "en": "Selling, general and administrative",
+  "t": "Gastos de ventas, generales y administrativos"
+ },
+ "e763d92c95b5": {
+  "en": "Miss",
+  "t": "Se queda corto"
+ },
+ "e7a3fdb2dc51": {
+  "en": "Buyback",
+  "t": "Recompra"
+ },
+ "e8571b18e52b": {
+  "en": "Net cash",
+  "t": "Caja neta"
+ },
+ "e9656784a6da": {
+  "en": "Cash burn",
+  "t": "Quema de efectivo"
+ },
+ "e9f36d27332a": {
+  "en": "November 3, 2026",
+  "t": "3 de noviembre de 2026"
+ },
+ "eb363d6abe86": {
+  "en": "Gross profit as a percent of revenue: how many cents of each sales dollar are left after making the product.",
+  "t": "La utilidad bruta como porcentaje de los ingresos: cuántos centavos de cada dólar de ventas quedan después de fabricar el producto."
+ },
+ "eb9bcc3d1ac5": {
+  "en": "Average revenue per user",
+  "t": "Ingreso promedio por usuario (ARPU)"
+ },
+ "ecb1bc48d8a4": {
+  "en": "Sep 2025 qtr",
+  "t": "Trim. sep. 2025"
+ },
+ "ee76f25813f1": {
+  "en": "Year over year",
+  "t": "Interanual"
+ },
+ "eead5f82843c": {
+  "en": "Book value",
+  "t": "Valor en libros"
+ },
+ "f20742f84801": {
+  "en": "Sep 2026 qtr",
+  "t": "Trim. sep. 2026"
+ },
+ "f2bd177092d9": {
+  "en": "How fast a company uses cash when free cash flow is negative.",
+  "t": "Qué tan rápido usa efectivo una empresa cuando el flujo de caja libre es negativo."
+ },
+ "f2d4184df377": {
+  "en": "When a private company first sells shares to the public and lists on an exchange.",
+  "t": "Cuando una empresa privada vende acciones al público por primera vez y empieza a cotizar en una bolsa."
+ },
+ "f49cca22f06b": {
+  "en": "Commercial paper",
+  "t": "Papeles comerciales"
+ },
+ "f4e821747c88": {
+  "en": "SpaceX",
+  "t": "SpaceX"
+ },
+ "f4ef2411289b": {
+  "en": "When a company issues more shares, so each existing share owns a smaller slice of the profits.",
+  "t": "Cuando una empresa emite más acciones, de modo que cada acción existente es dueña de una tajada más pequeña de las utilidades."
+ },
+ "f5002de81e68": {
+  "en": "Teslarati: SpaceX delivers blockbuster Q3 results",
+  "t": "Teslarati: SpaceX entrega resultados espectaculares en el Q3 (en inglés)"
+ },
+ "f6e503ec456a": {
+  "en": "Spreading the cost of equipment (depreciation) or intangibles (amortization) over the years they are used.",
+  "t": "Repartir el costo de los equipos (depreciación) o de los intangibles (amortización) entre los años en que se usan."
+ },
+ "f840ec879cf3": {
+  "en": "How many of a company’s devices are in active use. Apple’s passed 2.5 billion active devices in 2026 and feeds Services sales.",
+  "t": "Cuántos dispositivos de una empresa están en uso activo. Los de Apple pasaron de 2.500 millones de dispositivos activos en 2026 y alimentan las ventas de Servicios."
+ },
+ "f899af40035b": {
+  "en": "Earnings and the stock price",
+  "t": "Los resultados y el precio de la acción"
+ },
+ "fc047d1ec8d4": {
+  "en": "Sep 30, 2026",
+  "t": "30 de sep. de 2026"
+ },
+ "fc33f40f326b": {
+  "en": "Money customers owe for things already delivered.",
+  "t": "Dinero que los clientes deben por cosas ya entregadas."
+ },
+ "fc8a9969be38": {
+  "en": "Read a Real Company",
+  "t": "Lee una empresa real"
+ }
+}

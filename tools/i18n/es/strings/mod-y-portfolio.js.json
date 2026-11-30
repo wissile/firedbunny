@@ -1,0 +1,582 @@
+{
+ "052f8859cfc7": {
+  "en": "Allocation: ",
+  "t": "Asignación: "
+ },
+ "059868110b2f": {
+  "en": "The connection",
+  "t": "La conexión"
+ },
+ "06901a2f25ef": {
+  "en": "Only accounts connected here count; anything held elsewhere isn’t included.",
+  "t": "Solo cuentan las cuentas conectadas aquí; lo que tengas en otra parte no se incluye."
+ },
+ "0846db0f343c": {
+  "en": "The latest entries your brokerage reported.",
+  "t": "Los últimos movimientos que reportó tu bróker."
+ },
+ "09666567f9d2": {
+  "en": "Grouped by how each account is taxed, judged from the account type your broker reports.",
+  "t": "Agrupado según cómo paga impuestos cada cuenta, a juzgar por el tipo de cuenta que reporta tu bróker."
+ },
+ "0a8e2b1ed795": {
+  "en": "Premium from options that expire or are bought back is usually a short-term capital gain. Some people run the wheel inside an IRA instead, where it has its own rules.",
+  "t": "La prima de las opciones que vencen o que se recompran por lo general es una ganancia de capital de corto plazo. Algunas personas hacen la rueda dentro de una IRA, donde tiene sus propias reglas."
+ },
+ "0c9021f09c1c": {
+  "en": "Funds and bond funds are {0} of the invested money, single stocks {1}.",
+  "t": "Los fondos y los fondos de bonos son {0} del dinero invertido; las acciones individuales, {1}."
+ },
+ "0f2ce210ccca": {
+  "en": "Position size tool",
+  "t": "Herramienta de tamaño de posición"
+ },
+ "11c3e4ce3b1f": {
+  "en": "{0} in dividends, {1} in interest and {2} in net option premium over the last 12 months.{3}",
+  "t": "{0} en dividendos, {1} en intereses y {2} en prima neta de opciones en los últimos 12 meses.{3}"
+ },
+ "12aec48a7085": {
+  "en": "Not counted above: {0} to buy back the options you sold.",
+  "t": "No se cuenta arriba: {0} para recomprar las opciones que vendiste."
+ },
+ "1adb2fcc499f": {
+  "en": "Bond funds and bonds",
+  "t": "Fondos de bonos y bonos"
+ },
+ "1b5c021aee14": {
+  "en": "Allocation",
+  "t": "Asignación"
+ },
+ "1cf0af7690cd": {
+  "en": "Largest: {0}. Top five: {1}. The dashed line marks 10%.",
+  "t": "La más grande: {0}. Las cinco primeras: {1}. La línea punteada marca el 10 %."
+ },
+ "1d56c503c93e": {
+  "en": "Wash-sale check",
+  "t": "Revisión de ventas ficticias"
+ },
+ "1dd6a17cb403": {
+  "en": "How it works",
+  "t": "Cómo funciona"
+ },
+ "215eb4594e0d": {
+  "en": "What is kept, where",
+  "t": "Qué se guarda, y dónde"
+ },
+ "2178c3fbacc4": {
+  "en": "Funds (ETFs, mutual funds)",
+  "t": "Fondos (ETF, fondos mutuos)"
+ },
+ "23a1b506a77d": {
+  "en": "Shares + covered calls",
+  "t": "Acciones + calls cubiertos"
+ },
+ "2426050d1567": {
+  "en": "Premium (net)",
+  "t": "Prima (neta)"
+ },
+ "257134d619e8": {
+  "en": "<span class=\"pf-note\">· premium ≈ {0} a year on {1}</span>",
+  "t": "<span class=\"pf-note\">· prima ≈ {0} al año sobre {1}</span>"
+ },
+ "25e45e42c34d": {
+  "en": "Concentration is not wrong in itself, but it decides how bumpy the ride is. Funds spread the same money over hundreds of companies.",
+  "t": "La concentración no está mal en sí misma, pero decide qué tan movido es el viaje. Los fondos reparten el mismo dinero entre cientos de empresas."
+ },
+ "26daf43e7eed": {
+  "en": "Open options",
+  "t": "Opciones abiertas"
+ },
+ "29da6324ebd3": {
+  "en": "Recent transactions",
+  "t": "Movimientos recientes"
+ },
+ "2af40d343fb1": {
+  "en": "Stock prices for distance to the strike come from your positions, or the last close when you don’t hold the stock. {0} · {1} · {2} · {3}",
+  "t": "Los precios de las acciones para la distancia al strike salen de tus posiciones, o del último cierre cuando no tienes la acción. {0} · {1} · {2} · {3}"
+ },
+ "2c22086db516": {
+  "en": "Single stocks",
+  "t": "Acciones individuales"
+ },
+ "2dc447639717": {
+  "en": "Education, not financial advice. Numbers come from your brokerage through SnapTrade and can be delayed or incomplete; your brokerage’s statements are the record. Brokerages don’t endorse FiredBunny.",
+  "t": "Educación, no asesoría financiera. Los números vienen de tu bróker a través de SnapTrade y pueden llegar con retraso o incompletos; los extractos de tu bróker son el registro oficial. Los brókers no respaldan a FiredBunny."
+ },
+ "304f7bd541e6": {
+  "en": "Sold to open",
+  "t": "Vendida para abrir"
+ },
+ "311bd2b9ca69": {
+  "en": "Calls sold",
+  "t": "Calls vendidos"
+ },
+ "31a5e867696d": {
+  "en": "Contracts and moneyness",
+  "t": "Contratos y moneyness"
+ },
+ "3544d480bc3a": {
+  "en": "Wheel progress, last 12 months",
+  "t": "Progreso de la rueda, últimos 12 meses"
+ },
+ "363a8ccde3df": {
+  "en": "Your {0} call could sell shares with a {1} gain",
+  "t": "Tu call {0} podría vender acciones con una ganancia de {1}"
+ },
+ "36bae31694f8": {
+  "en": "Accounts",
+  "t": "Cuentas"
+ },
+ "39087cbf2f87": {
+  "en": "SnapTrade, a brokerage-connection service, links your brokerage with read-only access after you sign in on their page. FiredBunny’s server asks SnapTrade for your balances, positions and transactions when you open this page. It never sees your brokerage password and has no way to place trades.",
+  "t": "SnapTrade, un servicio de conexión con brókers, enlaza tu cuenta de corretaje con acceso de solo lectura después de que inicias sesión en su página. El servidor de FiredBunny le pide a SnapTrade tus saldos, posiciones y movimientos cuando abres esta página. Nunca ve la contraseña de tu bróker y no tiene forma de hacer operaciones."
+ },
+ "3b1bf04ee401": {
+  "en": "Harvesting with fund pairs",
+  "t": "Cosechar con pares de fondos"
+ },
+ "3bd0a60e8507": {
+  "en": "Roth IRA (sample)",
+  "t": "Roth IRA (ejemplo)"
+ },
+ "3f1f4060f9f2": {
+  "en": " of the total",
+  "t": " del total"
+ },
+ "405b190cc822": {
+  "en": "On track?",
+  "t": "¿A buen ritmo?"
+ },
+ "42332a6bdfc5": {
+  "en": "Observations and questions",
+  "t": "Observaciones y preguntas"
+ },
+ "43dc8532f7e5": {
+  "en": "Amount",
+  "t": "Monto"
+ },
+ "48c5ba4d7faa": {
+  "en": " At least one was bought in the last 30 days.",
+  "t": " Por lo menos una se compró en los últimos 30 días."
+ },
+ "49d8f03b989d": {
+  "en": "The wash sale rule looks 30 days before and after a sale, across all your accounts (and your spouse’s). Activity older than SnapTrade’s history, or at other brokerages, isn’t checked here. {0} · {1} · {2} · {3}",
+  "t": "La regla de la venta ficticia mira 30 días antes y después de una venta, en todas tus cuentas (y las de tu cónyuge). Aquí no se revisa la actividad más antigua que el historial de SnapTrade ni la de otros brókers. {0} · {1} · {2} · {3}"
+ },
+ "4b9e9978e05e": {
+  "en": "Your brokerage accounts seen the way the lessons teach them: what you own, how concentrated it is, taxes, options and income, each with the lesson behind it.",
+  "t": "Tus cuentas de corretaje vistas como las enseñan las lecciones: lo que tienes, qué tan concentrado está, los impuestos, las opciones y los ingresos, cada cosa con la lección detrás."
+ },
+ "549c549a8243": {
+  "en": "Gains and losses",
+  "t": "Ganancias y pérdidas"
+ },
+ "562e294a22a4": {
+  "en": "If assigned: your {0} shares are sold at {1}{2}.",
+  "t": "Si te asignan: tus {0} acciones se venden a {1}{2}."
+ },
+ "56b224c2577c": {
+  "en": "Interest on cash",
+  "t": "Intereses sobre el efectivo"
+ },
+ "5821842199ec": {
+  "en": "Unrealized",
+  "t": "No realizadas"
+ },
+ "587de091eda8": {
+  "en": "<b>Sample data</b><span>A made-up portfolio (two accounts at a pretend broker) to show what this page does. None of it is real or anyone’s.</span>",
+  "t": "<b>Datos de ejemplo</b><span>Un portafolio inventado (dos cuentas en un bróker de mentiras) para mostrar lo que hace esta página. Nada de esto es real ni de nadie.</span>"
+ },
+ "5df5295337e7": {
+  "en": "P/L so far",
+  "t": "G/P hasta ahora"
+ },
+ "5e258db6d9d0": {
+  "en": "Advanced Micro Devices, Inc.",
+  "t": "Advanced Micro Devices, Inc."
+ },
+ "5e4b30c33e3d": {
+  "en": "Your holdings and activity are shown in your browser and kept on this device only, so the page opens fast and works offline; signing out deletes that copy. Your FiredBunny account stores only an encrypted key that lets the server ask SnapTrade for your data, and nothing else about your brokerage. The person who runs FiredBunny can see that the key exists, not your holdings.",
+  "t": "Tus posiciones y tu actividad se muestran en tu navegador y se guardan solo en este dispositivo, para que la página abra rápido y funcione sin conexión; cerrar sesión borra esa copia. Tu cuenta de FiredBunny guarda solo una clave cifrada que le permite al servidor pedirle tus datos a SnapTrade, y nada más sobre tu cuenta de corretaje. La persona que maneja FiredBunny puede ver que la clave existe, no tus posiciones."
+ },
+ "5ec4f4d21fe7": {
+  "en": "Now worth",
+  "t": "Vale ahora"
+ },
+ "6122d0e87c5c": {
+  "en": "Show the numbers",
+  "t": "Mostrar los números"
+ },
+ "61d39e3ba310": {
+  "en": "Delta and gamma",
+  "t": "Delta y gamma"
+ },
+ "63e601d28e52": {
+  "en": "Tax treatment",
+  "t": "Tratamiento tributario"
+ },
+ "6437e73330f9": {
+  "en": "Open contracts",
+  "t": "Contratos abiertos"
+ },
+ "67c5310eebc3": {
+  "en": "({0} versus your cost)",
+  "t": "({0} frente a tu costo)"
+ },
+ "67d5bfd423d5": {
+  "en": "Month end",
+  "t": "Cierre de mes"
+ },
+ "69d090c61a9f": {
+  "en": "Small fees add up over decades. Fund expense ratios are not in this list: they come out of the fund’s price.",
+  "t": "Las comisiones pequeñas suman a lo largo de décadas. Los gastos totales de los fondos no están en esta lista: salen del precio del fondo."
+ },
+ "6aa197193481": {
+  "en": "Fees: {0}.",
+  "t": "Comisiones: {0}."
+ },
+ "6b0f843c4061": {
+  "en": "SoFi Technologies, Inc.",
+  "t": "SoFi Technologies, Inc."
+ },
+ "6cdc53d2b987": {
+  "en": "<span class=\"pf-note\">stock {0} from the strike</span>",
+  "t": "<span class=\"pf-note\">acción a {0} del strike</span>"
+ },
+ "6d09de801f7c": {
+  "en": "Value over time",
+  "t": "Valor en el tiempo"
+ },
+ "6e7ed59f1629": {
+  "en": "Disconnect on this page removes the access at SnapTrade. Deleting your FiredBunny account in <a class=\"pf-ln\" href=\"#settings\">Settings</a> removes it too. You can also revoke it from your brokerage’s own settings. Analysis appears only here, when you open the page: no emails or alerts.",
+  "t": "Desconectar en esta página quita el acceso en SnapTrade. Borrar tu cuenta de FiredBunny en <a class=\"pf-ln\" href=\"#settings\">Configuración</a> también lo quita. También lo puedes revocar desde la configuración de tu propio bróker. El análisis aparece solo aquí, cuando abres la página: sin correos ni alertas."
+ },
+ "6ff3be850e55": {
+  "en": "Dividends, interest, option premium",
+  "t": "Dividendos, intereses, prima de opciones"
+ },
+ "70c85bee24a5": {
+  "en": "Things the numbers suggest asking yourself, each with the lesson behind it. They describe; they don’t tell you to buy or sell anything.",
+  "t": "Cosas que los números sugieren preguntarte, cada una con la lección detrás. Describen; no te dicen que compres ni que vendas nada."
+ },
+ "72abbc928440": {
+  "en": "Fees",
+  "t": "Comisiones"
+ },
+ "72f9d3399791": {
+  "en": "Holdings",
+  "t": "Posiciones"
+ },
+ "74feaa42db22": {
+  "en": "Option expired",
+  "t": "Opción vencida"
+ },
+ "77048327e655": {
+  "en": ", partly or fully as a short-term gain (some lots are a year old or less)",
+  "t": ", en parte o del todo como ganancia de corto plazo (algunos lotes tienen un año o menos)"
+ },
+ "7a9b1c03383a": {
+  "en": "Total value",
+  "t": "Valor total"
+ },
+ "7b0fcfaa5500": {
+  "en": "<b>{0}</b>, {1} of the total",
+  "t": "<b>{0}</b>, {1} del total"
+ },
+ "7c2b5a92e3df": {
+  "en": "FIRE number calculator",
+  "t": "Calculadora del número FIRE"
+ },
+ "7c9a7c0610c1": {
+  "en": "Detail",
+  "t": "Detalle"
+ },
+ "7dbd016e1713": {
+  "en": "Cost / share",
+  "t": "Costo / acción"
+ },
+ "7f2236aaff3b": {
+  "en": "invested + cash",
+  "t": "invertido + efectivo"
+ },
+ "7f9506c67284": {
+  "en": "Dividends, interest and premium",
+  "t": "Dividendos, intereses y prima"
+ },
+ "81c0d915fa6d": {
+  "en": "Activity",
+  "t": "Actividad"
+ },
+ "8458ccfc1b5b": {
+  "en": "Bonds and interest rates",
+  "t": "Los bonos y las tasas de interés"
+ },
+ "85afe1c0db2a": {
+  "en": "the shares",
+  "t": "las acciones"
+ },
+ "863f93d5044a": {
+  "en": "Individual (sample)",
+  "t": "Individual (ejemplo)"
+ },
+ "88a426720651": {
+  "en": "Income by month for the last 12 months: dividends, interest and net option premium. The table below has the numbers.",
+  "t": "Ingresos por mes en los últimos 12 meses: dividendos, intereses y prima neta de opciones. La tabla de abajo tiene los números."
+ },
+ "8a072b149904": {
+  "en": "Days left",
+  "t": "Días que quedan"
+ },
+ "8d2d3a6135f2": {
+  "en": "With a sample FIRE number of <b>$1.2M</b>",
+  "t": "Con un número FIRE de ejemplo de <b>US$1,2 millones</b>"
+ },
+ "8d6d3186494b": {
+  "en": "<span class=\"pf-tag up\">Out of the money</span>",
+  "t": "<span class=\"pf-tag up\">Fuera del dinero</span>"
+ },
+ "8e732e7a7b8c": {
+  "en": "Premium in",
+  "t": "Prima recibida"
+ },
+ "92852c58341f": {
+  "en": "Your own accounts",
+  "t": "Tus propias cuentas"
+ },
+ "930576e83c92": {
+  "en": "Stopping",
+  "t": "Parar"
+ },
+ "96074c36384c": {
+  "en": "{0} in fees over the last 12 months",
+  "t": "{0} en comisiones en los últimos 12 meses"
+ },
+ "96ca5da4bf67": {
+  "en": "Strike, days to expiry, how far the stock is from the strike, and what assignment would mean.",
+  "t": "El strike, los días al vencimiento, qué tan lejos está la acción del strike y qué significaría una asignación."
+ },
+ "97211a888812": {
+  "en": "What",
+  "t": "Qué"
+ },
+ "9a568f50b208": {
+  "en": "Which account holds what changes the tax you pay along the way: {0} · {1}",
+  "t": "Qué cuenta tiene qué cosa cambia los impuestos que pagas en el camino: {0} · {1}"
+ },
+ "9da1fb645f02": {
+  "en": "Short-term means held one year or less (taxed like income); long-term means more than a year. Split by tax lot where your broker reports lots.",
+  "t": "Corto plazo significa en tu poder un año o menos (paga impuesto como un ingreso); largo plazo significa más de un año. Dividido por lote tributario donde tu bróker reporta lotes."
+ },
+ "a002c6662e88": {
+  "en": "Bond interest is taxed every year as ordinary income. Many people keep bond funds in tax-deferred accounts and stock funds in taxable ones, which is called asset location.",
+  "t": "En EE. UU., los intereses de los bonos pagan impuesto cada año como ingreso ordinario. Mucha gente tiene los fondos de bonos en cuentas con impuesto diferido y los fondos de acciones en las gravables, lo que se llama ubicación de activos."
+ },
+ "a1438fc32934": {
+  "en": "One company is a large share of this portfolio, so its bad year would be your bad year. Is that on purpose? The position-sizing lessons show how traders cap what any one idea can cost them.",
+  "t": "Una sola empresa es una parte grande de este portafolio, así que su mal año sería tu mal año. ¿Es a propósito? Las lecciones sobre el tamaño de la posición muestran cómo los traders limitan lo que les puede costar una sola idea."
+ },
+ "a2031d058d9d": {
+  "en": "Premium collected per stock from selling puts and calls, assignments, and where each cycle stands. Adjusted cost spreads the premium over the shares you hold.",
+  "t": "La prima recibida por acción por vender puts y calls, las asignaciones y en qué va cada ciclo. El costo ajustado reparte la prima entre las acciones que tienes."
+ },
+ "a210ee47e23b": {
+  "en": "<span class=\"pf-tag dn\">Bought {0}</span><small>Within 30 days: a sale at a loss now could be a wash sale.</small>",
+  "t": "<span class=\"pf-tag dn\">Comprada el {0}</span><small>Dentro de 30 días: una venta con pérdida ahora podría ser una venta ficticia.</small>"
+ },
+ "a246825423f9": {
+  "en": "Activity arrives a day late from most brokerages. Premium is what you received for options sold, minus what you paid to buy them back. {0} · {1}",
+  "t": "La actividad llega con un día de retraso desde la mayoría de los brókers. La prima es lo que recibiste por las opciones vendidas, menos lo que pagaste para recomprarlas. {0} · {1}"
+ },
+ "a52eab469644": {
+  "en": "The last year",
+  "t": "El último año"
+ },
+ "a5f085e7f326": {
+  "en": "Microsoft Corporation",
+  "t": "Microsoft Corporation"
+ },
+ "a99be3da0c9d": {
+  "en": "Expires",
+  "t": "Vence"
+ },
+ "abdf4d4a08b0": {
+  "en": "Largest holdings as a share of {0}:",
+  "t": "Posiciones más grandes como parte de {0}:"
+ },
+ "ac7c086a9d3a": {
+  "en": "{0}Read-only. FiredBunny can’t place trades. Education, not financial advice.",
+  "t": "{0}Solo lectura. FiredBunny no puede hacer operaciones. Educación, no asesoría financiera."
+ },
+ "b28b38f4e603": {
+  "en": "With a free FiredBunny account you can connect a brokerage, read-only, and see your holdings the way the lessons teach: allocation, concentration, gains and losses by tax term, open options and the income they bring. Below is a sample portfolio with made-up numbers.",
+  "t": "Con una cuenta gratuita de FiredBunny puedes conectar una cuenta de corretaje, en modo solo lectura, y ver tus posiciones como las enseñan las lecciones: asignación, concentración, ganancias y pérdidas por plazo tributario, opciones abiertas y los ingresos que traen. Abajo hay un portafolio de ejemplo con números inventados."
+ },
+ "b4a9ccffae49": {
+  "en": "If assigned: buy {0} shares of {1} for {2}{3}.{4}",
+  "t": "Si te asignan: compras {0} acciones de {1} por {2}{3}.{4}"
+ },
+ "b8337075e96f": {
+  "en": "Where it’s held",
+  "t": "Dónde está"
+ },
+ "b937fa3491cb": {
+  "en": "{0} ({1}) since {2}, deposits and withdrawals included.",
+  "t": "{0} ({1}) desde {2}, incluidos depósitos y retiros."
+ },
+ "b9d6b8db23ac": {
+  "en": "Bond funds in a taxable account: {0}",
+  "t": "Fondos de bonos en una cuenta gravable: {0}"
+ },
+ "bb969e2f7518": {
+  "en": "Tax-loss harvest tool",
+  "t": "Herramienta para cosechar pérdidas fiscales"
+ },
+ "bb9aa0b65474": {
+  "en": "<span class=\"pf-tag acc\">Near the strike</span>",
+  "t": "<span class=\"pf-tag acc\">Cerca del strike</span>"
+ },
+ "c19657fabb24": {
+  "en": "Unrealized gain",
+  "t": "Ganancia no realizada"
+ },
+ "c28d02e92789": {
+  "en": ", {0} to go",
+  "t": ", faltan {0}"
+ },
+ "c3bc4cee55ed": {
+  "en": "Concentration",
+  "t": "Concentración"
+ },
+ "c3eb78f65afc": {
+  "en": "Unrealized losses total {0}. Selling at a loss can offset gains (and up to $3,000 a year of other income), but buying the same thing within 30 days before or after cancels the loss: the wash sale rule.{1}",
+  "t": "Las pérdidas no realizadas suman {0}. En EE. UU., vender con pérdida puede compensar ganancias (y hasta US$3.000 al año de otros ingresos), pero comprar lo mismo dentro de los 30 días anteriores o posteriores anula la pérdida: la regla de la venta ficticia (wash sale).{1}"
+ },
+ "c881e958b9d3": {
+  "en": "Puts sold",
+  "t": "Puts vendidos"
+ },
+ "c951a66a96a1": {
+  "en": "Income, 12 months",
+  "t": "Ingresos, 12 meses"
+ },
+ "c9a63a272f83": {
+  "en": "Index funds and ETFs",
+  "t": "Fondos indexados y ETF"
+ },
+ "ca6d0e3aaa7d": {
+  "en": "Stage",
+  "t": "Etapa"
+ },
+ "cd1e749517b0": {
+  "en": "Your portfolio, <em>explained</em>.",
+  "t": "Tu portafolio, <em>explicado</em>."
+ },
+ "d161568836da": {
+  "en": "Sign in to see your own accounts",
+  "t": "Inicia sesión para ver tus propias cuentas"
+ },
+ "d31b6e9904f5": {
+  "en": "If the shares are called away at {0}, that gain is realized and taxed for this year{1}. Worth knowing before expiry, not a reason to act on its own.",
+  "t": "Si te ejercen las acciones a {0}, esa ganancia se realiza y paga impuesto este año{1}. Vale la pena saberlo antes del vencimiento, no es una razón para actuar por sí sola."
+ },
+ "d783a2690b37": {
+  "en": "Fidelity 500 Index Fund",
+  "t": "Fidelity 500 Index Fund"
+ },
+ "d852a34eadb9": {
+  "en": "What it’s made of",
+  "t": "De qué está hecho"
+ },
+ "dad4a2ec4866": {
+  "en": "{0} is {1} of everything here",
+  "t": "{0} es {1} de todo lo que hay aquí"
+ },
+ "dae233072fbb": {
+  "en": "{0}SnapTrade estimates this history from your holdings; it can have gaps and is for the trend, not a record.",
+  "t": "{0}SnapTrade estima este historial a partir de tus posiciones; puede tener vacíos y sirve para ver la tendencia, no como registro."
+ },
+ "dd6ea39e412c": {
+  "en": "{0} of option premium in a taxable account this year",
+  "t": "{0} de prima de opciones en una cuenta gravable este año"
+ },
+ "ddd261e13893": {
+  "en": "Your data, read-only",
+  "t": "Tus datos, solo lectura"
+ },
+ "de35660edfea": {
+  "en": "Below cost in a taxable account",
+  "t": "Por debajo del costo en una cuenta gravable"
+ },
+ "e5f83890bd4a": {
+  "en": "Estimated total value from {0} ({1}) to {2} ({3})",
+  "t": "Valor total estimado de {0} ({1}) a {2} ({3})"
+ },
+ "e689df3b086d": {
+  "en": "Your five largest holdings are {0} of the total",
+  "t": "Tus cinco posiciones más grandes son {0} del total"
+ },
+ "e9aa215fd814": {
+  "en": "One position is",
+  "t": "Una posición está"
+ },
+ "e9bdacdc9c87": {
+  "en": "Positions you could review for tax-loss harvesting. Losses in IRAs and Roth accounts don’t count for taxes, so they aren’t listed.",
+  "t": "Posiciones que podrías revisar para cosechar pérdidas fiscales. Las pérdidas en cuentas IRA y Roth no cuentan para impuestos, así que no aparecen."
+ },
+ "e9fb5a2949c0": {
+  "en": "<span><i class=\"pf-sw\" style=\"--c:var(--up)\"></i>Dividends</span><span><i class=\"pf-sw\" style=\"--c:var(--info)\"></i>Interest</span><span><i class=\"pf-sw\" style=\"--c:var(--accent)\"></i>Option premium</span><span><i class=\"pf-sw\" style=\"--c:var(--down)\"></i>Net premium paid back</span>",
+  "t": "<span><i class=\"pf-sw\" style=\"--c:var(--up)\"></i>Dividendos</span><span><i class=\"pf-sw\" style=\"--c:var(--info)\"></i>Intereses</span><span><i class=\"pf-sw\" style=\"--c:var(--accent)\"></i>Prima de opciones</span><span><i class=\"pf-sw\" style=\"--c:var(--down)\"></i>Prima neta devuelta</span>"
+ },
+ "ea1aa8023ab4": {
+  "en": "{0}: these accounts are <b>{1}</b> of it{2}.",
+  "t": "{0}: estas cuentas son <b>{1}</b> de eso{2}."
+ },
+ "eb127f9e9d52": {
+  "en": "Wheel income tool",
+  "t": "Herramienta de ingresos de la rueda"
+ },
+ "ebf0e3e4e6ff": {
+  "en": "Vanguard FTSE Developed Markets ETF",
+  "t": "Vanguard FTSE Developed Markets ETF"
+ },
+ "ec799bfcbcb0": {
+  "en": "VTWAX, VTI and VOO",
+  "t": "VTWAX, VTI y VOO"
+ },
+ "ed7b5f91c101": {
+  "en": "Unrealized loss",
+  "t": "Pérdida no realizada"
+ },
+ "ef7ef06a9b86": {
+  "en": "<a href=\"https://snaptrade.com/privacy-policy\" target=\"_blank\" rel=\"noopener\">SnapTrade privacy policy</a> · <a href=\"https://snaptrade.com/security\" target=\"_blank\" rel=\"noopener\">SnapTrade security</a>",
+  "t": "<a href=\"https://snaptrade.com/privacy-policy\" target=\"_blank\" rel=\"noopener\">Política de privacidad de SnapTrade (en inglés)</a> · <a href=\"https://snaptrade.com/security\" target=\"_blank\" rel=\"noopener\">Seguridad de SnapTrade (en inglés)</a>"
+ },
+ "f1bc61aa54f2": {
+  "en": "Compared with your own plan",
+  "t": "Comparado con tu propio plan"
+ },
+ "f2efb874f388": {
+  "en": "Largest holdings",
+  "t": "Posiciones más grandes"
+ },
+ "f3bf75000a16": {
+  "en": "Selling puts",
+  "t": "Vender puts"
+ },
+ "f78593650db7": {
+  "en": "Day change",
+  "t": "Cambio del día"
+ },
+ "fbb2b072b7e5": {
+  "en": ", about {0} of the portfolio",
+  "t": ", cerca de {0} del portafolio"
+ },
+ "fd5846914e3b": {
+  "en": "Roth (tax-free growth)",
+  "t": "Roth (crecimiento libre de impuestos)"
+ },
+ "fdf97693988d": {
+  "en": "Collateral",
+  "t": "Garantía"
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "01933fd9f670": {
+  "en": "The basics FiredBunny uses to tailor your dashboard, goals and assessment.",
+  "t": "Los datos básicos que FiredBunny usa para ajustar tu panel, tus metas y tu evaluación."
+ },
+ "036b18f02ab5": {
+  "en": "Portfolio",
+  "t": "Portafolio"
+ },
+ "04b0bcbf72e5": {
+  "en": "4% rule",
+  "t": "Regla del 4 %"
+ },
+ "0ebae7e975e3": {
+  "en": "Housing",
+  "t": "Vivienda"
+ },
+ "1359e40679d2": {
+  "en": "Coast FIRE",
+  "t": "Coast FIRE"
+ },
+ "165e3731295b": {
+  "en": "Offline & app",
+  "t": "Sin conexión y app"
+ },
+ "1714a79a66e4": {
+  "en": "Investing",
+  "t": "Inversión"
+ },
+ "1c2a91079005": {
+  "en": "Market & tax calendar",
+  "t": "Calendario del mercado y de impuestos"
+ },
+ "243f98d66dc3": {
+  "en": "Candlesticks",
+  "t": "Velas japonesas"
+ },
+ "29512f474166": {
+  "en": "Traditional or Roth?",
+  "t": "¿Tradicional o Roth?"
+ },
+ "3703cd216881": {
+  "en": "Health",
+  "t": "Salud"
+ },
+ "3a7795feeff0": {
+  "en": "Editorial standards",
+  "t": "Estándares editoriales"
+ },
+ "3d3c5a4ea57d": {
+  "en": "Use FiredBunny without a connection: save lesson audio for offline listening and install the site as an app.",
+  "t": "Usa FiredBunny sin conexión: guarda el audio de las lecciones para escucharlas sin internet e instala el sitio como una app."
+ },
+ "42186bd3b5d7": {
+  "en": "Bunny",
+  "t": "Bunny"
+ },
+ "4f06c96765c5": {
+  "en": "Covered call",
+  "t": "Call cubierta"
+ },
+ "580910b87ec9": {
+  "en": "The wheel strategy",
+  "t": "La estrategia de la rueda"
+ },
+ "5a8f23f567cd": {
+  "en": "Risk",
+  "t": "Riesgo"
+ },
+ "63399a7334c5": {
+  "en": "Correct an inaccuracy",
+  "t": "Corregir un error"
+ },
+ "64716e652483": {
+  "en": "Expense ratio",
+  "t": "Gasto total del fondo"
+ },
+ "660bf78961f4": {
+  "en": "Macro",
+  "t": "Macro"
+ },
+ "6abb1b41c4c7": {
+  "en": "Commodities",
+  "t": "Materias primas"
+ },
+ "6bf5da9c080b": {
+  "en": "Options",
+  "t": "Opciones"
+ },
+ "6c1d0e2cce46": {
+  "en": "Wash sale",
+  "t": "Venta ficticia"
+ },
+ "7427cf697be1": {
+  "en": "Glossary",
+  "t": "Glosario"
+ },
+ "76d3c27407c3": {
+  "en": "About FiredBunny",
+  "t": "Acerca de FiredBunny"
+ },
+ "7aeba4cd15b1": {
+  "en": "Budget",
+  "t": "Presupuesto"
+ },
+ "7e36e3192e07": {
+  "en": "Taxes",
+  "t": "Impuestos"
+ },
+ "84254d29e8a4": {
+  "en": "Support FiredBunny",
+  "t": "Apoya a FiredBunny"
+ },
+ "87b363d25651": {
+  "en": "Trade replay",
+  "t": "Repetición de trading"
+ },
+ "8a41e9bd6b53": {
+  "en": "earnings per share",
+  "t": "utilidad por acción"
+ },
+ "90a8fa3b5d21": {
+  "en": "Retirement",
+  "t": "Retiro"
+ },
+ "927f40673764": {
+  "en": "Benefits",
+  "t": "Beneficios"
+ },
+ "9b5f04c56313": {
+  "en": "Your FIRE number",
+  "t": "Tu número FIRE"
+ },
+ "a037c2c3c807": {
+  "en": "Stocks",
+  "t": "Acciones"
+ },
+ "a4cbd21f4a3d": {
+  "en": "Delta",
+  "t": "Delta"
+ },
+ "ac14e51f3290": {
+  "en": "Debt",
+  "t": "Deudas"
+ },
+ "ac81417bc6dc": {
+  "en": "Theta",
+  "t": "Theta"
+ },
+ "ada2e9e96fa9": {
+  "en": "Sign in",
+  "t": "Iniciar sesión"
+ },
+ "ae2f98a099fe": {
+  "en": "Plan",
+  "t": "Plan"
+ },
+ "b390ab308b4e": {
+  "en": "All tools",
+  "t": "Todas las herramientas"
+ },
+ "b74e40ea10c9": {
+  "en": "Where to live",
+  "t": "Dónde vivir"
+ },
+ "babb213b4e26": {
+  "en": "Wheel simulator",
+  "t": "Simulador de la rueda"
+ },
+ "bcf3c539c898": {
+  "en": "Roth IRA",
+  "t": "Roth IRA"
+ },
+ "bd425e9ef11b": {
+  "en": "All lessons",
+  "t": "Todas las lecciones"
+ },
+ "cf2e5f26fef8": {
+  "en": "Plans",
+  "t": "Planes"
+ },
+ "cf6769617bdf": {
+  "en": "Ask Bunny",
+  "t": "Pregúntale a Bunny"
+ },
+ "d19c3ced652c": {
+  "en": "Your dashboard",
+  "t": "Tu panel"
+ },
+ "d9a36850b7f3": {
+  "en": "Apps",
+  "t": "Apps"
+ },
+ "e0ef7e1f6211": {
+  "en": "TradingView indicator",
+  "t": "Indicador de TradingView"
+ },
+ "e8a0fe95bcd9": {
+  "en": "Spreadsheets",
+  "t": "Hojas de cálculo"
+ },
+ "e98f2cc6db6e": {
+  "en": "Trade notes",
+  "t": "Notas de trading"
+ },
+ "fff5a7e212e9": {
+  "en": "Banking",
+  "t": "Bancos"
+ }
+}

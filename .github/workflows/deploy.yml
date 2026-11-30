@@ -51,6 +51,10 @@ jobs:
 
       # The build pre-builds every page in a headless browser (tools/prerender.py): Playwright drives the runner's own
       # Google Chrome. Every address is a pre-built file, so in CI the build fails without it (nothing is deployed).
+      # The other languages (tools/i18n) are made by a small JavaScript parser (acorn), installed from the lock file.
+      - name: Install the translation tool
+        run: npm ci --prefix tools/i18n --no-audit --no-fund --silent || { echo "::error title=Not deployed::The translation tool (tools/i18n) did not install, so the other languages cannot be built."; exit 1; }
+
       - name: Install Playwright for the pre-built pages
         run: |
           python3 -m pip install --user --break-system-packages --quiet playwright==1.56.0 || { echo "::error title=Not deployed::Playwright did not install, so the pages cannot be pre-built."; exit 1; }
@@ -65,6 +69,10 @@ jobs:
         run: |
           [ -n "$URL" ] || exit 0
           curl -s -o old-sitemap.xml "${URL%/}/sitemap.xml" || true
+          # each live language has its own sitemap (/es/sitemap.xml), named in tools/i18n/langs.json
+          for pre in $(python3 -c "import json; d=json.load(open('tools/i18n/langs.json')); print(' '.join(v['prefix'].strip('/') for k, v in d.items() if isinstance(v, dict) and v.get('live') and not v.get('paused')))"); do
+            curl -s -o "old-sitemap-$pre.xml" "${URL%/}/$pre/sitemap.xml" || true
+          done
           key=$(cd public && ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
           # a query string keeps this check from leaving a cached 404 at the key's own address
           code=$(curl -s -o /dev/null -w '%{http_code}' "${URL%/}/$key.txt?pre=${GITHUB_SHA::7}" || true)
@@ -180,7 +188,10 @@ jobs:
           def read(p):
               try: return dict(re.findall(r'<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>', open(p, encoding='utf-8').read()))
               except Exception: return {}
+          import glob
           new, old = read('dist/sitemap.xml'), read('old-sitemap.xml')
+          for f in glob.glob('dist/*/sitemap.xml'): new.update(read(f))  # the languages' sitemaps
+          for f in glob.glob('old-sitemap-*.xml'): old.update(read(f))
           first = open('old-key-status.txt').read().strip() != '200' if os.path.exists('old-key-status.txt') else True
           first = first or 'indexnow-all' in os.environ.get('MSG', '')  # a commit can ask for every page to be sent again
           urls = sorted(new) if (first or not old) else sorted(u for u, d in new.items() if old.get(u) != d)

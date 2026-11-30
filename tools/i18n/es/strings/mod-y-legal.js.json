@@ -1,0 +1,602 @@
+{
+ "01589120d35f": {
+  "en": "Report a mistake",
+  "t": "Reporta un error"
+ },
+ "0325841b59c1": {
+  "en": "<b>To run your account</b> (sign-in, syncing, emails about your account) and <b>to show your connected brokerage</b> when you ask: to provide the service you signed up for.",
+  "t": "<b>Para manejar tu cuenta</b> (inicio de sesión, sincronización, correos sobre tu cuenta) y <b>para mostrar tu cuenta de corretaje conectada</b> cuando lo pidas: para prestar el servicio al que te inscribiste."
+ },
+ "05aafae5ed0d": {
+  "en": "The form is on the <a href=\"#about\">About page</a>, under “Tell the bunny”. Add an email if you would like a reply. You can also ask the help chat (the bunny in the corner) to send a note for you.",
+  "t": "El formulario está en la <a href=\"#about\">página Acerca de</a>, bajo “Cuéntale al conejo”. Agrega un correo si quieres una respuesta. También le puedes pedir al chat de ayuda (el conejo de la esquina) que envíe una nota por ti."
+ },
+ "05e1f9a7b165": {
+  "en": "FiredBunny can’t give personal financial, tax or legal advice, by message or otherwise. See the <a href=\"#terms\">terms of use</a> and the <a href=\"#privacy\">privacy policy</a>.",
+  "t": "FiredBunny no puede dar asesoría financiera, tributaria ni legal personal, por mensaje ni de ninguna otra forma. Mira los <a href=\"#terms\">términos de uso</a> y la <a href=\"#privacy\">política de privacidad</a>."
+ },
+ "0677cd56b8a8": {
+  "en": "You cover what you cause.",
+  "t": "Tú respondes por lo que causes."
+ },
+ "07380326ff5f": {
+  "en": "FiredBunny is published by FluidWeb LLC and written by one person under a pen name. Every message goes to that person through the feedback form; corrections are read first.",
+  "t": "FiredBunny lo publica FluidWeb LLC y lo escribe una persona con un seudónimo. Cada mensaje le llega a esa persona por el formulario de comentarios; las correcciones se leen primero."
+ },
+ "078fb31bd571": {
+  "en": "Disputes",
+  "t": "Disputas"
+ },
+ "082580f4f6b8": {
+  "en": "Until you remove it, or it is no longer needed.",
+  "t": "Hasta que los elimines, o hasta que ya no se necesiten."
+ },
+ "095af000d25c": {
+  "en": "Only what each feature needs.",
+  "t": "Solo lo que necesita cada función."
+ },
+ "097e4d72b66e": {
+  "en": "Some features rely on other companies: SnapTrade and your brokerage for the Portfolio page, Stripe for tips, Supabase for accounts, Google for usage statistics, and the sites we link to. Your use of them is governed by their own terms and privacy policies. Brokerage connections are read-only. We are not responsible for another company’s service, content, outages or mistakes, and a link is not an endorsement.",
+  "t": "Algunas funciones dependen de otras empresas: SnapTrade y tu bróker para la página de Portafolio, Stripe para las propinas, Supabase para las cuentas, Google para las estadísticas de uso, y los sitios que enlazamos. Tu uso de ellos se rige por sus propios términos y políticas de privacidad. Las conexiones con brókers son de solo lectura. No somos responsables del servicio, el contenido, las caídas o los errores de otra empresa, y un enlace no es un respaldo."
+ },
+ "0bc2983e2e87": {
+  "en": "Risk is yours",
+  "t": "El riesgo es tuyo"
+ },
+ "0cc2b6390c50": {
+  "en": "For anything else (a copy of what we hold, a correction, removing feedback or a guest waitlist sign-up, or objecting to a use), send a request through the <a href=\"#contact\">contact page</a> and say which email or page it concerns. We answer within 30 days and may ask you to confirm the request comes from you.",
+  "t": "Para cualquier otra cosa (una copia de lo que tenemos, una corrección, eliminar comentarios o una inscripción de invitado en la lista de espera, u oponerte a un uso), envía una solicitud por la <a href=\"#contact\">página de contacto</a> y di a qué correo o página se refiere. Respondemos en un plazo de 30 días y podemos pedirte que confirmes que la solicitud viene de ti."
+ },
+ "0d1207bc382e": {
+  "en": "<b>Browser data</b> stays until you delete it in Settings or clear your browser.",
+  "t": "<b>Los datos del navegador</b> se quedan hasta que los borres en Configuración o limpies tu navegador."
+ },
+ "0d5734aa643e": {
+  "en": "What FiredBunny <em>keeps</em>, and why",
+  "t": "Lo que FiredBunny <em>guarda</em>, y por qué"
+ },
+ "0e52d9757b02": {
+  "en": "The <em>rules</em> for using FiredBunny",
+  "t": "Las <em>reglas</em> para usar FiredBunny"
+ },
+ "11eb6a843c96": {
+  "en": "<b>SnapTrade</b>: brokerage connections, only if you connect one.",
+  "t": "<b>SnapTrade</b>: conexiones con brókers, solo si conectas uno."
+ },
+ "131b1422aad7": {
+  "en": "Dated at the top.",
+  "t": "Con fecha arriba."
+ },
+ "135aedf1da30": {
+  "en": "FiredBunny is written for adults and is not directed at children under 13. Please don’t create an account or send us personal data if you are under 13. If we learn that we have personal data from a child under 13, we delete it. If you believe a child has given us personal data, tell us through the contact page.",
+  "t": "FiredBunny está escrito para adultos y no está dirigido a niños menores de 13 años. Por favor, no crees una cuenta ni nos envíes datos personales si tienes menos de 13 años. Si nos enteramos de que tenemos datos personales de un niño menor de 13 años, los borramos. Si crees que un niño nos dio datos personales, avísanos por la página de contacto."
+ },
+ "1617526092e2": {
+  "en": "Pick what fits.",
+  "t": "Escoge lo que aplique."
+ },
+ "1662e269d4b4": {
+  "en": "<b>Guest waitlist emails</b> are kept until the plan opens and you have been told, or until you ask us to remove yours.",
+  "t": "<b>Los correos de invitados en la lista de espera</b> se guardan hasta que el plan abra y te hayamos avisado, o hasta que nos pidas eliminar el tuyo."
+ },
+ "16bad37ba871": {
+  "en": "<b>Usage statistics</b>: your consent where the law requires it (we ask visitors in Europe first); elsewhere our legitimate interest in knowing which lessons help, which you can switch off at any time.",
+  "t": "<b>Estadísticas de uso</b>: tu consentimiento donde la ley lo exige (a los visitantes en Europa les preguntamos primero); en otras partes, nuestro interés legítimo en saber qué lecciones ayudan, que puedes apagar en cualquier momento."
+ },
+ "18dcede7746b": {
+  "en": "<b>Supabase</b>: the database and sign-in for accounts, feedback and the waitlist (United States).",
+  "t": "<b>Supabase</b>: la base de datos y el inicio de sesión de las cuentas, los comentarios y la lista de espera (Estados Unidos)."
+ },
+ "1ab2e76b8a05": {
+  "en": "Lessons you complete, your self-assessment, profile, goals, journal, plans and preferences are saved in your browser’s storage on this device. Anyone using the same browser can see them. You can export or delete them in <a href=\"#settings\">Settings</a>. To work offline, the site also saves copies of its pages, and any lesson audio you choose to download, on your device.",
+  "t": "Las lecciones que completas, tu autoevaluación, tu perfil, tus metas, tu diario, tus planes y tus preferencias se guardan en el almacenamiento de tu navegador en este dispositivo. Cualquiera que use el mismo navegador los puede ver. Los puedes exportar o borrar en <a href=\"#settings\">Configuración</a>. Para funcionar sin conexión, el sitio también guarda en tu dispositivo copias de sus páginas y cualquier audio de lección que decidas descargar."
+ },
+ "1c5810d099a0": {
+  "en": "Markets can take more than they give.",
+  "t": "Los mercados pueden quitar más de lo que dan."
+ },
+ "1f0a06d05d12": {
+  "en": "Your rights and choices",
+  "t": "Tus derechos y opciones"
+ },
+ "20b7290d1059": {
+  "en": "Nothing here is behind a paywall.",
+  "t": "Nada de aquí está detrás de un muro de pago."
+ },
+ "21b2d9c31cb9": {
+  "en": "When what we collect or how we use it changes, this page changes in the same update and the date at the top moves. If a change is significant, we will say so on the site before it takes effect. Questions: see the <a href=\"#contact\">contact page</a>.",
+  "t": "Cuando cambia lo que recogemos o cómo lo usamos, esta página cambia en la misma actualización y se mueve la fecha de arriba. Si un cambio es importante, lo diremos en el sitio antes de que entre en vigor. Preguntas: mira la <a href=\"#contact\">página de contacto</a>."
+ },
+ "231399a7da6d": {
+  "en": "FluidWeb LLC is based in the United States, and FiredBunny’s database and services are in the United States. If you use the site from elsewhere, including the European Union or the United Kingdom, your data is transferred to and processed in the United States, where privacy law may differ from yours.",
+  "t": "FluidWeb LLC tiene sede en Estados Unidos, y la base de datos y los servicios de FiredBunny están en Estados Unidos. Si usas el sitio desde otro lugar, incluidos la Unión Europea o el Reino Unido, tus datos se transfieren a Estados Unidos y se procesan allá, donde la ley de privacidad puede ser distinta a la tuya."
+ },
+ "23c2bd5c34a3": {
+  "en": "Last updated {0}",
+  "t": "Última actualización: {0}"
+ },
+ "2598ecf0a4a1": {
+  "en": "Either of us can stop.",
+  "t": "Cualquiera de los dos puede parar."
+ },
+ "25ca82f465f1": {
+  "en": "Made for adults.",
+  "t": "Hecho para adultos."
+ },
+ "272551808fff": {
+  "en": "<b>Cloudflare</b>: hosts the site and its server code.",
+  "t": "<b>Cloudflare</b>: aloja el sitio y su código de servidor."
+ },
+ "2781d75fcae9": {
+  "en": "Export or delete your data, or your whole account, in <a href=\"#settings\">Settings</a>, any time.",
+  "t": "Exporta o borra tus datos, o toda tu cuenta, en <a href=\"#settings\">Configuración</a>, en cualquier momento."
+ },
+ "2f3645470733": {
+  "en": "These terms may change; the date at the top shows the latest version, and using the site after a change means you accept it. If a change is significant, we will say so on the site before it takes effect.",
+  "t": "Estos términos pueden cambiar; la fecha de arriba muestra la versión más reciente, y usar el sitio después de un cambio significa que lo aceptas. Si un cambio es importante, lo diremos en el sitio antes de que entre en vigor."
+ },
+ "317abd757dac": {
+  "en": "Don’t try to break, overload or get around the site’s security, don’t access other people’s data, and don’t use automated tools in a way that slows the site down for others.",
+  "t": "No intentes romper, sobrecargar o saltarte la seguridad del sitio, no accedas a los datos de otras personas y no uses herramientas automáticas de una forma que le haga más lento el sitio a los demás."
+ },
+ "3371ceb07557": {
+  "en": "You can stop using FiredBunny and delete your account at any time. We may stop offering the site or any feature, or end your access if you break these terms. The parts on advice, risk, content, warranty, liability, misuse and disputes still apply after that.",
+  "t": "Puedes dejar de usar FiredBunny y borrar tu cuenta en cualquier momento. Podemos dejar de ofrecer el sitio o cualquier función, o terminar tu acceso si rompes estos términos. Las partes sobre asesoría, riesgo, contenido, garantía, responsabilidad, mal uso y disputas siguen aplicando después de eso."
+ },
+ "370f74054e31": {
+  "en": "How to get in touch",
+  "t": "Cómo ponerte en contacto"
+ },
+ "395ed15e3955": {
+  "en": "<b>Payment records</b> are kept as long as tax law requires.",
+  "t": "<b>Los registros de pago</b> se guardan el tiempo que exija la ley tributaria."
+ },
+ "3a137c8e4fb4": {
+  "en": "Checked, but not guaranteed.",
+  "t": "Verificado, pero no garantizado."
+ },
+ "3a622afe49c3": {
+  "en": "<b>As a guest</b>, your progress, profile, journal and plans are saved in your browser only. We have no copy.",
+  "t": "<b>Como invitado</b>, tu progreso, tu perfil, tu diario y tus planes se guardan solo en tu navegador. Nosotros no tenemos copia."
+ },
+ "3c1d7306009a": {
+  "en": "These terms and the <a href=\"#privacy\">privacy policy</a> are the whole agreement between you and FluidWeb LLC about the site. If a part of them can’t be enforced, the rest still applies. If we don’t enforce a part right away, we haven’t given it up. We may transfer these terms to whoever takes over FiredBunny; you may not transfer yours. We are not responsible for delays or outages caused by events outside our reasonable control.",
+  "t": "Estos términos y la <a href=\"#privacy\">política de privacidad</a> son todo el acuerdo entre tú y FluidWeb LLC sobre el sitio. Si una parte no se puede hacer cumplir, el resto sigue aplicando. Si no hacemos cumplir una parte de inmediato, no hemos renunciado a ella. Podemos transferir estos términos a quien se haga cargo de FiredBunny; tú no puedes transferir los tuyos. No somos responsables de retrasos o caídas causados por hechos fuera de nuestro control razonable."
+ },
+ "3c6936acf836": {
+  "en": "The lessons, tools, images, audio and code of FiredBunny belong to FluidWeb LLC, except third-party material such as the fonts and the narration model, which are used under their own licenses. You may use the site for your own learning. You are welcome to link to any page, to quote short passages with credit and a link, and to embed a calculator with the code shown under “Embed this calculator”, unchanged and with its link back. Please don’t republish whole lessons, tools or the audio, or present them as your own, without permission.",
+  "t": "Las lecciones, herramientas, imágenes, audios y código de FiredBunny pertenecen a FluidWeb LLC, excepto el material de terceros, como las fuentes tipográficas y el modelo de narración, que se usan bajo sus propias licencias. Puedes usar el sitio para tu propio aprendizaje. Eres bienvenido a enlazar cualquier página, a citar pasajes cortos con crédito y un enlace, y a insertar una calculadora con el código que aparece en “Inserta esta calculadora”, sin cambios y con su enlace de vuelta. Por favor, no vuelvas a publicar lecciones, herramientas o audios completos, ni los presentes como tuyos, sin permiso."
+ },
+ "407eaf935bd1": {
+  "en": "We do not use your data for advertising, profiling or automated decisions that affect you. The Portfolio page’s explanations are calculated in your browser for you to read; nothing is decided about you.",
+  "t": "No usamos tus datos para publicidad, elaboración de perfiles ni decisiones automatizadas que te afecten. Las explicaciones de la página de Portafolio se calculan en tu navegador para que tú las leas; no se decide nada sobre ti."
+ },
+ "414023e94c45": {
+  "en": "Free to use, and tips",
+  "t": "Gratis para usar, y las propinas"
+ },
+ "43a1bdd213cc": {
+  "en": "If you join the waitlist on the <a href=\"#plans\">Plans</a> page, the extras you tick, any note and the time are saved, with your account id if you are signed in, or the email you give if you are not. That email is used only to tell you if the plan opens.",
+  "t": "Si te unes a la lista de espera en la página de <a href=\"#plans\">Planes</a>, se guardan los extras que marques, cualquier nota y la hora, con el id de tu cuenta si iniciaste sesión, o el correo que des si no. Ese correo se usa solo para avisarte si el plan abre."
+ },
+ "43e7dc5603e2": {
+  "en": "A number, rule or date that looks wrong? Use the feedback form on the About page and point to the page and, if you have it, the source.",
+  "t": "¿Un número, una regla o una fecha que se ve mal? Usa el formulario de comentarios de la página Acerca de e indica la página y, si la tienes, la fuente."
+ },
+ "448682c7773b": {
+  "en": "Link and quote freely; don’t copy whole pages.",
+  "t": "Enlaza y cita con libertad; no copies páginas completas."
+ },
+ "44a49e7fe0bf": {
+  "en": "If you break these terms or the law while using FiredBunny, and someone brings a claim against FluidWeb LLC because of it, you agree to cover the reasonable costs of that claim, including legal fees, as far as the law allows.",
+  "t": "Si rompes estos términos o la ley mientras usas FiredBunny, y alguien presenta un reclamo contra FluidWeb LLC por eso, aceptas cubrir los costos razonables de ese reclamo, incluidos los honorarios legales, hasta donde lo permita la ley."
+ },
+ "4871181bdb10": {
+  "en": "Chipping in (when this is switched on)",
+  "t": "Aportar (cuando esto esté activado)"
+ },
+ "487ba16b5ee2": {
+  "en": "<b>Feedback</b> is kept while it is useful, and no longer than two years; sooner on request.",
+  "t": "<b>Los comentarios</b> se guardan mientras sean útiles, y no más de dos años; antes, si lo pides."
+ },
+ "48cd18dabc14": {
+  "en": "Your data",
+  "t": "Tus datos"
+ },
+ "4a01af6080b2": {
+  "en": "<b>FiredBunny is provided “as is” and “as available”, without warranties of any kind, express or implied, including warranties of accuracy, fitness for a particular purpose and uninterrupted or error-free service, to the fullest extent the law allows.</b> The site may change, lose data, or be unavailable at times, and features may be added or removed.",
+  "t": "<b>FiredBunny se ofrece “tal como está” y “según disponibilidad”, sin garantías de ningún tipo, expresas o implícitas, incluidas las garantías de exactitud, de idoneidad para un fin particular y de servicio ininterrumpido o sin errores, en la máxima medida que permita la ley.</b> El sitio puede cambiar, perder datos o no estar disponible a ratos, y se pueden agregar o quitar funciones."
+ },
+ "4a0952c62436": {
+  "en": "FiredBunny shows <b>no ads</b>, uses no advertising cookies, and <b>does not sell or rent</b> anyone’s data or share it for targeted advertising.",
+  "t": "FiredBunny no muestra <b>anuncios</b>, no usa cookies publicitarias y <b>no vende ni alquila</b> los datos de nadie ni los comparte para publicidad dirigida."
+ },
+ "4a250875829a": {
+  "en": "We may suspend or close an account, or block access, that breaks these rules or puts the site or other people at risk.",
+  "t": "Podemos suspender o cerrar una cuenta, o bloquear el acceso, que rompa estas reglas o ponga en riesgo el sitio o a otras personas."
+ },
+ "4a4126d90274": {
+  "en": "Export or delete your data or your account yourself in Settings, any time.",
+  "t": "Exporta o borra tú mismo tus datos o tu cuenta en Configuración, en cualquier momento."
+ },
+ "4c662522fe8b": {
+  "en": "<b>Stripe</b>: payments, only if you chip in.",
+  "t": "<b>Stripe</b>: pagos, solo si aportas."
+ },
+ "4e7bc792c4f1": {
+  "en": "<b>One at a time.</b> To the extent the law allows, claims may be brought only individually, not as a plaintiff or class member in a class, collective or representative action.",
+  "t": "<b>De a uno.</b> En la medida que lo permita la ley, los reclamos solo se pueden presentar de forma individual, no como demandante o miembro de un grupo en una acción de clase, colectiva o representativa."
+ },
+ "4f629e9aff2d": {
+  "en": "<b>Payment records</b>: to keep accounts and meet tax and legal obligations.",
+  "t": "<b>Registros de pago</b>: para llevar la contabilidad y cumplir obligaciones tributarias y legales."
+ },
+ "551ab3811605": {
+  "en": "Suggest a topic or tool",
+  "t": "Sugiere un tema o una herramienta"
+ },
+ "5873cdcf333f": {
+  "en": "The Plans waitlist",
+  "t": "La lista de espera de Planes"
+ },
+ "587bdb2f61e5": {
+  "en": "Your account and your conduct",
+  "t": "Tu cuenta y tu conducta"
+ },
+ "60b6d816f92f": {
+  "en": "FiredBunny is a free education site with no ads, run by FluidWeb LLC. This page says what is stored about you, where, why, for how long and how to remove it, in plain words.",
+  "t": "FiredBunny es un sitio educativo gratuito y sin anuncios, manejado por FluidWeb LLC. Esta página dice qué se guarda sobre ti, dónde, por qué, por cuánto tiempo y cómo eliminarlo, en palabras sencillas. Esta traducción es para tu comodidad; si hay alguna diferencia, prevalece la versión en inglés."
+ },
+ "61ee0d6d838b": {
+  "en": "Sensible protection, honestly described.",
+  "t": "Protección sensata, descrita con honestidad."
+ },
+ "63940b52d1ae": {
+  "en": "Where your data is stored",
+  "t": "Dónde se guardan tus datos"
+ },
+ "64b08e682969": {
+  "en": "Reach <em>FiredBunny</em>",
+  "t": "Contacta a <em>FiredBunny</em>"
+ },
+ "65166abe3626": {
+  "en": "<b>Google</b> (Analytics and Tag Manager): usage statistics, as described above.",
+  "t": "<b>Google</b> (Analytics y Tag Manager): estadísticas de uso, como se describe arriba."
+ },
+ "6dade51a9b84": {
+  "en": "Use it at your own risk.",
+  "t": "Úsalo bajo tu propio riesgo."
+ },
+ "6fd5501724bf": {
+  "en": "Connecting a brokerage (when this is switched on)",
+  "t": "Conectar una cuenta de corretaje (cuando esto esté activado)"
+ },
+ "711ea5ceaccf": {
+  "en": "Who you are dealing with",
+  "t": "Con quién estás tratando"
+ },
+ "7770979752cb": {
+  "en": "Trading and investing can lose money, including more than you put in with options, margin or short selling. Most new traders lose money. Any decision you make with what you learn here, and its results, is yours alone. Before acting, consider your own situation and, where it matters, ask a licensed professional who knows your details.",
+  "t": "Hacer trading e invertir puede hacerte perder dinero, incluso más de lo que pusiste con opciones, margen o ventas en corto. La mayoría de los traders nuevos pierden dinero. Cualquier decisión que tomes con lo que aprendas aquí, y sus resultados, son solo tuyos. Antes de actuar, piensa en tu propia situación y, cuando importe, consulta a un profesional con licencia que conozca tus detalles."
+ },
+ "7780ff5c4e44": {
+  "en": "The same lessons for everyone. You make your own decisions.",
+  "t": "Las mismas lecciones para todo el mundo. Tú tomas tus propias decisiones."
+ },
+ "7ab285b3ce4f": {
+  "en": "<b>With a free account</b>, that same data and your email address are saved in FiredBunny’s database so they follow you to other devices.",
+  "t": "<b>Con una cuenta gratuita</b>, esos mismos datos y tu correo electrónico se guardan en la base de datos de FiredBunny para que te sigan a otros dispositivos."
+ },
+ "7d105683718e": {
+  "en": "<b>Account data</b> stays until you delete your account in Settings, which removes your saved data, waitlist sign-up and brokerage key.",
+  "t": "<b>Los datos de la cuenta</b> se quedan hasta que borres tu cuenta en Configuración, lo que elimina tus datos guardados, tu inscripción en la lista de espera y la clave de tu cuenta de corretaje."
+ },
+ "7f913242c0ab": {
+  "en": "Like every website, the host (Cloudflare) receives each request, including your IP address and browser type, to deliver the page and protect it from abuse. We do not store these requests ourselves.",
+  "t": "Como en cualquier sitio web, el proveedor de alojamiento (Cloudflare) recibe cada solicitud, incluidos tu dirección IP y tu tipo de navegador, para entregar la página y protegerla de abusos. Nosotros no guardamos esas solicitudes."
+ },
+ "81263a37dd01": {
+  "en": "A free account",
+  "t": "Una cuenta gratuita"
+ },
+ "840458007c2d": {
+  "en": "Most of what you do stays on your device.",
+  "t": "La mayor parte de lo que haces se queda en tu dispositivo."
+ },
+ "85b2258ed636": {
+  "en": "The company responsible for your data.",
+  "t": "La empresa responsable de tus datos."
+ },
+ "861aa716a27e": {
+  "en": "<b>Where we are liable for anything, our total liability to you is limited to the greater of US$50 or the amount you paid FluidWeb LLC in the 12 months before the claim.</b>",
+  "t": "<b>Cuando seamos responsables de algo, nuestra responsabilidad total contigo se limita al mayor entre US$50 o el monto que le pagaste a FluidWeb LLC en los 12 meses anteriores al reclamo.</b>"
+ },
+ "8778b0ea2936": {
+  "en": "Accuracy and data",
+  "t": "Exactitud y datos"
+ },
+ "87deee9d168a": {
+  "en": "<b>Resend</b>: sends account emails.",
+  "t": "<b>Resend</b>: envía los correos de las cuentas."
+ },
+ "897079a7f743": {
+  "en": "Prices, earnings figures, calendars and brokerage data come from third parties (such as the SEC, market data providers and SnapTrade). They may be late, incomplete or wrong, and we do not guarantee them. Check anything important with the original source before you rely on it. If something looks wrong, tell us through the <a href=\"#contact\">contact page</a>.",
+  "t": "Los precios, las cifras de resultados, los calendarios y los datos de las cuentas de corretaje vienen de terceros (como la SEC, los proveedores de datos de mercado y SnapTrade). Pueden llegar tarde, incompletos o equivocados, y no los garantizamos. Verifica cualquier cosa importante con la fuente original antes de confiar en ella. Si algo se ve mal, avísanos por la <a href=\"#contact\">página de contacto</a>."
+ },
+ "89a8a63d7a95": {
+  "en": "Ending",
+  "t": "Terminación"
+ },
+ "8a069ed1c667": {
+  "en": "Terms of use",
+  "t": "Términos de uso"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "Cambios"
+ },
+ "8b35bc748129": {
+  "en": "Your progress and tools, as a guest",
+  "t": "Tu progreso y tus herramientas, como invitado"
+ },
+ "8cff7194e561": {
+  "en": "Talk first; Utah law.",
+  "t": "Primero hablemos; ley de Utah."
+ },
+ "8efaa5f5114f": {
+  "en": "<b>To the fullest extent the law allows, FluidWeb LLC, its members and the people who write for it are not liable for any trading or investment losses, lost profits or savings, lost data, or any indirect, incidental, special or consequential damages arising from your use of FiredBunny or from decisions you make based on it, even if we were told they were possible.</b>",
+  "t": "<b>En la máxima medida que permita la ley, FluidWeb LLC, sus miembros y las personas que escriben para ella no son responsables de ninguna pérdida de trading o de inversión, utilidades o ahorros perdidos, datos perdidos, ni de ningún daño indirecto, incidental, especial o consecuente que surja de tu uso de FiredBunny o de las decisiones que tomes con base en él, incluso si se nos advirtió que eran posibles.</b>"
+ },
+ "8f89baf6285e": {
+  "en": "The services FiredBunny runs on.",
+  "t": "Los servicios sobre los que funciona FiredBunny."
+ },
+ "94a6a2617604": {
+  "en": "Their terms apply too.",
+  "t": "Sus términos también aplican."
+ },
+ "966aad6d34eb": {
+  "en": "Usage statistics",
+  "t": "Estadísticas de uso"
+ },
+ "9c7e66796973": {
+  "en": "Reading the site",
+  "t": "Leer el sitio"
+ },
+ "9d341436d9f3": {
+  "en": "<b>To deliver the site and keep it secure</b> (requests, abuse protection): our legitimate interest in running a working, safe website.",
+  "t": "<b>Para entregar el sitio y mantenerlo seguro</b> (solicitudes, protección contra abusos): nuestro interés legítimo en tener un sitio web que funcione y sea seguro."
+ },
+ "9f2aa45591dd": {
+  "en": "<b>Usage statistics</b> are kept by Google for the retention period set in Google Analytics.",
+  "t": "<b>Las estadísticas de uso</b> las guarda Google durante el periodo de conservación configurado en Google Analytics."
+ },
+ "a38ef3476233": {
+  "en": "Feedback and the help chat",
+  "t": "Comentarios y el chat de ayuda"
+ },
+ "a5c00c950a0f": {
+  "en": "Content, sharing and feedback",
+  "t": "Contenido, compartir y comentarios"
+ },
+ "a67c9fd3ed46": {
+  "en": "Give a real email address, keep your password to yourself, and tell us if you think someone else has used your account. An account is for one person, and you are responsible for what happens in it.",
+  "t": "Da un correo real, guarda tu contraseña para ti y avísanos si crees que alguien más usó tu cuenta. Una cuenta es para una persona, y tú eres responsable de lo que pase en ella."
+ },
+ "a6d5974d3f89": {
+  "en": "You can delete your account at any time in <a href=\"#settings\">Settings</a>.",
+  "t": "Puedes borrar tu cuenta en cualquier momento en <a href=\"#settings\">Configuración</a>."
+ },
+ "a79dac2b1fdd": {
+  "en": "<b>Usage statistics</b> come from Google Analytics. Visitors in Europe are asked first; everyone can switch it off in <a href=\"#settings\">Settings</a>. It never receives your profile, goals, money figures or anything you type into a tool.",
+  "t": "<b>Las estadísticas de uso</b> vienen de Google Analytics. A los visitantes en Europa se les pregunta primero; cualquiera las puede apagar en <a href=\"#settings\">Configuración</a>. Nunca recibe tu perfil, tus metas, tus cifras de dinero ni nada de lo que escribes en una herramienta."
+ },
+ "a7c9d333b33b": {
+  "en": "FluidWeb LLC and the person who writes FiredBunny may own securities, funds or crypto mentioned on the site. Nothing is written to promote an investment we hold, and we are not paid by any company, fund or broker the site mentions: there are no ads, sponsors or affiliate links.",
+  "t": "FluidWeb LLC y la persona que escribe FiredBunny pueden tener valores, fondos o cripto mencionados en el sitio. Nada se escribe para promover una inversión que tengamos, y ninguna empresa, fondo o bróker que mencione el sitio nos paga: no hay anuncios, patrocinadores ni enlaces de afiliados."
+ },
+ "a9f767a01c51": {
+  "en": "The <a href=\"#portfolio\">Portfolio</a> page can connect a brokerage account read-only through SnapTrade. When you open the page, FiredBunny’s server fetches your balances, positions and transactions and passes them to your browser, which keeps a copy on that device only and deletes it when you sign out. Holdings are not saved to your account; the database keeps only an encrypted key for SnapTrade. You can disconnect at any time.",
+  "t": "La página de <a href=\"#portfolio\">Portafolio</a> puede conectar una cuenta de corretaje en modo solo lectura a través de SnapTrade. Cuando abres la página, el servidor de FiredBunny trae tus saldos, posiciones y movimientos y se los pasa a tu navegador, que guarda una copia solo en ese dispositivo y la borra cuando cierras sesión. Las posiciones no se guardan en tu cuenta; la base de datos guarda solo una clave cifrada para SnapTrade. Puedes desconectarte en cualquier momento."
+ },
+ "aa6978d089d9": {
+  "en": "<b>Talk to us first.</b> If you have a problem with FiredBunny, send it through the <a href=\"#contact\">contact page</a>. Most things can be fixed that way, and you agree to give us 60 days to try before starting a legal claim.",
+  "t": "<b>Habla primero con nosotros.</b> Si tienes un problema con FiredBunny, envíalo por la <a href=\"#contact\">página de contacto</a>. La mayoría de las cosas se pueden arreglar así, y aceptas darnos 60 días para intentarlo antes de iniciar un reclamo legal."
+ },
+ "af4405263015": {
+  "en": "Turn usage statistics off in Settings &gt; Privacy. Withdrawing consent does not affect what happened before.",
+  "t": "Apaga las estadísticas de uso en Configuración &gt; Privacidad. Retirar el consentimiento no afecta lo que pasó antes."
+ },
+ "b0921c453058": {
+  "en": "Depending on where you live, the law may give you the right to access, correct, delete, restrict, move or object to the use of your personal data. If you are in the EU or the UK, you can also complain to your local data protection authority. Some US states give residents similar rights; we honor them for everyone, and we never sell personal data or share it for targeted advertising. We will not treat you differently for using any of these rights.",
+  "t": "Según dónde vivas, la ley puede darte el derecho a acceder, corregir, borrar, restringir, trasladar u oponerte al uso de tus datos personales. Si estás en la UE o el Reino Unido, también puedes presentar una queja ante tu autoridad local de protección de datos. Algunos estados de EE. UU. les dan derechos parecidos a sus residentes; los respetamos para todo el mundo, y nunca vendemos datos personales ni los compartimos para publicidad dirigida. No te trataremos de forma distinta por usar cualquiera de estos derechos."
+ },
+ "b190c621bc89": {
+  "en": "In plain words, but they are a real agreement. By using the site you agree to these terms. Please read the parts on advice, liability and disputes.",
+  "t": "En palabras sencillas, pero son un acuerdo real. Al usar el sitio aceptas estos términos. Por favor, lee las partes sobre asesoría, responsabilidad y disputas. Esta traducción es para tu comodidad; si hay alguna diferencia, prevalece la versión en inglés."
+ },
+ "b26fa6bd233d": {
+  "en": "You must be at least 13 to use FiredBunny. If you are under 18, you need a parent’s or guardian’s permission to create an account.",
+  "t": "Debes tener por lo menos 13 años para usar FiredBunny. Si tienes menos de 18, necesitas el permiso de uno de tus padres o de tu tutor para crear una cuenta."
+ },
+ "b2fe555b2e42": {
+  "en": "Changes and the fine print",
+  "t": "Cambios y letra pequeña"
+ },
+ "b344d79a031b": {
+  "en": "<b>Feedback and the waitlist</b>: to answer what you sent and to tell you if the plan opens, because you asked us to.",
+  "t": "<b>Comentarios y la lista de espera</b>: para responder lo que enviaste y para avisarte si el plan abre, porque nos lo pediste."
+ },
+ "b37456c4530b": {
+  "en": "Contact",
+  "t": "Contacto"
+ },
+ "b6c4bfbf469d": {
+  "en": "How long it is kept",
+  "t": "Cuánto tiempo se guardan"
+ },
+ "b7c11be95287": {
+  "en": "Tell the bunny what you wish the site covered, through the same form.",
+  "t": "Cuéntale al conejo qué te gustaría que cubriera el sitio, por el mismo formulario."
+ },
+ "b81ec07e0399": {
+  "en": "In the United States.",
+  "t": "En Estados Unidos."
+ },
+ "b9bc152557c1": {
+  "en": "Why we use it",
+  "t": "Para qué lo usamos"
+ },
+ "ba374bf1c9d7": {
+  "en": "Privacy requests",
+  "t": "Solicitudes de privacidad"
+ },
+ "bbd8726be62c": {
+  "en": "FiredBunny (firedbunny.com and its lessons, tools, audio, help chat, embeds and any app) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). These terms are an agreement between you and FluidWeb LLC. If you don’t agree with them, please don’t use the site.",
+  "t": "FiredBunny (firedbunny.com y sus lecciones, herramientas, audios, chat de ayuda, inserciones y cualquier app) lo opera <b>FluidWeb LLC</b> (“FluidWeb”, “nosotros”). Estos términos son un acuerdo entre tú y FluidWeb LLC. Si no estás de acuerdo con ellos, por favor no uses el sitio."
+ },
+ "bec1be810ba8": {
+  "en": "Limits of liability",
+  "t": "Límites de responsabilidad"
+ },
+ "bf3de8de7ce4": {
+  "en": "Figures and rules are checked against the sources cited on each page (see the <a href=\"#editorial\">editorial standards</a>), but laws, limits and prices change and mistakes happen. Most examples use made-up numbers and simulated prices. Calculators give estimates based on the assumptions they show. Past results, back-tests and simulations do not predict future returns.",
+  "t": "Las cifras y las reglas se verifican con las fuentes citadas en cada página (mira los <a href=\"#editorial\">estándares editoriales</a>), pero las leyes, los límites y los precios cambian y los errores pasan. La mayoría de los ejemplos usan números inventados y precios simulados. Las calculadoras dan estimados basados en los supuestos que muestran. Los resultados pasados, los backtests y las simulaciones no predicen rentabilidades futuras."
+ },
+ "bf77bbfd8835": {
+  "en": "To remove feedback or a guest waitlist sign-up, send a note through the form with the email or page it concerns.",
+  "t": "Para eliminar comentarios o una inscripción de invitado en la lista de espera, envía una nota por el formulario con el correo o la página a la que se refiere."
+ },
+ "c006455f6cc7": {
+  "en": "Keep it fair and safe.",
+  "t": "Que sea justo y seguro."
+ },
+ "c61f290cba2f": {
+  "en": "Everything on FiredBunny, including lessons, calculators, simulators, the help chat and the Portfolio page, is <b>general education</b>, published for everyone alike. It is not investment, tax, legal or financial advice, and it is not a recommendation to buy, sell or hold any security or to follow any strategy.",
+  "t": "Todo lo que hay en FiredBunny, incluidos las lecciones, las calculadoras, los simuladores, el chat de ayuda y la página de Portafolio, es <b>educación general</b>, publicada igual para todo el mundo. No es asesoría de inversión, tributaria, legal ni financiera, y no es una recomendación de comprar, vender o mantener ningún valor ni de seguir ninguna estrategia."
+ },
+ "ca9c68547972": {
+  "en": "The site is served only over HTTPS. Each account can read and change only its own rows in the database, passwords are stored as one-way hashes, and the key that links a brokerage is encrypted with a key only FiredBunny’s server holds. Card details never reach us. No system is perfectly secure, so we cannot promise that data will never be exposed; if a breach affects your personal data, we will tell you and the authorities as the law requires.",
+  "t": "El sitio se sirve solo por HTTPS. Cada cuenta puede leer y cambiar solo sus propias filas en la base de datos, las contraseñas se guardan como hashes irreversibles, y la clave que enlaza una cuenta de corretaje está cifrada con una clave que solo tiene el servidor de FiredBunny. Los datos de las tarjetas nunca nos llegan. Ningún sistema es perfectamente seguro, así que no podemos prometer que los datos nunca vayan a quedar expuestos; si una brecha afecta tus datos personales, te lo diremos a ti y a las autoridades como lo exija la ley."
+ },
+ "cc764f2b8270": {
+  "en": "Some places do not allow some of these limits. Where that is the case, they apply only as far as the law allows, and nothing in these terms limits liability that cannot be limited by law, such as for fraud.",
+  "t": "Algunos lugares no permiten algunos de estos límites. En esos casos, aplican solo hasta donde lo permita la ley, y nada en estos términos limita la responsabilidad que la ley no permite limitar, como la responsabilidad por fraude."
+ },
+ "cdab446359f1": {
+  "en": "Who we are",
+  "t": "Quiénes somos"
+ },
+ "ce5f94d45633": {
+  "en": "Don’t use the site for anything unlawful, and don’t send feedback that is abusive, unlawful, or contains other people’s personal data.",
+  "t": "No uses el sitio para nada ilegal, y no envíes comentarios abusivos, ilegales o que contengan datos personales de otras personas."
+ },
+ "cf01481f626d": {
+  "en": "Privacy",
+  "t": "Privacidad"
+ },
+ "cfb3dabc3982": {
+  "en": "The site is free. If tips are switched on, a tip is a voluntary payment for content that is already free: it buys nothing, unlocks nothing, is not a donation to a charity and is not tax-deductible. Tips are processed by Stripe under its terms and are not refundable, except where the law requires a refund or where we choose to give one. An optional paid plan is only being considered (see <a href=\"#plans\">Plans</a>); if one ever opens, it will have its own terms before anyone pays.",
+  "t": "El sitio es gratis. Si las propinas están activadas, una propina es un pago voluntario por contenido que ya es gratis: no compra nada, no desbloquea nada, no es una donación a una organización benéfica y no es deducible de impuestos. Las propinas las procesa Stripe según sus términos y no son reembolsables, salvo cuando la ley exija un reembolso o cuando decidamos darlo. Un plan pago opcional solo está en consideración (mira <a href=\"#plans\">Planes</a>); si alguna vez abre, tendrá sus propios términos antes de que alguien pague."
+ },
+ "d531a965e63b": {
+  "en": "See, export, correct or delete.",
+  "t": "Ver, exportar, corregir o borrar."
+ },
+ "d9503fbdc083": {
+  "en": "What is collected, and when",
+  "t": "Qué se recoge, y cuándo"
+ },
+ "d9e7420a7da7": {
+  "en": "Google Analytics, loaded through Google Tag Manager, counts visits and which pages, lessons, tools and audio people use. Google sets its own cookies for this and records details such as your approximate location, device and browser. We send coarse events (for example “lesson completed” or “calculator used”), never your figures or text. Advertising signals are always switched off. If your device’s time zone is in Europe, nothing loads until you allow it; elsewhere it is on by default and you can turn it off in Settings &gt; Privacy. A FiredBunny calculator embedded on another website loads no analytics at all.",
+  "t": "Google Analytics, cargado a través de Google Tag Manager, cuenta las visitas y qué páginas, lecciones, herramientas y audios usa la gente. Google pone sus propias cookies para esto y registra detalles como tu ubicación aproximada, tu dispositivo y tu navegador. Nosotros enviamos eventos generales (por ejemplo “lección completada” o “calculadora usada”), nunca tus cifras ni tus textos. Las señales publicitarias siempre están apagadas. Si la zona horaria de tu dispositivo está en Europa, nada carga hasta que lo permitas; en otras partes está activado por defecto y lo puedes apagar en Configuración &gt; Privacidad. Una calculadora de FiredBunny insertada en otro sitio web no carga ninguna analítica."
+ },
+ "da49175e3c82": {
+  "en": "<b>Utah law.</b> These terms are governed by the laws of the State of Utah and of the United States, without regard to conflict-of-law rules.",
+  "t": "<b>Ley de Utah.</b> Estos términos se rigen por las leyes del Estado de Utah y de Estados Unidos, sin tener en cuenta las normas sobre conflicto de leyes."
+ },
+ "db9d9c67eb40": {
+  "en": "If you misuse the site",
+  "t": "Si haces mal uso del sitio"
+ },
+ "de59e003d67a": {
+  "en": "<b>Time limit.</b> To the extent the law allows, any claim must be started within one year after it arose.",
+  "t": "<b>Plazo.</b> En la medida que lo permita la ley, cualquier reclamo se debe iniciar dentro del año siguiente a cuando surgió."
+ },
+ "deb24b3e2a60": {
+  "en": "Provided as it is.",
+  "t": "Se ofrece tal como está."
+ },
+ "e19c64066092": {
+  "en": "<b>Where.</b> Any legal claim must be brought in the state or federal courts located in Salt Lake County, Utah, and you and we agree to those courts’ jurisdiction. Either of us may instead bring a claim that qualifies in a small claims court.",
+  "t": "<b>Dónde.</b> Cualquier reclamo legal se debe presentar en los tribunales estatales o federales ubicados en el condado de Salt Lake, Utah, y tú y nosotros aceptamos la jurisdicción de esos tribunales. Cualquiera de los dos puede, en su lugar, presentar un reclamo que califique ante un tribunal de menor cuantía."
+ },
+ "e384d6231833": {
+  "en": "Each handles data under its own terms and privacy policy. We share nothing with anyone else, except: when the law requires it (for example a valid court order), to protect the safety of people or the site, or if FluidWeb LLC or FiredBunny is sold or merged, in which case the new owner must keep the promises on this page or ask you first.",
+  "t": "Cada uno maneja los datos según sus propios términos y su política de privacidad. No compartimos nada con nadie más, excepto: cuando la ley lo exige (por ejemplo, una orden judicial válida), para proteger la seguridad de las personas o del sitio, o si FluidWeb LLC o FiredBunny se venden o se fusionan, en cuyo caso el nuevo dueño debe cumplir las promesas de esta página o preguntarte primero."
+ },
+ "e6a77a399213": {
+  "en": "FiredBunny (firedbunny.com) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). FluidWeb LLC decides how the personal data described here is used and is responsible for it (in European terms, the data controller). To reach us about privacy, use the <a href=\"#contact\">contact page</a>.",
+  "t": "FiredBunny (firedbunny.com) lo opera <b>FluidWeb LLC</b> (“FluidWeb”, “nosotros”). FluidWeb LLC decide cómo se usan los datos personales descritos aquí y es responsable de ellos (en términos europeos, el responsable del tratamiento). Para contactarnos sobre privacidad, usa la <a href=\"#contact\">página de contacto</a>."
+ },
+ "e990f3e6716c": {
+  "en": "Live data",
+  "t": "Datos en vivo"
+ },
+ "e9f57451b5a9": {
+  "en": "If you live in the European Union, the United Kingdom or another place whose consumer law gives you rights that a contract cannot take away, such as suing in your home courts, you keep those rights.",
+  "t": "Si vives en la Unión Europea, el Reino Unido u otro lugar cuya ley de protección al consumidor te da derechos que un contrato no te puede quitar, como demandar en los tribunales de tu país, conservas esos derechos."
+ },
+ "eaa4b0d82110": {
+  "en": "Who else handles your data",
+  "t": "Quién más maneja tus datos"
+ },
+ "ed4f84b09aeb": {
+  "en": "Tips are paid on Stripe’s own pages. We never see your card details; Stripe shares a record of the payment (such as the amount and the name and email you give Stripe), which we keep for our accounts and taxes.",
+  "t": "Las propinas se pagan en las propias páginas de Stripe. Nunca vemos los datos de tu tarjeta; Stripe comparte un registro del pago (como el monto y el nombre y el correo que le das a Stripe), que guardamos para nuestra contabilidad y nuestros impuestos."
+ },
+ "f21e400748d1": {
+  "en": "November 25, 2026",
+  "t": "25 de noviembre de 2026"
+ },
+ "f25ce1b8a399": {
+  "en": "Security",
+  "t": "Seguridad"
+ },
+ "f276371783a7": {
+  "en": "If you send us feedback or ideas, you let us use them to improve FiredBunny without owing you anything. We will never publish your name or email with them.",
+  "t": "Si nos envías comentarios o ideas, nos dejas usarlos para mejorar FiredBunny sin deberte nada. Nunca publicaremos tu nombre ni tu correo con ellos."
+ },
+ "f2d56106fe7d": {
+  "en": "FluidWeb LLC runs FiredBunny.",
+  "t": "FluidWeb LLC maneja FiredBunny."
+ },
+ "f474152e7289": {
+  "en": "No warranty",
+  "t": "Sin garantía"
+ },
+ "f7018ed87b16": {
+  "en": "Your email address, a password (stored only as a one-way hash by our sign-in provider, Supabase) and the data listed above. It is saved in FiredBunny’s database, hosted by Supabase in the United States. Other visitors can’t see it. FluidWeb LLC runs the database, so your data is private from other visitors, not from us. Sign-up and password emails are sent through Resend.",
+  "t": "Tu correo electrónico, una contraseña (guardada solo como un hash irreversible por nuestro proveedor de inicio de sesión, Supabase) y los datos listados arriba. Se guarda en la base de datos de FiredBunny, alojada en Supabase en Estados Unidos. Los demás visitantes no lo pueden ver. FluidWeb LLC maneja la base de datos, así que tus datos son privados frente a los demás visitantes, no frente a nosotros. Los correos de registro y de contraseña se envían a través de Resend."
+ },
+ "f7dd5c66e939": {
+  "en": "The short version",
+  "t": "La versión corta"
+ },
+ "fa5bbb1cdb31": {
+  "en": "When you look up a company’s earnings, FiredBunny’s server asks public data sources (such as the SEC) for that ticker. The lookup is not linked to you or saved.",
+  "t": "Cuando consultas los resultados de una empresa, el servidor de FiredBunny les pide a fuentes de datos públicas (como la SEC) la información de ese ticker. La consulta no se vincula contigo ni se guarda."
+ },
+ "fc8796fd41e1": {
+  "en": "And the legal basis for each use.",
+  "t": "Y la base legal de cada uso."
+ },
+ "fd25e0545ee7": {
+  "en": "Feedback you send from the About page or the help chat is saved in FiredBunny’s database for us to read: your message, its kind, the page, the time and your browser type, plus your email only if you give one and your account id if you are signed in. The help chat’s conversation stays in your browser tab and is not sent anywhere.",
+  "t": "Los comentarios que envías desde la página Acerca de o el chat de ayuda se guardan en la base de datos de FiredBunny para que los leamos: tu mensaje, su tipo, la página, la hora y tu tipo de navegador, más tu correo solo si lo das y el id de tu cuenta si iniciaste sesión. La conversación del chat de ayuda se queda en la pestaña de tu navegador y no se envía a ninguna parte."
+ },
+ "ffc7813c5943": {
+  "en": "FluidWeb LLC is not a registered investment adviser, broker-dealer, accountant or law firm. Using the site, sending feedback or connecting an account does not create an adviser, fiduciary or client relationship. The Portfolio page applies the same lessons to figures you choose to connect, in your own browser; it never says what to buy or sell, and we do not manage, trade or hold anyone’s money.",
+  "t": "FluidWeb LLC no es un asesor de inversiones registrado, ni un comisionista de bolsa, ni un contador, ni una firma de abogados. Usar el sitio, enviar comentarios o conectar una cuenta no crea una relación de asesoría, fiduciaria ni de cliente. La página de Portafolio aplica las mismas lecciones a las cifras que decidas conectar, en tu propio navegador; nunca dice qué comprar o vender, y no manejamos, operamos ni guardamos el dinero de nadie."
+ }
+}

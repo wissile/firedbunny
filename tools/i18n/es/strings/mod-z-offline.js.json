@@ -1,0 +1,210 @@
+{
+ "01b89020ad2c": {
+  "en": "· about {0} more is available to it",
+  "t": "· tiene disponibles cerca de {0} más"
+ },
+ "04dcab3de3df": {
+  "en": "In Chrome or Edge, click the install icon at the right end of the address bar, or open the menu and choose <b>Install FiredBunny</b> (or <b>Apps</b>, then <b>Install</b>).",
+  "t": "En Chrome o Edge, haz clic en el ícono de instalar en el extremo derecho de la barra de direcciones, o abre el menú y escoge <b>Instalar FiredBunny</b> (o <b>Aplicaciones</b> y luego <b>Instalar</b>)."
+ },
+ "0a97d1c8fdfb": {
+  "en": "<b>Needs a connection:</b> live earnings lookups (companies you looked up before on this device still open offline) and links to other websites.",
+  "t": "<b>Necesita conexión:</b> las consultas de resultados en vivo (las empresas que ya consultaste en este dispositivo igual abren sin conexión) y los enlaces a otros sitios web."
+ },
+ "0b4b9cebd132": {
+  "en": "{0} recordings saved for offline.",
+  "t": "{0} grabaciones guardadas para escuchar sin conexión."
+ },
+ "0c71b09f903b": {
+  "en": "the rest",
+  "t": "el resto"
+ },
+ "0d60134bfee1": {
+  "en": "<{0}>{1}Listen offline</{2}>",
+  "t": "<{0}>{1}Escuchar sin conexión</{2}>"
+ },
+ "0e315376bca1": {
+  "en": "{0}Lesson audio",
+  "t": "{0}Audio de las lecciones"
+ },
+ "115fd6bb2b40": {
+  "en": "Take it <em>offline</em>.",
+  "t": "Llévatelo <em>sin conexión</em>."
+ },
+ "12e4ccb99b28": {
+  "en": "<b>Works offline:</b> every lesson, worked example and quiz, all tools and simulators, the trade replay, the calendar, the glossary, your dashboard and settings. Your progress saves on this device as usual.",
+  "t": "<b>Funciona sin conexión:</b> todas las lecciones, ejemplos resueltos y quices, todas las herramientas y simuladores, la repetición de operaciones, el calendario, el glosario, tu panel y la configuración. Tu progreso se guarda en este dispositivo como siempre."
+ },
+ "14774251de5e": {
+  "en": "Remove download",
+  "t": "Quitar la descarga"
+ },
+ "268b9b986f59": {
+  "en": "Nothing downloaded yet",
+  "t": "Todavía no hay nada descargado"
+ },
+ "2845ca5190bf": {
+  "en": "<span class=\"st ok\">{0} Saved</span>",
+  "t": "<span class=\"st ok\">{0} Guardada</span>"
+ },
+ "30ae1bc11a99": {
+  "en": "<span class=\"off-note\" data-q aria-live=\"polite\">Downloading {0} of {1} · {2} of {3}</span>",
+  "t": "<span class=\"off-note\" data-q aria-live=\"polite\">Descargando {0} de {1} · {2} de {3}</span>"
+ },
+ "32bb447f5557": {
+  "en": "Lessons saved on this device",
+  "t": "Lecciones guardadas en este dispositivo"
+ },
+ "3b72c0060012": {
+  "en": "<b>{0}</b><small>{1} recording{2} · {3} · {4} saved</small>{5}",
+  "t": "<b>{0}</b><small>{1} audio{2} · {3} · {4} guardado</small>{5}"
+ },
+ "3d71cd2c2f0c": {
+  "en": "Offline listening",
+  "t": "Escuchar sin conexión"
+ },
+ "40aedfd79880": {
+  "en": "Pick lessons one by one, or save the earnings call recordings, on the <a class=\"ulink\" href=\"#offline\">Offline &amp; app</a> page.",
+  "t": "Escoge lecciones una por una, o guarda las grabaciones de las llamadas de resultados, en la página <a class=\"ulink\" href=\"#offline\">Sin conexión y app</a>."
+ },
+ "46d4287814ed": {
+  "en": "Download the rest",
+  "t": "Descargar el resto"
+ },
+ "4bafca073300": {
+  "en": "Delete every downloaded recording from this device",
+  "t": "Borrar todas las grabaciones descargadas de este dispositivo"
+ },
+ "4eadd0db532b": {
+  "en": "Save the audio file to this device",
+  "t": "Guarda el archivo de audio en este dispositivo"
+ },
+ "538f5aa06eb0": {
+  "en": "Download all {0} lessons",
+  "t": "Descargar las {0} lecciones"
+ },
+ "54b121b3d5c0": {
+  "en": "<b>Listening offline:</b> downloaded audio plays in the natural voice. A lesson you have not downloaded reads aloud with your device’s own voice instead.",
+  "t": "<b>Escuchar sin conexión:</b> el audio descargado suena con la voz natural. Una lección que no has descargado se lee en voz alta con la voz propia de tu dispositivo."
+ },
+ "597aa6a5285a": {
+  "en": "On your phone, open firedbunny.com and come back to this page for the steps.",
+  "t": "En tu celular, abre firedbunny.com y vuelve a esta página para ver los pasos."
+ },
+ "5b46963d3e2a": {
+  "en": "<span class=\"off-ok off-no\">Not available</span>",
+  "t": "<span class=\"off-ok off-no\">No disponible</span>"
+ },
+ "5e2cd0c5f708": {
+  "en": "Recordings saved on this device",
+  "t": "Grabaciones guardadas en este dispositivo"
+ },
+ "5f6d6b9e3a75": {
+  "en": "You’re online.",
+  "t": "Estás en línea."
+ },
+ "681cede03350": {
+  "en": "Install FiredBunny as an app on this computer: it gets its own window and works offline.",
+  "t": "Instala FiredBunny como app en este computador: tiene su propia ventana y funciona sin conexión."
+ },
+ "6a3768bf09f6": {
+  "en": "{0}This device",
+  "t": "{0}Este dispositivo"
+ },
+ "6c944df271f8": {
+  "en": "<b>Updates:</b> when you are online, FiredBunny loads the newest version and saves it for next time.",
+  "t": "<b>Actualizaciones:</b> cuando estás en línea, FiredBunny carga la versión más nueva y la guarda para la próxima vez."
+ },
+ "711987404a23": {
+  "en": "{0}Delete all downloads{1}",
+  "t": "{0}Borrar todas las descargas{1}"
+ },
+ "74c41da826fa": {
+  "en": "Every lesson has a recording in a natural voice. Download the ones you want, or everything, and they play without a connection. A lesson is about 2 MB on average, so use Wi-Fi for big downloads.",
+  "t": "Cada lección tiene una grabación con voz natural. Descarga las que quieras, o todas, y suenan sin conexión. Una lección ocupa cerca de 2 MB en promedio, así que usa wifi para las descargas grandes."
+ },
+ "81e1bcb82384": {
+  "en": "<span class=\"off-ok\">{0}Saved</span>",
+  "t": "<span class=\"off-ok\">{0}Guardada</span>"
+ },
+ "858c11d79cb8": {
+  "en": "<span class=\"off-ok\">{0}All {1} lessons saved</span>",
+  "t": "<span class=\"off-ok\">{0}Las {1} lecciones están guardadas</span>"
+ },
+ "879e9f9164fc": {
+  "en": "What works offline",
+  "t": "Qué funciona sin conexión"
+ },
+ "8d030792efb5": {
+  "en": "This browser did not let FiredBunny save itself for offline use. Lessons still work while you are online.",
+  "t": "Este navegador no le permitió a FiredBunny guardarse para usarse sin conexión. Las lecciones igual funcionan mientras estés en línea."
+ },
+ "8e235ec084aa": {
+  "en": "<span class=\"st\">Not saved</span>",
+  "t": "<span class=\"st\">Sin guardar</span>"
+ },
+ "935e1915b5d9": {
+  "en": "Every lesson, tool, simulator and the glossary work without a connection once this device has the site. Download lesson audio to listen on a plane, the subway or a run.",
+  "t": "Todas las lecciones, herramientas, simuladores y el glosario funcionan sin conexión una vez que este dispositivo tiene el sitio. Descarga el audio de las lecciones para escuchar en un avión, en el metro o mientras corres."
+ },
+ "98e6b8f22815": {
+  "en": "Saved for offline listening.",
+  "t": "Guardada para escuchar sin conexión."
+ },
+ "9c8fe84bfbc4": {
+  "en": "Download progress",
+  "t": "Progreso de la descarga"
+ },
+ "9f37a4c5c082": {
+  "en": "FiredBunny uses {0} on this device{1}.{2}",
+  "t": "FiredBunny usa {0} en este dispositivo{1}.{2}"
+ },
+ "ad7c08981c13": {
+  "en": "In Safari on a Mac, choose <b>File</b>, then <b>Add to Dock</b>.",
+  "t": "En Safari en un Mac, escoge <b>Archivo</b> y luego <b>Añadir al Dock</b>."
+ },
+ "af414d0bdf68": {
+  "en": " Your browser may clear downloads if the device runs low on space.",
+  "t": " Tu navegador puede borrar las descargas si al dispositivo le queda poco espacio."
+ },
+ "afc2846465d7": {
+  "en": "Download the other {0}",
+  "t": "Descargar las otras {0}"
+ },
+ "b2f6d23ec91d": {
+  "en": "Download for offline",
+  "t": "Descargar para usar sin conexión"
+ },
+ "b8f915219772": {
+  "en": "<b>Every lesson offline</b><small>{0} of {1} saved</small>",
+  "t": "<b>Todas las lecciones sin conexión</b><small>{0} de {1} guardadas</small>"
+ },
+ "be4abf74310f": {
+  "en": "<span class=\"off-ok\">{0}Everything is saved</span>",
+  "t": "<span class=\"off-ok\">{0}Todo está guardado</span>"
+ },
+ "c08844b5c736": {
+  "en": "Show lessons",
+  "t": "Mostrar lecciones"
+ },
+ "c40f7b6c9309": {
+  "en": "{0}Download {1}",
+  "t": "{0}Descargar {1}"
+ },
+ "d561178f6370": {
+  "en": "Delete downloads{0}",
+  "t": "Borrar descargas{0}"
+ },
+ "d69edf7c4545": {
+  "en": "Download all",
+  "t": "Descargar todo"
+ },
+ "d960e6fbfb19": {
+  "en": "{0}Install the app",
+  "t": "{0}Instala la app"
+ },
+ "f297f3716785": {
+  "en": "Save every lesson’s recording to this device in one go, so lessons play in the natural voice with no connection. No account needed. All {0} take about {1}; use Wi-Fi.",
+  "t": "Guarda de una sola vez la grabación de todas las lecciones en este dispositivo, para que suenen con la voz natural sin conexión. No necesitas cuenta. Todas las {0} ocupan cerca de {1}; usa wifi."
+ }
+}

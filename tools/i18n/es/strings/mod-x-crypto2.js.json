@@ -1,0 +1,666 @@
+{
+ "029eb3b9ae81": {
+  "en": "Account size ($)",
+  "t": "Tamaño de la cuenta (US$)"
+ },
+ "0595a1a152fc": {
+  "en": "The stock market and the dollar",
+  "t": "La bolsa y el dólar"
+ },
+ "06df1b1735ce": {
+  "en": "Liquidation price",
+  "t": "Precio de liquidación"
+ },
+ "083a9c042146": {
+  "en": "Many crypto traders borrow to bet, mostly through <b>perpetual futures</b>. When most of them lean the same way, the <b>funding rate</b> they pay each other climbs. Then a small drop forces the most borrowed traders out; their forced selling pushes price lower, which forces out the next group. On October 10–11, 2025, after a US announcement of a proposed 100% tariff on Chinese goods, about $19 billion of leveraged positions were liquidated, the largest wipeout on record, hitting about 1.6 million traders, mostly longs.",
+  "t": "Muchos traders de cripto se endeudan para apostar, sobre todo con <b>futuros perpetuos</b>. Cuando la mayoría se inclina hacia el mismo lado, la <b>tasa de financiación</b> que se pagan entre ellos sube. Entonces una pequeña caída saca a los traders más endeudados; sus ventas forzadas empujan el precio más abajo, lo que saca al siguiente grupo. El 10 y 11 de octubre de 2025, después de que EE. UU. anunciara un arancel propuesto del 100 % a los productos chinos, se liquidaron cerca de US$19.000 millones en posiciones apalancadas, la mayor barrida registrada, que golpeó a cerca de 1,6 millones de traders, la mayoría en largo."
+ },
+ "09ebb05ebf93": {
+  "en": "Stock market mood",
+  "t": "Ánimo de la bolsa"
+ },
+ "0a089721ab37": {
+  "en": "Placing the trade",
+  "t": "Hacer la operación"
+ },
+ "0aa59de49639": {
+  "en": "You have $10,000, risk 1% per trade and set a 5% stop. About how big should the position be?",
+  "t": "Tienes US$10.000, arriesgas el 1 % por operación y pones un stop del 5 %. ¿Más o menos qué tan grande debería ser la posición?"
+ },
+ "0ddca4297b40": {
+  "en": "Hikes, higher real yields",
+  "t": "Alzas, rendimientos reales más altos"
+ },
+ "10db48dff54c": {
+  "en": "1% of $10,000 is $100. $100 ÷ 5% = $2,000, so a stop-out loses your planned $100.",
+  "t": "El 1 % de US$10.000 son US$100. US$100 ÷ 5 % = US$2.000, así que si te saca el stop pierdes los US$100 planeados."
+ },
+ "118fc0a91bf7": {
+  "en": "The net push is <b>{0}</b> on a −1 to +1 scale.{1} Forces explain moves after the fact far better than they predict them, and crypto often moves against all of them for weeks. Size every position as if the next move could be a {2}% day.",
+  "t": "El empuje neto es <b>{0}</b> en una escala de −1 a +1.{1} Las fuerzas explican los movimientos después de que pasan mucho mejor de lo que los predicen, y las cripto a menudo se mueven en contra de todas durante semanas. Ajusta el tamaño de cada posición como si el próximo movimiento pudiera ser un día del {2} %."
+ },
+ "16bc04680d2e": {
+  "en": "Your stop is 5% below entry, at $76,000. Position size = $100 ÷ 5% = $2,000, which is 0.025 bitcoin. No leverage needed.",
+  "t": "Tu stop está un 5 % por debajo de la entrada, en US$76.000. Tamaño de la posición = US$100 ÷ 5 % = US$2.000, que son 0,025 bitcoin. No hace falta apalancamiento."
+ },
+ "182de348692d": {
+  "en": "Four ways in",
+  "t": "Cuatro formas de entrar"
+ },
+ "1836292439b8": {
+  "en": "Since January 2024, spot bitcoin ETFs have let anyone hold bitcoin in a regular brokerage account. By October 2026, US spot bitcoin ETFs held about $100 billion, with about $58 billion of net new money since launch; the largest, BlackRock’s IBIT, charges 0.25% a year. Daily money into or out of these funds is now one of the most watched crypto numbers, because the funds must buy or sell real coins to match.",
+  "t": "Desde enero de 2024, los ETF de bitcoin al contado (spot) le permiten a cualquiera tener bitcoin en una cuenta de corretaje normal. Para octubre de 2026, los ETF de bitcoin al contado de EE. UU. tenían cerca de US$100.000 millones, con cerca de US$58.000 millones de dinero nuevo neto desde su lanzamiento; el más grande, IBIT de BlackRock, cobra un 0,25 % al año. El dinero que entra o sale cada día de estos fondos es ahora uno de los números de las cripto más vigilados, porque los fondos tienen que comprar o vender monedas reales para cuadrar."
+ },
+ "18f68b72a3e5": {
+  "en": "Fees + funding",
+  "t": "Comisiones + financiación"
+ },
+ "19a070f3d527": {
+  "en": "Distance to it",
+  "t": "Distancia hasta él"
+ },
+ "1b773f85fb8c": {
+  "en": "A 3× long has its liquidation about 33% below entry and survives. A holder of the actual coins with no loan is not forced out: they are down about 13% on paper but still own the coins.",
+  "t": "Un largo a 3× tiene su liquidación cerca de un 33 % por debajo de la entrada y sobrevive. Quien tiene las monedas de verdad, sin préstamo, no es sacado a la fuerza: va cerca de un 13 % abajo en el papel, pero sigue teniendo las monedas."
+ },
+ "1c480144781c": {
+  "en": "Shorting works in reverse: a 10× short at $80,000 is liquidated near $87,600, about 9.5% higher (fees ignored). When <b>funding</b> turns negative, shorts pay longs, which has happened in crashes. And in extreme moves some exchanges use <b>auto-deleveraging</b>: they close out winning traders’ positions to cover losses that liquidations could not, so even a correct short can be cut off early.",
+  "t": "Vender en corto funciona al revés: un corto a 10× en US$80.000 se liquida cerca de US$87.600, cerca de un 9,5 % más arriba (sin contar comisiones). Cuando la <b>financiación</b> se vuelve negativa, los cortos les pagan a los largos, lo que ha pasado en desplomes. Y en movimientos extremos algunos exchanges usan el <b>desapalancamiento automático</b>: cierran posiciones de traders ganadores para cubrir pérdidas que las liquidaciones no alcanzaron a cubrir, así que incluso un corto acertado puede quedar cortado antes de tiempo."
+ },
+ "1d851be30858": {
+  "en": "Leverage turns normal swings into liquidations: at 10×, a move of about 10% against you ends the trade.",
+  "t": "El apalancamiento convierte los vaivenes normales en liquidaciones: a 10×, un movimiento de cerca del 10 % en tu contra termina la operación."
+ },
+ "1e0869f626c6": {
+  "en": "Trading fee per side",
+  "t": "Comisión de trading por lado"
+ },
+ "1eb1aa6d2dbe": {
+  "en": "Sizing a bitcoin trade with the 1% rule",
+  "t": "Calcular el tamaño de una operación de bitcoin con la regla del 1 %"
+ },
+ "22672931c9a9": {
+  "en": "Biggest headwind",
+  "t": "El mayor viento en contra"
+ },
+ "232898e82f12": {
+  "en": "Forces explain moves better after the fact than before. Size every position for a big move either way.",
+  "t": "Las fuerzas explican los movimientos mejor después de que pasan que antes. Ajusta el tamaño de cada posición para un movimiento grande en cualquier dirección."
+ },
+ "237b9b501a28": {
+  "en": "Setting a stop beyond the liquidation price, so the exchange closes you before your stop can.",
+  "t": "Poner un stop más allá del precio de liquidación, de modo que el exchange te cierra antes de que el stop alcance a actuar."
+ },
+ "24fb441680db": {
+  "en": "Every 210,000 blocks, about every four years, the new bitcoin paid to miners per block is cut in half. The last <b>halving</b>, on April 20, 2024, cut it to 3.125 bitcoin; the next is expected around April 2028. Past price peaks came roughly 12–18 months after halvings, including the October 2025 record about 18 months after the last one. The \"four-year cycle\" around halvings is a popular story built on only a handful of examples, so treat it as a story, not a schedule. <b>Stablecoins</b> are dollars waiting on crypto rails: about $301 billion of them existed in October 2026, about 61% of it USDT and about 24% USDC. A growing supply has tended to mean more money ready to buy.",
+  "t": "Cada 210.000 bloques, más o menos cada cuatro años, el bitcoin nuevo que se les paga a los mineros por bloque se reduce a la mitad. El último <b>halving</b>, el 20 de abril de 2024, lo redujo a 3,125 bitcoin; el próximo se espera hacia abril de 2028. Los picos de precio pasados llegaron más o menos 12–18 meses después de los halvings, incluido el récord de octubre de 2025, unos 18 meses después del último. El \"ciclo de cuatro años\" alrededor de los halvings es una historia popular construida sobre apenas un puñado de ejemplos, así que tómala como una historia, no como un calendario. <b>Las stablecoins</b> son dólares esperando en los rieles de las cripto: había cerca de US$301.000 millones en octubre de 2026, cerca del 61 % en USDT y cerca del 24 % en USDC. Una oferta creciente ha tendido a significar más dinero listo para comprar."
+ },
+ "28c68b7d6df7": {
+  "en": "iShares Bitcoin Trust (IBIT): fund page",
+  "t": "iShares Bitcoin Trust (IBIT): página del fondo (en inglés)"
+ },
+ "2b87f96a0848": {
+  "en": "Set all to neutral",
+  "t": "Poner todo en neutral"
+ },
+ "2c99db2fb476": {
+  "en": "Funding rates are at a record and most traders are long with borrowed money. What is the main risk?",
+  "t": "Las tasas de financiación están en récord y la mayoría de los traders están en largo con dinero prestado. ¿Cuál es el riesgo principal?"
+ },
+ "2d1fb6b0e951": {
+  "en": "Trading the halving calendar as if it were a schedule. There have been only four halvings, and each cycle looked different.",
+  "t": "Operar el calendario del halving como si fuera un horario. Solo ha habido cuatro halvings, y cada ciclo se vio distinto."
+ },
+ "2d50d36af83f": {
+  "en": "Crypto has no earnings, so money flows, leverage and mood move it more than they move stocks.",
+  "t": "Las cripto no tienen utilidades, así que los flujos de dinero, el apalancamiento y el ánimo las mueven más de lo que mueven a las acciones."
+ },
+ "2e8a10229137": {
+  "en": "ETF flows",
+  "t": "Flujos de los ETF"
+ },
+ "32214305dde2": {
+  "en": "Clear rules, approvals",
+  "t": "Reglas claras, aprobaciones"
+ },
+ "350000f60c5d": {
+  "en": ", which needs no leverage at all",
+  "t": ", que no necesita nada de apalancamiento"
+ },
+ "3630a864c0ab": {
+  "en": "Made-up numbers on a made-up Saturday, to show how leverage turns a dip into a crash.",
+  "t": "Números inventados en un sábado inventado, para mostrar cómo el apalancamiento convierte una baja en un desplome."
+ },
+ "3bd59b1c636f": {
+  "en": "Stop ",
+  "t": "Stop "
+ },
+ "3dfe64dcf2fe": {
+  "en": "Days you hold it",
+  "t": "Días que la mantienes"
+ },
+ "3e9e073be6d5": {
+  "en": "<b>Regulated futures.</b> CME bitcoin futures cover 5 bitcoin and micro futures 0.1 bitcoin; they are cash-settled, need margin, and since May 29, 2026 trade around the clock. See <a href=\"#l-oil\">how futures work</a>.",
+  "t": "<b>Futuros regulados.</b> Los futuros de bitcoin de CME cubren 5 bitcoin y los micro futuros 0,1 bitcoin; se liquidan en efectivo, necesitan margen y desde el 29 de mayo de 2026 se negocian las 24 horas. Mira <a href=\"#l-oil\">cómo funcionan los futuros</a>."
+ },
+ "3f95438e7d3a": {
+  "en": "If you want exposure without a screen, buy a small fixed amount on a schedule (dollar-cost averaging), keep crypto to a small slice of your investments, and rebalance once a year (see <a href=\"#l-allocation\">asset allocation</a>). Keep a <a href=\"#l-journal\">trade journal</a> either way: it also gives you the records you need for taxes.",
+  "t": "Si quieres exposición sin estar pegado a una pantalla, compra una cantidad fija pequeña en fechas fijas (promediar el costo), mantén las cripto como una tajada pequeña de tus inversiones y rebalancea una vez al año (mira <a href=\"#l-allocation\">asignación de activos</a>). Lleva un <a href=\"#l-journal\">diario de trading</a> en cualquier caso: también te da los registros que necesitas para los impuestos."
+ },
+ "3ff2a5309067": {
+  "en": "<span class=\"wg-title\">Trade</span>{0}<span class=\"grow\"></span>{1}",
+  "t": "<span class=\"wg-title\">Operación</span>{0}<span class=\"grow\"></span>{1}"
+ },
+ "41ebffd72d23": {
+  "en": "Margin you put up",
+  "t": "Margen que pones"
+ },
+ "42415d9c92bb": {
+  "en": "FBI: North Korea responsible for $1.5 billion Bybit hack (PSA, Feb 2025)",
+  "t": "FBI: Corea del Norte, responsable del hackeo de US$1.500 millones a Bybit (aviso, feb. de 2025) (en inglés)"
+ },
+ "44f8295a9941": {
+  "en": "<span class=\"wg-title\">Forces on crypto</span><span class=\"grow\"></span>{0}",
+  "t": "<span class=\"wg-title\">Fuerzas sobre las cripto</span><span class=\"grow\"></span>{0}"
+ },
+ "488c3f1873ee": {
+  "en": "US dollar",
+  "t": "Dólar estadounidense"
+ },
+ "4acea3374746": {
+  "en": "No major incidents",
+  "t": "Sin incidentes grandes"
+ },
+ "4ccbe6511ad4": {
+  "en": "Approvals and clear rules have lifted prices; lawsuits and crackdowns have hit them. In February 2025 hackers stole about $1.5 billion from the exchange Bybit, a theft the FBI attributed to North Korea, and about $3.4 billion was stolen across crypto that year. When a big platform fails, traders sell whatever they can to cover what is stuck, so everything drops together.",
+  "t": "Las aprobaciones y las reglas claras han subido los precios; las demandas y las medidas represivas los han golpeado. En febrero de 2025, unos hackers le robaron cerca de US$1.500 millones al exchange Bybit, un robo que el FBI le atribuyó a Corea del Norte, y ese año se robaron cerca de US$3.400 millones en todo el mundo cripto. Cuando quiebra una plataforma grande, los traders venden lo que puedan para cubrir lo que quedó atrapado, así que todo cae al tiempo."
+ },
+ "4e9e3b451768": {
+  "en": "The most you plan to lose is 1% of $10,000: $100.",
+  "t": "Lo máximo que planeas perder es el 1 % de US$10.000: US$100."
+ },
+ "536256665188": {
+  "en": "A normal day",
+  "t": "Un día normal"
+ },
+ "54517bc3027f": {
+  "en": "Net push",
+  "t": "Empuje neto"
+ },
+ "5628c84d7120": {
+  "en": "What moves crypto prices",
+  "t": "Qué mueve los precios de las cripto"
+ },
+ "5c137d6963fd": {
+  "en": "The short side",
+  "t": "El lado corto"
+ },
+ "5c68c281f620": {
+  "en": "Crypto Briefing: Grayscale on bitcoin and S&P 500 volatility (Oct 2026)",
+  "t": "Crypto Briefing: Grayscale sobre la volatilidad del bitcoin y del S&P 500 (oct. de 2026) (en inglés)"
+ },
+ "5ff5b429d2fd": {
+  "en": "Most crypto blowups come from leverage and size, not from picking the wrong coin. Know your liquidation price before you click.",
+  "t": "La mayoría de los desastres en cripto vienen del apalancamiento y del tamaño, no de escoger la moneda equivocada. Conoce tu precio de liquidación antes de hacer clic."
+ },
+ "60461b4b3d91": {
+  "en": "Your {0} stop sits past the liquidation price, so the exchange would close you first.",
+  "t": "Tu stop de {0} queda más allá del precio de liquidación, así que el exchange te cerraría primero."
+ },
+ "61b3fbc9adef": {
+  "en": "<b>Spot</b>: you buy the coins. <b>Isolated</b> and <b>Cross</b> are perpetual-futures margin modes: isolated risks only the margin you put up; cross uses the whole account. A simple model: a USD-margined perpetual with one position, no drift, volatility constant, fees and funding left out of the liquidation price (they move it closer). Real exchanges use mark prices, tiered maintenance margin and liquidation fees; check yours. The fee default suits futures; spot apps often charge 0.4–1% or more per side. \"Chance of touching\" treats price as a random walk; a normal day is yearly volatility ÷ √365, since crypto trades every day. Sample paths are simulated, not history.",
+  "t": "<b>Spot</b>: compras las monedas. <b>Aislado</b> y <b>Cruzado</b> son modos de margen de los futuros perpetuos: el aislado arriesga solo el margen que pones; el cruzado usa toda la cuenta. Un modelo simple: un perpetuo con margen en USD y una sola posición, sin tendencia, volatilidad constante, y comisiones y financiación por fuera del precio de liquidación (lo acercan). Los exchanges reales usan precios de marca, margen de mantenimiento por niveles y comisiones de liquidación; revisa el tuyo. La comisión predeterminada es la de los futuros; las apps de spot a menudo cobran 0,4–1 % o más por lado. La \"probabilidad de tocarlo\" trata el precio como una caminata aleatoria; un día normal es la volatilidad anual ÷ √365, porque las cripto se negocian todos los días. Las trayectorias de ejemplo son simuladas, no historia."
+ },
+ "623132acfceb": {
+  "en": "Maintenance margin",
+  "t": "Margen de mantenimiento"
+ },
+ "64a176e3629e": {
+  "en": "Isolated",
+  "t": "Aislado"
+ },
+ "65da1bb350eb": {
+  "en": "Forgetting crypto trades all weekend and overnight, when stock markets are closed and fewer buyers are around.",
+  "t": "Olvidar que las cripto se negocian todo el fin de semana y toda la noche, cuando las bolsas están cerradas y hay menos compradores."
+ },
+ "67bfa05d333b": {
+  "en": "Coin flip",
+  "t": "Moneda al aire"
+ },
+ "69129962d5cb": {
+  "en": " In cross mode the whole account backs the trade: liquidation is further away, but if it comes, it takes the account.",
+  "t": " En modo cruzado, toda la cuenta respalda la operación: la liquidación queda más lejos, pero si llega, se lleva la cuenta."
+ },
+ "69637a6ae8ac": {
+  "en": "Tailwind ▶",
+  "t": "A favor ▶"
+ },
+ "6ae6437098a4": {
+  "en": "At {0}× your liquidation is <b>{1}</b> away, about <b>{2} times</b> a normal day's move (±{3}%). A random walk touches it within {4} days {5} of the time; {6} of {7} sample paths were liquidated.",
+  "t": "A {0}×, tu liquidación está a <b>{1}</b>, cerca de <b>{2} veces</b> el movimiento de un día normal (±{3} %). Una caminata aleatoria la toca dentro de {4} días {5} de las veces; {6} de {7} trayectorias de ejemplo terminaron liquidadas."
+ },
+ "6d5afb2302d0": {
+  "en": "Longs crowded, funding high",
+  "t": "Largos amontonados, financiación alta"
+ },
+ "6e0c3baa0dad": {
+  "en": "MoneySense: the October 10, 2025 liquidations (Coinglass data)",
+  "t": "MoneySense: las liquidaciones del 10 de octubre de 2025 (datos de Coinglass) (en inglés)"
+ },
+ "6e4516482913": {
+  "en": "None, funding only affects short sellers",
+  "t": "Ninguno, la financiación solo afecta a los vendedores en corto"
+ },
+ "6ff171c66738": {
+  "en": "Funding",
+  "t": "Financiación"
+ },
+ "730295b6c940": {
+  "en": "The 1% rule says a $2,000 spot position. The 10× trade risks five times more, and in a simple model has about a 1-in-10 chance of being liquidated within a week.",
+  "t": "La regla del 1 % dice una posición spot de US$2.000. La operación a 10× arriesga cinco veces más y, en un modelo simple, tiene cerca de 1 en 10 de probabilidad de ser liquidada en una semana."
+ },
+ "730796a2ba81": {
+  "en": "Liquidity and the Fed",
+  "t": "La liquidez y la Fed"
+ },
+ "73e7eea24850": {
+  "en": "When money is cheap, people take more risk with it. Rate cuts and easy money have tended to lift speculative assets. Rising real yields are often cited as a headwind too, though that link has been unreliable. In 2022, as the Fed raised rates quickly, bitcoin fell about 77% from its late-2021 peak to about $15,800. In 2026 it slid with stocks after a hawkish Fed meeting in June, and the Fed raised its target range to 3.75%–4.00% on September 16, 2026. See <a href=\"#l-fed\">how the Fed works</a> and <a href=\"#l-rates\">rates and yields</a>.",
+  "t": "Cuando el dinero es barato, la gente toma más riesgo con él. Los recortes de tasas y el dinero fácil han tendido a subir los activos especulativos. Los rendimientos reales que suben también se citan a menudo como viento en contra, aunque esa relación no ha sido confiable. En 2022, mientras la Fed subía las tasas rápido, el bitcoin cayó cerca de un 77 % desde su pico de finales de 2021, hasta cerca de US$15.800. En 2026 bajó junto con las acciones después de una reunión halcón de la Fed en junio, y la Fed subió su rango objetivo al 3,75 %–4,00 % el 16 de septiembre de 2026. Mira <a href=\"#l-fed\">cómo funciona la Fed</a> y <a href=\"#l-rates\">tasas y rendimientos</a>."
+ },
+ "74a011091f85": {
+  "en": "Halving-cycle story",
+  "t": "La historia del ciclo del halving"
+ },
+ "7578f14ad13c": {
+  "en": "Crypto Briefing: bitcoin decouples from the Nasdaq (Grayscale, Sep 2026)",
+  "t": "Crypto Briefing: el bitcoin se desacopla del Nasdaq (Grayscale, sep. de 2026) (en inglés)"
+ },
+ "780c89475c3b": {
+  "en": "Its liquidation price sits about 9.5% below entry, near $72,400 ($80,000 × 0.9 ÷ 0.995 with 0.5% maintenance margin, before fees). With yearly volatility around 43%, a normal day is about ±2.3% (43% ÷ √365, since crypto trades every day), so the cushion is only about four times a normal day’s move. A simple random walk has roughly a 1-in-10 chance of touching it within a week, and real markets jump more than that.",
+  "t": "Su precio de liquidación queda cerca de un 9,5 % por debajo de la entrada, cerca de US$72.400 (US$80.000 × 0,9 ÷ 0,995 con un margen de mantenimiento del 0,5 %, antes de comisiones). Con una volatilidad anual cerca del 43 %, un día normal es de cerca de ±2,3 % (43 % ÷ √365, porque las cripto se negocian todos los días), así que el colchón es de apenas unas cuatro veces el movimiento de un día normal. Una caminata aleatoria simple tiene más o menos una probabilidad de 1 en 10 de tocarlo en una semana, y los mercados reales saltan más que eso."
+ },
+ "781e95fa2b9f": {
+  "en": "Big inflows into funds",
+  "t": "Grandes entradas a los fondos"
+ },
+ "783a2887bd09": {
+  "en": "Perpetual futures charge or pay <b>funding</b>, usually every eight hours. When it is positive, longs pay shorts. The standard rate is 0.01% every eight hours, about 11% a year on the whole position, not just your margin, and it climbs far higher in a frenzy. In October 2026, bitcoin funding was running at about +10% a year. Holding a perp for weeks can quietly cost more than the fee to trade it.",
+  "t": "Los futuros perpetuos cobran o pagan <b>financiación</b>, por lo general cada ocho horas. Cuando es positiva, los largos les pagan a los cortos. La tasa estándar es un 0,01 % cada ocho horas, cerca de un 11 % al año sobre toda la posición, no solo sobre tu margen, y sube muchísimo más en un frenesí. En octubre de 2026, la financiación del bitcoin iba cerca de +10 % al año. Mantener un perpetuo durante semanas puede costar, sin que lo notes, más que la comisión de operarlo."
+ },
+ "7862093cddcd": {
+  "en": "Using leverage because the platform offers it, without looking up the liquidation price first.",
+  "t": "Usar apalancamiento porque la plataforma lo ofrece, sin buscar primero el precio de liquidación."
+ },
+ "79311502cfc9": {
+  "en": "Tight money",
+  "t": "Dinero caro"
+ },
+ "7a2570173d48": {
+  "en": "Crowded, leveraged longs are fuel for a liquidation cascade: a small dip forces sales that push price lower and force more sales.",
+  "t": "Los largos amontonados y apalancados son combustible para una cascada de liquidaciones: una pequeña baja obliga a vender, eso empuja el precio más abajo y obliga a más ventas."
+ },
+ "7add7a87e602": {
+  "en": "Funding {0} about {1} over {2} days, plus about {3} in fees to open and close.",
+  "t": "La financiación {0} cerca de {1} en {2} días, más cerca de {3} en comisiones para abrir y cerrar."
+ },
+ "7d6ff8701a54": {
+  "en": "Hacks and failures",
+  "t": "Hackeos y quiebras"
+ },
+ "7f1d1b3c5e2e": {
+  "en": "<b>Spot ETFs in a brokerage account or IRA.</b> Funds such as IBIT hold the coins for you for a yearly fee (IBIT charges 0.25%). They trade only during market hours, you can use options on them, and there are no keys to lose.",
+  "t": "<b>ETF al contado en una cuenta de corretaje o una IRA.</b> Fondos como IBIT guardan las monedas por ti a cambio de una comisión anual (IBIT cobra un 0,25 %). Solo se negocian en horario de mercado, puedes usar opciones sobre ellos y no hay claves que perder."
+ },
+ "7f72eb1c25a4": {
+  "en": "A $10,000 account, an entry at $80,000 (a round number near October 2026 prices) and a stop 5% below.",
+  "t": "Una cuenta de US$10.000, una entrada en US$80.000 (un número redondo cerca de los precios de octubre de 2026) y un stop un 5 % por debajo."
+ },
+ "805a54d9cf8e": {
+  "en": "Shrinking",
+  "t": "Encogiéndose"
+ },
+ "80682da16e7c": {
+  "en": "Robinhood: crypto fee tiers",
+  "t": "Robinhood: niveles de comisiones de cripto (en inglés)"
+ },
+ "80a0d331f3fe": {
+  "en": "With leverage you put up <b>margin</b> and the exchange lends the rest. At 10×, a move of about 10% against you wipes out the margin, and the exchange closes you a little before that, at the <b>liquidation price</b>, to keep a small buffer called maintenance margin. <b>Isolated</b> margin risks only the margin on that trade; <b>cross</b> margin uses your whole account, so liquidation is further away but takes everything when it comes.",
+  "t": "Con apalancamiento pones un <b>margen</b> y el exchange te presta el resto. A 10×, un movimiento de cerca del 10 % en tu contra borra el margen, y el exchange te cierra un poco antes, en el <b>precio de liquidación</b>, para mantener un pequeño colchón llamado margen de mantenimiento. El margen <b>aislado</b> arriesga solo el margen de esa operación; el margen <b>cruzado</b> usa toda tu cuenta, así que la liquidación queda más lejos, pero se lleva todo cuando llega."
+ },
+ "81be0d59182e": {
+  "en": "{0} simulated price paths over {1} days with the entry, stop and liquidation levels",
+  "t": "{0} trayectorias de precio simuladas durante {1} días con los niveles de entrada, stop y liquidación"
+ },
+ "82790d5c3ae6": {
+  "en": "<b>Spot on a US exchange or broker.</b> You buy the coins themselves on platforms such as Coinbase, Kraken or Robinhood, and can usually move them to your own wallet. Fees vary a lot (below).",
+  "t": "<b>Spot en un exchange o bróker de EE. UU.</b> Compras las monedas mismas en plataformas como Coinbase, Kraken o Robinhood, y por lo general puedes pasarlas a tu propia billetera. Las comisiones varían mucho (abajo)."
+ },
+ "833bbfc8feb6": {
+  "en": "Your stop distance",
+  "t": "Tu distancia al stop"
+ },
+ "864516a36ef6": {
+  "en": "Compare a 10× trade: $1,000 of margin controls $10,000 of bitcoin. If the 5% stop fills, you lose $500 (5% of the account), five times your plan.",
+  "t": "Compáralo con una operación a 10×: US$1.000 de margen controlan US$10.000 de bitcoin. Si se llena el stop del 5 %, pierdes US$500 (el 5 % de la cuenta), cinco veces tu plan."
+ },
+ "886719686395": {
+  "en": "Decide the most you will lose if your stop is hit, usually 1% of the account, then divide by the stop distance: <b>size = account × 1% ÷ stop distance</b> (see <a href=\"#l-one-percent\">the 1% rule</a> and <a href=\"#l-position-size\">position sizing</a>). Crypto needs wider stops than stocks because it swings more, so the position must be smaller. With a normal 5% stop the rule almost never calls for leverage.",
+  "t": "Decide lo máximo que vas a perder si te saltan el stop, por lo general el 1 % de la cuenta, y luego divide entre la distancia al stop: <b>tamaño = cuenta × 1 % ÷ distancia al stop</b> (mira <a href=\"#l-one-percent\">la regla del 1 %</a> y <a href=\"#l-position-size\">el tamaño de la posición</a>). Las cripto necesitan stops más anchos que las acciones porque se mueven más, así que la posición tiene que ser más pequeña. Con un stop normal del 5 %, la regla casi nunca pide apalancamiento."
+ },
+ "8b3433704695": {
+  "en": "A coin trades at $100,000. Funding has been high for two weeks: longs are paying shorts every eight hours, a sign that most traders are betting on a rise with borrowed money.",
+  "t": "Una moneda se negocia a US$100.000. La financiación lleva dos semanas alta: los largos les pagan a los cortos cada ocho horas, señal de que la mayoría de los traders apuesta a una subida con dinero prestado."
+ },
+ "8c0dcb8d1186": {
+  "en": "Leverage and funding",
+  "t": "Apalancamiento y financiación"
+ },
+ "8dc0b69c54fc": {
+  "en": "Pick an example setup, then drag each force between headwind and tailwind and watch the net push change.",
+  "t": "Escoge una configuración de ejemplo y luego arrastra cada fuerza entre viento en contra y viento a favor y mira cómo cambia el empuje neto."
+ },
+ "8fd97aa03edc": {
+  "en": "How to trade crypto",
+  "t": "Cómo operar cripto"
+ },
+ "94b56fa464dc": {
+  "en": "Big holders",
+  "t": "Los grandes tenedores"
+ },
+ "94dfabbf691f": {
+  "en": "BTC ±",
+  "t": "BTC ±"
+ },
+ "985fd506fbc9": {
+  "en": "A stock has profits you can value (see <a href=\"#l-statements\">the financial statements</a>). Bitcoin has no profits, dividends or cash flows. Its price is simply where buyers and sellers meet, so anything that changes how much money wants in, or how much must get out, moves it. That is why the same news can move crypto two or three times as much as stocks.",
+  "t": "Una acción tiene utilidades que puedes valorar (mira <a href=\"#l-statements\">los estados financieros</a>). El bitcoin no tiene utilidades, dividendos ni flujos de caja. Su precio es simplemente donde se encuentran compradores y vendedores, así que cualquier cosa que cambie cuánto dinero quiere entrar, o cuánto tiene que salir, lo mueve. Por eso la misma noticia puede mover las cripto dos o tres veces más que las acciones."
+ },
+ "99657136fe21": {
+  "en": "Easy money and a rising stock market have often been tailwinds; tight money and risk-off moods have been headwinds. The dollar and real yields are often cited too, but those links are unreliable.",
+  "t": "El dinero fácil y una bolsa que sube a menudo han sido vientos a favor; el dinero caro y la aversión al riesgo han sido vientos en contra. El dólar y los rendimientos reales también se citan a menudo, pero esas relaciones no son confiables."
+ },
+ "99ec004f53e8": {
+  "en": "Investor.gov: dollar-cost averaging",
+  "t": "Investor.gov: promediar el costo (dollar-cost averaging) (en inglés)"
+ },
+ "9b61cc5c95cd": {
+  "en": "Rules, hacks and failures",
+  "t": "Reglas, hackeos y quiebras"
+ },
+ "9c35ac830ed0": {
+  "en": "FXStreet: bitcoin and Nasdaq-100 correlation hits 70% (Matrixport, Mar 2025)",
+  "t": "FXStreet: la correlación entre el bitcoin y el Nasdaq-100 llega al 70 % (Matrixport, mar. de 2025) (en inglés)"
+ },
+ "9d99aa283f87": {
+  "en": "A fast drop as forced selling triggers more forced selling",
+  "t": "Una caída rápida, porque las ventas forzadas disparan más ventas forzadas"
+ },
+ "9ec4d86f6bc5": {
+  "en": "Wide",
+  "t": "Amplio"
+ },
+ "9fdbb026b29a": {
+  "en": "Use limit orders, count fees and funding, and remember the market never closes.",
+  "t": "Usa órdenes limitadas, cuenta las comisiones y la financiación, y recuerda que el mercado nunca cierra."
+ },
+ "a01d6fb68f7e": {
+  "en": "Charts mostly work the same",
+  "t": "Los gráficos funcionan casi igual"
+ },
+ "a16d954d824d": {
+  "en": "Volatility (yearly)",
+  "t": "Volatilidad (anual)"
+ },
+ "a1e622de0a0e": {
+  "en": "Supply growing fast",
+  "t": "La oferta crece rápido"
+ },
+ "a3787af8f4a0": {
+  "en": "Late Saturday a headline hits and the price drops 5% in ten minutes, to $95,000. Stock markets are closed, so there are fewer buyers than on a weekday.",
+  "t": "El sábado tarde llega un titular y el precio cae un 5 % en diez minutos, a US$95.000. Las bolsas están cerradas, así que hay menos compradores que un día entre semana."
+ },
+ "a39ffba6244f": {
+  "en": "BTC normal day",
+  "t": "Día normal del BTC"
+ },
+ "a96f0f91a3ef": {
+  "en": "By Monday the price recovers half the drop. The 20× and 10× traders are not there to see it: their margin is gone.",
+  "t": "Para el lunes, el precio recupera la mitad de la caída. Los traders a 20× y a 10× no están para verlo: su margen se esfumó."
+ },
+ "a9c88e45eebe": {
+  "en": "Holding perpetual futures for weeks without adding up the funding you pay.",
+  "t": "Mantener futuros perpetuos durante semanas sin sumar la financiación que pagas."
+ },
+ "aa33de5834c2": {
+  "en": "◀ Headwind",
+  "t": "◀ En contra"
+ },
+ "ad6f7507171f": {
+  "en": "Funding per 8 hours",
+  "t": "Financiación cada 8 horas"
+ },
+ "af304292e9c9": {
+  "en": "More assumptions",
+  "t": "Más supuestos"
+ },
+ "b05e2f3cd46a": {
+  "en": "Stablecoin supply",
+  "t": "Oferta de stablecoins"
+ },
+ "b28912f9cfa5": {
+  "en": "near $0",
+  "t": "cerca de US$0"
+ },
+ "b39396f31125": {
+  "en": "<b>less than 1%</b>",
+  "t": "<b>menos del 1 %</b>"
+ },
+ "b4c191bed66f": {
+  "en": "Bitcoin’s volatility over the past year was about 43% a year in October 2026, roughly three times the S&amp;P 500’s long-run 15%, and its ten-year average is about 64%. It has fallen more than 75% from a peak several times: about 84% in 2018 and about 77% in 2022. From its October 2025 record of about $126,000 it fell to about $58,000 by July 2026, a drop of about 54%, and traded near $84,500 in late October 2026. That is why the trading lessons insist on small size: see <a href=\"#l-crypto-trading\">how to trade crypto</a>.",
+  "t": "La volatilidad del bitcoin en el último año era de cerca del 43 % anual en octubre de 2026, más o menos tres veces el 15 % de largo plazo del S&amp;P 500, y su promedio de diez años es de cerca del 64 %. Ha caído más del 75 % desde un pico varias veces: cerca del 84 % en 2018 y cerca del 77 % en 2022. Desde su récord de octubre de 2025, de cerca de US$126.000, cayó a cerca de US$58.000 para julio de 2026, una caída de cerca del 54 %, y se negociaba cerca de US$84.500 a finales de octubre de 2026. Por eso las lecciones de trading insisten en posiciones pequeñas: mira <a href=\"#l-crypto-trading\">cómo operar cripto</a>."
+ },
+ "b5e6e7b6a180": {
+  "en": "Fed and liquidity",
+  "t": "La Fed y la liquidez"
+ },
+ "b629a377b1ea": {
+  "en": "Size for your risk",
+  "t": "Tamaño según tu riesgo"
+ },
+ "b72b5dcf96d6": {
+  "en": "Investing instead of trading",
+  "t": "Invertir en vez de operar"
+ },
+ "b7a39f556d40": {
+  "en": "Crypto has no earnings to anchor it, so prices swing on money flows, leverage and mood. Learn the forces, then size for the swings.",
+  "t": "Las cripto no tienen utilidades que las anclen, así que los precios se mueven con los flujos de dinero, el apalancamiento y el ánimo. Aprende las fuerzas y luego ajusta el tamaño para los vaivenes."
+ },
+ "b8af3ba58acc": {
+  "en": "<b>Perpetual futures.</b> Futures with no expiry, kept near the spot price by funding payments. In the US, Coinbase has offered CFTC-regulated perpetual-style futures since July 2025 (up to 10×), and Kraken announced perps for eligible US clients through Bitnomial in May 2026. Offshore exchanges offer far higher leverage, but US residents are generally barred from them.",
+  "t": "<b>Futuros perpetuos.</b> Futuros sin vencimiento, que se mantienen cerca del precio spot con pagos de financiación. En EE. UU., Coinbase ofrece desde julio de 2025 futuros de estilo perpetuo regulados por la CFTC (hasta 10×), y Kraken anunció perpetuos para clientes elegibles de EE. UU. a través de Bitnomial en mayo de 2026. Los exchanges en el exterior ofrecen un apalancamiento mucho mayor, pero a los residentes de EE. UU. por lo general no se les permite usarlos."
+ },
+ "bb4e83fad547": {
+  "en": "Support and resistance, breakouts and retests, volume and VWAP all apply (see <a href=\"#l-levels\">key levels</a> and <a href=\"#l-vwap\">VWAP</a>). Three differences: there is no opening bell, so most traders use the daily candle that starts at midnight UTC; a VWAP has to be anchored to a start time you choose; and trading is split across many exchanges, so the volume and VWAP on one exchange’s chart cover only that venue and can differ from another’s.",
+  "t": "Los soportes y resistencias, las rupturas y retesteos, el volumen y el VWAP aplican igual (mira <a href=\"#l-levels\">niveles clave</a> y <a href=\"#l-vwap\">VWAP</a>). Tres diferencias: no hay campana de apertura, así que la mayoría de los traders usan la vela diaria que empieza a la medianoche UTC; un VWAP se tiene que anclar a una hora de inicio que tú escoges; y la negociación está repartida entre muchos exchanges, así que el volumen y el VWAP del gráfico de un exchange cubren solo ese lugar y pueden diferir de los de otro."
+ },
+ "bd42cfb8e628": {
+  "en": "Liquidity, ETF flows, leverage, the dollar, rules and hacks: the forces behind crypto’s big swings.",
+  "t": "La liquidez, los flujos de los ETF, el apalancamiento, el dólar, las reglas y los hackeos: las fuerzas detrás de los grandes vaivenes de las cripto."
+ },
+ "bd4653ae915b": {
+  "en": "To risk {0} of {1} with a {2} stop, the position should be about <b>{3}</b>{4}.",
+  "t": "Para arriesgar {0} de {1} con un stop de {2}, la posición debería ser de cerca de <b>{3}</b>{4}."
+ },
+ "c37c4a72f7fd": {
+  "en": "Costs differ a lot. In October 2026, Coinbase Advanced charged 0.40% for orders that add liquidity and 0.60% for orders that take it, below $10,000 of monthly trading; Kraken Pro charged 0.40% and 0.80% at its first tier; Robinhood’s tiered crypto fees ran from 0% to 0.95% by volume. Simple \"buy\" buttons usually add a spread on top, so a round trip on a convenience app can cost 2% or more (Kraken’s app, for example, charges 1% per instant buy plus the spread). Use <a href=\"#l-orders\">limit orders</a> so you choose your price, especially at night and on weekends when order books are thin and a market order can fill far from the last price. Compare the total cost of a round trip (buy plus sell) before you pick a platform.",
+  "t": "Los costos varían mucho. En octubre de 2026, Coinbase Advanced cobraba un 0,40 % por las órdenes que agregan liquidez y un 0,60 % por las que la toman, por debajo de US$10.000 de operaciones al mes; Kraken Pro cobraba un 0,40 % y un 0,80 % en su primer nivel; las comisiones escalonadas de cripto de Robinhood iban del 0 % al 0,95 % según el volumen. Los botones simples de \"comprar\" por lo general suman un spread encima, así que ida y vuelta en una app de conveniencia puede costar un 2 % o más (la app de Kraken, por ejemplo, cobra un 1 % por cada compra instantánea más el spread). Usa <a href=\"#l-orders\">órdenes limitadas</a> para escoger tu precio, sobre todo de noche y los fines de semana, cuando los libros de órdenes están delgados y una orden a mercado se puede llenar lejos del último precio. Compara el costo total de ida y vuelta (compra más venta) antes de escoger una plataforma."
+ },
+ "c3ed9b7c9b81": {
+  "en": "Leverage and liquidation",
+  "t": "Apalancamiento y liquidación"
+ },
+ "c4624406369a": {
+  "en": "A slow, steady rise",
+  "t": "Una subida lenta y constante"
+ },
+ "c46f7254baef": {
+  "en": "Chance of touching it",
+  "t": "Probabilidad de tocarlo"
+ },
+ "c51d7b67b94e": {
+  "en": "Each wave of forced selling triggers the next. The price falls another 8%, to about $87,400, and the 10× longs (liquidation about 9.5% below entry, near $90,450) are wiped out too.",
+  "t": "Cada ola de ventas forzadas dispara la siguiente. El precio cae otro 8 %, a cerca de US$87.400, y los largos a 10× (liquidación cerca de un 9,5 % por debajo de la entrada, cerca de US$90.450) también quedan barridos."
+ },
+ "c574db54607f": {
+  "en": "Size with the 1% rule",
+  "t": "El tamaño con la regla del 1 %"
+ },
+ "c5c5ba59d015": {
+  "en": "Spot",
+  "t": "Spot"
+ },
+ "c73e35a52232": {
+  "en": "Forces that push crypto prices, each dragged between headwind and tailwind, with the net push and a normal-day comparison",
+  "t": "Fuerzas que empujan los precios de las cripto, cada una arrastrada entre viento en contra y viento a favor, con el empuje neto y una comparación con un día normal"
+ },
+ "c74a0c3dab14": {
+  "en": "Biggest tailwind",
+  "t": "El mayor viento a favor"
+ },
+ "c87f5c6e34ce": {
+  "en": "Federal Reserve: FOMC statement, September 16, 2026",
+  "t": "Reserva Federal: comunicado del FOMC, 16 de septiembre de 2026 (en inglés)"
+ },
+ "cbb0c66fa420": {
+  "en": "Using market orders at 3 a.m. on a Sunday, when thin order books mean a bad fill.",
+  "t": "Usar órdenes a mercado a las 3 a. m. de un domingo, cuando los libros de órdenes delgados significan un mal llenado."
+ },
+ "cc5480a8320c": {
+  "en": "Entry ",
+  "t": "Entrada "
+ },
+ "ce4e2b5ae4e6": {
+  "en": "Risk-on, Nasdaq rallying",
+  "t": "Apetito por riesgo, el Nasdaq subiendo"
+ },
+ "d14eaa9ba83d": {
+  "en": "Under 1%",
+  "t": "Menos del 1 %"
+ },
+ "d181532b6ef8": {
+  "en": "Same coin, same weekend: the 20× trader lost the whole margin on a 4.5% dip, while the unleveraged holder was down about 13% on paper and got half of it back by Monday.",
+  "t": "La misma moneda, el mismo fin de semana: el trader a 20× perdió todo el margen con una baja del 4,5 %, mientras que el tenedor sin apalancamiento iba cerca de un 13 % abajo en el papel y recuperó la mitad para el lunes."
+ },
+ "d311405d92a2": {
+  "en": "No earnings, so flows rule",
+  "t": "Sin utilidades, así que mandan los flujos"
+ },
+ "d3735068de49": {
+  "en": "Hold it a week with funding at +0.01% every eight hours and you pay about $21 in funding on the $10,000 position (21 payments of $1), plus trading fees on the way in and out.",
+  "t": "Mantenla una semana con la financiación en +0,01 % cada ocho horas y pagas cerca de US$21 de financiación sobre la posición de US$10.000 (21 pagos de US$1), más las comisiones de trading al entrar y al salir."
+ },
+ "d4854e2a5086": {
+  "en": "Spot, ETFs, futures and perps: how each works, what it costs, and how leverage gets you liquidated.",
+  "t": "Spot, ETF, futuros y perpetuos: cómo funciona cada uno, cuánto cuesta y cómo el apalancamiento te liquida."
+ },
+ "d69772aa7c91": {
+  "en": "S&amp;P 500 normal day",
+  "t": "Día normal del S&amp;P 500"
+ },
+ "d887ffde8785": {
+  "en": "A few holders own a large share of all bitcoin. In October 2026 the company Strategy held about 848,250 bitcoin, US spot ETFs held roughly 1.2 million (an estimate), and the US government about 328,000, mostly seized coins it has said it will not sell. Together that is roughly 12% of the supply. When a big buyer pauses or funds see steady outflows, the market feels it.",
+  "t": "Unos pocos tenedores tienen una buena parte de todo el bitcoin. En octubre de 2026 la empresa Strategy tenía cerca de 848.250 bitcoin, los ETF al contado de EE. UU. más o menos 1,2 millones (un estimado) y el gobierno de EE. UU. cerca de 328.000, sobre todo monedas incautadas que ha dicho que no venderá. Juntos son más o menos el 12 % de la oferta. Cuando un comprador grande hace una pausa o los fondos ven salidas constantes, el mercado lo siente."
+ },
+ "d8c2556230a3": {
+  "en": "Size from your stop: account × 1% ÷ stop distance. In crypto that usually means a small position and no leverage.",
+  "t": "Calcula el tamaño a partir de tu stop: cuenta × 1 % ÷ distancia al stop. En cripto eso por lo general significa una posición pequeña y sin apalancamiento."
+ },
+ "d9160c0a378e": {
+  "en": "Ignoring leverage. Record funding rates and crowded longs have often come right before sharp drops.",
+  "t": "Ignorar el apalancamiento. Las tasas de financiación récord y los largos amontonados a menudo han llegado justo antes de caídas fuertes."
+ },
+ "dbfe7362b2b8": {
+  "en": "Cross",
+  "t": "Cruzado"
+ },
+ "dcf20f4951b9": {
+  "en": "Growing",
+  "t": "Creciendo"
+ },
+ "ddae6cdb320c": {
+  "en": "Supply: the halving and stablecoins",
+  "t": "Oferta: el halving y las stablecoins"
+ },
+ "ddcff66406db": {
+  "en": "Liquidation ",
+  "t": "Liquidación "
+ },
+ "de6d7a566e0d": {
+  "en": "Treating one force as the whole story, such as \"ETF money is flowing in, so it can only go up.\"",
+  "t": "Tratar una sola fuerza como toda la historia, por ejemplo: \"está entrando dinero a los ETF, así que solo puede subir\"."
+ },
+ "dfa23ac1ea9d": {
+  "en": "Heavy leverage makes the market fragile: forced selling can turn a small dip into a crash in minutes.",
+  "t": "El apalancamiento alto vuelve frágil al mercado: las ventas forzadas pueden convertir una pequeña baja en un desplome en minutos."
+ },
+ "e18cb75591cd": {
+  "en": "Weekends and gaps",
+  "t": "Fines de semana y gaps"
+ },
+ "e4df36b49ee2": {
+  "en": "Crypto Briefing: US bitcoin ETF assets and flows (Oct 2026)",
+  "t": "Crypto Briefing: activos y flujos de los ETF de bitcoin de EE. UU. (oct. de 2026) (en inglés)"
+ },
+ "e958bc6a5721": {
+  "en": "Leverage, funding and liquidation cascades",
+  "t": "Apalancamiento, financiación y cascadas de liquidaciones"
+ },
+ "e971bedb8e13": {
+  "en": "Easy money",
+  "t": "Dinero fácil"
+ },
+ "e979db4f05a8": {
+  "en": "Bitcoin has often traded like a high-risk tech stock. Its 30-day correlation with the Nasdaq-100 reached 0.70 in March 2025, then the 90-day figure fell to about 0.33 by September 2026. The link comes and goes, and it tends to jump during sell-offs, exactly when you would want it low. A stronger <a href=\"#l-dollar\">US dollar</a> is often cited as a headwind as well, but the link is unreliable, so do not trade on it alone.",
+  "t": "El bitcoin a menudo se ha negociado como una acción tecnológica de alto riesgo. Su correlación a 30 días con el Nasdaq-100 llegó a 0,70 en marzo de 2025, y luego la cifra a 90 días cayó a cerca de 0,33 para septiembre de 2026. La relación va y viene, y tiende a saltar durante las ventas masivas, justo cuando querrías que fuera baja. Un <a href=\"#l-dollar\">dólar estadounidense</a> más fuerte también se cita a menudo como viento en contra, pero la relación no es confiable, así que no operes solo con base en ella."
+ },
+ "ee1400fb877a": {
+  "en": "A trader long at 20× with isolated margin had a liquidation price about 4.5% below entry ($100,000 × (1 − 1/20) ÷ (1 − 0.5%) ≈ $95,500). The exchange closes the position and sells, pushing price lower.",
+  "t": "Un trader en largo a 20× con margen aislado tenía un precio de liquidación cerca de un 4,5 % por debajo de la entrada (US$100.000 × (1 − 1/20) ÷ (1 − 0,5 %) ≈ US$95.500). El exchange cierra la posición y vende, lo que empuja el precio más abajo."
+ },
+ "ef163c62335d": {
+  "en": "Rules and regulators",
+  "t": "Reglas y reguladores"
+ },
+ "efb07d517d2a": {
+  "en": "Spot, ETFs, regulated futures and perpetual futures all give exposure, with very different costs and risks.",
+  "t": "El spot, los ETF, los futuros regulados y los futuros perpetuos dan exposición, con costos y riesgos muy distintos."
+ },
+ "eff5680267e2": {
+  "en": "Entry price ($)",
+  "t": "Precio de entrada (US$)"
+ },
+ "f688a413421f": {
+  "en": "Crypto never closes. Big moves often happen at night or on weekends, liquidity is thinner, and stop orders can fill well past their price. Crypto ETFs only trade during stock market hours, so they can open Monday far from Friday’s close.",
+  "t": "Las cripto nunca cierran. Los grandes movimientos a menudo pasan de noche o los fines de semana, la liquidez es más delgada y las órdenes stop se pueden llenar bastante más allá de su precio. Los ETF de cripto solo se negocian en horario de bolsa, así que pueden abrir el lunes lejos del cierre del viernes."
+ },
+ "fb198cc4b6ae": {
+  "en": "How big are the swings?",
+  "t": "¿Qué tan grandes son los vaivenes?"
+ },
+ "fc5f2098ef7c": {
+  "en": "Raise the leverage and the days held. Watch the liquidation line move into normal noise, then compare your position with the size the 1% rule suggests.",
+  "t": "Sube el apalancamiento y los días que la mantienes. Mira cómo la línea de liquidación se mete en el ruido normal, y luego compara tu posición con el tamaño que sugiere la regla del 1 %."
+ },
+ "fd8e45bac7d3": {
+  "en": "Direction",
+  "t": "Dirección"
+ },
+ "fe6b53b2a7ba": {
+  "en": "A weekend liquidation cascade",
+  "t": "Una cascada de liquidaciones de fin de semana"
+ },
+ "ff8202b4b3d8": {
+  "en": "Drag a dot or tap a track. A teaching model with made-up weights, not a forecast: it shows which way the wind blows, not tomorrow's price. A \"normal day\" is one standard deviation from yearly volatility of about {0}% for bitcoin (trades every day) and {1}% for the S&amp;P 500 (252 trading days). Bitcoin’s link to the Nasdaq-100 is unstable: a 30-day correlation of 0.70 in March 2025, about {2} over 90 days by September 2026.",
+  "t": "Arrastra un punto o toca una pista. Un modelo didáctico con pesos inventados, no un pronóstico: muestra hacia dónde sopla el viento, no el precio de mañana. Un \"día normal\" es una desviación estándar de una volatilidad anual de cerca del {0} % para el bitcoin (se negocia todos los días) y del {1} % para el S&amp;P 500 (252 días de mercado). La relación del bitcoin con el Nasdaq-100 es inestable: una correlación a 30 días de 0,70 en marzo de 2025, cerca de {2} a 90 días para septiembre de 2026."
+ }
+}

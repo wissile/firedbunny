@@ -197,7 +197,7 @@
     lessons: 'All FiredBunny lessons: trading, retirement and FIRE',
     courses: 'All FiredBunny courses, by track',
     tracks: 'All FiredBunny courses, by track',
-    tools: 'Free financial calculators and trading tools',
+    ['tools']: 'Free financial calculators and trading tools', // bracketed: tools/i18n reads a plain `tools:` value as code
     glossary: 'Trading and personal finance glossary',
     play: 'Trade replay: practise day trading with fake money',
     wheel: 'Wheel strategy simulator',
@@ -275,7 +275,7 @@
     if (tok.indexOf('c-') === 0) {
       const c = find(SML.courses, tok.slice(2)); if (!c) return '';
       const ls = lessonsOf(c.id); const first = ls[0], last = ls[ls.length - 1];
-      return fit(`${clean(c.blurb)} ${ls.length} interactive lesson${ls.length === 1 ? '' : 's'}${ls.length > 1 ? `, from ${clean(first.title)} to ${clean(last.title)}` : ''}.`);
+      return fit(ls.length === 1 ? `${clean(c.blurb)} 1 interactive lesson.` : `${clean(c.blurb)} ${ls.length} interactive lessons, from ${clean(first.title)} to ${clean(last.title)}.`);
     }
     if (tok.indexOf('tool-') === 0) {
       const t = find(SML.tools, tok); if (!t) return '';
@@ -294,10 +294,16 @@
     return PAGES[tok] ? fit(PAGES[tok]()) : fit(ABOUT);
   }
 
+  // Words for titles and preview cards, written out whole so each language can word them (tools/i18n translates whole
+  // strings; 'FIRE' + ' lessons' would stay half English). A new track adds its pair here; without one it falls back.
+  const TRACK_WORDS = { trading: ['Trading lessons', 'Trading track'], wealth: ['Retirement & Wealth lessons', 'Retirement & Wealth track'], fire: ['FIRE lessons', 'FIRE track'] };
+  const trackWords = (t, i) => (TRACK_WORDS[t.id] || [`${t.title} lessons`, `${t.title} track`])[i];
+  const K = (s) => (SML.tr ? SML.tr(s) : s); // one-word labels are translated at run time (src/i18n.js)
+  const K_LESSON = K('Lesson'), K_CALC = K('Free calculator'), K_COURSE = K('Course'), K_TRACK = K('Track'), K_NOTE = K('Trade note');
   // the visible title of a page, before any SEO wording
   function ownTitle(tok) {
     const r = tok.indexOf('c-') === 0 ? find(SML.courses, tok.slice(2)) : tok.indexOf('track-') === 0 ? find(SML.tracks, tok.slice(6)) : find(SML.lessons, tok) || find(SML.tools, tok) || find(SML.posts, tok);
-    if (r) return tok.indexOf('track-') === 0 ? r.title + ' lessons' : r.title;
+    if (r) return tok.indexOf('track-') === 0 ? trackWords(r, 0) : r.title;
     return '';
   }
   // The visible main heading of a calculator or tool page: the plain name from its title tag ("Position size
@@ -326,7 +332,9 @@
     const t = TITLES[tok] || clean(pageTitle) || ownTitle(tok) || BRAND;
     return t === BRAND ? BRAND : t + ' · ' + BRAND;
   }
-  const isNoindex = (tok) => tok === 'not-found' || (R() && R().isPrivate(tok));
+  // a language that hasn't launched (SML.LANG.live false, tools/i18n/langs.json) keeps every page out of search
+  const LANG = SML.LANG || null;
+  const isNoindex = (tok) => tok === 'not-found' || (R() && R().isPrivate(tok)) || !!(LANG && !LANG.live);
   const isArticle = (tok) => tok.indexOf('l-') === 0 || tok.indexOf('post-') === 0;
 
   // Each indexable page has its own preview image, drawn by the build (tools/prerender.py) from card() at
@@ -337,17 +345,19 @@
     return ORIGIN + '/og' + R().path(tok).replace(/\/$/, '') + '.jpg';
   }
   // what the preview image says: a small label, the page's name and one line about it
-  function card(tok) {
+  const CARD_TAG = 'Free lessons and tools'; // the line in the corner of every preview image
+  function card(tok) { return Object.assign(cardOf(tok), { tag: CARD_TAG }); }
+  function cardOf(tok) {
     const strip = (x) => clean(String(x || '').replace(/<[^>]+>/g, ''));
     const tr = (id) => find(SML.tracks, id), co = (id) => find(SML.courses, id);
     if (tok.indexOf('l-') === 0) {
       const l = find(SML.lessons, tok); const c = l && co(l.course);
-      return { kind: 'Lesson' + (c ? ' · ' + c.title : ''), title: l ? l.title : ownTitle(tok), sub: strip(l && (l.idea || l.summary)) };
+      return { kind: K_LESSON + (c ? ' · ' + c.title : ''), title: l ? l.title : ownTitle(tok), sub: strip(l && (l.idea || l.summary)) };
     }
-    if (tok.indexOf('tool-') === 0) { const t = find(SML.tools, tok); return { kind: 'Free calculator', title: heading(tok), sub: strip(t && t.blurb) }; }
-    if (tok.indexOf('c-') === 0) { const c = co(tok.slice(2)); return { kind: 'Course' + (c && tr(c.track || 'trading') ? ' · ' + tr(c.track || 'trading').title + ' track' : ''), title: c ? c.title : ownTitle(tok), sub: strip(c && c.blurb) }; }
-    if (tok.indexOf('track-') === 0) { const t = tr(tok.slice(6)); return { kind: 'Track', title: t ? t.title + ' track' : ownTitle(tok), sub: strip(t && t.blurb) }; }
-    if (tok.indexOf('post-') === 0) { const p = find(SML.posts, tok); return { kind: 'Trade note', title: p ? p.title : ownTitle(tok), sub: strip(p && p.excerpt) }; }
+    if (tok.indexOf('tool-') === 0) { const t = find(SML.tools, tok); return { kind: K_CALC, title: heading(tok), sub: strip(t && t.blurb) }; }
+    if (tok.indexOf('c-') === 0) { const c = co(tok.slice(2)); return { kind: K_COURSE + (c && tr(c.track || 'trading') ? ' · ' + trackWords(tr(c.track || 'trading'), 1) : ''), title: c ? c.title : ownTitle(tok), sub: strip(c && c.blurb) }; }
+    if (tok.indexOf('track-') === 0) { const t = tr(tok.slice(6)); return { kind: K_TRACK, title: t ? trackWords(t, 1) : ownTitle(tok), sub: strip(t && t.blurb) }; }
+    if (tok.indexOf('post-') === 0) { const p = find(SML.posts, tok); return { kind: K_NOTE, title: p ? p.title : ownTitle(tok), sub: strip(p && p.excerpt) }; }
     const t = TITLES[tok] || ownTitle(tok) || BRAND; const i = t.indexOf(':');
     return { kind: 'FiredBunny', title: i > 0 ? t.slice(0, i) : t, sub: i > 0 ? t.slice(i + 1).trim() : describe(tok) };
   }
@@ -363,6 +373,7 @@
       indexable: !isNoindex(tok) && canonTok === tok,
       type: isArticle(tok) ? 'article' : 'website',
       image: img, imageWidth: 1200, imageHeight: 630, imageAlt: img === IMAGE ? 'FiredBunny: learn the market by playing with it' : clean(card(tok).title) + ' · FiredBunny',
+      locale: LANG ? LANG.ogLocale || LANG.locale.replace('-', '_') : 'en_US',
     };
   }
 
@@ -376,11 +387,11 @@
     if (isNoindex(tok)) return [];
     if (tok === 'home') return [
       Object.assign({ '@context': 'https://schema.org' }, ORG),
-      { '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website', name: BRAND, url: ORIGIN + '/', description: ABOUT, inLanguage: 'en-US', publisher: { '@id': ORIGIN + '/#organization' } },
+      { '@context': 'https://schema.org', '@type': 'WebSite', '@id': ORIGIN + '/#website', name: BRAND, url: ORIGIN + '/', description: ABOUT, inLanguage: LANG ? LANG.locale : 'en-US', publisher: { '@id': ORIGIN + '/#organization' } },
     ];
     const article = (headline, extra) => Object.assign({
       '@context': 'https://schema.org', '@type': 'Article', headline: fit(headline, 110), description: m.description, url: m.url, mainEntityOfPage: m.url,
-      image: [m.image], inLanguage: 'en-US', isAccessibleForFree: true,
+      image: [m.image], inLanguage: LANG ? LANG.locale : 'en-US', isAccessibleForFree: true,
       author: { '@type': 'Organization', name: BRAND, url: ORIGIN + '/' }, publisher: ORG,
     }, extra);
     if (tok.indexOf('l-') === 0) {
@@ -404,14 +415,14 @@
       // a free web calculator; no rating or review is marked up because there are none
       return [crumbs([['Tools', url('tools')], [heading(tok), m.url]]), {
         '@context': 'https://schema.org', '@type': 'WebApplication', name: heading(tok), description: m.description, url: m.url,
-        applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: 'en-US',
+        applicationCategory: 'FinanceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: LANG ? LANG.locale : 'en-US',
         isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: { '@id': ORIGIN + '/#organization', '@type': 'Organization', name: BRAND, url: ORIGIN + '/' },
       }];
     }
     if (tok === 'glossary') {
       const set = m.url + '#terms';
       return [{
-        '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': set, name: 'FiredBunny glossary', description: m.description, url: m.url, inLanguage: 'en-US',
+        '@context': 'https://schema.org', '@type': 'DefinedTermSet', '@id': set, name: 'FiredBunny glossary', description: m.description, url: m.url, inLanguage: LANG ? LANG.locale : 'en-US',
         hasDefinedTerm: glossaryTerms().map((x) => { const o = { '@type': 'DefinedTerm', name: x.g.t, description: clean(x.g.d), url: m.url + '#' + x.id }; if (x.g.full) o.alternateName = x.g.full; return o; }),
       }];
     }
@@ -451,5 +462,5 @@
     document.querySelectorAll('script[type="application/ld+json"][data-fb-tok]').forEach((s) => { if (s.getAttribute('data-fb-tok') !== tok) s.remove(); });
   }
 
-  SML.seo = { ORIGIN, ABOUT, TITLES, title, heading, glossaryTerms, card, imageOf, meta, describe, jsonld, apply };
+  SML.seo = { ORIGIN, ABOUT, TITLES, title, heading, trackTitle: (t) => trackWords(t, 0), glossaryTerms, card, imageOf, meta, describe, jsonld, apply };
 })();

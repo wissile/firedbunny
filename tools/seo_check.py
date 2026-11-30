@@ -37,7 +37,22 @@ def check(dist):
         return [f'sitemap.xml is not valid XML: {e}'], []
     ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
     urls = []
-    for u in root.findall('s:url', ns):
+    # each live language has its own sitemap (dist/<prefix>/sitemap.xml), listed in robots.txt (tools/alternates.py)
+    roots = [root]
+    rtxt = os.path.join(dist, 'robots.txt')
+    for line in (open(rtxt, encoding='utf-8').read().splitlines() if os.path.exists(rtxt) else []):
+        m = re.match(r'\s*Sitemap:\s*(\S+)', line)
+        if not m or m.group(1) == f'{ORIGIN}/sitemap.xml': continue
+        if not m.group(1).startswith(ORIGIN + '/'):
+            err(f'robots.txt: sitemap {m.group(1)} is not on {ORIGIN}'); continue
+        f = os.path.join(dist, m.group(1)[len(ORIGIN) + 1:])
+        if not os.path.exists(f):
+            err(f'robots.txt lists {m.group(1)}, which the build did not write'); continue
+        try:
+            roots.append(ET.parse(f).getroot())
+        except ET.ParseError as e:
+            err(f'{m.group(1)} is not valid XML: {e}')
+    for u in [u for r in roots for u in r.findall('s:url', ns)]:
         loc, lm = u.findtext('s:loc', default='', namespaces=ns), u.findtext('s:lastmod', default='', namespaces=ns)
         if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', lm or ''):
             err(f'sitemap: bad lastmod {lm!r} for {loc}')

@@ -1,0 +1,62 @@
+{
+ "05c22576e58e": {
+  "en": "<span class=\"nar-ic\">{0}</span><span>Listen to this lesson</span><small>{1}</small>",
+  "t": "<span class=\"nar-ic\">{0}</span><span>Escucha esta lección</span><small>{1}</small>"
+ },
+ "17a39dc15f6e": {
+  "en": "<span>Autoplay<span class=\"nar-long\"> next lesson</span></span>",
+  "t": "<span>Reproducción automática<span class=\"nar-long\"> de la siguiente lección</span></span>"
+ },
+ "18944df831dc": {
+  "en": "The next lesson will play on its own.",
+  "t": "La siguiente lección sonará sola."
+ },
+ "300f5bb071ec": {
+  "en": "Listen to this lesson",
+  "t": "Escucha esta lección"
+ },
+ "5a977b8d1f18": {
+  "en": "Your device’s voice",
+  "t": "La voz de tu dispositivo"
+ },
+ "6b36f58f01d0": {
+  "en": "Autoplay is off.",
+  "t": "La reproducción automática está apagada."
+ },
+ "6ff42b75c926": {
+  "en": "Playback speed",
+  "t": "Velocidad de reproducción"
+ },
+ "74de713419a6": {
+  "en": "Key takeaways.",
+  "t": "Ideas clave."
+ },
+ "932c01758785": {
+  "en": "When a lesson ends, the next one starts on its own until you pause",
+  "t": "Cuando termina una lección, la siguiente empieza sola hasta que pauses"
+ },
+ "b4e6a310890f": {
+  "en": "Intro",
+  "t": "Introducción"
+ },
+ "d167e9a509be": {
+  "en": "Worked example",
+  "t": "Ejemplo resuelto"
+ },
+ "e4f0079c020f": {
+  "en": "Mistakes to avoid",
+  "t": "Errores que debes evitar"
+ },
+ "efa0357bda86": {
+  "en": "Key takeaways",
+  "t": "Conclusiones clave"
+ },
+ "f905c1574393": {
+  "en": "Lesson audio",
+  "t": "Audio de la lección"
+ },
+ "fe13ca095619": {
+  "en": "Play or pause",
+  "t": "Reproducir o pausar"
+ }
+}

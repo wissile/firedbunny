@@ -117,6 +117,7 @@
         <div><h2 class="foot-h">Practice</h2><nav aria-label="Practice"><a href="#play">Trade replay</a><a href="#wheel">Wheel simulator</a><a href="#tools">All tools</a>${['tool-size', 'tool-wheel', 'tool-compound', 'tool-rentbuy', 'tool-fire', 'tool-fireplan'].map((id) => SML.tools.find((t) => t.id === id)).filter(Boolean).map((t) => `<a href="#${t.id}">${esc(t.title)}</a>`).join('')}</nav></div>
         <div><h2 class="foot-h">FiredBunny</h2><nav aria-label="Resources"><a href="#about">About &amp; feedback</a>${SML.support ? SML.support.footerLink() : ''}<a href="#plans">Plans</a><a href="#editorial">Editorial standards</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#contact">Contact</a><a href="#assessment">Investor self-assessment</a><a href="#dashboard">My dashboard</a><a href="#calendar">Market &amp; tax calendar</a><a href="#indicator">TradingView indicator</a><a href="#sheets">Spreadsheets</a><a href="#blog">Trade notes</a><a href="#apps">Apps</a><a href="#offline">Offline &amp; app</a><a href="#glossary">Glossary</a><a href="#settings">Privacy &amp; settings</a></nav></div>
       </div>
+      <nav class="foot-lang" id="foot-lang" aria-label="Language" translate="no" hidden></nav>
       <div class="foot-base"><span>© 2026 FluidWeb LLC · FiredBunny is a FluidWeb LLC site · made with patience, not hype</span><span>Rules and tax figures checked October 2026 (US).</span></div>
     </div>`;
     document.body.appendChild(foot);
@@ -208,7 +209,7 @@
   function toolTile(t) {
     return `<li><a class="tile" href="#${t.id}"><span class="tile-top"><span class="tool-ic">${SML.toolIcon(t.icon)}</span><span class="tag">${esc(t.cat)}</span></span><span class="tile-t">${esc(t.title)}</span><span class="tile-p">${esc(t.blurb)}</span></a></li>`;
   }
-  function fmtDate(d, long) { try { const t = new Date(d + 'T12:00:00'); return t.toLocaleDateString('en-US', long ? { month: 'long', day: 'numeric', year: 'numeric' } : { month: 'short', day: '2-digit', year: 'numeric' }); } catch (e) { return d || ''; } }
+  function fmtDate(d, long) { try { const t = new Date(d + 'T12:00:00'); return t.toLocaleDateString(SML.locale, long ? { month: 'long', day: 'numeric', year: 'numeric' } : { month: 'short', day: '2-digit', year: 'numeric' }); } catch (e) { return d || ''; } }
   SML.fmtDate = fmtDate;
   SML.css(`.tiles.t5{grid-template-columns:1fr}@media(min-width:640px){.tiles.t5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1100px){.tiles.t5{grid-template-columns:repeat(5,minmax(0,1fr))}}
     .split2{display:grid;gap:32px;grid-template-columns:1fr;align-items:start}
@@ -496,7 +497,7 @@
       res.hidden = false; tracks.hidden = true;
       res.innerHTML = hits.length ? hits.map((l) => lessonRowHTML(l, true)).join('') : `<li class="note" style="padding:24px 0">No lesson matches “${esc(q.value)}”. Try the <a href="#glossary">glossary</a>.</li>`;
     }
-    return T.title + ' lessons';
+    return SML.seo ? SML.seo.trackTitle(T) : T.title + ' lessons'; // worded whole per track, so other languages can word it
   }
   SML.pages.learn = (view) => learnPage(view, curTrack());
   TRACKS().forEach((t) => { SML.pages['track-' + t.id] = (view) => learnPage(view, t.id); });
@@ -874,6 +875,13 @@
     if (PATHS) {
       const h = (location.hash || '').replace(/^#/, '');
       if (h && R.exists(h)) { try { history.replaceState(history.state, '', R.path(h) + location.search); } catch (e) {} return h; }
+      // ?to=<token>: the language menu's link to this page in this language (SML.routes.inLang); show its own address
+      const to = new URLSearchParams(location.search).get('to');
+      if (to && R.exists(to)) {
+        const q = new URLSearchParams(location.search); q.delete('to'); const rest = q.toString();
+        try { history.replaceState(history.state, '', R.path(to) + (rest ? '?' + rest : '')); } catch (e) {}
+        return to;
+      }
       return R.token(location.pathname) || MISSING;
     }
     let tok = (location.hash || '').replace(/^#/, '') || 'home';
@@ -883,6 +891,8 @@
   function fixLink(a) {
     const h = a.getAttribute('href'); if (!h || h.charAt(0) !== '#' || h.length < 2) return;
     const t = h.slice(1); if (R.exists(t)) a.setAttribute('href', R.path(t));
+    // a page this language doesn't have (US-only, tools/i18n/_shared): keep the words, drop the link
+    else if (SML.HIDDEN && SML.HIDDEN.has(t)) a.replaceWith(...a.childNodes);
   }
   function linkify(root) {
     if (!PATHS || !root) return;
@@ -900,6 +910,56 @@
     if (p == null) { bar.hidden = true; nav.classList.remove('has-bar'); return; }
     bar.hidden = false; nav.classList.add('has-bar'); bar.setAttribute('aria-valuenow', String(p));
     const i = bar.firstElementChild; requestAnimationFrame(() => { i.style.width = p + '%'; });
+  }
+  // the language menu (docs/i18n/README.md): this page in each language. Shown once a language is live, or in a browser
+  // that opened any page with ?preview=languages (the owner, while languages are being built). Each language is named
+  // in itself, so the menu is never translated (translate="no").
+  function langMenu(tok) {
+    const box = document.getElementById('foot-lang'); if (!box) return;
+    const L = SML.LANGS || {}, codes = Object.keys(L);
+    let preview = false;
+    try {
+      if (/(^|&)preview=languages(&|$)/.test(location.search.slice(1))) localStorage.setItem('fb-preview-languages', '1');
+      preview = localStorage.getItem('fb-preview-languages') === '1';
+    } catch (e) {}
+    const shown = codes.filter((c) => L[c].live || preview);
+    if (!shown.length) { box.hidden = true; return; }
+    const items = [['en', 'English', 'en']].concat(shown.map((c) => [c, L[c].name, L[c].htmlLang]));
+    box.innerHTML = items.map(([c, name, hl]) => (c === R.lang ? `<b lang="${hl}" aria-current="true">${esc(name)}</b>`
+      : `<a lang="${hl}" hreflang="${hl}" href="${esc(R.inLang(tok, c))}">${esc(name)}</a>`)).join('') + countryPicker();
+    box.hidden = false;
+    box.querySelectorAll('[data-country]').forEach((b) => b.addEventListener('click', () => SML.setCountry(b.dataset.country)));
+  }
+  // A slim note under the header (outside #view, data-volatile: never part of a page's text or lastmod). On a page of a
+  // language marked beta (tools/i18n/langs.json): it is a beta, with a link to the same page in English. On an English
+  // page, once, for a browser set to a live language: the page is also in that language. Written in that language
+  // (translate="no"), dismissed for good with its button (fb-lang-hint).
+  function langNote(tok) {
+    const L = SML.LANGS || {};
+    let box = document.getElementById('lang-note');
+    const put = (html, cls) => {
+      if (!box) { box = document.createElement('div'); box.id = 'lang-note'; box.setAttribute('data-volatile', ''); box.setAttribute('translate', 'no'); const h = document.querySelector('header.nav'); if (h && h.parentNode) h.parentNode.insertBefore(box, h.nextSibling); else return; }
+      box.className = 'lang-note ' + cls; box.innerHTML = '<div class="wrap">' + html + '</div>'; box.hidden = false;
+    };
+    const hide = () => { if (box) box.hidden = true; };
+    const me = R.lang !== 'en' ? L[R.lang] : null;
+    if (me) {
+      if (!me.beta || !me.betaNote) return hide();
+      return put(`<span class="ln-tag">Beta</span><span>${esc(me.betaNote)}</span> <a href="${esc(R.inLang(tok, 'en'))}" lang="en" hreflang="en">${esc(me.betaLink || 'English')}</a>`, 'is-beta');
+    }
+    if (!PATHS || SML.embed) return hide(); // the claude.ai copy and embedded calculators have no other languages
+    let off = false; try { off = localStorage.getItem('fb-lang-hint') === '1'; } catch (e) {}
+    const want = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']).map((x) => String(x).toLowerCase().split('-')[0]);
+    const c = off ? null : Object.keys(L).find((k) => L[k].live && L[k].hint && want[0] === k);
+    if (!c || (R.isPrivate && R.isPrivate(tok))) return hide();
+    put(`<span lang="${esc(L[c].htmlLang)}">${esc(L[c].hint)}</span> <a lang="${esc(L[c].htmlLang)}" hreflang="${esc(L[c].htmlLang)}" href="${esc(R.inLang(tok, c))}">${esc(L[c].hintGo)}</a><button type="button" class="ln-x" aria-label="${esc(L[c].hintClose || 'Close')}" lang="${esc(L[c].htmlLang)}">${icons.close}</button>`, 'is-hint');
+    box.querySelector('.ln-x').addEventListener('click', () => { try { localStorage.setItem('fb-lang-hint', '1'); } catch (e) {} hide(); });
+  }
+  // a language spoken in several countries (Spanish: Mexico, Colombia): which country's money, taxes and lessons to use
+  function countryPicker() {
+    const cs = (SML.LANG && SML.LANG.countries) || {}, ks = Object.keys(cs);
+    if (ks.length < 2) return '';
+    return `<span class="foot-cty">${ks.map((k) => (k === SML.country ? `<b aria-current="true">${esc(cs[k].name)}</b>` : `<button type="button" data-country="${k}">${esc(cs[k].name)}</button>`)).join('')}</span>`;
   }
   function render() {
     const tok = routeTok();
@@ -938,6 +998,7 @@
     const same = current === tok; // drawn again in place (SML.rerender), not a new page
     current = tok;
     updateCta();
+    langMenu(tok); langNote(tok);
     try { document.dispatchEvent(new CustomEvent('sml:route', { detail: { tok, title: document.title, same } })); } catch (e) {} // analytics page view
   }
   SML.route = render;

@@ -1,0 +1,1013 @@
+{
+ "boot": [],
+ "pages": {
+  "play": {
+   "len": 2504,
+   "errors": [],
+   "path": "/es/practica/"
+  },
+  "blog": {
+   "len": 1609,
+   "errors": [],
+   "path": "/es/notas/"
+  },
+  "sheets": {
+   "len": 6969,
+   "errors": [],
+   "path": "/es/hojas-de-calculo/"
+  },
+  "apps": {
+   "len": 3062,
+   "errors": [],
+   "path": "/es/apps/"
+  },
+  "indicator": {
+   "len": 10688,
+   "errors": [],
+   "path": "/es/indicador-tradingview/"
+  },
+  "calendar": {
+   "len": 5009,
+   "errors": [],
+   "path": "/es/calendario/"
+  },
+  "about": {
+   "len": 8631,
+   "errors": [],
+   "path": "/es/acerca-de/"
+  },
+  "editorial": {
+   "len": 3769,
+   "errors": [],
+   "path": "/es/normas-editoriales/"
+  },
+  "signin": {
+   "len": 1283,
+   "errors": [],
+   "path": "/es/iniciar-sesion/"
+  },
+  "profile": {
+   "len": 1939,
+   "errors": [],
+   "path": "/es/perfil/"
+  },
+  "settings": {
+   "len": 3901,
+   "errors": [],
+   "path": "/es/ajustes/"
+  },
+  "assessment": {
+   "len": 1815,
+   "errors": [],
+   "path": "/es/evaluacion-del-inversionista/"
+  },
+  "dashboard": {
+   "len": 4481,
+   "errors": [],
+   "path": "/es/panel/"
+  },
+  "privacy": {
+   "len": 9284,
+   "errors": [],
+   "path": "/es/privacidad/"
+  },
+  "terms": {
+   "len": 9005,
+   "errors": [],
+   "path": "/es/terminos/"
+  },
+  "contact": {
+   "len": 1080,
+   "errors": [],
+   "path": "/es/contacto/"
+  },
+  "plans": {
+   "len": 5218,
+   "errors": [],
+   "path": "/es/planes/"
+  },
+  "portfolio": {
+   "len": 11229,
+   "errors": [],
+   "path": "/es/portafolio/"
+  },
+  "results": {
+   "len": 8866,
+   "errors": [],
+   "path": "/es/resultados/"
+  },
+  "support": {
+   "len": 2652,
+   "errors": [],
+   "path": "/es/apoyo/"
+  },
+  "support-thanks": {
+   "len": 71,
+   "errors": [],
+   "path": "/es/apoyo/gracias/"
+  },
+  "offline": {
+   "len": 2065,
+   "errors": [
+    "attr leak: A download=\u27e6F\u00eer\u00e9dB\u00fc\u00f1\u00f1\u00ff - \u27e7\u27e6Wh\u00e0t \u00e0 \u0161t\u00f6\u00e7k \u00ee\u0161\u27e7.m4a",
+    "attr leak: A download=\u27e6F\u00eer\u00e9dB\u00fc\u00f1\u00f1\u00ff - \u27e7\u27e6B\u00f6\u00f1d\u0161 & \u00ee\u00f1t\u00e9r\u00e9\u0161t r\u00e0t\u00e9\u0161\u27e7.m4a",
+    "attr leak: A download=\u27e6F\u00eer\u00e9dB\u00fc\u00f1\u00f1\u00ff - \u27e7\u27e6\u00ce\u00f1d\u00e9x f\u00fc\u00f1d\u0161 & \u00c9TF\u0161\u27e7.m4a"
+   ],
+   "path": "/es/sin-conexion/"
+  },
+  "home": {
+   "len": 11667,
+   "errors": [],
+   "path": "/es/"
+  },
+  "learn": {
+   "len": 12926,
+   "errors": [],
+   "path": "/es/aprender/"
+  },
+  "track-trading": {
+   "len": 12926,
+   "errors": [],
+   "path": "/es/rutas/trading/"
+  },
+  "track-wealth": {
+   "len": 3160,
+   "errors": [],
+   "path": "/es/rutas/retirement-y-wealth/"
+  },
+  "track-fire": {
+   "len": 2825,
+   "errors": [],
+   "path": "/es/rutas/fire/"
+  },
+  "lessons": {
+   "len": 17246,
+   "errors": [],
+   "path": "/es/lecciones/"
+  },
+  "courses": {
+   "len": 3110,
+   "errors": [],
+   "path": "/es/cursos/"
+  },
+  "tracks": {
+   "len": 3110,
+   "errors": [],
+   "path": "/es/rutas/"
+  },
+  "tools": {
+   "len": 5121,
+   "errors": [],
+   "path": "/es/herramientas/"
+  },
+  "wheel": {
+   "len": 1576,
+   "errors": [],
+   "path": "/es/herramientas/simulador-de-la-rueda/"
+  },
+  "glossary": {
+   "len": 62319,
+   "errors": [
+    "attr leak: BUTTON data-l=\u27e6",
+    "attr leak: DIV data-s=\u27e60% \u00e7\u00e0p\u00eet\u00e0l g\u00e0\u00ee\u00f1\u0161 br\u00e0\u00e7k\u00e9t\u27e7  \u27e6th\u00e9 r\u00e0\u00f1g\u00e9 \u00f6f t\u00e0x\u00e0bl\u00e9 \u00ee\u00f1\u00e7\u00f6m\u00e9 wh\u00e9",
+    "attr leak: DIV data-s=\u27e61031 \u00e9x\u00e7h\u00e0\u00f1g\u00e9\u27e7  \u27e6s\u00e9ll\u00ee\u00f1g \u00e0\u00f1 \u00ee\u00f1v\u00e9\u0161tm\u00e9\u00f1t pr\u00f6p\u00e9rt\u00ff \u00e0\u00f1d b\u00fc\u00ff\u00ee\u00f1g "
+   ],
+   "path": "/es/glosario/"
+  },
+  "c-basics": {
+   "len": 1719,
+   "errors": [],
+   "path": "/es/cursos/market-basics/"
+  },
+  "c-charts": {
+   "len": 2431,
+   "errors": [],
+   "path": "/es/cursos/reading-charts/"
+  },
+  "c-indicators": {
+   "len": 2141,
+   "errors": [],
+   "path": "/es/cursos/indicators/"
+  },
+  "c-options": {
+   "len": 4500,
+   "errors": [],
+   "path": "/es/cursos/options-y-the-wheel/"
+  },
+  "c-risk": {
+   "len": 2136,
+   "errors": [],
+   "path": "/es/cursos/risk-y-sizing/"
+  },
+  "c-styles": {
+   "len": 1840,
+   "errors": [],
+   "path": "/es/cursos/trading-styles/"
+  },
+  "c-fundamentals": {
+   "len": 1617,
+   "errors": [],
+   "path": "/es/cursos/company-fundamentals/"
+  },
+  "c-habits": {
+   "len": 2295,
+   "errors": [],
+   "path": "/es/cursos/execution-y-habits/"
+  },
+  "c-ai": {
+   "len": 4653,
+   "errors": [],
+   "path": "/es/cursos/trading-with-ai/"
+  },
+  "c-money": {
+   "len": 1841,
+   "errors": [],
+   "path": "/es/cursos/money-foundations/"
+  },
+  "c-debt": {
+   "len": 1433,
+   "errors": [],
+   "path": "/es/cursos/debt-y-credit/"
+  },
+  "c-invest": {
+   "len": 1336,
+   "errors": [],
+   "path": "/es/cursos/investing-for-decades/"
+  },
+  "c-home": {
+   "len": 2431,
+   "errors": [],
+   "path": "/es/cursos/home-y-real-estate/"
+  },
+  "c-protect": {
+   "len": 966,
+   "errors": [],
+   "path": "/es/cursos/protect-what-you-build/"
+  },
+  "c-fi-basics": {
+   "len": 2632,
+   "errors": [],
+   "path": "/es/cursos/your-fire-number/"
+  },
+  "c-fi-where": {
+   "len": 1827,
+   "errors": [],
+   "path": "/es/cursos/where-will-you-live/"
+  },
+  "c-fi-plan": {
+   "len": 2346,
+   "errors": [],
+   "path": "/es/cursos/stress-test-your-plan/"
+  },
+  "c-fed": {
+   "len": 1941,
+   "errors": [],
+   "path": "/es/cursos/fed-y-interest-rates/"
+  },
+  "c-econ": {
+   "len": 4138,
+   "errors": [],
+   "path": "/es/cursos/economic-data-y-the-calendar/"
+  },
+  "c-commod": {
+   "len": 3086,
+   "errors": [],
+   "path": "/es/cursos/oil-metals-y-geopolitics/"
+  },
+  "c-crypto": {
+   "len": 3131,
+   "errors": [],
+   "path": "/es/cursos/crypto-y-blockchain/"
+  },
+  "c-realco": {
+   "len": 4726,
+   "errors": [],
+   "path": "/es/cursos/read-a-real-company/"
+  },
+  "l-stocks": {
+   "len": 4278,
+   "errors": [],
+   "path": "/es/lecciones/what-a-stock-is/"
+  },
+  "l-bonds": {
+   "len": 4467,
+   "errors": [],
+   "path": "/es/lecciones/bonds-y-interest-rates/"
+  },
+  "l-etfs": {
+   "len": 4428,
+   "errors": [],
+   "path": "/es/lecciones/index-funds-y-etfs/"
+  },
+  "l-risk-ladder": {
+   "len": 4344,
+   "errors": [],
+   "path": "/es/lecciones/risk-ladder/"
+  },
+  "l-options-101": {
+   "len": 8703,
+   "errors": [],
+   "path": "/es/lecciones/calls-and-puts/"
+  },
+  "l-contracts": {
+   "len": 8457,
+   "errors": [],
+   "path": "/es/lecciones/contracts-y-moneyness/"
+  },
+  "l-payoff": {
+   "len": 8023,
+   "errors": [],
+   "path": "/es/lecciones/payoff-diagrams/"
+  },
+  "l-delta-gamma": {
+   "len": 7213,
+   "errors": [],
+   "path": "/es/lecciones/delta-y-gamma/"
+  },
+  "l-theta": {
+   "len": 6907,
+   "errors": [],
+   "path": "/es/lecciones/theta-time-decay/"
+  },
+  "l-iv-crush": {
+   "len": 7984,
+   "errors": [],
+   "path": "/es/lecciones/iv-y-earnings/"
+  },
+  "l-wheel": {
+   "len": 12691,
+   "errors": [],
+   "path": "/es/lecciones/wheel-strategy/"
+  },
+  "l-candles": {
+   "len": 7086,
+   "errors": [],
+   "path": "/es/lecciones/candlesticks/"
+  },
+  "l-timeframes": {
+   "len": 4065,
+   "errors": [],
+   "path": "/es/lecciones/2-min-vs-15-min/"
+  },
+  "l-levels": {
+   "len": 7142,
+   "errors": [],
+   "path": "/es/lecciones/pdh-pdl-pmh-pml/"
+  },
+  "l-support": {
+   "len": 6234,
+   "errors": [],
+   "path": "/es/lecciones/support-y-resistance/"
+  },
+  "l-breakouts": {
+   "len": 6525,
+   "errors": [],
+   "path": "/es/lecciones/breakouts-y-fakeouts/"
+  },
+  "l-volume": {
+   "len": 6077,
+   "errors": [],
+   "path": "/es/lecciones/volume/"
+  },
+  "l-moving-averages": {
+   "len": 6084,
+   "errors": [],
+   "path": "/es/lecciones/sma-vs-ema/"
+  },
+  "l-ema-stack": {
+   "len": 6534,
+   "errors": [],
+   "path": "/es/lecciones/13-48-y-200-ema/"
+  },
+  "l-vwap": {
+   "len": 6343,
+   "errors": [],
+   "path": "/es/lecciones/vwap/"
+  },
+  "l-rsi": {
+   "len": 6289,
+   "errors": [],
+   "path": "/es/lecciones/rsi/"
+  },
+  "l-volatility": {
+   "len": 4945,
+   "errors": [],
+   "path": "/es/lecciones/volatility-y-expected-move/"
+  },
+  "l-one-percent": {
+   "len": 6796,
+   "errors": [],
+   "path": "/es/lecciones/1-percent-rule/"
+  },
+  "l-position-size": {
+   "len": 6883,
+   "errors": [],
+   "path": "/es/lecciones/position-sizing/"
+  },
+  "l-risk-reward": {
+   "len": 6335,
+   "errors": [],
+   "path": "/es/lecciones/win-rate-y-reward/"
+  },
+  "l-drawdowns": {
+   "len": 5598,
+   "errors": [],
+   "path": "/es/lecciones/losses-are-lopsided/"
+  },
+  "l-stock-picking": {
+   "len": 4978,
+   "errors": [],
+   "path": "/es/lecciones/which-stocks-to-trade/"
+  },
+  "l-styles": {
+   "len": 5369,
+   "errors": [],
+   "path": "/es/lecciones/day-swing-wheel-value/"
+  },
+  "l-game-plan": {
+   "len": 5141,
+   "errors": [],
+   "path": "/es/lecciones/day-trade-game-plan/"
+  },
+  "l-value": {
+   "len": 4844,
+   "errors": [],
+   "path": "/es/lecciones/value-investing/"
+  },
+  "l-blend": {
+   "len": 4189,
+   "errors": [],
+   "path": "/es/lecciones/blending-styles/"
+  },
+  "l-statements": {
+   "len": 5430,
+   "errors": [],
+   "path": "/es/lecciones/three-statements/"
+  },
+  "l-earnings": {
+   "len": 5280,
+   "errors": [],
+   "path": "/es/lecciones/earnings-reports/"
+  },
+  "l-ratios": {
+   "len": 5687,
+   "errors": [],
+   "path": "/es/lecciones/five-numbers-to-check/"
+  },
+  "l-orders": {
+   "len": 4871,
+   "errors": [],
+   "path": "/es/lecciones/order-types/"
+  },
+  "l-pdt": {
+   "len": 5803,
+   "errors": [],
+   "path": "/es/lecciones/day-trading-rules-in-2026/"
+  },
+  "l-psychology": {
+   "len": 7176,
+   "errors": [],
+   "path": "/es/lecciones/trading-psychology/"
+  },
+  "l-emotions": {
+   "len": 7127,
+   "errors": [],
+   "path": "/es/lecciones/fear-greed-and-tilt/"
+  },
+  "l-journal": {
+   "len": 4567,
+   "errors": [],
+   "path": "/es/lecciones/keep-a-journal/"
+  },
+  "l-ai-bots": {
+   "len": 7155,
+   "errors": [],
+   "path": "/es/lecciones/benefits-and-risks-of-trading-bots/"
+  },
+  "l-ai-setups": {
+   "len": 7133,
+   "errors": [],
+   "path": "/es/lecciones/setups-worth-automating/"
+  },
+  "l-backtest": {
+   "len": 9793,
+   "errors": [],
+   "path": "/es/lecciones/haz-backtesting-antes-de-confiar/"
+  },
+  "l-ai-pine": {
+   "len": 10215,
+   "errors": [],
+   "path": "/es/lecciones/build-a-tradingview-indicator-with-ai/"
+  },
+  "l-ai-news": {
+   "len": 11572,
+   "errors": [],
+   "path": "/es/lecciones/use-ai-to-read-news-and-data/"
+  },
+  "l-ai-basics": {
+   "len": 6995,
+   "errors": [],
+   "path": "/es/lecciones/what-ai-can-and-cant-do/"
+  },
+  "l-ai-research": {
+   "len": 7637,
+   "errors": [],
+   "path": "/es/lecciones/ai-as-your-research-assistant/"
+  },
+  "l-ai-mistakes": {
+   "len": 7433,
+   "errors": [],
+   "path": "/es/lecciones/ai-mistakes-to-avoid/"
+  },
+  "l-ai-security": {
+   "len": 8480,
+   "errors": [],
+   "path": "/es/lecciones/keys-privacy-and-the-rules/"
+  },
+  "l-ai-journal": {
+   "len": 6302,
+   "errors": [],
+   "path": "/es/lecciones/ai-as-your-trading-coach/"
+  },
+  "l-fire-intro": {
+   "len": 9566,
+   "errors": [],
+   "path": "/es/lecciones/what-fire-really-means/"
+  },
+  "l-avg-spending": {
+   "len": 10108,
+   "errors": [],
+   "path": "/es/lecciones/find-your-real-spending/"
+  },
+  "l-fire-number": {
+   "len": 9891,
+   "errors": [],
+   "path": "/es/lecciones/tu-numero-fire/"
+  },
+  "l-savings-rate": {
+   "len": 8838,
+   "errors": [],
+   "path": "/es/lecciones/savings-rate-is-the-lever/"
+  },
+  "l-coast-fire": {
+   "len": 8718,
+   "errors": [],
+   "path": "/es/lecciones/coast-fire-and-barista-fire/"
+  },
+  "l-fire-whatif": {
+   "len": 8656,
+   "errors": [],
+   "path": "/es/lecciones/what-if-stress-test-the-plan/"
+  },
+  "l-swr": {
+   "len": 11574,
+   "errors": [],
+   "path": "/es/lecciones/4-percent-rule-and-its-limits/"
+  },
+  "l-sequence": {
+   "len": 8992,
+   "errors": [],
+   "path": "/es/lecciones/sequence-of-returns-risk/"
+  },
+  "l-guardrails": {
+   "len": 8866,
+   "errors": [],
+   "path": "/es/lecciones/flexible-spending-with-guardrails/"
+  },
+  "l-geo-arbitrage": {
+   "len": 11714,
+   "errors": [],
+   "path": "/es/lecciones/where-your-money-goes-furthest/"
+  },
+  "l-van-life": {
+   "len": 8058,
+   "errors": [],
+   "path": "/es/lecciones/van-rv-trailer-or-house/"
+  },
+  "l-travel-budget": {
+   "len": 7570,
+   "errors": [],
+   "path": "/es/lecciones/budget-for-a-life-of-travel/"
+  },
+  "l-covered-call": {
+   "len": 8690,
+   "errors": [],
+   "path": "/es/lecciones/covered-calls/"
+  },
+  "l-cash-secured-put": {
+   "len": 8039,
+   "errors": [],
+   "path": "/es/lecciones/cash-secured-puts/"
+  },
+  "l-rolling": {
+   "len": 7933,
+   "errors": [],
+   "path": "/es/lecciones/rolling-options/"
+  },
+  "l-assignment": {
+   "len": 9032,
+   "errors": [],
+   "path": "/es/lecciones/assignment-and-early-exercise/"
+  },
+  "l-card-debt": {
+   "len": 8484,
+   "errors": [],
+   "path": "/es/lecciones/credit-card-debt-get-out-stay-out/"
+  },
+  "l-car-cash": {
+   "len": 10532,
+   "errors": [],
+   "path": "/es/lecciones/car-pay-cash-or-take-the-loan/"
+  },
+  "l-rent-vs-buy": {
+   "len": 11357,
+   "errors": [],
+   "path": "/es/lecciones/rent-or-buy/"
+  },
+  "l-mortgage": {
+   "len": 8124,
+   "errors": [],
+   "path": "/es/lecciones/mortgage-basics/"
+  },
+  "l-house-invest": {
+   "len": 7643,
+   "errors": [],
+   "path": "/es/lecciones/is-a-house-an-investment/"
+  },
+  "l-compound": {
+   "len": 7899,
+   "errors": [],
+   "path": "/es/lecciones/power-of-compound-interest/"
+  },
+  "l-allocation": {
+   "len": 6672,
+   "errors": [],
+   "path": "/es/lecciones/stocks-bonds-and-your-age/"
+  },
+  "l-budget": {
+   "len": 8063,
+   "errors": [],
+   "path": "/es/lecciones/build-a-monthly-budget/"
+  },
+  "l-track-spending": {
+   "len": 6738,
+   "errors": [],
+   "path": "/es/lecciones/track-your-spending/"
+  },
+  "l-latte": {
+   "len": 7514,
+   "errors": [],
+   "path": "/es/lecciones/small-habits-big-numbers/"
+  },
+  "l-scams": {
+   "len": 8533,
+   "errors": [],
+   "path": "/es/lecciones/scams-that-target-savers/"
+  },
+  "l-airbnb": {
+   "len": 11127,
+   "errors": [],
+   "path": "/es/lecciones/airbnb-gross-vs-real-revenue/"
+  },
+  "l-key-dates": {
+   "len": 11394,
+   "errors": [],
+   "path": "/es/lecciones/investors-calendar/"
+  },
+  "l-blockchain": {
+   "len": 9326,
+   "errors": [],
+   "path": "/es/lecciones/how-a-blockchain-works/"
+  },
+  "l-crypto-coins": {
+   "len": 9621,
+   "errors": [],
+   "path": "/es/lecciones/bitcoin-ethereum-stablecoins-and-altcoins/"
+  },
+  "l-crypto-custody": {
+   "len": 8803,
+   "errors": [],
+   "path": "/es/lecciones/wallets-keys-exchanges-and-etfs/"
+  },
+  "l-crypto-drivers": {
+   "len": 11334,
+   "errors": [],
+   "path": "/es/lecciones/what-moves-crypto-prices/"
+  },
+  "l-crypto-trading": {
+   "len": 10968,
+   "errors": [],
+   "path": "/es/lecciones/how-to-trade-crypto/"
+  },
+  "l-inflation": {
+   "len": 9518,
+   "errors": [],
+   "path": "/es/lecciones/inflation-cpi-pce-and-ppi/"
+  },
+  "l-jobs": {
+   "len": 8923,
+   "errors": [],
+   "path": "/es/lecciones/jobs-report-and-jobless-claims/"
+  },
+  "l-pmi": {
+   "len": 10485,
+   "errors": [],
+   "path": "/es/lecciones/pmi-gdp-and-retail-sales/"
+  },
+  "l-macro-intro": {
+   "len": 7810,
+   "errors": [],
+   "path": "/es/lecciones/how-the-economy-moves-stocks/"
+  },
+  "l-fed": {
+   "len": 11466,
+   "errors": [],
+   "path": "/es/lecciones/how-the-federal-reserve-works/"
+  },
+  "l-rates": {
+   "len": 8504,
+   "errors": [],
+   "path": "/es/lecciones/rates-yields-and-the-yield-curve/"
+  },
+  "l-geopolitics": {
+   "len": 12887,
+   "errors": [],
+   "path": "/es/lecciones/tension-war-sanctions-and-tariffs/"
+  },
+  "l-dollar": {
+   "len": 8821,
+   "errors": [],
+   "path": "/es/lecciones/dollar-and-global-money/"
+  },
+  "l-data-day": {
+   "len": 11195,
+   "errors": [],
+   "path": "/es/lecciones/trading-data-release-days/"
+  },
+  "l-earnings-season": {
+   "len": 10126,
+   "errors": [],
+   "path": "/es/lecciones/earnings-season-and-the-economy/"
+  },
+  "l-cycle": {
+   "len": 9753,
+   "errors": [],
+   "path": "/es/lecciones/business-cycle-sectors-and-recessions/"
+  },
+  "l-oil": {
+   "len": 12674,
+   "errors": [],
+   "path": "/es/lecciones/oil-prices-opec-and-the-economy/"
+  },
+  "l-gold-silver": {
+   "len": 9724,
+   "errors": [],
+   "path": "/es/lecciones/gold-and-silver/"
+  },
+  "l-copper": {
+   "len": 8473,
+   "errors": [],
+   "path": "/es/lecciones/copper-and-industrial-metals/"
+  },
+  "l-rc-apple-balance": {
+   "len": 16349,
+   "errors": [],
+   "path": "/es/lecciones/apples-balance-sheet-line-by-line/"
+  },
+  "l-rc-apple-cash": {
+   "len": 13285,
+   "errors": [],
+   "path": "/es/lecciones/apples-cash-flow-where-the-money-went/"
+  },
+  "l-rc-apple-call": {
+   "len": 21157,
+   "errors": [],
+   "path": "/es/lecciones/listen-apples-earnings-call-explained/"
+  },
+  "l-rc-spacex-call": {
+   "len": 15225,
+   "errors": [],
+   "path": "/es/lecciones/listen-spacexs-third-quarter-call/"
+  },
+  "l-rc-words": {
+   "len": 14345,
+   "errors": [],
+   "path": "/es/lecciones/earnings-words-in-plain-english/"
+  },
+  "l-rc-apple-income": {
+   "len": 17116,
+   "errors": [],
+   "path": "/es/lecciones/apples-earnings-line-by-line/"
+  },
+  "l-rc-spacex": {
+   "len": 25861,
+   "errors": [],
+   "path": "/es/lecciones/spacex-from-a-loss-to-a-profit/"
+  },
+  "l-rc-price": {
+   "len": 16580,
+   "errors": [],
+   "path": "/es/lecciones/how-earnings-move-the-stock-price/"
+  },
+  "tool-size": {
+   "len": 3226,
+   "errors": [],
+   "path": "/es/herramientas/position-size/"
+  },
+  "tool-options": {
+   "len": 4360,
+   "errors": [],
+   "path": "/es/herramientas/option-profit/"
+  },
+  "tool-wheel": {
+   "len": 3595,
+   "errors": [],
+   "path": "/es/herramientas/wheel-income/"
+  },
+  "tool-risk": {
+   "len": 2627,
+   "errors": [],
+   "path": "/es/herramientas/win-rate-y-r-simulator/"
+  },
+  "tool-compound": {
+   "len": 3767,
+   "errors": [],
+   "path": "/es/herramientas/interes-compuesto/"
+  },
+  "tool-expected": {
+   "len": 2802,
+   "errors": [],
+   "path": "/es/herramientas/expected-move/"
+  },
+  "tool-drawdown": {
+   "len": 2113,
+   "errors": [],
+   "path": "/es/herramientas/drawdown-recovery/"
+  },
+  "tool-value": {
+   "len": 2618,
+   "errors": [],
+   "path": "/es/herramientas/margin-of-safety/"
+  },
+  "tool-ratios": {
+   "len": 3066,
+   "errors": [],
+   "path": "/es/herramientas/five-number-check/"
+  },
+  "tool-style": {
+   "len": 1059,
+   "errors": [],
+   "path": "/es/herramientas/which-style-fits-you/"
+  },
+  "tool-budget": {
+   "len": 3141,
+   "errors": [],
+   "path": "/es/herramientas/monthly-budget/"
+  },
+  "tool-habits": {
+   "len": 3613,
+   "errors": [],
+   "path": "/es/herramientas/what-habits-really-cost/"
+  },
+  "tool-payoff": {
+   "len": 3500,
+   "errors": [],
+   "path": "/es/herramientas/debt-payoff-plan/"
+  },
+  "tool-car": {
+   "len": 4291,
+   "errors": [],
+   "path": "/es/herramientas/car-cash-or-loan/"
+  },
+  "tool-fx": {
+   "len": 3557,
+   "errors": [],
+   "path": "/es/herramientas/foreign-fee-cost/"
+  },
+  "tool-rentbuy": {
+   "len": 4871,
+   "errors": [],
+   "path": "/es/herramientas/arrendar-o-comprar/"
+  },
+  "tool-mortgage": {
+   "len": 3736,
+   "errors": [],
+   "path": "/es/herramientas/mortgage/"
+  },
+  "tool-airbnb": {
+   "len": 5380,
+   "errors": [],
+   "path": "/es/herramientas/airbnb-real-profit/"
+  },
+  "tool-fire": {
+   "len": 4345,
+   "errors": [],
+   "path": "/es/herramientas/numero-fire/"
+  },
+  "tool-years": {
+   "len": 2738,
+   "errors": [],
+   "path": "/es/herramientas/years-to-freedom/"
+  },
+  "tool-cities": {
+   "len": 3071,
+   "errors": [],
+   "path": "/es/herramientas/cost-of-living-by-place/"
+  },
+  "tool-swr": {
+   "len": 4348,
+   "errors": [],
+   "path": "/es/herramientas/safe-withdrawal-rate/"
+  },
+  "tool-rates": {
+   "len": 3548,
+   "errors": [],
+   "path": "/es/herramientas/rates-and-stock-values/"
+  },
+  "tool-inflation": {
+   "len": 3205,
+   "errors": [],
+   "path": "/es/herramientas/inflation-and-your-money/"
+  },
+  "tool-dataday": {
+   "len": 4454,
+   "errors": [],
+   "path": "/es/herramientas/data-day-move/"
+  },
+  "tool-metals": {
+   "len": 1608,
+   "errors": [],
+   "path": "/es/herramientas/gold-silver-and-copper/"
+  },
+  "tool-liq": {
+   "len": 4166,
+   "errors": [],
+   "path": "/es/herramientas/crypto-leverage-and-liquidation/"
+  },
+  "tool-call": {
+   "len": 10686,
+   "errors": [],
+   "path": "/es/herramientas/earnings-call-player/"
+  },
+  "tool-statements": {
+   "len": 4294,
+   "errors": [],
+   "path": "/es/herramientas/real-statement-explorer/"
+  },
+  "tool-earnings-price": {
+   "len": 2225,
+   "errors": [],
+   "path": "/es/herramientas/earnings-and-the-stock-price/"
+  },
+  "tool-covered-call": {
+   "len": 3528,
+   "errors": [],
+   "path": "/es/herramientas/covered-call/"
+  },
+  "tool-csp": {
+   "len": 3503,
+   "errors": [],
+   "path": "/es/herramientas/cash-secured-put/"
+  },
+  "tool-roll": {
+   "len": 3537,
+   "errors": [],
+   "path": "/es/herramientas/option-roll/"
+  },
+  "tool-assignment": {
+   "len": 3698,
+   "errors": [],
+   "path": "/es/herramientas/early-assignment-risk/"
+  },
+  "tool-earnings": {
+   "len": 1193,
+   "errors": [],
+   "path": "/es/herramientas/earnings-lookup/"
+  },
+  "post-pmh-retest": {
+   "len": 2804,
+   "errors": [],
+   "path": "/es/notas/breakdown-a-premarket-high-break-and-retest/"
+  },
+  "post-wheel-40": {
+   "len": 3283,
+   "errors": [],
+   "path": "/es/notas/one-full-turn-of-the-wheel-on-a-40-stock/"
+  },
+  "post-first-five": {
+   "len": 2046,
+   "errors": [],
+   "path": "/es/notas/why-the-first-five-minutes-are-a-trap/"
+  },
+  "post-tax-loss-checklist": {
+   "len": 2670,
+   "errors": [],
+   "path": "/es/notas/december-tax-loss-harvesting-checklist/"
+  },
+  "post-premarket-routine": {
+   "len": 2031,
+   "errors": [],
+   "path": "/es/notas/10-minute-premarket-routine/"
+  }
+ }
+}

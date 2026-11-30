@@ -1,0 +1,58 @@
+{
+ "02154a21cc64": {
+  "en": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Your bank's foreign fee on cash</span></span>{0}",
+  "t": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Comisión de tu banco por retiros en el exterior</span></span>{0}"
+ },
+ "089fc3026ea3": {
+  "en": "<span class=\"wg-title\">Trip</span>{0}",
+  "t": "<span class=\"wg-title\">Viaje</span>{0}"
+ },
+ "0a87cca0e865": {
+  "en": "Bank foreign fee",
+  "t": "Comisión del banco en el exterior"
+ },
+ "0fddc6ac626a": {
+  "en": "card foreign fees",
+  "t": "comisiones de la tarjeta en el exterior"
+ },
+ "2c0acf2e9bbf": {
+  "en": "Trip fees: {0} with your setup, {1} with a smart setup, {2} with ATM refunds.",
+  "t": "Comisiones del viaje: {0} con tu configuración, {1} con una configuración inteligente, {2} con reembolsos de cajero."
+ },
+ "2f75aaa86d4e": {
+  "en": "Smart setup: a card with no foreign transaction fee, always paying in the local currency, fewer and larger withdrawals (3 instead of {0}), and a debit card with no bank ATM fee or foreign fee. ATM owners may still charge unless your bank refunds them. Many cards charge their foreign fee even when you agree to pay in dollars.",
+  "t": "Configuración inteligente: una tarjeta sin comisión por transacciones en el exterior, pagar siempre en la moneda local, menos retiros y más grandes (3 en vez de {0}), y una tarjeta débito sin comisión de cajero del banco ni comisión en el exterior. Los dueños del cajero igual pueden cobrar, a menos que tu banco te lo reembolse. Muchas tarjetas cobran su comisión en el exterior incluso cuando aceptas pagar en dólares."
+ },
+ "46d5e8b80fda": {
+  "en": "Trip preset",
+  "t": "Viaje predefinido"
+ },
+ "7c0e26eb3393": {
+  "en": "Fees eat {0} of this trip. The biggest leak is <b>{1}</b> ({2}). The smart setup cuts the total to {3}.",
+  "t": "Las comisiones se comen {0} de este viaje. La mayor fuga es <b>{1}</b> ({2}). La configuración inteligente baja el total a {3}."
+ },
+ "9b3e45cbadb8": {
+  "en": "Card foreign fee",
+  "t": "Comisión de la tarjeta en el exterior"
+ },
+ "9bb81c2eccbe": {
+  "en": "Net",
+  "t": "Neto"
+ },
+ "a22356729d69": {
+  "en": "Federal Reserve G.19: credit card interest rates (Aug 2026)",
+  "t": "Reserva Federal G.19: tasas de interés de las tarjetas de crédito (ago. de 2026) (en inglés)"
+ },
+ "c4165b4fcb3b": {
+  "en": "You keep",
+  "t": "Te queda"
+ },
+ "e151d80ece70": {
+  "en": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Card's foreign transaction fee</span></span>{0}",
+  "t": "<span class=\"ctl-top\"><span class=\"ctl-lab\">Comisión de la tarjeta por transacciones en el exterior</span></span>{0}"
+ },
+ "ff4fc0276e96": {
+  "en": "Profile",
+  "t": "Perfil"
+ }
+}

@@ -221,7 +221,7 @@
       } catch (e) { body.innerHTML = `<p class="ab-empty">The inbox could not load right now.</p>`; }
     })();
   };
-  function fmtTime(iso) { try { const d = new Date(iso); return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }); } catch (e) { return String(iso || ''); } }
+  function fmtTime(iso) { try { const d = new Date(iso); return d.toLocaleString(SML.locale, { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' }); } catch (e) { return String(iso || ''); } }
 
   /* ---------------- feedback form ---------------- */
   const KINDS = () => (SML.feedback ? SML.feedback.KINDS : ['Idea', 'Something to improve', 'Correct an inaccuracy', 'Question', 'Other']);
@@ -354,7 +354,7 @@
       $$('.ab-kind button', form).forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
       msg.placeholder = kind === 'Correct an inaccuracy' ? 'What looks wrong, what should it say, and where did you see the right figure?' : kind === 'Idea' ? 'What would you like to see on FiredBunny?' : 'What should change, and why?';
     });
-    const updCnt = () => { const n = msg.value.length; cnt.textContent = n.toLocaleString('en-US') + ' / 4,000'; cnt.classList.toggle('warn', n > 3800); };
+    const updCnt = () => { const n = msg.value.length; cnt.textContent = n.toLocaleString(SML.locale) + ' / 4,000'; cnt.classList.toggle('warn', n > 3800); };
     msg.addEventListener('input', updCnt);
     const showStatus = (cls, html) => { status.hidden = false; status.className = 'ab-status ' + cls; status.innerHTML = SML.bunnyMark(26) + `<div>${html}</div>`; };
 
@@ -425,7 +425,7 @@
         <p><b>FiredBunny is a pen name.</b> It is the name the person who writes and runs this site publishes under. The site is published by <b>FluidWeb LLC</b>, the company responsible for it (see the <a href="#terms">terms</a> and the <a href="#privacy">privacy policy</a>). The story behind the site is on the <a href="#about">About page</a>.</p>
         <p>FiredBunny does not claim professional credentials, and no page claims to have been reviewed by a licensed financial adviser, CPA or attorney.</p>`)}
       ${sec('02', 'How pages are made', 'AI-assisted drafting, checked against sources.', 'ed-how', `
-        <p>Lessons, examples and calculator guides are <b>drafted with AI tools</b> and <b>checked against the primary sources cited on each page</b>. The numbers in worked examples are recalculated, not copied.</p>
+        <p>Lessons, examples and calculator guides are <b>drafted with AI tools</b> and <b>checked against the primary sources cited on each page</b>. The numbers in worked examples are recalculated, not copied. The Spanish version (a beta) is translated from English with AI tools.</p>
         <p>Where a calculator has a <b>How this calculator works</b> section, its formulas, assumptions and example were checked against the calculator’s own code, so what the page says is what the tool does.</p>
         <p>Not every lesson lists its sources yet. Lessons that are pure arithmetic show the formula so you can check it yourself, and sources are being added to the rest.</p>`)}
       ${sec('03', 'Sources and dates', 'Official and original sources first.', 'ed-src', `
