@@ -23,7 +23,8 @@
   const configured = !!(web && C.url && C.key && ref && /^https:\/\//.test(C.url));
   const LIB = '/vendor/supabase-js-2.119.0.js';
   const SKEY = 'sb-' + ref + '-auth-token'; // where supabase-js keeps the session (its default storage key)
-  const DEVICE = new Set(['analytics']); // SML.store keys that stay with this browser
+  const DEVICE = new Set(['analytics', 'track']); // SML.store keys that stay with this browser (the last track opened is
+  // written each time a lessons page draws: syncing it made two open tabs redraw each other without end)
   const ACCOUNT = new Set(['profile', 'assessments', 'done']); // account.js keeps these itself (guest copies)
   const PREFS = new Set(['narSpeed', 'narAuto', 'track', 'cal:prefs', 'dashReturn', 'earn:last', 'rci-decoded']); // moved, but not worth asking about
   const clone = (o) => (o === undefined ? undefined : JSON.parse(JSON.stringify(o)));
@@ -181,6 +182,13 @@
     }).finally(() => { pushing = null; emitStatus(); });
     return pushing;
   }
+  // the items whose value differs between two copies (another tab saving only its upload bookkeeping changes nothing here,
+  // so this tab does not redraw)
+  function changedKeys(a, b) {
+    const out = [];
+    new Set(Object.keys(a).concat(Object.keys(b))).forEach((k) => { if (!a[k] || !b[k] || JSON.stringify(a[k].v) !== JSON.stringify(b[k].v)) out.push(k); });
+    return out;
+  }
   function mergeProgress(mine, theirs) {
     try { const a = (mine.progress && mine.progress.done) || [], b = (theirs.progress && theirs.progress.done) || []; mine.progress = Object.assign({}, mine.progress, { done: Array.from(new Set(a.concat(b))) }); } catch (e) {}
   }
@@ -231,7 +239,7 @@
     // another tab of this browser signed out, or changed the shared copy
     window.addEventListener('storage', (e) => {
       if (e.key === SKEY && !e.newValue) { dropDeviceCopies(); location.reload(); }
-      else if (e.key === CKEY && e.newValue) { loadCache(); emitStatus(); emitChange(['*']); }
+      else if (e.key === CKEY && e.newValue) { const before = cache.items; loadCache(); emitStatus(); const ch = changedKeys(before, cache.items); if (ch.length) emitChange(ch); }
     });
     setTimeout(() => { if (cache.pulledAt) sync(true); }, 50); // refresh a copy we already had; ready() fetches the first one
   } else if (enabled) {
