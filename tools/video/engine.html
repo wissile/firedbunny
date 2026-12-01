@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>FiredBunny lesson video</title>
+<!-- The stage every lesson video is drawn on (tools/video/README.md). make.py adds lib.js and the lesson's spec. -->
+<style>
+@font-face{font-family:Bebas;src:url(../../public/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Plex;font-weight:400;src:url(../../public/fonts/ibm-plex-sans-latin-400-normal.woff2)}
+@font-face{font-family:Plex;font-weight:500;src:url(../../public/fonts/ibm-plex-sans-latin-500-normal.woff2)}
+@font-face{font-family:Plex;font-weight:600;src:url(../../public/fonts/ibm-plex-sans-latin-600-normal.woff2)}
+@font-face{font-family:Plex;font-weight:700;src:url(../../public/fonts/ibm-plex-sans-latin-700-normal.woff2)}
+@font-face{font-family:Plex;font-weight:700;font-style:italic;src:url(../../public/fonts/ibm-plex-sans-latin-700-italic.woff2)}
+@font-face{font-family:Mono;font-weight:500;src:url(../../public/fonts/ibm-plex-mono-latin-500-normal.woff2)}
+@font-face{font-family:Mono;font-weight:600;src:url(../../public/fonts/ibm-plex-mono-latin-600-normal.woff2)}
+:root{--bg:#0b0f19;--surface:#111827;--ink:#e8edf5;--text:#c4cad5;--muted:#8b95a8;--line:#1f2a3d;--up:#5fc28d;--down:#e2685c;--acc:#e8ad4f;--flame:#ff6224;--gold:#ffb52e;--info:#7c93f2;--violet:#b48cf2}
+*{box-sizing:border-box;margin:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:Plex;color:var(--ink);
+  background:radial-gradient(1200px 700px at 72% 28%,#141d31 0%,rgba(11,15,25,0) 70%),radial-gradient(900px 600px at 8% 92%,#151a29 0%,rgba(11,15,25,0) 70%),var(--bg)}
+#bgc{position:absolute;inset:0}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(1100px 700px at 50% 45%,#000 30%,transparent 80%)}
+#brand{position:absolute;left:92px;top:56px;display:flex;align-items:center;gap:16px;font:600 21px/1 Plex;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.wm{font:italic 700 34px/1 Plex;letter-spacing:-.02em;text-transform:none;white-space:nowrap}.wm .f{color:var(--gold);text-shadow:0 0 14px rgba(255,181,46,.35)}.wm .b{color:var(--ink);text-shadow:0 0 14px rgba(232,237,245,.18)}
+#brand .sep{width:6px;height:6px;border-radius:50%;background:#2a3550}
+#chap{position:absolute;right:92px;top:64px;font:500 21px/1 Mono;color:var(--muted);letter-spacing:.06em}#chap em{font-style:normal;color:var(--gold)}
+#cap{position:absolute;left:50%;bottom:48px;transform:translateX(-50%);max-width:1300px;text-align:center;font:500 30px/1.35 Plex;color:var(--ink);background:rgba(11,15,25,.78);padding:12px 26px;border-radius:14px;border:1px solid rgba(255,255,255,.06)}
+#prog{position:absolute;left:0;bottom:0;height:5px;background:linear-gradient(90deg,var(--flame),var(--gold))}
+.scene{position:absolute;inset:0;display:none;transform-origin:50% 45%}
+.big{font-family:Bebas;letter-spacing:.02em;line-height:.9}
+.abs{position:absolute}
+.card{background:linear-gradient(180deg,rgba(22,31,49,.94),rgba(15,21,35,.94));border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.kick{font:600 22px/1 Plex;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.tip{display:flex;gap:16px;align-items:center;background:rgba(255,98,36,.08);border:1px solid rgba(255,98,36,.35);border-radius:18px;padding:16px 22px;font:500 28px/1.35 Plex;color:var(--ink)}
+.tip .h{font:600 16px/1 Mono;letter-spacing:.18em;color:var(--flame);text-transform:uppercase;margin-bottom:6px}
+svg text{font-family:Plex}
+.mono{font-family:Mono}
+
+.ht{pointer-events:none}
+</style></head>
+<body><div id="stage">
+<svg id="bgc" width="1920" height="1080"></svg><div id="grid"></div>
+<div id="brand"><span id="mk"></span><span class="wm"><span class="f">Fired</span><span class="b">Bunny</span></span><span class="sep"></span><span id="bl"></span></div>
+<div id="chap"></div>
+<div id="cap"></div><div id="prog"></div>
+</div></body></html>
