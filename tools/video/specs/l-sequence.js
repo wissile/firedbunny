@@ -24,7 +24,7 @@ VIDEO({
     { id: 'zone', lsize: 37, chap: 'The danger zone', type: 'formula', kick: 'The first five to ten years matter most · Schwab\'s example', label: 'Years to recover from early losses',
       formula: '2% OUT: 11.5 · 4% OUT: 28', fsize: 110,
       lines: [{ html: 'The portfolio is at its biggest, with the longest time left to fund', at: [0, 3] }, { html: 'Paying out more makes the hole <b style="color:var(--down)">much deeper</b>', at: [1, 4] }],
-      beats: ['The first five to ten years of retirement matter most, because the portfolio is at its biggest, with the longest time left to fund. In Schwab\'s example, after early losses, a portfolio paying out two percent a year needed about eleven and a half years to recover. One paying out four percent needed about twenty-eight.'] },
+      beats: ['The first five to ten years of retirement matter most, because the portfolio is at its biggest, with the longest time left to fund.', 'In Schwab\'s example, after early losses, a portfolio paying out two percent a year needed about eleven and a half years to recover. One paying out four percent needed about twenty-eight.'] },
 
     { id: 'defend', chap: 'Defenses', type: 'cards', head: 'HOW TO <span style="color:var(--gold)">DEFEND YOURSELF</span>', perRow: 4, height: 420,
       cards: [{ icon: 'cash', h: 'A buffer', p: '1 year in cash, 2 to 4 in short-term bonds.', col: UP, at: [0, .3] },
