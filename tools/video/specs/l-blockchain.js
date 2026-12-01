@@ -25,10 +25,10 @@ VIDEO({
       beats: ['In proof of work, miners race to find a number that makes the block\'s hash start with enough zeros. The only way is trial and error, which costs electricity. Bitcoin adjusts the difficulty so a block arrives about every ten minutes.', 'Ethereum switched to proof of stake in 2022, cutting its energy use by about ninety-nine point nine five percent. Validators lock up ether as a deposit. Break the rules, and part of it is destroyed: slashed.'] },
 
     { id: 'hard', chap: 'Rewriting history', type: 'cards', head: 'WHY REWRITING HISTORY <span style="color:var(--gold)">IS HARD</span>',
-      cards: [{ icon: 'layers', h: 'Confirmations', p: 'Each block on top is one more an attacker must redo.', col: UP, at: [0, .3] },
+      cards: [{ icon: 'layers', h: 'Confirmations', p: 'Each block on top is one more an attacker must redo.', col: UP, at: [0, 0.3] },
         { icon: 'warn', h: '51% attacks', p: 'Very expensive on big networks. Small coins are easier.', col: DN, at: [0, 4] },
-        { icon: 'x', h: 'No undo button', p: 'Wrong address: usually gone. And it is all public.', col: GOLD, at: [1, .3] }],
-      beats: ['Each new block on top of yours is a confirmation. To undo a payment, an attacker must redo that block and every block after it, faster than the rest of the network. With more than half the mining power, that becomes possible, which big networks make very expensive.', 'And there is no undo button. Send coins to the wrong address, and they are usually gone. Every transaction stays public forever. And a blockchain does not make a coin valuable, or a project honest.'] },
+        { icon: 'x', h: 'No undo button', p: 'Wrong address: usually gone. And it is all public.', col: GOLD, at: [2, 0.3] }],
+      beats: ['Each new block on top of yours is a confirmation. To undo a payment, an attacker must redo that block and every block after it, faster than the rest of the network.', 'With more than half the mining power, that becomes possible, which big networks make very expensive.', 'And there is no undo button. Send coins to the wrong address, and they are usually gone. Every transaction stays public forever. And a blockchain does not make a coin valuable, or a project honest.'] },
 
     { id: 'example', chap: 'Example', type: 'timeline', kick: 'Example · Ana sends Ben 0.01 bitcoin',
       steps: [{ n: 'SIGN', h: 'Her private key', p: 'Anyone can check it. Nobody can forge it.', col: INFO, at: [0, .3] },

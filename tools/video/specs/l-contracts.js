@@ -29,10 +29,10 @@ VIDEO({
       } },
 
     { id: 'split', chap: 'Two parts of a price', type: 'stack', kick: 'Price = intrinsic value + time value', unit: 100,
-      cols: [{ x: 420, w: 380, label: '$100 call · $4.20', at: [0, .2], parts: [{ v: 3, col: UP, label: 'Intrinsic $3.00', at: [0, 2.4] }, { v: 1.2, col: GOLD, label: 'Time $1.20', at: [0, 5.4] }] },
-        { x: 1120, w: 380, label: '$105 call · $1.10', at: [1, .2], parts: [{ v: 1.1, col: GOLD, label: 'Time $1.10', at: [1, 2.2] }] }],
-      extra: (t, c) => tag(1310, 600, 'out of the money: no intrinsic value', MUT, { fs: 22, al: 'c', op: pr(t, at(c, 1) + 3.4, .5) }) + tag(610, 300, 'at expiry, DEMO $103: worth $3.00', UP, { fs: 24, al: 'c', op: pr(t, at(c, 2) + 3, .5) }) + tag(1310, 540, 'at expiry: worth $0', DN, { fs: 24, al: 'c', op: pr(t, at(c, 2) + 4.6, .5) }),
-      beats: ['An option\'s price has two parts. With DEMO at one hundred three, the one hundred call costs four twenty. Its intrinsic value is one hundred three minus one hundred: three dollars, real right now. The other one twenty is time value: what you pay for the chance of a bigger move.', 'The one oh five call costs one ten. It is out of the money, so all of it is time value. One contract costs one hundred ten dollars.', 'If DEMO is still at one hundred three on expiration day, the one hundred call ends worth three dollars, and the one oh five call ends worth nothing.'] },
+      cols: [{ x: 420, w: 380, label: '$100 call · $4.20', at: [0, 0.2], parts: [{ v: 3, col: UP, label: 'Intrinsic $3.00', at: [0, 2.4] }, { v: 1.2, col: GOLD, label: 'Time $1.20', at: [0, 5.4] }] },
+        { x: 1120, w: 380, label: '$105 call · $1.10', at: [2, 0.2], parts: [{ v: 1.1, col: GOLD, label: 'Time $1.10', at: [2, 2.2] }] }],
+      extra: (t, c) => tag(1310, 600, 'out of the money: no intrinsic value', MUT, { fs: 22, al: 'c', op: pr(t, at(c, 2) + 3.4, .5) }) + tag(610, 300, 'at expiry, DEMO $103: worth $3.00', UP, { fs: 24, al: 'c', op: pr(t, at(c, 3) + 3, .5) }) + tag(1310, 540, 'at expiry: worth $0', DN, { fs: 24, al: 'c', op: pr(t, at(c, 3) + 4.6, .5) }),
+      beats: ['An option\'s price has two parts. With DEMO at one hundred three, the one hundred call costs four twenty.', 'Its intrinsic value is one hundred three minus one hundred: three dollars, real right now. The other one twenty is time value: what you pay for the chance of a bigger move.', 'The one oh five call costs one ten. It is out of the money, so all of it is time value. One contract costs one hundred ten dollars.', 'If DEMO is still at one hundred three on expiration day, the one hundred call ends worth three dollars, and the one oh five call ends worth nothing.'] },
 
     { id: 'time', chap: 'Time value', type: 'cards', head: 'WHAT MAKES TIME VALUE <span style="color:var(--gold)">BIGGER</span>',
       cards: [{ icon: 'cal', h: 'More time left', p: 'The stock has longer to move.', col: GOLD, at: [0, .2] },

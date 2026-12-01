@@ -33,10 +33,10 @@ VIDEO({
       beats: ['Reserve-backed stablecoins, like USDT and USDC, are about two hundred fifty-five billion of the roughly three hundred billion dollar total. They are only as safe as the reserves and the company behind them, and not FDIC-insured.', 'Others are backed by crypto collateral, which can fall with the market. And algorithmic ones are backed by code and confidence: TerraUSD lost its peg in 2022, and investors lost an estimated forty billion dollars.'] },
 
     { id: 'rules', chap: 'US rules', type: 'timeline', kick: 'Where US rules stood in October 2026 · rules can change quickly, a risk of its own',
-      steps: [{ n: 'GENIUS ACT', h: 'Stablecoins', p: 'Signed July 2025: 100% reserves. In effect by January 2027.', col: UP, at: [0, .3] },
+      steps: [{ n: 'GENIUS ACT', h: 'Stablecoins', p: 'Signed July 2025: 100% reserves. In effect by January 2027.', col: UP, at: [0, 0.3] },
         { n: 'CLARITY ACT', h: 'Market structure', p: 'Passed the House. Stalled in the Senate in Sep 2026.', col: GOLD, at: [0, 4] },
-        { n: 'SEC, SEP 2025', h: 'Generic listings', p: 'Crypto funds without one-by-one approval.', col: INFO, at: [1, .3] }],
-      beats: ['The GENIUS Act, signed in July 2025, requires US payment stablecoins to hold full reserves in cash and short-term Treasuries, and takes effect by January 2027. The CLARITY Act, which would split oversight between the CFTC and the SEC, passed the House, but a Senate vote failed in September 2026.', 'And the SEC approved generic listing standards in September 2025, so exchanges can list qualifying crypto funds without a separate approval each time.'] },
+        { n: 'SEC, SEP 2025', h: 'Generic listings', p: 'Crypto funds without one-by-one approval.', col: INFO, at: [2, 0.3] }],
+      beats: ['The GENIUS Act, signed in July 2025, requires US payment stablecoins to hold full reserves in cash and short-term Treasuries, and takes effect by January 2027.', 'The CLARITY Act, which would split oversight between the CFTC and the SEC, passed the House, but a Senate vote failed in September 2026.', 'And the SEC approved generic listing standards in September 2025, so exchanges can list qualifying crypto funds without a separate approval each time.'] },
 
     { id: 'halving', chap: 'Example', type: 'bars', kick: 'Example · new bitcoin created each day · 144 blocks a day', max: 600, fmt: (v) => Math.round(v) + ' BTC',
       items: [{ label: 'Since April 2024', sub: '144 × 3.125', v: 450, col: GOLD, at: [1, .3] }, { label: 'After ~April 2028', sub: '144 × 1.5625', v: 225, col: INFO, at: [2, .3] }],

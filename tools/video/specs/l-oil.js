@@ -40,11 +40,11 @@ VIDEO({
       beats: ['A supply shock pushes inflation up and growth down at the same time: the recipe for stagflation. Raising rates fights the inflation but deepens the slowdown. Cutting does the reverse.', 'Central banks watch core inflation partly to see through short energy swings. But with energy prices surging, the Fed raised rates on September sixteenth, 2026, instead of cutting.'] },
 
     { id: 'history', chap: 'History', type: 'timeline', kick: 'Big oil moves in history',
-      steps: [{ n: '1973', h: '$2.90 → $11.65', p: 'An embargo: nearly 4× by January 1974.', col: DN, at: [0, .3] },
+      steps: [{ n: '1973', h: '$2.90 → $11.65', p: 'An embargo: nearly 4× by January 1974.', col: DN, at: [0, 0.3] },
         { n: '1990', h: '$17 → ≈ $46', p: 'Iraq invades Kuwait. A US recession.', col: DN, at: [0, 3.4] },
-        { n: '2022', h: 'Brent ≈ $139', p: 'Russia invades Ukraine. Highest since 2008.', col: GOLD, at: [1, .3] },
+        { n: '2022', h: 'Brent ≈ $139', p: 'Russia invades Ukraine. Highest since 2008.', col: GOLD, at: [1, 0.3] },
         { n: '2026', h: 'Hormuz', p: 'Brent ≈ $126 in April, ≈ $74 in June, $100+ in October.', col: DN, at: [1, 3] }],
-      beats: ['In 1973, an Arab oil embargo took oil from about two ninety to eleven sixty-five a barrel, nearly four times higher. In 1990, after Iraq invaded Kuwait, oil climbed from about seventeen to near forty-six, and helped tip the US into recession.', 'In 2022, Brent peaked near one thirty-nine after Russia invaded Ukraine. And in 2026, fighting involving Iran disrupted tankers through the Strait of Hormuz: Brent touched about one twenty-six in April, fell to about seventy-four by late June, and was back above a hundred in October.'] },
+      beats: ['In 1973, an Arab oil embargo took oil from about two ninety to eleven sixty-five a barrel, nearly four times higher. In 1990, after Iraq invaded Kuwait, oil climbed from about seventeen to near forty-six, and helped tip the US into recession.', 'In 2022, Brent peaked near one thirty-nine after Russia invaded Ukraine.', 'And in 2026, fighting involving Iran disrupted tankers through the Strait of Hormuz: Brent touched about one twenty-six in April, fell to about seventy-four by late June, and was back above a hundred in October.'] },
 
     { id: 'funds', chap: 'Owning oil', type: 'versus', kick: 'Most oil funds hold futures, not barrels',
       left: { h: 'Contango', icon: 'down', col: DN, at: 0, items: ['Later months cost more', 'Each roll loses a little', 'The fund trails the price'] },

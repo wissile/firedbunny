@@ -28,11 +28,11 @@ VIDEO({
       beats: ['Early in the third-quarter 2026 season, eighty-four percent of S and P 500 companies that had reported beat their EPS estimates, above the five-year average of seventy-eight.', 'But the average beat was only two point six percent, and only sixty-seven percent beat on revenue. Companies guide cautiously, so a small beat is the baseline, not good news.'] },
 
     { id: 'economy', chap: 'Where the economy shows up', type: 'cards', head: 'WHERE THE ECONOMY <span style="color:var(--gold)">SHOWS UP</span>', perRow: 4, height: 400,
-      cards: [{ icon: 'percent', h: 'Interest rates', p: 'Borrowing costs, and bank lending income.', col: GOLD, at: [0, .3] },
+      cards: [{ icon: 'percent', h: 'Interest rates', p: 'Borrowing costs, and bank lending income.', col: GOLD, at: [0, 0.3] },
         { icon: 'cash', h: 'The dollar', p: 'A strong dollar shrinks foreign sales.', col: INFO, at: [0, 2.6] },
         { icon: 'basket', h: 'The consumer', p: 'Retailers, restaurants and card networks.', col: UP, at: [0, 4.6] },
-        { icon: 'oil', h: 'Costs', p: 'Oil, metals, wages and tariffs.', col: DN, at: [1, .3] }],
-      beats: ['Guidance carries the economy: interest rates, as borrowing costs, and lending income for banks. The dollar: a strong dollar shrinks foreign sales when they are converted back. And the consumer, which retailers, restaurants and card networks describe in real time.', 'Costs too: oil, metals, wages and tariffs squeeze or lift margins. And the banks go first, as a check-up on loan demand, defaults and consumer credit.'] },
+        { icon: 'oil', h: 'Costs', p: 'Oil, metals, wages and tariffs.', col: DN, at: [2, 0.3] }],
+      beats: ['Guidance carries the economy: interest rates, as borrowing costs, and lending income for banks.', 'The dollar: a strong dollar shrinks foreign sales when they are converted back. And the consumer, which retailers, restaurants and card networks describe in real time.', 'Costs too: oil, metals, wages and tariffs squeeze or lift margins. And the banks go first, as a check-up on loan demand, defaults and consumer credit.'] },
 
     { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · a beat that still fell · DEMO is made up · points of price move, in the lesson\'s model', max: 12, fmt: (v) => v.toFixed(1),
       items: [{ label: 'EPS beat', sub: '$1.10 vs $1.00', v: 2.5, col: UP, at: [1, .3], fmt: (v) => '+' + v.toFixed(1) }, { label: 'Guidance cut', sub: 'below expectations', v: 7, col: DN, at: [2, .3], fmt: (v) => '−' + v.toFixed(1) }, { label: 'High expectations', sub: 'after a 12% run-up', v: 3.6, col: FLAME, at: [2, 2.4], fmt: (v) => '−' + v.toFixed(1) }, { label: 'The open', sub: 'about $137.85', v: 8.1, col: '#a8505a', at: [3, .3], fmt: (v) => '−' + v.toFixed(1) + '%' }],

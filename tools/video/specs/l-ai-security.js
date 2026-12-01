@@ -10,10 +10,10 @@ VIDEO({
 
     { id: 'keys', chap: 'API keys', type: 'cards', head: 'API <span style="color:var(--gold)">KEYS</span>', perRow: 4, height: 400,
       cards: [{ icon: 'lock', h: 'Store them safely', p: 'Password manager or secret settings. Never in a chat.', col: GOLD, at: [0, 3] },
-        { icon: 'eye', h: 'Least power', p: 'Read-only for research. Trading keys only where needed.', col: INFO, at: [1, .3] },
+        { icon: 'eye', h: 'Least power', p: 'Read-only for research. Trading keys only where needed.', col: INFO, at: [1, 0.3] },
         { icon: 'clock', h: 'Rotate', p: 'Every few months, and at once after a leak.', col: UP, at: [1, 3] },
         { icon: 'shield', h: 'Official sign-in', p: 'Not tools that want your password.', col: VIOLET, at: [1, 5] }],
-      beats: ['Once AI tools can read your accounts or place orders, security becomes part of risk management. Store keys in a password manager, an environment variable or the tool\'s secret settings. Never paste them into a chat, a screenshot, or code you share.', 'Use the least power that works: read-only keys for research tools, trading keys only where needed. Rotate keys every few months, and at once if one may have leaked. And prefer official sign-in flows over community tools that ask for your username and password.'] },
+      beats: ['Once AI tools can read your accounts or place orders, security becomes part of risk management. Store keys in a password manager, an environment variable or the tool\'s secret settings. Never paste them into a chat, a screenshot, or code you share.', 'Use the least power that works: read-only keys for research tools, trading keys only where needed.', 'Rotate keys every few months, and at once if one may have leaked. And prefer official sign-in flows over community tools that ask for your username and password.'] },
 
     { id: 'accounts', chap: 'Accounts and privacy', type: 'cards', head: 'ACCOUNTS AND <span style="color:var(--gold)">PRIVACY</span>',
       cards: [{ icon: 'bank', h: 'Its own account', p: 'The budget is what you move there. Read access is sensitive too.', col: GOLD, at: [0, .3] },
@@ -22,11 +22,11 @@ VIDEO({
       beats: ['Give an agent its own account. Robinhood\'s agentic account is a separate account, so its budget is whatever you move there. The agent can still read your other Robinhood accounts, so treat that read access as sensitive too.', 'Turn on two-factor authentication for your broker, your email and your AI accounts.', 'Anything you paste may be stored by the provider. Check each tool\'s privacy settings, and leave out account numbers, Social Security numbers and full statements. A journal with tickers, times and R values is enough.'] },
 
     { id: 'law', chap: 'The legal lines', type: 'cards', head: 'THE LAW <span style="color:var(--gold)">APPLIES TO BOTS</span>', perRow: 4, height: 400,
-      cards: [{ icon: 'lock', h: 'Inside information', p: 'Illegal, whether a person or a bot orders.', col: DN, at: [0, .3] },
+      cards: [{ icon: 'lock', h: 'Inside information', p: 'Illegal, whether a person or a bot orders.', col: DN, at: [0, 0.3] },
         { icon: 'warn', h: 'Manipulation', p: 'Spoofing, fake volume, pump schemes.', col: DN, at: [0, 3] },
-        { icon: 'globe', h: 'Scraping', p: 'Site terms and limits. Official APIs first.', col: GOLD, at: [1, .3] },
+        { icon: 'globe', h: 'Scraping', p: 'Site terms and limits. Official APIs first.', col: GOLD, at: [1, 0.3] },
         { icon: 'receipt', h: 'Taxes', p: 'Frequent trades can mean many wash sales.', col: INFO, at: [1, 3.4] }],
-      beats: ['Trading on material non-public information is illegal, whether a person or a bot places the order. Spoofing, fake volume and coordinated pump schemes are illegal. Do not build bots that do them.', 'Follow each site\'s terms and rate limits, and use official APIs where they exist. And bots that trade the same ticker often can create many wash sales, so keep records. Costs add up too: subscriptions, tokens and data feeds must be beaten before a bot earns anything.'] },
+      beats: ['Trading on material non-public information is illegal, whether a person or a bot places the order. Spoofing, fake volume and coordinated pump schemes are illegal. Do not build bots that do them.', 'Follow each site\'s terms and rate limits, and use official APIs where they exist. And bots that trade the same ticker often can create many wash sales, so keep records.', 'Costs add up too: subscriptions, tokens and data feeds must be beaten before a bot earns anything.'] },
 
     { id: 'example', chap: 'Example', type: 'timeline', kick: 'Example · locking down a first agent setup',
       steps: [{ n: '01', h: 'Official server', p: 'Open the separate agentic account at sign-in.', col: INFO, at: [0, .3] },

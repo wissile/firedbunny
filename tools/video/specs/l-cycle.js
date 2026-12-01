@@ -10,18 +10,18 @@ VIDEO({
       beats: ['Economies move in cycles.', 'A few leading indicators hint at the phase, and different sectors have tended to lead in each one.'] },
 
     { id: 'phases', chap: 'Four phases', type: 'timeline', kick: 'From 1945 to 2020, expansions averaged about 64 months; contractions about 10', head: 'FOUR <span style="color:var(--gold)">PHASES</span>',
-      steps: [{ n: 'EARLY', h: 'Climbing out', p: 'Low rates, profits rebound fast.', col: UP, at: [0, .3] },
+      steps: [{ n: 'EARLY', h: 'Climbing out', p: 'Low rates, profits rebound fast.', col: UP, at: [0, 0.3] },
         { n: 'MID', h: 'Steady growth', p: 'Usually the longest phase.', col: INFO, at: [0, 2.6] },
         { n: 'LATE', h: 'Slowing', p: 'High inflation and rates. Margins squeezed.', col: GOLD, at: [0, 4.4] },
         { n: 'RECESSION', h: 'Falling', p: 'Output and jobs fall. The Fed cuts.', col: DN, at: [0, 7] }],
-      beats: ['Early cycle: the economy climbs out of a recession, rates are low, and profits rebound fast. Mid cycle: steady growth, usually the longest phase. Late cycle: growth slows, inflation and rates are high, and margins get squeezed. Recession: output and jobs fall, and the Fed cuts rates.', 'The National Bureau of Economic Research dates US recessions, usually many months after they start. From 1945 to 2020, the average expansion lasted about sixty-four months, and the average contraction about ten.'] },
+      beats: ['Early cycle: the economy climbs out of a recession, rates are low, and profits rebound fast. Mid cycle: steady growth, usually the longest phase.', 'Late cycle: growth slows, inflation and rates are high, and margins get squeezed. Recession: output and jobs fall, and the Fed cuts rates.', 'The National Bureau of Economic Research dates US recessions, usually many months after they start. From 1945 to 2020, the average expansion lasted about sixty-four months, and the average contraction about ten.'] },
 
     { id: 'leading', chap: 'Leading indicators', type: 'cards', head: 'LEADING INDICATORS · <span style="color:var(--gold)">OCTOBER 2026</span>', perRow: 4, height: 420,
-      cards: [{ icon: 'percent', h: 'Yield curve', p: '10-year 0.33 above the 2-year: positive, but flat.', col: GOLD, at: [0, .3] },
+      cards: [{ icon: 'percent', h: 'Yield curve', p: '10-year 0.33 above the 2-year: positive, but flat.', col: GOLD, at: [0, 0.3] },
         { icon: 'user', h: 'Jobless claims', p: 'About 199,000 a week. A steady rise is the warning.', col: INFO, at: [0, 3.4] },
-        { icon: 'building', h: 'ISM PMI', p: '54.5 in September. Below 50 is shrinking.', col: UP, at: [1, .3] },
+        { icon: 'building', h: 'ISM PMI', p: '54.5 in September. Below 50 is shrinking.', col: UP, at: [1, 0.3] },
         { icon: 'flag', h: 'The Sahm rule', p: '0.00. Recessions usually began by 0.5.', col: VIOLET, at: [1, 3] }],
-      beats: ['Leading indicators worth watching: the yield curve, where inversions came before most past recessions, though the long 2022 inversion has been a false alarm so far. And weekly jobless claims, where a steady rise means layoffs are spreading.', 'The ISM PMI and new orders, where below fifty means shrinking. And the Sahm rule: when the three-month average unemployment rate rises half a point above its low of the past year, past recessions had usually begun. In October 2026 it read zero. No single signal is perfect.'] },
+      beats: ['Leading indicators worth watching: the yield curve, where inversions came before most past recessions, though the long 2022 inversion has been a false alarm so far. And weekly jobless claims, where a steady rise means layoffs are spreading.', 'The ISM PMI and new orders, where below fifty means shrinking.', 'And the Sahm rule: when the three-month average unemployment rate rises half a point above its low of the past year, past recessions had usually begun. In October 2026 it read zero. No single signal is perfect.'] },
 
     { id: 'sectors', chap: 'Sector rotation', type: 'timeline', kick: 'Fidelity\'s study of US cycles since 1962 · seven full cycles · a tendency, not a rule',
       steps: [{ n: 'EARLY', h: 'Cyclicals', p: 'Discretionary, real estate, industrials, financials, tech, materials.', col: UP, at: [0, .3] },

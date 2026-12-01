@@ -20,7 +20,7 @@ VIDEO({
         { n: '670–739', h: 'Good', p: '', col: GOLD, at: [0, 4.2] },
         { n: '740–799', h: 'Very good', p: '', col: INFO, at: [0, 4.8] },
         { n: '800–850', h: 'Exceptional', p: '', col: UP, at: [0, 5.4] }],
-      beats: ['A credit score is a number from three hundred to eight fifty, that predicts how likely you are to pay a loan back. FICO groups it from poor, through fair, good and very good, to exceptional.', 'Lenders use it to set your rate. In mid-2026, new-car borrowers with the best scores paid about four and a half percent, and subprime borrowers about thirteen and a half. On a thirty thousand dollar loan, that gap is about eight thousand dollars of interest.'] },
+      beats: ['A credit score is a number from three hundred to eight fifty, that predicts how likely you are to pay a loan back. FICO groups it from poor, through fair, good and very good, to exceptional.', 'Lenders use it to set your rate. In mid-2026, new-car borrowers with the best scores paid about four and a half percent, and subprime borrowers about thirteen and a half.', 'On a thirty thousand dollar loan, that gap is about eight thousand dollars of interest.'] },
 
     { id: 'factors', chap: 'The five factors', type: 'donut', kick: 'What goes into a FICO score', center: 'FICO',
       parts: [{ label: 'Payment history', v: 35, show: '35%', col: UP, at: [0, .3], p: 'One reported late payment can hurt for years.' },

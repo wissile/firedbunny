@@ -23,10 +23,10 @@ VIDEO({
       beats: ['Many crypto traders borrow to bet, mostly through perpetual futures. When most of them lean the same way, the funding rate they pay climbs. Then a small drop forces the most borrowed traders out, and their forced selling forces out the next group.', 'On October tenth and eleventh, 2025, after a tariff announcement, about nineteen billion dollars of leveraged positions were liquidated: the largest wipeout on record.'] },
 
     { id: 'supply', chap: 'Supply and shocks', type: 'cards', head: 'SUPPLY, <span style="color:var(--gold)">RULES AND HACKS</span>',
-      cards: [{ icon: 'cal', h: 'The halving', p: 'Past peaks came 12 to 18 months after. A story, not a schedule.', col: GOLD, at: [0, .3] },
-        { icon: 'cash', h: 'Stablecoins', p: 'About $301B of dollars waiting on crypto rails.', col: UP, at: [0, 4] },
-        { icon: 'warn', h: 'Hacks and failures', p: 'Bybit: about $1.5B stolen in February 2025.', col: DN, at: [1, .3] }],
-      beats: ['Every four years or so, the new bitcoin paid to miners is cut in half. Past peaks came twelve to eighteen months after halvings, but that is a story built on a handful of examples, not a schedule. A growing stablecoin supply has tended to mean more money ready to buy.', 'Approvals have lifted prices, crackdowns have hit them. And when a big platform fails or is hacked, traders sell whatever they can, so everything drops together.'] },
+      cards: [{ icon: 'cal', h: 'The halving', p: 'Past peaks came 12 to 18 months after. A story, not a schedule.', col: GOLD, at: [0, 0.3] },
+        { icon: 'cash', h: 'Stablecoins', p: 'About $301B of dollars waiting on crypto rails.', col: UP, at: [1, 0.3] },
+        { icon: 'warn', h: 'Hacks and failures', p: 'Bybit: about $1.5B stolen in February 2025.', col: DN, at: [2, 0.3] }],
+      beats: ['Every four years or so, the new bitcoin paid to miners is cut in half.', 'Past peaks came twelve to eighteen months after halvings, but that is a story built on a handful of examples, not a schedule. A growing stablecoin supply has tended to mean more money ready to buy.', 'Approvals have lifted prices, crackdowns have hit them. And when a big platform fails or is hacked, traders sell whatever they can, so everything drops together.'] },
 
     { id: 'swings', chap: 'How big the swings are', type: 'bars', kick: 'Yearly volatility · October 2026', max: 80, fmt: (v) => Math.round(v) + '%',
       items: [{ label: 'S&P 500', sub: 'long run', v: 15, col: INFO, at: [0, .4] }, { label: 'Bitcoin', sub: 'past year', v: 43, col: GOLD, at: [0, 2] }, { label: 'Bitcoin', sub: '10-year average', v: 64, col: DN, at: [0, 4] }],

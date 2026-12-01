@@ -21,13 +21,13 @@ VIDEO({
       beats: ['Three numbers are worth watching. Net worth. Investable net worth: cash and investments only, what can actually pay for retirement. And liquid net worth: what you could reach within days, without penalties.', 'A paid-off home is valuable, but you cannot buy groceries with it without selling or borrowing. Write the numbers down on one day a month or a quarter, with a note on why they moved.'] },
 
     { id: 'order', chap: 'The order', type: 'timeline', kick: 'If it is negative, work in this order · common in your twenties', head: 'THE <span style="color:var(--gold)">ORDER</span>',
-      steps: [{ n: '01', h: 'Starter cushion', p: '$500 to $1,000.', col: INFO, at: [0, .3] },
+      steps: [{ n: '01', h: 'Starter cushion', p: '$500 to $1,000.', col: INFO, at: [0, 0.3] },
         { n: '02', h: 'The 401(k) match', p: 'The full employer match.', col: UP, at: [0, 2] },
         { n: '03', h: 'High-interest debt', p: 'Cards averaged about 21%.', col: DN, at: [0, 3.4] },
-        { n: '04', h: 'Emergency fund', p: '3 to 6 months.', col: GOLD, at: [1, .3] },
-        { n: '05', h: 'HSA, Roth IRA', p: 'Then max the 401(k).', col: VIOLET, at: [1, 1.8] },
-        { n: '06', h: 'Taxable investing', p: 'A brokerage account.', col: UP, at: [1, 3.4] }],
-      beats: ['A negative net worth is common in your twenties, mostly from student loans. The order this site uses: a starter cushion, then enough in the four oh one K to get the full employer match, then pay off high-interest debt, like credit cards at about twenty-one percent.', 'Then the full emergency fund, then an HSA and a Roth IRA, then max out the four oh one K, and then invest in a taxable brokerage account.'] },
+        { n: '04', h: 'Emergency fund', p: '3 to 6 months.', col: GOLD, at: [2, 0.3] },
+        { n: '05', h: 'HSA, Roth IRA', p: 'Then max the 401(k).', col: VIOLET, at: [2, 1.8] },
+        { n: '06', h: 'Taxable investing', p: 'A brokerage account.', col: UP, at: [2, 3.4] }],
+      beats: ['A negative net worth is common in your twenties, mostly from student loans.', 'The order this site uses: a starter cushion, then enough in the four oh one K to get the full employer match, then pay off high-interest debt, like credit cards at about twenty-one percent.', 'Then the full emergency fund, then an HSA and a Roth IRA, then max out the four oh one K, and then invest in a taxable brokerage account.'] },
 
     { id: 'example', chap: 'Example', type: 'stack', kick: 'Example · a mid-career snapshot · thousands of dollars', unit: 0.7,
       cols: [{ x: 420, w: 380, label: 'What they own · $717K', at: [0, .3], parts: [{ v: 245, col: UP, label: 'Cash + investments $245K', at: [0, .6] }, { v: 450, col: INFO, label: 'Home $450K', at: [0, 2.6] }, { v: 22, col: '#56627e', label: '', at: [0, 4] }] },

@@ -15,10 +15,10 @@ VIDEO({
       beats: ['Your address is like an account number: share it to receive coins. Your private key signs transactions, and whoever has it controls the coins. Your seed phrase, twelve or twenty-four words, can rebuild your keys on any device.', 'There is no password reset. Lose it, and the coins stay locked forever. Leak it, and they can be taken in seconds.'] },
 
     { id: 'where', chap: 'Three ways to hold it', type: 'cards', head: 'THREE WAYS <span style="color:var(--gold)">TO HOLD IT</span>',
-      cards: [{ icon: 'bank', h: 'Exchange or app', p: 'Convenient. But it can be hacked, freeze or fail.', col: DN, at: [0, .3] },
-        { icon: 'candle', h: 'Spot ETF', p: 'Shares in a brokerage or IRA. No keys to handle.', col: INFO, at: [1, .3] },
-        { icon: 'shield', h: 'Your own wallet', p: 'No company risk. You are the bank.', col: UP, at: [2, .3] }],
-      beats: ['On an exchange or broker app, the company holds the keys. It is convenient, but your coins are only as safe as the company. When FTX collapsed in 2022, its founder had taken more than eight billion dollars of customer money. SIPC and the FDIC do not protect crypto coins.', 'Spot bitcoin and ether ETFs let you buy shares like any stock, even in an IRA, and never handle keys. Fees differ a lot: from point two percent to two and a half percent a year.', 'Or you hold it yourself. Self-custody removes company risk, and adds personal risk: you are the bank, the security team and the record keeper.'] },
+      cards: [{ icon: 'bank', h: 'Exchange or app', p: 'Convenient. But it can be hacked, freeze or fail.', col: DN, at: [0, 0.3] },
+        { icon: 'candle', h: 'Spot ETF', p: 'Shares in a brokerage or IRA. No keys to handle.', col: INFO, at: [2, 0.3] },
+        { icon: 'shield', h: 'Your own wallet', p: 'No company risk. You are the bank.', col: UP, at: [3, 0.3] }],
+      beats: ['On an exchange or broker app, the company holds the keys. It is convenient, but your coins are only as safe as the company.', 'When FTX collapsed in 2022, its founder had taken more than eight billion dollars of customer money. SIPC and the FDIC do not protect crypto coins.', 'Spot bitcoin and ether ETFs let you buy shares like any stock, even in an IRA, and never handle keys. Fees differ a lot: from point two percent to two and a half percent a year.', 'Or you hold it yourself. Self-custody removes company risk, and adds personal risk: you are the bank, the security team and the record keeper.'] },
 
     { id: 'wallets', chap: 'Hot and cold', type: 'versus', kick: 'Holding it yourself',
       left: { h: 'Hot wallet', icon: 'phone', col: GOLD, at: 0, items: ['An app on a phone or browser', 'Handy for crypto apps', 'Online: phishing and malware'] },

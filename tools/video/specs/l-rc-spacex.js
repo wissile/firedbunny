@@ -48,8 +48,8 @@ VIDEO({
 
     { id: 'reaction', chap: 'The reaction', type: 'versus', kick: 'Two reports, opposite moves (as reported)',
       left: { h: 'August 4: June quarter', icon: 'down', col: DN, at: 0, items: ['A beat, but capex $18.4B vs ≈ $13B expected', 'First lockup release two days away', 'Closed −13.6% at $108.27 next day'] },
-      right: { h: 'October 20: Sep quarter', icon: 'up', col: UP, at: 1, items: ['Revenue $14.6B vs ≈ $12.7–12.9B', 'Q1 2027 guide $33–37B vs ≈ $22.2B', 'Closed +7.8% at $159.31 next day'] },
-      beats: ['On August fourth, SpaceX beat on revenue, EPS and adjusted EBITDA. But capex jumped to eighteen point four billion, against about thirteen expected, and the first lockup release was two days away. The stock closed down thirteen point six percent the next day.', 'On October twentieth, it beat again, and guided first-quarter 2027 revenue to thirty-three to thirty-seven billion, against about twenty-two expected. The stock closed up seven point eight percent. The outlook moved it both times.'] },
+      right: { h: 'October 20: Sep quarter', icon: 'up', col: UP, at: 2, items: ['Revenue $14.6B vs ≈ $12.7–12.9B', 'Q1 2027 guide $33–37B vs ≈ $22.2B', 'Closed +7.8% at $159.31 next day'] },
+      beats: ['On August fourth, SpaceX beat on revenue, EPS and adjusted EBITDA.', 'But capex jumped to eighteen point four billion, against about thirteen expected, and the first lockup release was two days away. The stock closed down thirteen point six percent the next day.', 'On October twentieth, it beat again, and guided first-quarter 2027 revenue to thirty-three to thirty-seven billion, against about twenty-two expected. The stock closed up seven point eight percent. The outlook moved it both times.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,
       cards: [{ icon: 'search', h: 'Net income, no questions', p: '$1.6B of the $4.4B came from below the line.', col: DN, at: 1 },

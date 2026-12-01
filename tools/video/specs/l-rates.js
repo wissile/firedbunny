@@ -19,8 +19,8 @@ VIDEO({
 
     { id: 'stocks', chap: 'Why rates move stocks', type: 'versus', kick: 'A stock is worth its future profits, discounted back to today',
       left: { h: 'Fast growers', icon: 'rocket', col: DN, at: 0, items: ['Profits mostly far in the future', 'Hit hardest, like long-term bonds', 'Tech fell hardest in 2022'] },
-      right: { h: 'Steady companies', icon: 'building', col: UP, at: 1, items: ['Paying profits now', 'Hit less'] },
-      beats: ['A stock is worth its future profits, discounted back to today, and a higher rate means a bigger discount. Companies whose profits are mostly far in the future, the fast growers, are hit hardest, a bit like long-term bonds. That is why tech stocks fell hardest when yields jumped in 2022.', 'Steady companies paying profits now are hit less.'] },
+      right: { h: 'Steady companies', icon: 'building', col: UP, at: 2, items: ['Paying profits now', 'Hit less'] },
+      beats: ['A stock is worth its future profits, discounted back to today, and a higher rate means a bigger discount.', 'Companies whose profits are mostly far in the future, the fast growers, are hit hardest, a bit like long-term bonds. That is why tech stocks fell hardest when yields jumped in 2022.', 'Steady companies paying profits now are hit less.'] },
 
     { id: 'bonds', chap: 'Bonds: the seesaw', type: 'formula', kick: 'When yields rise, existing bonds are worth less', label: 'Duration says by how much',
       formula: 'DURATION 6 → ≈ −6% PER +1 POINT', fsize: 96,
@@ -28,16 +28,16 @@ VIDEO({
       beats: ['When yields rise, existing bonds with lower coupons are worth less, so their prices fall. A bond fund with a duration of six loses about six percent if yields rise one point. Long bonds swing the most.', 'In 2022, a US total bond market index fund lost about thirteen percent, and an S and P 500 index fund about eighteen percent. Inflation hit both at once.'] },
 
     { id: 'more', chap: 'Deficits and real yields', type: 'cards', head: 'DEFICITS AND <span style="color:var(--gold)">REAL YIELDS</span>',
-      cards: [{ icon: 'building', h: 'Deficits', p: 'More Treasuries to absorb can mean higher long yields: the term premium.', col: GOLD, at: [0, .3] },
-        { icon: 'percent', h: 'Real yield', p: 'The yield minus expected inflation. TIPS show it directly.', col: INFO, at: [1, .3] },
-        { icon: 'gem', h: 'Who feels it', p: 'Rising real yields pressure growth stocks, and gold.', col: DN, at: [1, 4] }],
-      beats: ['When the government spends more than it collects, it borrows by selling Treasury bonds. The more bonds investors must absorb, the higher the yield they may demand, often called the term premium. That is one reason long yields can rise even when the Fed is not hiking.', 'A real yield is the yield minus expected inflation: the true reward for lending. Rising real yields tend to pressure growth stocks, and gold, which pays no interest.'] },
+      cards: [{ icon: 'building', h: 'Deficits', p: 'More Treasuries to absorb can mean higher long yields: the term premium.', col: GOLD, at: [0, 0.3] },
+        { icon: 'percent', h: 'Real yield', p: 'The yield minus expected inflation. TIPS show it directly.', col: INFO, at: [2, 0.3] },
+        { icon: 'gem', h: 'Who feels it', p: 'Rising real yields pressure growth stocks, and gold.', col: DN, at: [2, 4] }],
+      beats: ['When the government spends more than it collects, it borrows by selling Treasury bonds.', 'The more bonds investors must absorb, the higher the yield they may demand, often called the term premium. That is one reason long yields can rise even when the Fed is not hiking.', 'A real yield is the yield minus expected inflation: the true reward for lending. Rising real yields tend to pressure growth stocks, and gold, which pays no interest.'] },
 
     { id: 'shapes', chap: 'The yield curve', type: 'cards', head: 'THREE <span style="color:var(--gold)">SHAPES</span>',
-      cards: [{ icon: 'up', h: 'Normal', p: 'Long above short. In October 2026, the 10-year was 0.33 above the 2-year.', col: UP, at: [0, .3] },
+      cards: [{ icon: 'up', h: 'Normal', p: 'Long above short. In October 2026, the 10-year was 0.33 above the 2-year.', col: UP, at: [0, 0.3] },
         { icon: 'sliders', h: 'Flat', p: 'Little extra pay for lending longer. Common after hikes.', col: GOLD, at: [0, 4] },
-        { icon: 'down', h: 'Inverted', p: 'Short above long. July 2022 to August 2024: the longest on record.', col: DN, at: [1, .3] }],
-      beats: ['Normal: long yields above short ones, the usual shape in an expansion. In October 2026, the ten-year sat about a third of a point above the two-year. Flat: little extra pay for lending longer, common after the Fed has hiked.', 'Inverted: short yields above long ones. Investors expect cuts, usually because they expect growth to weaken. Inversions have come before most US recessions, but with long and uneven delays. The longest on record, from 2022 to 2024, was not followed quickly by a recession.'] },
+        { icon: 'down', h: 'Inverted', p: 'Short above long. July 2022 to August 2024: the longest on record.', col: DN, at: [1, 0.3] }],
+      beats: ['Normal: long yields above short ones, the usual shape in an expansion. In October 2026, the ten-year sat about a third of a point above the two-year. Flat: little extra pay for lending longer, common after the Fed has hiked.', 'Inverted: short yields above long ones. Investors expect cuts, usually because they expect growth to weaken.', 'Inversions have come before most US recessions, but with long and uneven delays. The longest on record, from 2022 to 2024, was not followed quickly by a recession.'] },
 
     { id: 'mortgage', chap: 'Mortgage rates', type: 'formula', kick: 'Mortgage rates track the 10-year yield, plus a spread', label: 'Mid-October 2026',
       formula: '7.40% − 5.12% ≈ 2.3 POINTS', fsize: 110,
@@ -45,9 +45,9 @@ VIDEO({
       beats: ['Mortgage rates track the ten-year yield, plus a spread for risk and costs. In mid-October 2026, the average thirty-year fixed rate was seven forty, while the ten-year yielded about five twelve: a spread of about two point three points.'] },
 
     { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · fair P/E when the 10-year rises 1 point · required return = 10-year + 4', max: 30, fmt: (v) => v.toFixed(1) + '×',
-      items: [{ label: 'Steady · 5.12%', sub: '3% growth, 70% payout', v: 11.8, col: INFO, at: [0, .4] }, { label: 'Steady · 6.12%', sub: 'about −14%', v: 10.1, col: '#56627e', at: [1, .3] }, { label: 'Fast grower · 5.12%', sub: '14% for 10 years', v: 22.5, col: GOLD, at: [0, 3.4] }, { label: 'Fast grower · 6.12%', sub: 'about −21%', v: 17.9, col: DN, at: [1, 3] }],
-      notes: [{ html: 'Bonds, same +1 point: 30-year ≈ <b style="color:var(--down)">−13.6%</b> · 2-year ≈ <b>−1.8%</b>', at: [2, .3], top: 250 }],
-      beats: ['In the lesson\'s model, the required return is the ten-year yield plus four points. At five twelve, a steady company growing three percent is worth about eleven point eight times earnings. A fast grower, at fourteen percent for ten years, about twenty-two and a half.', 'Yields rise one point. The steady company\'s fair P E falls to about ten point one, a drop of fourteen percent. The fast grower\'s falls to about seventeen point nine, a drop of about twenty-one percent, because more of its value is far in the future.', 'The same one-point rise cuts a thirty-year bond by about thirteen point six percent, and a two-year by only about one point eight. Long-dated assets feel rate moves the most.'] },
+      items: [{ label: 'Steady · 5.12%', sub: '3% growth, 70% payout', v: 11.8, col: INFO, at: [0, 0.4] }, { label: 'Steady · 6.12%', sub: 'about −14%', v: 10.1, col: '#56627e', at: [2, 0.3] }, { label: 'Fast grower · 5.12%', sub: '14% for 10 years', v: 22.5, col: GOLD, at: [0, 3.4] }, { label: 'Fast grower · 6.12%', sub: 'about −21%', v: 17.9, col: DN, at: [2, 3] }],
+      notes: [{ html: 'Bonds, same +1 point: 30-year ≈ <b style="color:var(--down)">−13.6%</b> · 2-year ≈ <b>−1.8%</b>', at: [3, 0.3], top: 250 }],
+      beats: ['In the lesson\'s model, the required return is the ten-year yield plus four points.', 'At five twelve, a steady company growing three percent is worth about eleven point eight times earnings. A fast grower, at fourteen percent for ten years, about twenty-two and a half.', 'Yields rise one point. The steady company\'s fair P E falls to about ten point one, a drop of fourteen percent. The fast grower\'s falls to about seventeen point nine, a drop of about twenty-one percent, because more of its value is far in the future.', 'The same one-point rise cuts a thirty-year bond by about thirteen point six percent, and a two-year by only about one point eight. Long-dated assets feel rate moves the most.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,
       cards: [{ icon: 'bank', h: '"The Fed sets long rates"', p: 'It only influences them.', col: DN, at: 1 },

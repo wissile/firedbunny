@@ -11,8 +11,8 @@ VIDEO({
 
     { id: 'needs', chap: 'What your plan needs', type: 'versus', kick: 'A Roth IRA allows $7,500 in 2026, and high earners can\'t contribute directly',
       left: { h: 'Your plan needs', icon: 'check', col: UP, at: 0, items: ['After-tax contributions (a third type)', 'In-plan Roth conversion', 'Or in-service withdrawals'] },
-      right: { h: 'Where to look', icon: 'search', col: INFO, at: 1, items: ['"After-tax" in the plan documents', '"In-plan conversion"', 'Or ask HR'] },
-      beats: ['A Roth IRA allows only seventy-five hundred dollars a year in 2026, and high earners cannot contribute directly. The mega backdoor uses your four oh one K instead. Your plan needs after-tax contributions, a third type separate from pre-tax and Roth, and a way to move that money to Roth.', 'Search your plan documents for after-tax and in-plan conversion, or ask HR. Many large employers offer it. Many smaller plans do not.'] },
+      right: { h: 'Where to look', icon: 'search', col: INFO, at: 2, items: ['"After-tax" in the plan documents', '"In-plan conversion"', 'Or ask HR'] },
+      beats: ['A Roth IRA allows only seventy-five hundred dollars a year in 2026, and high earners cannot contribute directly. The mega backdoor uses your four oh one K instead.', 'Your plan needs after-tax contributions, a third type separate from pre-tax and Roth, and a way to move that money to Roth.', 'Search your plan documents for after-tax and in-plan conversion, or ask HR. Many large employers offer it. Many smaller plans do not.'] },
 
     { id: 'steps', chap: 'Step by step', type: 'timeline', kick: 'Step by step', head: 'FILL THE <span style="color:var(--gold)">ROOM</span>',
       steps: [{ n: '01', h: 'Max the normal', p: '$24,500, plus the full match.', col: GOLD, at: [0, .3] },

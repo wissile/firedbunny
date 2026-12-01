@@ -10,11 +10,11 @@ VIDEO({
       beats: ['Keep enough with one bank group, and fees disappear while perks appear.', 'Investments count too, so the money does not have to sit idle.'] },
 
     { id: 'tiers', chap: 'The tiers', type: 'timeline', kick: 'Chase, as one example · most big banks run a similar ladder · 2026', head: 'THE <span style="color:var(--gold)">LADDER</span>',
-      steps: [{ n: 'TOTAL', h: '$15 a month', p: 'Waived with $500 of direct deposits.', col: '#56627e', at: [0, .3] },
+      steps: [{ n: 'TOTAL', h: '$15 a month', p: 'Waived with $500 of direct deposits.', col: '#56627e', at: [0, 0.3] },
         { n: 'PREMIER PLUS', h: '$15,000', p: 'No Chase ATM fee worldwide. No FX fee on debit.', col: INFO, at: [0, 3.4] },
-        { n: 'PRIVATE CLIENT', h: '$150,000', p: 'ATM refunds, free wires, a banker.', col: GOLD, at: [1, .3] },
+        { n: 'PRIVATE CLIENT', h: '$150,000', p: 'ATM refunds, free wires, a banker.', col: GOLD, at: [1, 0.3] },
         { n: 'JPM PRIVATE CLIENT', h: '$1,000,000+', p: 'A senior team and concierge.', col: VIOLET, at: [1, 3.4] }],
-      beats: ['Chase is a clear example. Total Checking costs fifteen dollars a month, waived with five hundred dollars of direct deposits. Premier Plus is waived at a fifteen thousand dollar average balance, with no Chase fee at any ATM worldwide.', 'Private Client is waived at a hundred fifty thousand dollars, with ATM fee refunds, free wires and a dedicated banker. And J P Morgan Private Client is for people bringing a million or more. The old seventy-five thousand dollar Sapphire tier is closed to new accounts.'] },
+      beats: ['Chase is a clear example. Total Checking costs fifteen dollars a month, waived with five hundred dollars of direct deposits. Premier Plus is waived at a fifteen thousand dollar average balance, with no Chase fee at any ATM worldwide.', 'Private Client is waived at a hundred fifty thousand dollars, with ATM fee refunds, free wires and a dedicated banker.', 'And J P Morgan Private Client is for people bringing a million or more. The old seventy-five thousand dollar Sapphire tier is closed to new accounts.'] },
 
     { id: 'counts', chap: 'What counts', type: 'cards', head: 'WHAT <span style="color:var(--gold)">COUNTS</span>',
       cards: [{ icon: 'bank', h: 'Linked deposits', p: 'Checking, savings, CDs, money market accounts.', col: INFO, at: [0, .3] },

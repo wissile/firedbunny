@@ -21,10 +21,10 @@ VIDEO({
       beats: ['The premarket runs from four to nine thirty in the morning, Eastern time. Use it to find what is moving and why, and to mark the key levels: yesterday\'s high and low, and the premarket high and low.', 'The first minutes after nine thirty are the most volatile of the day. Many traders wait five to fifteen minutes for the dust to settle, then trade only the setup they planned.', 'Volume dries up around midday, so moves get choppy. Many traders stop after the morning, set a daily loss limit, and journal every trade after the close.'] },
 
     { id: 'plan', chap: 'Example', type: 'cards', head: '8:45 ET · <span style="color:var(--gold)">WRITE THE PLAN</span>', kick: 'Example · a $16,000 account and a made-up stock',
-      cards: [{ icon: 'globe', h: 'Why DEMO', p: 'Earnings news, 3× its usual premarket volume.', col: INFO, at: [0, .3] },
+      cards: [{ icon: 'globe', h: 'Why DEMO', p: 'Earnings news, 3× its usual premarket volume.', col: INFO, at: [0, 0.3] },
         { icon: 'layers', h: 'The levels', p: 'PMH $51.20 · PML $49.80 · PDH $52.40', col: GOLD, at: [0, 3.4] },
-        { icon: 'target', h: 'The plan', p: 'Long only above PMH on a retest that holds. Stop under $51.00. Target PDH.', col: UP, at: [1, .3] }],
-      beats: ['Here is an example, with a sixteen thousand dollar account. At eight forty-five, DEMO has earnings news, and three times its usual premarket volume. The premarket high is fifty-one twenty, the premarket low forty-nine eighty, and yesterday\'s high fifty-two forty.', 'At nine, you write the plan: long only above the premarket high, on a retest that holds, with a stop under fifty-one, and a target at yesterday\'s high.'] },
+        { icon: 'target', h: 'The plan', p: 'Long only above PMH on a retest that holds. Stop under $51.00. Target PDH.', col: UP, at: [2, 0.3] }],
+      beats: ['Here is an example, with a sixteen thousand dollar account. At eight forty-five, DEMO has earnings news, and three times its usual premarket volume.', 'The premarket high is fifty-one twenty, the premarket low forty-nine eighty, and yesterday\'s high fifty-two forty.', 'At nine, you write the plan: long only above the premarket high, on a retest that holds, with a stop under fifty-one, and a target at yesterday\'s high.'] },
 
     { id: 'session', chap: 'Example', type: 'chart', kick: 'Example · following the plan on the 2-minute chart', note: 'DEMO is a made-up stock. Hypothetical example, not a recommendation.', volume: { at: 0 },
       candles: GP, yr: [50.2, 52.7], ystep: .5, yfmt: (v) => '$' + v.toFixed(2), cw: 30, right: 1300, tradeW: 130,

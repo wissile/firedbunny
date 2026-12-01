@@ -23,10 +23,10 @@ VIDEO({
       beats: ['Your marginal rate is the rate on your next dollar: the bucket you are filling now. Use it for decisions at the edge, like a raise or a four oh one K contribution.', 'Your effective rate is total tax divided by income: what you pay on average. A single person earning eighty-five thousand is in the twenty-two percent bracket, but pays about ten percent overall.'] },
 
     { id: 'raise', chap: 'Raises and cliffs', type: 'cards', head: 'BRACKETS NEVER MAKE <span style="color:var(--gold)">A RAISE COST YOU</span>',
-      cards: [{ icon: 'up', h: 'Only new dollars', p: 'A higher bracket taxes only the dollars inside it.', col: UP, at: [0, .3] },
+      cards: [{ icon: 'up', h: 'Only new dollars', p: 'A higher bracket taxes only the dollars inside it.', col: UP, at: [0, 0.3] },
         { icon: 'warn', h: 'Cliffs can', p: 'The ACA credit ends at 400% of the poverty level in 2026.', col: DN, at: [0, 3.4] },
-        { icon: 'cash', h: 'Pre-tax saving', p: 'Comes off your top bucket: $1,000 saves $220 at 22%.', col: GOLD, at: [1, .3] }],
-      beats: ['Moving into a higher bracket only taxes the new dollars at the higher rate. So turning down a raise to stay in a lower bracket is a mistake. The real traps are phase-outs and benefit cliffs, like the ACA health credit, where one dollar over a line can cost thousands.', 'And money you put into a traditional four oh one K or HSA comes off your highest bucket. In the twenty-two percent bracket, every thousand dollars saved pre-tax cuts this year\'s tax by two hundred twenty.'] },
+        { icon: 'cash', h: 'Pre-tax saving', p: 'Comes off your top bucket: $1,000 saves $220 at 22%.', col: GOLD, at: [2, 0.3] }],
+      beats: ['Moving into a higher bracket only taxes the new dollars at the higher rate. So turning down a raise to stay in a lower bracket is a mistake.', 'The real traps are phase-outs and benefit cliffs, like the ACA health credit, where one dollar over a line can cost thousands.', 'And money you put into a traditional four oh one K or HSA comes off your highest bucket. In the twenty-two percent bracket, every thousand dollars saved pre-tax cuts this year\'s tax by two hundred twenty.'] },
 
     { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · single, $85,000 salary, $5,000 to the 401(k) · taxable income $63,900 · 2026 federal', max: 6000, fmt: (v) => '$' + Math.round(v).toLocaleString('en-US'),
       items: [{ label: '10% bucket', sub: 'on $12,400', v: 1240, col: INFO, at: [1, .3] }, { label: '12% bucket', sub: 'on $38,000', v: 4560, col: INFO, at: [1, 2.6] }, { label: '22% bucket', sub: 'on $13,500', v: 2970, col: GOLD, at: [2, .3] }],

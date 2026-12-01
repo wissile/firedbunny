@@ -30,13 +30,13 @@ VIDEO({
       beats: ['Over-trading: cheap signals turn into dozens of small losses and fees. And different answers: an AI model can respond differently to the same request, so keep entries and exits as fixed rules, and use the AI for research and checks.', 'APIs throttle heavy use, and data feeds and AI usage cost money that comes out of your edge. And buying back the same ticker within thirty days of a loss creates wash sales. Bots do this constantly.'] },
 
     { id: 'guard', chap: 'Guardrails', type: 'timeline', kick: 'Guardrails that keep a failure small',
-      steps: [{ n: '01', h: 'Small account', p: 'A separate, hard budget.', col: GOLD, at: [0, .3] },
+      steps: [{ n: '01', h: 'Small account', p: 'A separate, hard budget.', col: GOLD, at: [0, 0.3] },
         { n: '02', h: 'Max orders', p: 'And max open positions.', col: GOLD, at: [0, 2.6] },
         { n: '03', h: 'Max daily loss', p: 'Then it stops until tomorrow.', col: DN, at: [0, 4.4] },
-        { n: '04', h: 'Tickers, hours', p: 'Only the ones you allow.', col: INFO, at: [1, .3] },
+        { n: '04', h: 'Tickers, hours', p: 'Only the ones you allow.', col: INFO, at: [1, 0.3] },
         { n: '05', h: 'Stops at the broker', p: 'They work if the bot is offline.', col: UP, at: [1, 2.4] },
         { n: '06', h: 'Kill switch', p: 'On your phone. Plus a heartbeat.', col: VIOLET, at: [1, 5] }],
-      beats: ['Guardrails keep a failure small. A separate, small account as the hard budget. Max orders per day, and max open positions. A max daily loss, after which the bot stops until tomorrow.', 'Allowed tickers and allowed hours. Stop orders resting at the broker, so protection works even if your bot is offline. And a heartbeat check, a kill switch you can reach from your phone, and logs you actually read. Run every bot on paper first, then at tiny size.'] },
+      beats: ['Guardrails keep a failure small. A separate, small account as the hard budget. Max orders per day, and max open positions. A max daily loss, after which the bot stops until tomorrow.', 'Allowed tickers and allowed hours. Stop orders resting at the broker, so protection works even if your bot is offline.', 'And a heartbeat check, a kill switch you can reach from your phone, and logs you actually read. Run every bot on paper first, then at tiny size.'] },
 
     { id: 'bug', chap: 'Example', type: 'bars', kick: 'Example · $10,000 account · 0.5% risk an order · 6 orders a day · 2% daily loss stop', max: 600, fmt: (v) => '$' + Math.round(v),
       items: [{ label: 'Risk per signal', sub: 'normally: 0.5%', v: 50, col: INFO, at: [0, .4] }, { label: 'With the bug', sub: 'every order sent twice', v: 100, col: FLAME, at: [1, .3] }, { label: 'Lost, then halted', sub: '2 doubled losses = 2%', v: 200, col: DN, at: [2, .3], fmt: (v) => '−$' + Math.round(v) }, { label: 'Without guardrails', sub: '4 doubled losses', v: 400, col: '#a8505a', at: [3, .3], fmt: (v) => '−$' + Math.round(v) }],

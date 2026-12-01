@@ -45,10 +45,10 @@ VIDEO({
       } },
 
     { id: 'expiry', chap: 'At expiration', type: 'cards', head: 'AT <span style="color:var(--gold)">EXPIRATION</span>',
-      cards: [{ icon: 'check', h: 'Automatic at 1 cent', p: 'OCC exercises options $0.01 or more in the money, unless told otherwise.', col: GOLD, at: [0, .3] },
+      cards: [{ icon: 'check', h: 'Automatic at 1 cent', p: 'OCC exercises options $0.01 or more in the money, unless told otherwise.', col: GOLD, at: [0, 0.3] },
         { icon: 'clock', h: 'After-hours surprises', p: 'An option that looked out of the money at the close can still be assigned.', col: DN, at: [0, 4.6] },
-        { icon: 'shield', h: 'Only a buy-back is sure', p: 'Close the option to remove the risk. Or have the cash or shares ready.', col: UP, at: [1, .3] }],
-      beats: ['At expiration, the OCC exercises options that close a cent or more in the money automatically, unless the owner says otherwise. And owners can still decide after moves in after-hours trading, so a short option that looks out of the money at the close can still be assigned.', 'The only sure way to avoid assignment is to buy the option back. If assignment is fine with you, as in the wheel, make sure the cash or shares are there.'] },
+        { icon: 'shield', h: 'Only a buy-back is sure', p: 'Close the option to remove the risk. Or have the cash or shares ready.', col: UP, at: [2, 0.3] }],
+      beats: ['At expiration, the OCC exercises options that close a cent or more in the money automatically, unless the owner says otherwise.', 'And owners can still decide after moves in after-hours trading, so a short option that looks out of the money at the close can still be assigned.', 'The only sure way to avoid assignment is to buy the option back. If assignment is fine with you, as in the wheel, make sure the cash or shares are there.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,
       cards: [{ icon: 'cal', h: '"Only at expiration"', p: 'You can be assigned any trading day.', col: DN, at: 1 },

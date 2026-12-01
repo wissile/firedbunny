@@ -34,8 +34,8 @@ VIDEO({
 
     { id: 'spacex', chap: 'Red to black', type: 'versus', kick: 'SpaceX · its first two quarters as a public company',
       left: { h: 'Q2 2026: a loss', icon: 'down', col: DN, at: 0, items: ['Revenue $7.8B, gross margin 55.3%', 'Operating loss −$143M', 'Net loss −$541M, or −$0.09 a share'] },
-      right: { h: 'Q3 2026: a profit', icon: 'up', col: UP, at: 1, items: ['Revenue $14.6B, up 161% from a year earlier', 'Operating income +$2.8B', 'Net income +$4.4B, or $0.35 a share'] },
-      beats: ['SpaceX\'s second quarter of 2026, its first report as a public company, showed a loss. Research and other operating costs were bigger than gross profit, so there was an operating loss of a hundred forty-three million, and a net loss of five hundred forty-one million.', 'One quarter later, the lines turned black: revenue of fourteen point six billion, operating income of two point eight billion, and net income of four point four billion.', 'About one point six billion of that profit came from below the operating line, so investors also look at the operating income.'] },
+      right: { h: 'Q3 2026: a profit', icon: 'up', col: UP, at: 2, items: ['Revenue $14.6B, up 161% from a year earlier', 'Operating income +$2.8B', 'Net income +$4.4B, or $0.35 a share'] },
+      beats: ['SpaceX\'s second quarter of 2026, its first report as a public company, showed a loss.', 'Research and other operating costs were bigger than gross profit, so there was an operating loss of a hundred forty-three million, and a net loss of five hundred forty-one million.', 'One quarter later, the lines turned black: revenue of fourteen point six billion, operating income of two point eight billion, and net income of four point four billion.', 'About one point six billion of that profit came from below the operating line, so investors also look at the operating income.'] },
 
     { id: 'expect', chap: 'Expectations', type: 'cards', head: 'BEAT, MISS <span style="color:var(--gold)">AND GUIDANCE</span>',
       cards: [{ icon: 'scale', h: 'Consensus', p: 'The average analyst forecast. Above it is a beat, below it a miss.', col: INFO, at: [0, .3] },

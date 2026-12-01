@@ -39,10 +39,10 @@ VIDEO({
       beats: ['The most you plan to lose is one percent of ten thousand: a hundred dollars. Your stop is five percent below entry, so the position is a hundred divided by five percent: two thousand dollars, which is point oh two five bitcoin. No leverage needed.', 'Compare a ten-times trade: a thousand of margin controls ten thousand of bitcoin. If the five percent stop fills, you lose five hundred, five times your plan.'] },
 
     { id: 'risk', chap: 'Example', type: 'cards', head: 'THE 10× TRADE, <span style="color:var(--down)">UP CLOSE</span>',
-      cards: [{ icon: 'target', h: 'Liquidation ≈ $72,400', p: 'About 9.5% below entry, before fees.', col: DN, at: [0, .3] },
+      cards: [{ icon: 'target', h: 'Liquidation ≈ $72,400', p: 'About 9.5% below entry, before fees.', col: DN, at: [0, 0.3] },
         { icon: 'clock', h: 'About 4 normal days', p: 'A normal day is ±2.3%. About a 1-in-10 chance in a week.', col: GOLD, at: [0, 3.6] },
-        { icon: 'receipt', h: 'Funding ≈ $21', p: 'For one week, plus trading fees.', col: VIOLET, at: [2, .3] }],
-      beats: ['Its liquidation price sits about nine and a half percent below entry, near seventy-two thousand four hundred. With yearly volatility around forty-three percent, a normal day is about plus or minus two point three percent, so the cushion is only about four normal days.', 'A simple model gives roughly a one-in-ten chance of touching it within a week.', 'Hold it a week, and you pay about twenty-one dollars in funding, plus trading fees on the way in and out.'] },
+        { icon: 'receipt', h: 'Funding ≈ $21', p: 'For one week, plus trading fees.', col: VIOLET, at: [3, 0.3] }],
+      beats: ['Its liquidation price sits about nine and a half percent below entry, near seventy-two thousand four hundred.', 'With yearly volatility around forty-three percent, a normal day is about plus or minus two point three percent, so the cushion is only about four normal days.', 'A simple model gives roughly a one-in-ten chance of touching it within a week.', 'Hold it a week, and you pay about twenty-one dollars in funding, plus trading fees on the way in and out.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,
       cards: [{ icon: 'bolt', h: 'Leverage because it\'s there', p: 'Find the liquidation price first.', col: DN, at: 1 },

@@ -12,8 +12,8 @@ VIDEO({
     { id: 'formulas', chap: 'Match formulas', type: 'cards', head: 'COMMON <span style="color:var(--gold)">MATCH FORMULAS</span>',
       cards: [{ icon: 'percent', h: '100% up to 4%', p: 'Put in 4%, the company adds 4%.', col: UP, at: [0, 3] },
         { icon: 'scale', h: '50% of 6%', p: 'Put in 6%, it adds 3%. At 3%, only 1.5%.', col: GOLD, at: [0, 5] },
-        { icon: 'shield', h: 'Safe harbor', p: '100% of 3% + 50% of the next 2%: put in 5%, get 4%.', col: INFO, at: [1, .3] }],
-      beats: ['Most companies with a four oh one K add money when you contribute: the employer match. The only way to collect it is to contribute yourself. A hundred percent up to four percent: put in four, and the company adds four. Fifty percent of six: put in six, and it adds three.', 'A common safe harbor formula: put in five percent, and the company adds four. Find the contribution rate that captures all of it. That rate is your floor.'] },
+        { icon: 'shield', h: 'Safe harbor', p: '100% of 3% + 50% of the next 2%: put in 5%, get 4%.', col: INFO, at: [2, 0.3] }],
+      beats: ['Most companies with a four oh one K add money when you contribute: the employer match. The only way to collect it is to contribute yourself.', 'A hundred percent up to four percent: put in four, and the company adds four. Fifty percent of six: put in six, and it adds three.', 'A common safe harbor formula: put in five percent, and the company adds four. Find the contribution rate that captures all of it. That rate is your floor.'] },
 
     { id: 'ontop', chap: 'On top of your limit', type: 'formula', kick: 'The match does not count against your own limit', label: '2026',
       formula: 'YOU: $24,500 · ALL SOURCES: $72,000', fsize: 100,

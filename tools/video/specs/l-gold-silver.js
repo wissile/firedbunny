@@ -18,9 +18,9 @@ VIDEO({
       beats: ['Gold pays no interest or dividend. People hold it because it is scarce, lasts forever, and has been treated as money for thousands of years. When bonds pay less after inflation, the cost of holding a metal that pays nothing falls, and gold tends to rise.', 'A weaker dollar usually lifts it. Fear sends buyers to safe havens. And central banks bought more than a thousand tonnes a year from 2022 to 2024.'] },
 
     { id: 'prices', chap: 'Where prices are', type: 'bars', kick: 'Dollars an ounce · record vs October 21, 2026', max: 7000, fmt: (v) => '$' + Math.round(v).toLocaleString('en-US'),
-      items: [{ label: 'Gold record', sub: 'January 2026', v: 5600, col: '#56627e', at: [0, .4] }, { label: 'Gold now', sub: 'about a quarter lower', v: 4141, col: GOLD, at: [0, 3] }],
-      notes: [{ html: 'Silver: record ≈ $121.60 (Jan 29, 2026) · ≈ $58 in October · −14% in a month', at: [1, .3], top: 250 }],
-      beats: ['Gold first topped four thousand dollars an ounce in October 2025, and set a record of roughly fifty-six hundred in January 2026. By late October it was about forty-one hundred, around a quarter below the high, as rising yields and bets on rate hikes pulled it down.', 'Silver set a record of about one twenty-one sixty, and was about fifty-eight dollars in October. Much of it goes into electronics and solar panels, so it swings harder than gold in both directions: it fell about fourteen percent in a single month.'] },
+      items: [{ label: 'Gold record', sub: 'January 2026', v: 5600, col: '#56627e', at: [0, 0.4] }, { label: 'Gold now', sub: 'about a quarter lower', v: 4141, col: GOLD, at: [0, 3] }],
+      notes: [{ html: 'Silver: record ≈ $121.60 (Jan 29, 2026) · ≈ $58 in October · −14% in a month', at: [2, 0.3], top: 250 }],
+      beats: ['Gold first topped four thousand dollars an ounce in October 2025, and set a record of roughly fifty-six hundred in January 2026.', 'By late October it was about forty-one hundred, around a quarter below the high, as rising yields and bets on rate hikes pulled it down.', 'Silver set a record of about one twenty-one sixty, and was about fifty-eight dollars in October. Much of it goes into electronics and solar panels, so it swings harder than gold in both directions: it fell about fourteen percent in a single month.'] },
 
     { id: 'ratio', chap: 'The gold-silver ratio', type: 'formula', kick: 'How many ounces of silver one ounce of gold buys', label: 'October 2026',
       formula: '$4,141 ÷ $58 ≈ 71', fsize: 140,
@@ -36,8 +36,8 @@ VIDEO({
 
     { id: 'tax', chap: 'The tax quirk', type: 'versus', kick: 'Physical gold and silver, and bullion ETFs, are collectibles to the IRS',
       left: { h: 'Bullion ETF, over a year', icon: 'coin', col: DN, at: 0, items: ['Your ordinary rate, capped at 28%', 'Not the 0/15/20% stock rates'] },
-      right: { h: 'Stock fund, over a year', icon: 'candle', col: UP, at: 0, items: ['0%, 15% or 20%', 'Mining-stock funds count as stocks', 'Inside an IRA, no collectibles rate'] },
-      beats: ['The IRS treats physical gold and silver as collectibles. Sell coins, bars or a physically backed ETF after more than a year, and the gain is taxed at your ordinary rate, capped at twenty-eight percent, instead of the zero, fifteen or twenty percent rates for stocks.', 'Mining-stock funds are taxed like stocks, and an IRA sidesteps the collectibles rate.'] },
+      right: { h: 'Stock fund, over a year', icon: 'candle', col: UP, at: 1, items: ['0%, 15% or 20%', 'Mining-stock funds count as stocks', 'Inside an IRA, no collectibles rate'] },
+      beats: ['The IRS treats physical gold and silver as collectibles. Sell coins, bars or a physically backed ETF after more than a year, and the gain is taxed at your ordinary rate, capped at twenty-eight percent.', 'That is instead of the zero, fifteen or twenty percent rates for stocks. Mining-stock funds are taxed like stocks, and an IRA sidesteps the collectibles rate.'] },
 
     { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · $10,000 in a gold ETF (IAU) or an index fund · both +60% over 5 years · 24% bracket', max: 20000, fmt: (v) => '$' + Math.round(v).toLocaleString('en-US'),
       items: [{ label: 'Gold ETF, after fees', sub: '0.25% a year', v: 15801, col: '#a08a3a', at: [0, .4] }, { label: 'Gold ETF, after tax', sub: '24% collectibles: −$1,392', v: 14409, col: GOLD, at: [1, .3] }, { label: 'Stock fund, after fees', sub: '0.03% a year', v: 15976, col: '#3a6a58', at: [0, 2.6] }, { label: 'Stock fund, after tax', sub: '15%: −$896', v: 15080, col: UP, at: [1, 3] }],

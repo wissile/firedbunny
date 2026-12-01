@@ -10,10 +10,10 @@ VIDEO({
       beats: ['Twelve people vote eight times a year on one short-term rate.', 'And that rate ripples into every loan and stock price.'] },
 
     { id: 'parts', chap: 'What the Fed is', type: 'cards', head: 'THE US CENTRAL BANK · <span style="color:var(--gold)">THREE PARTS</span>',
-      cards: [{ icon: 'building', h: 'Board of Governors', p: 'Seven governors, nominated and confirmed, for 14-year terms.', col: INFO, at: [0, .3] },
+      cards: [{ icon: 'building', h: 'Board of Governors', p: 'Seven governors, nominated and confirmed, for 14-year terms.', col: INFO, at: [0, 0.3] },
         { icon: 'globe', h: '12 Reserve Banks', p: 'From Boston to San Francisco, each with a president.', col: VIOLET, at: [0, 4] },
-        { icon: 'scale', h: 'The FOMC', p: '12 voters: 7 governors, New York, and 4 rotating presidents.', col: GOLD, at: [1, .3] }],
-      beats: ['The Federal Reserve is the US central bank, in three parts. The Board of Governors in Washington: seven governors nominated by the President and confirmed by the Senate, for staggered fourteen-year terms. And twelve regional Reserve Banks, each with its own president.', 'The Federal Open Market Committee, the FOMC, sets interest rates. It has twelve voters: the seven governors, the president of the New York Fed, and four of the other eleven regional presidents, who rotate each year. Kevin Warsh has chaired the Fed since May 2026.'] },
+        { icon: 'scale', h: 'The FOMC', p: '12 voters: 7 governors, New York, and 4 rotating presidents.', col: GOLD, at: [2, 0.3] }],
+      beats: ['The Federal Reserve is the US central bank, in three parts. The Board of Governors in Washington: seven governors nominated by the President and confirmed by the Senate, for staggered fourteen-year terms.', 'And twelve regional Reserve Banks, each with its own president.', 'The Federal Open Market Committee, the FOMC, sets interest rates.', 'It has twelve voters: the seven governors, the president of the New York Fed, and four of the other eleven regional presidents, who rotate each year. Kevin Warsh has chaired the Fed since May 2026.'] },
 
     { id: 'mandate', chap: 'The dual mandate', type: 'formula', kick: 'The goals Congress gave the Fed', label: 'The dual mandate',
       formula: 'MAX EMPLOYMENT + STABLE PRICES', fsize: 100,
@@ -42,11 +42,11 @@ VIDEO({
       beats: ['Credit cards and HELOCs are tied to the prime rate, which banks set at the top of the Fed\'s range plus three points, so they move within a billing cycle or two. Savings and money market funds drift the same way, often more slowly.', 'Mortgages follow the ten-year Treasury yield, which the market sets. Mortgage rates can even rise after a Fed cut. And stocks react to the expected path of rates, more than to any single move.'] },
 
     { id: 'now', chap: 'Where things stand', type: 'timeline', kick: 'As the lesson stood in October 2026',
-      steps: [{ n: 'LATE 2025', h: '3 cuts', p: 'To 3.50–3.75%.', col: UP, at: [0, .3] },
+      steps: [{ n: 'LATE 2025', h: '3 cuts', p: 'To 3.50–3.75%.', col: UP, at: [0, 0.3] },
         { n: 'MID-2026', h: 'On hold', p: 'In July, three members wanted a hike.', col: MUT, at: [0, 3.4] },
-        { n: 'SEP 16, 2026', h: 'A hike, 12–0', p: 'To 3.75–4.00%. Inflation "remains elevated".', col: DN, at: [1, .3] },
-        { n: 'DOT PLOT', h: '4.1% at end-2026', p: 'The median implies one more hike.', col: GOLD, at: [2, .3] }],
-      beats: ['Three quarter-point cuts at the end of 2025 took the range to three fifty to three seventy-five. The Fed held through mid-2026.', 'Then on September sixteenth, 2026, the FOMC raised the range by a quarter point, to three seventy-five to four percent, by a twelve to zero vote, saying inflation remains elevated. CPI inflation was three point seven percent over the year to September, and unemployment four point two percent.', 'The September dot plot\'s median shows four point one percent at the end of 2026, which implies one more quarter-point hike this year.'] },
+        { n: 'SEP 16, 2026', h: 'A hike, 12–0', p: 'To 3.75–4.00%. Inflation "remains elevated".', col: DN, at: [1, 0.3] },
+        { n: 'DOT PLOT', h: '4.1% at end-2026', p: 'The median implies one more hike.', col: GOLD, at: [3, 0.3] }],
+      beats: ['Three quarter-point cuts at the end of 2025 took the range to three fifty to three seventy-five. The Fed held through mid-2026.', 'Then on September sixteenth, 2026, the FOMC raised the range by a quarter point, to three seventy-five to four percent, by a twelve to zero vote, saying inflation remains elevated.', 'CPI inflation was three point seven percent over the year to September, and unemployment four point two percent.', 'The September dot plot\'s median shows four point one percent at the end of 2026, which implies one more quarter-point hike this year.'] },
 
     { id: 'history', chap: 'Four moments', type: 'timeline', kick: 'Four moments that shaped today\'s Fed',
       steps: [{ n: '1979–82', h: 'Volcker', p: 'CPI near 15%. Rates toward 20%. Inflation broke.', col: DN, at: [0, .3] },

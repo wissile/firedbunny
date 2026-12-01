@@ -11,10 +11,10 @@ VIDEO({
 
     { id: 'date', chap: 'Match money to the date', type: 'timeline', kick: 'After the order: cushion, match, debt, emergency fund, HSA and Roth, max the 401(k), then taxable', head: 'MATCH THE MONEY <span style="color:var(--gold)">TO THE DATE</span>',
       steps: [{ n: 'UNDER 2 YEARS', h: 'Cash', p: 'High-yield savings ≈ 4.0–4.3%, T-bills 4.26%.', col: INFO, at: [0, 4] },
-        { n: '2–5 YEARS', h: 'Mostly bonds', p: 'CDs or a Treasury ladder, little stock.', col: GOLD, at: [1, .3] },
-        { n: '5–10 YEARS', h: 'A balanced mix', p: '', col: VIOLET, at: [1, 2.4] },
-        { n: '10+ YEARS', h: 'Stock index funds', p: 'Low-cost, like a total world fund.', col: UP, at: [1, 4] }],
-      beats: ['First, the order: a starter cushion, the full match, high-interest debt, a full emergency fund, an HSA and Roth IRA, max the four oh one K, then a taxable account. Then match the money to the date. Money you need within two years stays in cash or Treasury bills.', 'Two to five years: mostly bonds, CDs, or a Treasury ladder. Five to ten years: a balanced mix. And ten years or more: mostly low-cost stock index funds.'] },
+        { n: '2–5 YEARS', h: 'Mostly bonds', p: 'CDs or a Treasury ladder, little stock.', col: GOLD, at: [2, 0.3] },
+        { n: '5–10 YEARS', h: 'A balanced mix', p: '', col: VIOLET, at: [2, 2.4] },
+        { n: '10+ YEARS', h: 'Stock index funds', p: 'Low-cost, like a total world fund.', col: UP, at: [2, 4] }],
+      beats: ['First, the order: a starter cushion, the full match, high-interest debt, a full emergency fund, an HSA and Roth IRA, max the four oh one K, then a taxable account.', 'Then match the money to the date. Money you need within two years stays in cash or Treasury bills.', 'Two to five years: mostly bonds, CDs, or a Treasury ladder. Five to ten years: a balanced mix. And ten years or more: mostly low-cost stock index funds.'] },
 
     { id: 'taxable', chap: 'A taxable account', type: 'cards', head: 'A TAXABLE <span style="color:var(--gold)">BROKERAGE ACCOUNT</span>',
       cards: [{ icon: 'bank', h: 'Any large broker', p: 'Vanguard, Fidelity, Schwab, or J.P. Morgan at Chase.', col: INFO, at: [0, .3] },

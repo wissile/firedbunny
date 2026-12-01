@@ -31,10 +31,10 @@ VIDEO({
       beats: ['The thirteen EMA tracks fast momentum, and makes a handy trailing stop.', 'The forty-eight EMA shows the medium trend. It behaves almost exactly like the popular fifty.', 'And the two hundred is the big trend that nearly everyone watches. There is nothing magic about these numbers. What matters is using the same three every day.'] },
 
     { id: 'stack', chap: 'Reading the stack', type: 'cards', head: 'READ THE <span style="color:var(--gold)">STACK</span>',
-      cards: [{ icon: 'up', h: 'Stacked up', p: '13 above 48 above 200. Clean uptrend: look for longs on pullbacks to the 13 or 48.', col: UP, at: [0, .2] },
-        { icon: 'down', h: 'Stacked down', p: '13 below 48 below 200. Clean downtrend: look for shorts on rallies to the 13 or 48.', col: DN, at: [1, .2] },
-        { icon: 'sliders', h: 'Mixed', p: 'The trend is changing or choppy. Wait, or trade smaller.', col: GOLD, at: [2, .2] }],
-      beats: ['Stacked up means thirteen above forty-eight above two hundred: the cleanest uptrend. A common plan is to look for longs on pullbacks to the thirteen or the forty-eight.', 'Stacked down is the mirror image. Look for shorts on rallies to the thirteen or the forty-eight.', 'Anything else is mixed. The trend is changing or choppy, so wait, or trade smaller.', 'The space between the lines matters too. Lines fanning apart show a strengthening trend. Lines squeezing together show it losing steam. These are FiredBunny\'s rules of thumb for day trading, not facts. Test them in the trade replay before using real money.'] },
+      cards: [{ icon: 'up', h: 'Stacked up', p: '13 above 48 above 200. Clean uptrend: look for longs on pullbacks to the 13 or 48.', col: UP, at: [0, 0.2] },
+        { icon: 'down', h: 'Stacked down', p: '13 below 48 below 200. Clean downtrend: look for shorts on rallies to the 13 or 48.', col: DN, at: [1, 0.2] },
+        { icon: 'sliders', h: 'Mixed', p: 'The trend is changing or choppy. Wait, or trade smaller.', col: GOLD, at: [2, 0.2] }],
+      beats: ['Stacked up means thirteen above forty-eight above two hundred: the cleanest uptrend. A common plan is to look for longs on pullbacks to the thirteen or the forty-eight.', 'Stacked down is the mirror image. Look for shorts on rallies to the thirteen or the forty-eight.', 'Anything else is mixed. The trend is changing or choppy, so wait, or trade smaller.', 'The space between the lines matters too. Lines fanning apart show a strengthening trend. Lines squeezing together show it losing steam.', 'These are FiredBunny\'s rules of thumb for day trading, not facts. Test them in the trade replay before using real money.'] },
 
     { id: 'filter', chap: 'The 200 as a filter', type: 'versus', kick: 'Which side of the 200 EMA?',
       left: { h: 'Above the 200', icon: 'up', col: UP, at: 0, items: ['The big picture is bullish', 'Many traders take only longs'] },

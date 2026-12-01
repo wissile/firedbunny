@@ -24,8 +24,8 @@ VIDEO({
 
     { id: 'strong', chap: 'Winners and losers', type: 'versus', kick: 'A strong dollar: who wins and who loses',
       left: { h: 'Hurt', icon: 'down', col: DN, at: 0, items: ['US companies\' foreign sales', 'Commodities priced in dollars, like gold', 'Emerging markets that borrowed in dollars'] },
-      right: { h: 'Helped', icon: 'up', col: UP, at: 1, items: ['Americans buying imports', 'Foreign trips', 'A weak dollar flips each of these'] },
-      beats: ['Big US companies sell abroad in euros, yen and pounds, then report in dollars. When the dollar rises, the same foreign sales convert into fewer dollars: a currency headwind. A strong dollar also weighs on gold, and squeezes emerging markets that borrowed in dollars.', 'It makes imports and foreign trips cheaper for Americans. A weak dollar flips each of these.'] },
+      right: { h: 'Helped', icon: 'up', col: UP, at: 2, items: ['Americans buying imports', 'Foreign trips', 'A weak dollar flips each of these'] },
+      beats: ['Big US companies sell abroad in euros, yen and pounds, then report in dollars. When the dollar rises, the same foreign sales convert into fewer dollars: a currency headwind.', 'A strong dollar also weighs on gold, and squeezes emerging markets that borrowed in dollars.', 'It makes imports and foreign trips cheaper for Americans. A weak dollar flips each of these.'] },
 
     { id: 'funds', lsize: 38, chap: 'International funds', type: 'formula', kick: 'An unhedged foreign fund earns two things', label: 'Your return in dollars',
       formula: '(1 + LOCAL) ÷ (1 + DOLLAR CHANGE) − 1', fsize: 92,
@@ -33,9 +33,9 @@ VIDEO({
       beats: ['An unhedged foreign fund earns the return of its stocks in their own currency, plus the change in that currency against the dollar. Your return in dollars is one plus the local return, divided by one plus the dollar\'s change, minus one.', 'Hedged funds use contracts to cancel most of the currency move, for a small cost.'] },
 
     { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · a made-up US multinational · the dollar rises 10% · billions of dollars', max: 45, fmt: (v) => '$' + v.toFixed(1) + 'B',
-      items: [{ label: 'Foreign sales', sub: '$40B before', v: 36.4, col: INFO, at: [0, 3], fmt: (v) => '$' + v.toFixed(1) + 'B' }, { label: 'Profit before', sub: '20% of $100B', v: 20, col: '#56627e', at: [0, .4] }, { label: 'Profit after', sub: 'about −10.9%', v: 17.8, col: DN, at: [2, .3] }],
-      notes: [{ html: 'Total sales $96.4B: <b style="color:var(--down)">−3.6%</b>, without losing a customer', at: [1, .3], until: [2, 0], top: 250 }, { html: 'Half its foreign costs are paid abroad too: a natural hedge', at: [2, 3], top: 250 }],
-      beats: ['The company sells a hundred billion dollars a year, forty of it abroad, with a twenty percent margin. The dollar rises ten percent, so each unit of foreign currency buys about ninety-one cents, and the same foreign sales count as thirty-six point four billion.', 'Total sales fall three point six percent, without losing a single customer.', 'Half the costs of those foreign sales are also paid abroad, which softens the hit. Still, profit falls to about seventeen point eight billion: down about eleven percent, while the business itself did not change.'] },
+      items: [{ label: 'Foreign sales', sub: '$40B before', v: 36.4, col: INFO, at: [0, 3], fmt: (v) => '$' + v.toFixed(1) + 'B' }, { label: 'Profit before', sub: '20% of $100B', v: 20, col: '#56627e', at: [0, 0.4] }, { label: 'Profit after', sub: 'about −10.9%', v: 17.8, col: DN, at: [3, 0.3] }],
+      notes: [{ html: 'Total sales $96.4B: <b style="color:var(--down)">−3.6%</b>, without losing a customer', at: [2, 0.3], until: [3, 0], top: 250 }, { html: 'Half its foreign costs are paid abroad too: a natural hedge', at: [3, 3], top: 250 }],
+      beats: ['The company sells a hundred billion dollars a year, forty of it abroad, with a twenty percent margin.', 'The dollar rises ten percent, so each unit of foreign currency buys about ninety-one cents, and the same foreign sales count as thirty-six point four billion.', 'Total sales fall three point six percent, without losing a single customer.', 'Half the costs of those foreign sales are also paid abroad, which softens the hit. Still, profit falls to about seventeen point eight billion: down about eleven percent, while the business itself did not change.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,
       cards: [{ icon: 'search', h: 'Headwind = weak business', p: 'Check constant-currency growth.', col: DN, at: 1 },

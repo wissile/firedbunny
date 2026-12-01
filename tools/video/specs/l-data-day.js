@@ -21,11 +21,11 @@ VIDEO({
       beats: ['The options market tells you how big a move is priced in. Add the prices of the at-the-money call and put that expire just after the event. If an index fund trades at five hundred dollars and that straddle costs five, the market is pricing about plus or minus one percent.', 'A smaller move happens a bit more than half the time.', 'A move twice as big is rarer, but it happens. Real moves can be far bigger: on September thirteenth, 2022, a hot CPI report sent the S and P 500 down four point three percent in one day.'] },
 
     { id: 'first', chap: 'What reacts first', type: 'cards', head: 'WHAT <span style="color:var(--gold)">REACTS FIRST</span>', perRow: 4, height: 400,
-      cards: [{ icon: 'percent', h: 'The 2-year yield', p: 'The most sensitive to the Fed\'s next move.', col: GOLD, at: [0, .3] },
+      cards: [{ icon: 'percent', h: 'The 2-year yield', p: 'The most sensitive to the Fed\'s next move.', col: GOLD, at: [0, 0.3] },
         { icon: 'cash', h: 'The dollar', p: 'Higher US yields tend to lift it.', col: INFO, at: [0, 2.6] },
         { icon: 'rocket', h: 'Rate-sensitive stocks', p: 'Tech, small caps, homebuilders, real estate.', col: DN, at: [0, 4.4] },
         { icon: 'gem', h: 'Gold', p: 'Often dips when real yields jump.', col: VIOLET, at: [0, 6.6] }],
-      beats: ['What reacts first: the two-year Treasury yield, the most sensitive to what the Fed will do next. The dollar, which higher US yields tend to lift. Rate-sensitive stocks: fast-growing tech, small companies, homebuilders and real estate. And gold, which often dips when inflation-adjusted yields jump.'] },
+      beats: ['What reacts first: the two-year Treasury yield, the most sensitive to what the Fed will do next. The dollar, which higher US yields tend to lift.', 'Rate-sensitive stocks: fast-growing tech, small companies, homebuilders and real estate. And gold, which often dips when inflation-adjusted yields jump.'] },
 
     { id: 'routine', chap: 'A release-morning routine', type: 'timeline', kick: 'A release-morning routine',
       steps: [{ n: 'THE NIGHT BEFORE', h: 'Write down the time', p: 'Check the calendar.', col: INFO, at: [0, .3] },

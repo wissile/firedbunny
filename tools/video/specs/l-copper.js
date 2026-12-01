@@ -9,10 +9,10 @@ VIDEO({
       beats: ['Copper goes into buildings, grids and machines.', 'So demand-driven moves often show where the economy is heading, before the data does.'] },
 
     { id: 'doctor', chap: 'Dr. Copper', type: 'cards', head: 'WHY TRADERS SAY <span style="color:var(--gold)">DR. COPPER</span>',
-      cards: [{ icon: 'plug', h: 'Wiring and power', p: 'Wiring, plumbing, motors, power lines, electronics.', col: GOLD, at: [0, .3] },
-        { icon: 'building', h: 'Where it goes', p: 'Construction and grids: about a quarter each.', col: INFO, at: [1, .3] },
-        { icon: 'globe', h: 'China', p: 'Uses about half of all copper.', col: DN, at: [1, 3.4] }],
-      beats: ['Copper carries electricity and heat, so it goes into wiring, plumbing, motors, power lines and electronics. When factories and builders get busier, they buy more copper, often before official reports show the pickup. That is why traders say copper has a PhD in economics.', 'Construction and electrical infrastructure each take roughly a quarter of world copper use. And China uses about half of all copper, so Chinese building moves the price more than any other country.', 'US copper futures were about six fifty-four a pound in October 2026, up about a third in a year.'] },
+      cards: [{ icon: 'plug', h: 'Wiring and power', p: 'Wiring, plumbing, motors, power lines, electronics.', col: GOLD, at: [0, 0.3] },
+        { icon: 'building', h: 'Where it goes', p: 'Construction and grids: about a quarter each.', col: INFO, at: [2, 0.3] },
+        { icon: 'globe', h: 'China', p: 'Uses about half of all copper.', col: DN, at: [2, 3.4] }],
+      beats: ['Copper carries electricity and heat, so it goes into wiring, plumbing, motors, power lines and electronics.', 'When factories and builders get busier, they buy more copper, often before official reports show the pickup. That is why traders say copper has a PhD in economics.', 'Construction and electrical infrastructure each take roughly a quarter of world copper use. And China uses about half of all copper, so Chinese building moves the price more than any other country.', 'US copper futures were about six fifty-four a pound in October 2026, up about a third in a year.'] },
 
     { id: 'fails', chap: 'When the signal fails', type: 'cards', head: 'WHEN THE <span style="color:var(--down)">SIGNAL FAILS</span>',
       cards: [{ icon: 'warn', h: 'Mine disruptions', p: 'A few huge mines. A strike can lift prices in a slowdown.', col: DN, at: [0, .3] },

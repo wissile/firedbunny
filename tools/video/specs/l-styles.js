@@ -11,11 +11,11 @@ VIDEO({
       beats: ['There are four common ways to use the market.', 'Each one trades a different amount of your time, for a different kind of return.'] },
 
     { id: 'four', chap: 'Four styles', type: 'timeline', kick: 'From minutes to years',
-      steps: [{ n: 'DAY', h: 'Day trading', p: 'Opens and closes the same day. Minutes to hours, hours of screen time.', col: FLAME, at: [0, .3] },
+      steps: [{ n: 'DAY', h: 'Day trading', p: 'Opens and closes the same day. Minutes to hours, hours of screen time.', col: FLAME, at: [0, 0.3] },
         { n: 'SWING', h: 'Swing trading', p: 'Holds days to weeks for a bigger move. Fits around a job.', col: GOLD, at: [0, 3.4] },
         { n: 'WHEEL', h: 'The wheel', p: 'Sells options on stocks you would own, for steady income.', col: INFO, at: [0, 6.4] },
-        { n: 'VALUE', h: 'Value investing', p: 'Buys good businesses below their worth. Holds for years.', col: UP, at: [0, 9.4] }],
-      beats: ['Day trading opens and closes trades the same day. Swing trading holds for days to weeks, to catch a bigger move. The wheel sells options on stocks you would happily own, to collect income. And value investing buys good businesses below what they are worth, and holds for years.'] },
+        { n: 'VALUE', h: 'Value investing', p: 'Buys good businesses below their worth. Holds for years.', col: UP, at: [1, 2.5] }],
+      beats: ['Day trading opens and closes trades the same day. Swing trading holds for days to weeks, to catch a bigger move.', 'The wheel sells options on stocks you would happily own, to collect income. And value investing buys good businesses below what they are worth, and holds for years.'] },
 
     { id: 'fit', chap: 'What fits you', type: 'cards', head: 'NO STYLE IS <span style="color:var(--gold)">BEST FOR EVERYONE</span>',
       cards: [{ icon: 'clock', h: 'Your schedule', p: 'When can you actually be at a screen?', col: GOLD, at: [0, 2.6] },

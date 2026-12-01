@@ -11,8 +11,8 @@ VIDEO({
 
     { id: 'tools', chap: 'Two tools', type: 'versus', kick: 'Two ways to avoid double tax',
       left: { h: 'Foreign earned income exclusion', icon: 'cash', col: GOLD, at: 0, items: ['Up to $132,900 per person, 2026', 'Wages and self-employment only', 'Nothing for retirees\' income'] },
-      right: { h: 'Foreign tax credit', icon: 'scale', col: UP, at: 1, items: ['Dollar for dollar, tax paid abroad', 'Best in high-tax countries', 'Needs U.S. tax to cancel'] },
-      beats: ['The foreign earned income exclusion leaves up to one hundred thirty-two thousand nine hundred dollars of foreign earned income off your return. But earned means wages and self-employment. It does nothing for dividends, gains, IRA withdrawals or Social Security.', 'The foreign tax credit is a dollar-for-dollar credit for income tax you pay abroad. It is the main tool for retirees, and works best in high-tax countries.'] },
+      right: { h: 'Foreign tax credit', icon: 'scale', col: UP, at: 2, items: ['Dollar for dollar, tax paid abroad', 'Best in high-tax countries', 'Needs U.S. tax to cancel'] },
+      beats: ['The foreign earned income exclusion leaves up to one hundred thirty-two thousand nine hundred dollars of foreign earned income off your return.', 'But earned means wages and self-employment. It does nothing for dividends, gains, IRA withdrawals or Social Security.', 'The foreign tax credit is a dollar-for-dollar credit for income tax you pay abroad. It is the main tool for retirees, and works best in high-tax countries.'] },
 
     { id: 'treaty', chap: 'Treaties and reports', type: 'cards', head: 'TREATIES, <span style="color:var(--gold)">AND REPORTS</span>', perRow: 4, height: 420,
       cards: [{ icon: 'book', h: 'The saving clause', p: 'The U.S. keeps taxing citizens.', col: INFO, at: [0, .3] },
