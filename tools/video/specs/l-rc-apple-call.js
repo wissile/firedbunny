@@ -36,7 +36,7 @@ VIDEO({
     { id: 'guide', chap: 'Example', type: 'bars', kick: 'Step 3: the December-quarter guide, in billions (our math)', max: 200, fmt: (v) => '$' + v.toFixed(1) + 'B',
       items: [{ label: 'Guide: +7%', sub: 'on last year\'s $143.8B', v: 153.8, col: GOLD, at: [0, .4] }, { label: 'Guide: +10%', sub: 'the top of the range', v: 158.1, col: GOLD, at: [0, 2] }, { label: 'Expected', sub: 'about +11.4%', v: 160, col: INFO, at: [0, 4] }],
       notes: [{ html: 'Margin guide 45–46% vs ≈ 47% · Services 8–9% vs ≈ 10.7%', at: [1, .3], top: 250 }],
-      beats: ['Third, guidance. Growth of seven to ten percent on last December\'s one hundred forty-three point eight billion is about one fifty-four to one fifty-eight billion, below the roughly one hundred sixty billion analysts expected.', 'And the gross margin guide of forty-five to forty-six percent was below the roughly forty-seven expected, mainly because memory chips cost more. Services growth was guided to eight to nine percent, against about ten point seven.'] },
+      beats: ['Third, guidance. Growth of seven to ten percent on last December\'s one hundred forty-three point eight billion is about one fifty-four to one fifty-eight billion, below the roughly one hundred sixty billion analysts expected.', 'And the gross margin guide of forty-five to forty-six percent was below the roughly forty-seven expected, mainly because memory chips cost more.', 'Services growth was guided to eight to nine percent, against about ten point seven.'] },
 
     { id: 'pe', lsize: 38, chap: 'Example', type: 'formula', kick: 'Step 5: the price', label: 'P/E on fiscal 2026 EPS of $8.98',
       formula: '37.7 → 37.0', fsize: 140,
