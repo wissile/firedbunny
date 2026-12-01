@@ -18,7 +18,7 @@ VIDEO({
 
     { id: 'relvol', chap: 'Relative volume', type: 'bars', kick: 'Relative volume: today vs normal for this time of day', max: 150, fmt: (v) => Math.round(v) + 'k',
       items: [{ label: 'Usual 10:00 bar', sub: 'about 50,000 shares', v: 50, col: '#3a4766', at: [1, .4] }, { label: 'Today\'s breakout bar', sub: '140,000 shares', v: 140, col: GOLD, at: [1, 2.6] }],
-      notes: [{ html: '140,000 ÷ 50,000 = <b style="color:var(--gold)">2.8×</b> relative volume. Stocks that are "in play" often trade at 2× or more.', at: [1, 5] }],
+      notes: [{ html: '140,000 ÷ 50,000 = <b style="color:var(--gold)">2.8×</b> relative volume', at: [1, 5], top: 250 }, { html: '"In play" stocks often trade at <b style="color:var(--gold)">2× or more</b>', at: [1, 9], top: 300 }],
       beats: ['Relative volume compares today with normal. Two times means twice the usual activity, for this time of day.', 'For example, DEMO usually trades about fifty thousand shares per two minute bar around ten o\'clock. It breaks out on a bar of one hundred forty thousand. That is two point eight times normal. Stocks that are in play often trade at two times or more.'] },
 
     { id: 'healthy', chap: 'Healthy or tired', type: 'chart', kick: 'Example · DEMO breaks $12.40 (a made-up stock)', note: 'Hypothetical example for illustration, not a recommendation.', volume: { at: 0 },

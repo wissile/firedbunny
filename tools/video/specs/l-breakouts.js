@@ -27,8 +27,8 @@ VIDEO({
       beats: ['Confirmation means waiting for proof.', 'A candle that closes beyond the level. Volume well above average. A retest that holds. And price on the right side of VWAP.', 'These are FiredBunny\'s rules of thumb for day trading, not facts. Test them in the trade replay before using real money.'] },
 
     { id: 'example', chap: 'Example', type: 'chart', kick: 'Example · waiting for the retest on DEMO, a made-up stock', note: 'Hypothetical example for illustration, not a recommendation.', volume: { at: 0 },
-      candles: BO, yr: [29.3, 30.85], ystep: .25, yfmt: (v) => '$' + v.toFixed(2), reveal: { at: [0, .2], dur: 5, from: 3 }, cw: 46, tradeW: 200, vwap: { at: [2, 3], col: VIOLET, dy: 26 },
-      levels: [{ p: 30, label: 'STALLS AT $30.00 · 3 times', col: GOLD, at: [0, 2], lx: 520, below: true }, { p: 30.72, label: 'NEXT LEVEL $30.72', col: UP, at: [3, 2.8], lx: 140 }],
+      candles: BO, yr: [29.3, 30.85], ystep: .25, yfmt: (v) => '$' + v.toFixed(2), reveal: { at: [0, .2], dur: 5, from: 3 }, cw: 46, tradeW: 150, right: 1340, vwap: { at: [2, 3], col: VIOLET, dy: 44, li: 8 },
+      levels: [{ p: 30, label: 'STALLS AT $30.00 · 3 times', col: GOLD, at: [0, 2], lx: 140 }, { p: 30.72, label: 'NEXT LEVEL $30.72', col: UP, at: [3, 2.8], lx: 140 }],
       marks: [{ i: 12, label: '10:06 · $30.18 on 92,000 (2.3×)', col: UP, at: [1, .6], pos: 'above' }, { i: 13, label: 'retest $30.03, closes $30.12', col: GOLD, at: [2, 1.6], pos: 'below' }],
       trade: { i: 14, entry: 30.12, stop: 29.92, target: 30.72, at: [3, .3], stopAt: [3, 1.6], targetAt: [3, 2.8] },
       extra: (t, c) => { const k = pr(t, at(c, 4) + .2, .5); return `<g opacity="${k}" transform="translate(140,${300 + 12 * (1 - eo(k))})"><rect width="520" height="100" rx="18" fill="#161f31" stroke="${LINE}"/><text x="24" y="44" font-family="Mono" font-size="24" fill="${TXT}">risk $0.20 · reward $0.60</text><text x="24" y="86" font-family="Bebas" font-size="42" fill="${GOLD}">= 3R</text></g>`; },

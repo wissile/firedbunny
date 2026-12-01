@@ -67,6 +67,7 @@ const tag = (x, y, txt, col, o = {}) => { const fs = o.fs || 26; const w = o.w |
   return `<g opacity="${o.op == null ? 1 : o.op}"><rect x="${x0}" y="${y - fs * .85}" width="${w}" height="${fs * 1.7}" rx="10" fill="${o.bg || '#161f31'}" stroke="${col}" stroke-opacity=".7"/><text x="${x0 + w / 2}" y="${y + fs * .34}" text-anchor="middle" font-family="${o.mono ? 'Mono' : 'Plex'}" font-size="${fs}" font-weight="600" fill="${o.fg || col}">${txt}</text></g>`; };
 const arrow = (x1, y1, x2, y2, col, w = 5, k = 1) => { const x = lerp(x1, x2, k), y = lerp(y1, y2, k), a = Math.atan2(y - y1, x - x1), h = 16;
   return `<line x1="${x1}" y1="${y1}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path d="M${x - h * Math.cos(a - .5)} ${y - h * Math.sin(a - .5)} L${x} ${y} L${x - h * Math.cos(a + .5)} ${y - h * Math.sin(a + .5)}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`; };
+const sma = (vals, n) => vals.map((v, i) => { const a = vals.slice(Math.max(0, i - n + 1), i + 1); return a.reduce((x, y) => x + y, 0) / a.length; });
 const ema = (vals, n) => { const k = 2 / (n + 1); let e = vals[0]; return vals.map((v) => (e = v * k + e * (1 - k))); };
 
 // ---------- icons (24-unit line drawings) ----------
@@ -196,7 +197,7 @@ T.line = (o) => (t, c, el) => {
     const d = 'M' + pts.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join(' L');
     if (sr.fill) s += `<path d="${d} L${pts[pts.length - 1][0]} ${B} L${X(sa)} ${B} Z" fill="url(#${sr.fill})"/>`;
     s += `<path d="${d}" fill="none" stroke="${sr.col || GOLD}" stroke-width="${sr.w || 6}" stroke-linecap="round" ${sr.dash ? 'stroke-dasharray="12 10"' : ''}/>`;
-    const lp = pts[pts.length - 1]; if (sr.label) s += tag(lp[0] + 18, lp[1], sr.label(xe, sr.f(xe)), sr.col || GOLD, { fs: 24, mono: true, op: k < 1 ? 1 : 1 });
+    const lp = pts[pts.length - 1]; if (sr.label) s += tag(lp[0] + 18, lp[1] + (sr.ly || 0), sr.label(xe, sr.f(xe)), sr.col || GOLD, { fs: 24, mono: true, op: k < 1 ? 1 : 1 });
   });
   (o.marks || []).forEach((m) => { const k = pr(t, at(c, m.at), .4); if (k <= 0) return; const sr = o.series[m.s || 0]; const xv = m.x, yv = m.y != null ? m.y : sr.f(xv);
     s += `<g opacity="${k}"><line x1="${X(xv)}" x2="${X(xv)}" y1="${B}" y2="${Y(yv)}" stroke="${m.col || GOLD}" stroke-opacity=".4" stroke-width="2" stroke-dasharray="6 8"/><circle cx="${X(xv)}" cy="${Y(yv)}" r="${lerp(4, 12, back(k))}" fill="#0b0f19" stroke="${m.col || GOLD}" stroke-width="5"/>
@@ -221,18 +222,18 @@ T.formula = (o) => (t, c, el) => {
 T.chart = (o) => {
   const K = o.candles || genCandles(o.gen);
   const closes = K.map((k) => k.c);
-  const EM = (o.ema || []).map((e) => ema(closes, e.n));
+  const EM = (o.ema || []).map((e) => e.vals || (e.sma ? sma : ema)(closes, e.n));
   let VW = null; if (o.vwap) { let pv = 0, vv = 0; VW = K.map((k) => { const tp = (k.h + k.l + k.c) / 3; pv += tp * k.v; vv += k.v; return pv / vv; }); }
   const lo = Math.min(...K.map((k) => k.l)), hi = Math.max(...K.map((k) => k.h)); const yr = o.yr || [lo - (hi - lo) * .08, hi + (hi - lo) * .08];
   return (t, c, el) => {
     once(el, kickHtml(o.kick) + (o.note ? `<div class="abs" style="right:150px;top:166px;font:500 20px/1 Plex;color:var(--muted)">${o.note}</div>` : ''));
-    const L = 120, R = o.right || 1560, B = o.volume ? 660 : 760, Tp = 230, n = K.length, sp = (R - L) / n, w = Math.min(o.cw || 34, sp * .62);
+    const L = 120, R = o.right || 1560, B = (o.volume || o.pane) ? 660 : 760, Tp = 230, n = K.length, sp = (R - L) / n, w = Math.min(o.cw || 34, sp * .62);
     const X = (i) => L + (i + .5) * sp, Y = (v) => B - (v - yr[0]) / (yr[1] - yr[0]) * (B - Tp);
     let s = DEFS;
     const step = o.ystep || niceStep((yr[1] - yr[0]) / 6);
     for (let p = Math.ceil(yr[0] / step) * step; p <= yr[1]; p += step) s += `<line x1="${L - 20}" x2="${R + 10}" y1="${Y(p)}" y2="${Y(p)}" stroke="#151d2e" stroke-width="2"/><text x="${o.axisX || 1660}" y="${Y(p) + 8}" text-anchor="end" font-family="Mono" font-size="22" fill="${MUT}">${(o.yfmt || ((v) => v.toFixed(step < 1 ? 2 : 0)))(p)}</text>`;
     // how many candles are on screen
-    const rv = o.reveal ? lerp(o.reveal.from || 0, n, eio(pr(t, at(c, o.reveal.at || 0), o.reveal.dur || 3))) : n;
+    const rv = o.reveal ? (o.reveal.steps ? o.reveal.steps.reduce((v, st) => lerp(v, st.to == null ? n : st.to, eio(pr(t, at(c, st.at), st.dur || 3))), o.reveal.from || 0) : lerp(o.reveal.from || 0, n, eio(pr(t, at(c, o.reveal.at || 0), o.reveal.dur || 3)))) : n;
     (o.zones || []).forEach((z) => { const k = pr(t, at(c, z.at), .6); if (k <= 0) return; s += `<rect x="${L - 20}" y="${Y(Math.max(z.p0, z.p1))}" width="${(R - L + 30) * eo(k)}" height="${Math.abs(Y(z.p0) - Y(z.p1))}" fill="${z.col || GOLD}" fill-opacity="${z.op || .12}"/>${z.label ? tag(L, Y(Math.max(z.p0, z.p1)) + 24, z.label, z.col || GOLD, { fs: 22, op: k }) : ''}`; });
     (o.levels || []).forEach((lv) => { const k = pr(t, at(c, lv.at), .8); if (k <= 0) return; const x2 = lerp(L - 20, R + 10, eo(k));
       s += `<line x1="${L - 20}" x2="${x2}" y1="${Y(lv.p)}" y2="${Y(lv.p)}" stroke="${lv.col || GOLD}" stroke-width="3" ${lv.solid ? '' : 'stroke-dasharray="14 10"'}/>`;
@@ -245,15 +246,15 @@ T.chart = (o) => {
       s += cndl(X(i), w, kk, Y, { op: (live ? 1 : k) * dim * (o.cop || .92), ww: Math.max(2, w * .12), glow: (o.glow || []).some((g) => g.i === i && t > at(c, g.at)) }); }
     const line = (vals, col, k, wd = 4, dash) => { const m = Math.max(2, Math.floor(Math.min(rv, n) * k)); const pts = vals.slice(0, m).map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' '); return `<polyline points="${pts}" fill="none" stroke="${col}" stroke-width="${wd}" stroke-linejoin="round" ${dash ? 'stroke-dasharray="10 8"' : ''} opacity=".95"/>`; };
     (o.ema || []).forEach((e, j) => { const k = eio(pr(t, at(c, e.at), e.dur || 1.8)); if (k <= 0) return; s += line(EM[j], e.col, k, 4); if (e.label && k >= 1) { const i = Math.min(Math.floor(rv), n) - 1; s += tag(X(i) + 22, Y(EM[j][i]) + (e.dy || 0), e.label, e.col, { fs: 21 }); } });
-    if (VW) { const k = eio(pr(t, at(c, o.vwap.at), o.vwap.dur || 1.8)); if (k > 0) { s += line(VW, o.vwap.col || VIOLET, k, 4, true); if (k >= 1) { const i = Math.min(Math.floor(rv), n) - 1; s += tag(X(i) + 22, Y(VW[i]) + (o.vwap.dy || 0), 'VWAP', o.vwap.col || VIOLET, { fs: 21 }); } } }
+    if (VW) { const k = eio(pr(t, at(c, o.vwap.at), o.vwap.dur || 1.8)); if (k > 0) { s += line(VW, o.vwap.col || VIOLET, k, 4, true); if (k >= 1) { const i = Math.min(Math.floor(rv), n) - 1; const li = o.vwap.li != null ? Math.min(o.vwap.li, i) : i; s += tag(o.vwap.li != null ? X(li) : X(i) + 22, Y(VW[li]) + (o.vwap.dy || 0), 'VWAP', o.vwap.col || VIOLET, { fs: 21, al: o.vwap.li != null ? 'c' : undefined }); } } }
     (o.marks || []).forEach((m) => { const k = pr(t, at(c, m.at), .45) * (m.until != null ? 1 - pr(t, at(c, m.until), .4) : 1); if (k <= 0) return; const kk = K[m.i]; const above = m.pos !== 'below'; const y = above ? Y(kk.h) - 26 : Y(kk.l) + 26;
       s += `<g opacity="${k}">${m.ring ? `<circle cx="${X(m.i)}" cy="${Y((kk.h + kk.l) / 2)}" r="${lerp(20, m.ring, back(k))}" fill="none" stroke="${m.col || GOLD}" stroke-width="4"/>` : ''}
         <path d="M${X(m.i) - 9} ${above ? y - 12 : y + 12} L${X(m.i)} ${y} L${X(m.i) + 9} ${above ? y - 12 : y + 12}" fill="${m.col || GOLD}"/>${tag(X(m.i) + (m.dx || 0), above ? y - 42 : y + 42, m.label, m.col || GOLD, { al: m.al || 'c', fs: 22 })}</g>`; });
     if (o.trade) { const tr = o.trade, k = eo(pr(t, at(c, tr.at), 1)); if (k > 0) { const bx = X(tr.i) + w, bw = (o.tradeW || 300) * k;
       s += `<rect x="${bx}" y="${Y(tr.target)}" width="${bw}" height="${Y(tr.entry) - Y(tr.target)}" fill="${UP}" fill-opacity=".15" stroke="${UP}" stroke-opacity=".6"/><rect x="${bx}" y="${Y(tr.entry)}" width="${bw}" height="${Y(tr.stop) - Y(tr.entry)}" fill="${DN}" fill-opacity=".15" stroke="${DN}" stroke-opacity=".6"/><line x1="${bx}" x2="${bx + bw}" y1="${Y(tr.entry)}" y2="${Y(tr.entry)}" stroke="${GOLD}" stroke-width="4"/>`;
       const lx = bx + (o.tradeW || 300) + 16; const d = tr.fmt || f2;
-      s += tag(lx, Y(tr.entry), (tr.entryLabel || 'BUY ') + d(tr.entry), GOLD, { fs: 22, mono: true, op: pr(t, at(c, tr.at) + .5, .4) }) + tag(lx, Y(tr.stop), 'STOP ' + d(tr.stop), DN, { fs: 22, mono: true, op: pr(t, at(c, tr.stopAt || tr.at) + .8, .4) }) + tag(lx, Y(tr.target), 'TARGET ' + d(tr.target), UP, { fs: 22, mono: true, op: pr(t, at(c, tr.targetAt || tr.at) + 1.1, .4) }); } }
-    if (o.extra) s += o.extra(t, c, { X, Y, K, sp, w, L, R, B, Tp });
+      s += tag(lx, Y(tr.entry), (tr.entryLabel || 'BUY ') + d(tr.entry), GOLD, { fs: 22, mono: true, op: pr(t, at(c, tr.at) + .5, .4) }) + tag(lx, Y(tr.stop), 'STOP ' + d(tr.stop), DN, { fs: 22, mono: true, op: pr(t, at(c, tr.stopAt || tr.at) + .8, .4) }) + tag(lx, Y(tr.target), (tr.targetLabel || 'TARGET ') + d(tr.target), UP, { fs: 22, mono: true, op: pr(t, at(c, tr.targetAt || tr.at) + 1.1, .4) }); } }
+    if (o.extra) s += o.extra(t, c, { X, Y, K, sp, w, L, R, B, Tp, rv });
     svgOf(el).innerHTML = s;
   };
 };
