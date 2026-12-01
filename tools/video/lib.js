@@ -47,6 +47,14 @@ function genCandles({ n, wp, vol = 1, seed = 1, wick = .5 }) {
   }
   return out;
 }
+// candles from [o, h, l, c, volume] rows, or from a list of closes (each opens at the last close)
+const K4 = (rows) => rows.map(([o, h, l, c, v]) => ({ o, h, l, c, v: v == null ? 1 : v }));
+function fromCloses(closes, { open, wick = .1, seed = 1, vols } = {}) {
+  let prev = open == null ? closes[0] : open;
+  return closes.map((c, i) => { const o = prev; prev = c; return { o, c, h: Math.max(o, c) + wick * (.3 + hash(i * 7.1 + seed)), l: Math.min(o, c) - wick * (.3 + hash(i * 3.3 + seed * 2)), v: vols ? vols[i] : .5 + Math.abs(c - o) / wick * .3 + hash(i + seed) * .4 }; });
+}
+// the candle a slice [a, b] of a price path makes, as far as progress u has reached
+function sliceCandle(path, a, b, u, n = 40) { if (u <= a) return null; const e = Math.min(u, b); const o = path(a); let h = o, l = o; for (let i = 0; i <= n; i++) { const p = path(lerp(a, e, i / n)); if (p > h) h = p; if (p < l) l = p; } return { o, h, l, c: path(e) }; }
 function cndl(x, w, k, Y, o = {}) {
   const col = o.col || (k.c >= k.o ? UP : DN); const top = Y(Math.max(k.o, k.c)), bot = Y(Math.min(k.o, k.c));
   return `<g opacity="${o.op == null ? 1 : o.op}"${o.glow ? ' filter="url(#glow)"' : ''}><line x1="${x}" x2="${x}" y1="${Y(k.h)}" y2="${Y(k.l)}" stroke="${col}" stroke-width="${o.ww || Math.max(2, w * .1)}" stroke-linecap="round"/><rect x="${x - w / 2}" y="${top}" width="${w}" height="${Math.max(o.minh || 3, bot - top)}" rx="${Math.min(8, w * .12)}" fill="${col}"/></g>`;
@@ -222,7 +230,7 @@ T.chart = (o) => {
     const X = (i) => L + (i + .5) * sp, Y = (v) => B - (v - yr[0]) / (yr[1] - yr[0]) * (B - Tp);
     let s = DEFS;
     const step = o.ystep || niceStep((yr[1] - yr[0]) / 6);
-    for (let p = Math.ceil(yr[0] / step) * step; p <= yr[1]; p += step) s += `<line x1="${L - 20}" x2="${R + 10}" y1="${Y(p)}" y2="${Y(p)}" stroke="#151d2e" stroke-width="2"/><text x="${R + 100}" y="${Y(p) + 8}" text-anchor="end" font-family="Mono" font-size="22" fill="${MUT}">${(o.yfmt || ((v) => v.toFixed(step < 1 ? 2 : 0)))(p)}</text>`;
+    for (let p = Math.ceil(yr[0] / step) * step; p <= yr[1]; p += step) s += `<line x1="${L - 20}" x2="${R + 10}" y1="${Y(p)}" y2="${Y(p)}" stroke="#151d2e" stroke-width="2"/><text x="${o.axisX || 1660}" y="${Y(p) + 8}" text-anchor="end" font-family="Mono" font-size="22" fill="${MUT}">${(o.yfmt || ((v) => v.toFixed(step < 1 ? 2 : 0)))(p)}</text>`;
     // how many candles are on screen
     const rv = o.reveal ? lerp(o.reveal.from || 0, n, eio(pr(t, at(c, o.reveal.at || 0), o.reveal.dur || 3))) : n;
     (o.zones || []).forEach((z) => { const k = pr(t, at(c, z.at), .6); if (k <= 0) return; s += `<rect x="${L - 20}" y="${Y(Math.max(z.p0, z.p1))}" width="${(R - L + 30) * eo(k)}" height="${Math.abs(Y(z.p0) - Y(z.p1))}" fill="${z.col || GOLD}" fill-opacity="${z.op || .12}"/>${z.label ? tag(L, Y(Math.max(z.p0, z.p1)) + 24, z.label, z.col || GOLD, { fs: 22, op: k }) : ''}`; });
@@ -269,7 +277,7 @@ T.versus = (o) => (t, c, el) => {
     ${o[side].sub ? `<div style="font:500 26px/1.4 Plex;color:var(--muted);margin-top:8px">${o[side].sub}</div>` : ''}
     <div style="margin-top:22px">${o[side].items.map((it) => `<div class="vi" style="display:flex;gap:14px;font:400 30px/1.4 Plex;color:var(--text);margin:14px 0"><span style="color:${o[side].col}">•</span><span>${it.t || it}</span></div>`).join('')}</div></div>`;
   const h = once(el, kickHtml(o.kick) + col('left', 150) + col('right', 980));
-  ['left', 'right'].forEach((side) => { const sd = o[side]; show(h.querySelector('.vs-' + side), pr(t, at(c, sd.at) - .2, .55), 40); h.querySelectorAll(`.vs-${side} .vi`).forEach((d, i) => { const it = sd.items[i]; show(d, pr(t, at(c, it.at != null ? it.at : sd.at) + (it.at != null ? 0 : .4 + i * .5), .4), 10); }); });
+  ['left', 'right'].forEach((side) => { const sd = o[side]; show(h.querySelector('.vs-' + side), pr(t, at(c, sd.at) - .2, .55), 40); h.querySelectorAll(`.vs-${side} .vi`).forEach((d, i) => { const it = sd.items[i]; const own = typeof it === 'object' && it.at != null; show(d, pr(t, at(c, own ? it.at : sd.at) + (own ? 0 : .4 + i * .5), .4), 10); }); });
 };
 
 // donut: parts of a whole
