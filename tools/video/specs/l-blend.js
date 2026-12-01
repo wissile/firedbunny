@@ -23,7 +23,7 @@ VIDEO({
         { icon: 'sliders', h: 'Size from the bucket', p: '1% of a $2,500 bucket is $25 a trade. Plenty while you learn.', col: GOLD, at: [1, .3] }],
       beats: ['Keep the buckets separate. Never sell the core to cover a losing trade. If a bucket hits its loss limit, pause it, and review before adding money.', 'Size day trades from the day-trading bucket, not the whole account. One percent of a twenty-five hundred dollar bucket is twenty-five dollars per trade, which is plenty while you learn.'] },
 
-    { id: 'month', chap: 'A rough month', type: 'bars', kick: 'A rough month for the day-trading bucket', max: 20000, fmt: (v) => '$' + Math.round(v).toLocaleString('en-US'),
+    { id: 'month', chap: 'A rough month', type: 'bars', kick: 'A rough month for the day-trading bucket', max: 30000, fmt: (v) => '$' + Math.round(v).toLocaleString('en-US'),
       items: [{ label: 'Day bucket', sub: '−20%: hits its limit, pauses', v: 1200, col: FLAME, at: [0, .4] }, { label: 'Core', sub: 'untouched', v: 18000, col: UP, at: [0, 3] }],
       notes: [{ html: 'A bad month of day trading costs <b style="color:var(--down)">$300</b>, not the whole account', at: [1, .3], top: 250 }],
       beats: ['Now a rough month takes the day bucket down twenty percent, to twelve hundred. It hits its loss limit, and pauses for review. The core is untouched.', 'A bad month of day trading cost three hundred dollars, not the whole account.'] },

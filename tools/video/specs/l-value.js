@@ -17,7 +17,7 @@ VIDEO({
       beats: ['A simple first estimate of value is earnings per share, times a fair price-to-earnings ratio. A company earning four dollars a share, at a fair multiple of fifteen, is worth about sixty dollars a share.'] },
 
     { id: 'swings', chap: 'Price swings around value', type: 'line', kick: 'Fear and greed swing the price around the value · an illustration',
-      x: [0, 30], y: [20, 70], xt: [0, 10, 20, 30], yt: [20, 40, 60], xfmt: (v) => 'year ' + Math.round(v / 6), yfmt: (v) => '$' + v, xl: 'TIME →',
+      x: [0, 30], y: [20, 70], xt: [0, 6, 12, 18, 24, 30], yt: [20, 40, 60], xfmt: (v) => 'year ' + Math.round(v / 6), yfmt: (v) => '$' + v, xl: 'TIME →',
       series: [{ f: VV, col: INFO, w: 4, dash: true, at: [0, .3], dur: 2, label: () => 'value' }, { f: VP, col: GOLD, at: [0, 1.6], dur: 5, label: () => 'price', ly: 30 }],
       marks: [{ s: 1, x: 14.6, label: 'fear: price well below value', col: UP, at: [1, .6], dy: 50 }, { s: 1, x: 4.7, label: 'greed', col: DN, at: [1, 3], dy: -46 }],
       beats: ['Prices swing around value for years, because of fear and greed.', 'Value investors use those swings, buying when others are scared, and holding while the price catches up.'] },
@@ -27,7 +27,7 @@ VIDEO({
       lines: [{ html: 'Only buy well below your estimate, often <b style="color:var(--gold)">20–40%</b> below', at: [0, 3] }, { html: 'Less sure? Ask for a <b style="color:var(--gold)">bigger cushion</b>', at: [1, .3] }],
       beats: ['Your estimate will be off by some amount. A margin of safety protects you: only buy when the price is well below your estimate, often twenty to forty percent below.', 'And ask for a bigger cushion when you are less sure.'] },
 
-    { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · valuing DEMO Foods, a made-up company', max: 52, fmt: (v) => '$' + v.toFixed(2),
+    { id: 'example', chap: 'Example', type: 'bars', kick: 'Example · valuing DEMO Foods, a made-up company', max: 75, fmt: (v) => '$' + v.toFixed(2),
       items: [{ label: 'Value', sub: '$3.00 EPS × 16', v: 48, col: INFO, at: [1, .3] }, { label: 'Price now', sub: 'after a sell-off', v: 36, col: GOLD, at: [2, .3] }, { label: 'Your buy price', sub: '30% below $48', v: 33.6, col: UP, at: [4, .3] }],
       notes: [{ html: 'Margin of safety now: ($48 − $36) ÷ $48 = <b style="color:var(--gold)">25%</b>', at: [3, .3], until: [4, 0], top: 250 }, { html: 'No buy at $36. A limit order waits at <b style="color:var(--up)">$33.60</b>', at: [4, 3.2], top: 250 }],
       beats: ['Here is an example. DEMO Foods earns three dollars a share, and has grown slowly and steadily for years.', 'Similar steady companies trade around sixteen times earnings. So a rough value is three times sixteen: forty-eight dollars.', 'After a market sell-off, the stock trades at thirty-six.', 'The margin of safety is forty-eight minus thirty-six, divided by forty-eight: twenty-five percent.', 'But you are not sure about the estimate, so you want thirty percent. Your buy price is forty-eight times point seven: thirty-three sixty. You place a limit order there, and wait, or for new facts that change your estimate.'] },
