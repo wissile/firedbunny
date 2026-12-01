@@ -67,6 +67,13 @@ const tag = (x, y, txt, col, o = {}) => { const fs = o.fs || 26; const w = o.w |
   return `<g opacity="${o.op == null ? 1 : o.op}"><rect x="${x0}" y="${y - fs * .85}" width="${w}" height="${fs * 1.7}" rx="10" fill="${o.bg || '#161f31'}" stroke="${col}" stroke-opacity=".7"/><text x="${x0 + w / 2}" y="${y + fs * .34}" text-anchor="middle" font-family="${o.mono ? 'Mono' : 'Plex'}" font-size="${fs}" font-weight="600" fill="${o.fg || col}">${txt}</text></g>`; };
 const arrow = (x1, y1, x2, y2, col, w = 5, k = 1) => { const x = lerp(x1, x2, k), y = lerp(y1, y2, k), a = Math.atan2(y - y1, x - x1), h = 16;
   return `<line x1="${x1}" y1="${y1}" x2="${x}" y2="${y}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path d="M${x - h * Math.cos(a - .5)} ${y - h * Math.sin(a - .5)} L${x} ${y} L${x - h * Math.cos(a + .5)} ${y - h * Math.sin(a + .5)}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`; };
+// Black-Scholes helpers (no rates or dividends), for illustrating option values and Greeks
+const NCDF = (x) => { const k = 1 / (1 + .2316419 * Math.abs(x)); const p = .3989423 * Math.exp(-x * x / 2) * k * (.3193815 + k * (-.3565638 + k * (1.781478 + k * (-1.821256 + k * 1.330274)))); return x > 0 ? 1 - p : p; };
+const bsD1 = (S, K, T, v) => (Math.log(S / K) + v * v / 2 * T) / (v * Math.sqrt(T));
+const BSC = (S, K, T, v) => { if (T <= 0) return Math.max(S - K, 0); const d1 = bsD1(S, K, T, v); return S * NCDF(d1) - K * NCDF(d1 - v * Math.sqrt(T)); };
+const BSP = (S, K, T, v) => BSC(S, K, T, v) - S + K;
+const bsDelta = (S, K, T, v, put) => (T <= 0 ? (put ? -(S < K) : +(S > K)) : NCDF(bsD1(S, K, T, v)) - (put ? 1 : 0));
+const bsGamma = (S, K, T, v) => { const d1 = bsD1(S, K, T, v); return Math.exp(-d1 * d1 / 2) / Math.sqrt(2 * Math.PI) / (S * v * Math.sqrt(T)); };
 const sma = (vals, n) => vals.map((v, i) => { const a = vals.slice(Math.max(0, i - n + 1), i + 1); return a.reduce((x, y) => x + y, 0) / a.length; });
 const ema = (vals, n) => { const k = 2 / (n + 1); let e = vals[0]; return vals.map((v) => (e = v * k + e * (1 - k))); };
 
@@ -182,7 +189,7 @@ T.bars = (o) => (t, c, el) => {
 
 // line: a chart of one or more functions, drawn as the narration reaches them
 T.line = (o) => (t, c, el) => {
-  once(el, kickHtml(o.kick) + (o.msg ? `<div class="abs big mg" style="left:${o.msg.x || 330}px;top:${o.msg.y || 290}px;font-size:${o.msg.size || 80}px;white-space:nowrap">${o.msg.html}</div>` : ''));
+  once(el, kickHtml(o.kick) + (o.note ? `<div class="abs" style="right:150px;top:166px;font:500 20px/1 Plex;color:var(--muted)">${o.note}</div>` : '') + (o.msg ? `<div class="abs big mg" style="left:${o.msg.x || 330}px;top:${o.msg.y || 290}px;font-size:${o.msg.size || 80}px;white-space:nowrap">${o.msg.html}</div>` : ''));
   const [x0, x1] = o.x, [y0, y1] = o.y, L = 220, R = 1700, B = 720, Tp = 270;
   const X = (v) => L + (v - x0) / (x1 - x0) * (R - L), Y = (v) => B - (v - y0) / (y1 - y0) * (B - Tp);
   let s = DEFS; const ka = pr(t, .1, .6);
@@ -305,6 +312,8 @@ T.payoff = (o) => (t, c, el) => {
     s += `<clipPath id="cpU"><rect x="0" y="0" width="1920" height="${Y(0)}"/></clipPath><clipPath id="cpD"><rect x="0" y="${Y(0)}" width="1920" height="1080"/></clipPath>`;
     s += `<path d="${d} L${pts[pts.length - 1][0]} ${Y(0)} L${X(x0)} ${Y(0)} Z" fill="${UP}" fill-opacity=".18" clip-path="url(#cpU)"/><path d="${d} L${pts[pts.length - 1][0]} ${Y(0)} L${X(x0)} ${Y(0)} Z" fill="${DN}" fill-opacity=".18" clip-path="url(#cpD)"/>`;
     s += `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`; }
+  if (o.today) { const kt = eio(pr(t, at(c, o.today.at), 2)); if (kt > 0) { const xe = lerp(x0, x1, kt); const pts = []; for (let i = 0; i <= 200; i++) { const xv = lerp(x0, xe, i / 200); pts.push([X(xv), Y(clamp(o.today.f(xv), y0, y1))]); }
+    s += `<path d="M${pts.map((p) => p.map((v) => v.toFixed(1)).join(' ')).join(' L')}" fill="none" stroke="${o.today.col || INFO}" stroke-width="4" stroke-dasharray="12 10"/>`; if (kt >= 1 && o.today.label) s += tag(X(o.today.lx), Y(o.today.f(o.today.lx)) + (o.today.dy || -40), o.today.label, o.today.col || INFO, { fs: 22, al: 'c' }); } }
   (o.marks || []).forEach((m) => { const kk = pr(t, at(c, m.at), .4); if (kk <= 0) return; const yv = m.y != null ? m.y : f(m.x);
     s += `<g opacity="${kk}"><line x1="${X(m.x)}" x2="${X(m.x)}" y1="${B}" y2="${Y(yv)}" stroke="${m.col || GOLD}" stroke-opacity=".5" stroke-width="2" stroke-dasharray="6 8"/><circle cx="${X(m.x)}" cy="${Y(yv)}" r="${lerp(4, 11, back(kk))}" fill="#0b0f19" stroke="${m.col || GOLD}" stroke-width="5"/>${tag(X(m.x) + (m.dx || 0), Y(yv) + (m.dy == null ? -46 : m.dy), m.label, m.col || GOLD, { al: m.al || 'c', fs: 24 })}</g>`; });
   (o.zones || []).forEach((z) => { const kk = pr(t, at(c, z.at), .5); if (kk > 0) s += tag(X(z.x), Y(z.y), z.label, z.col, { al: 'c', fs: 26, op: kk }); });
