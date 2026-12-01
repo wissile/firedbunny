@@ -6,13 +6,13 @@ VIDEO({
   id: 'l-rc-apple-cash', label: 'Read a Real Company · Lesson 4', url: 'firedbunny.com/lessons/apples-cash-flow-where-the-money-went',
   endLine: 'Follow every line of the cash in the full lesson',
   scenes: [
-    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 4', title: ['APPLE\'S CASH FLOW: ', 'WHERE THE MONEY WENT'], size: 130,
+    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 4', title: ['APPLE\'S CASH FLOW: ', 'WHERE THE MONEY WENT'], size: 118,
       sub: 'Profit is an accounting number.<br>Cash is what <span style="color:var(--gold)">lands in the bank</span>.',
       beats: ['Profit is an accounting number. Cash is what actually lands in the bank.', 'So follow Apple\'s cash, from the register to shareholders.'] },
 
     { id: 'hoppy', chap: 'Profit vs cash', type: 'formula', kick: 'Hoppy\'s Coffee Cart, a made-up business, in June', label: 'Profit: $3,040',
       formula: 'PROFIT → CASH', fsize: 120,
-      lines: [{ html: '+$200 wear on the machine · −$300 extra beans · +$100 bill not yet paid', at: [0, 2] }, { html: '= <b>$3,040</b> operating cash · − $600 grinder = <b style="color:var(--up)">$2,440</b> free cash', at: [1, .3] }, { html: 'The owner takes a <b style="color:var(--gold)">$1,000</b> dividend', at: [1, 4.6] }],
+      lines: [{ html: '+$200 machine wear · −$300 extra beans · +$100 unpaid bill', at: [0, 2] }, { html: '= <b>$3,040</b> operating cash · − $600 grinder = <b style="color:var(--up)">$2,440</b> free cash', at: [1, .3] }, { html: 'The owner takes a <b style="color:var(--gold)">$1,000</b> dividend', at: [1, 4.6] }],
       beats: ['At Hoppy\'s Coffee Cart, June profit was three thousand forty dollars. Add back two hundred of wear on the espresso machine: a cost, but no cash left. Subtract three hundred for extra beans stocked, and add a hundred for a bean bill not yet paid.', 'Operating cash is three thousand forty. A new six hundred dollar grinder leaves two thousand four hundred forty of free cash flow, and the owner takes a thousand dollar dividend. Apple works the same way, only bigger.'] },
 
     { id: 'sections', chap: 'Three sections', type: 'stack', kick: 'Apple, fiscal 2026 · twelve months to September 26, 2026', unit: 2.9,
@@ -32,13 +32,13 @@ VIDEO({
       beats: ['Subtract capex, nine billion dollars of spending on equipment, and free cash flow was one hundred thirty-six point one billion for the year.', 'In the September quarter alone, it was about twenty-five point nine billion, by FiredBunny\'s math.'] },
 
     { id: 'payout', chap: 'Where it went', type: 'bars', kick: 'Where Apple\'s cash went · fiscal 2026', max: 120, fmt: (v) => '$' + v.toFixed(1) + 'B',
-      items: [{ label: 'Buybacks', sub: 'the biggest use', v: 86.4, col: GOLD, at: [0, .4] }, { label: 'Debt repaid', sub: '', v: 18.3, col: INFO, at: [0, 3] }, { label: 'Dividends', sub: '$0.27 a quarter', v: 15.7, col: UP, at: [0, 5] }, { label: 'Stock-pay taxes', sub: 'for employees', v: 6.8, col: '#56627e', at: [1, 3] }, { label: 'Securities', sub: 'still Apple\'s money', v: 5.9, col: '#3a4766', at: [1, 4.4] }],
+      items: [{ label: 'Buybacks', sub: 'the biggest use', v: 86.4, col: GOLD, at: [0, .4] }, { label: 'Debt repaid', sub: '', v: 18.3, col: INFO, at: [0, 3] }, { label: 'Dividends', sub: '$0.27 a quarter', v: 15.7, col: UP, at: [0, 5] }, { label: 'Stock-pay taxes', sub: 'for employees', v: 6.8, col: '#56627e', at: [2, .3] }, { label: 'Securities', sub: 'still Apple\'s money', v: 5.9, col: '#3a4766', at: [2, 2.4] }],
       notes: [{ html: 'Buybacks + dividends: <b style="color:var(--gold)">$102.1B</b>, or 75% of free cash flow', at: [1, .3], top: 250 }],
-      beats: ['Buybacks of eighty-six point four billion were the biggest use of cash, then debt repayment of eighteen point three billion, and dividends of fifteen point seven billion.', 'Buybacks and dividends together came to one hundred two point one billion: seventy-five percent of free cash flow. The rest went to taxes on employee stock, other items, and securities, which are still Apple\'s money in another pocket.'] },
+      beats: ['Buybacks of eighty-six point four billion were the biggest use of cash, then debt repayment of eighteen point three billion, and dividends of fifteen point seven billion.', 'Buybacks and dividends together came to one hundred two point one billion: seventy-five percent of free cash flow.', 'The rest went to taxes on employee stock, other items, and securities, which are still Apple\'s money in another pocket.'] },
 
     { id: 'eps', chap: 'Buybacks and EPS', type: 'formula', kick: 'September quarter', label: 'Why EPS grew faster than profit',
       formula: 'PROFIT +11.8% · SHARES −1.6% · EPS +13.5%', fsize: 82,
-      lines: [{ html: 'Stock pay of <b>$13.8B</b> creates new shares that buybacks must soak up', at: [1, .3] }],
+      lines: [{ html: 'Stock pay (<b>$13.8B</b>) creates shares that buybacks soak up', at: [1, .3] }],
       beats: ['In the September quarter, net income rose eleven point eight percent, and the share count fell one point six percent, so EPS rose thirteen and a half percent. The buybacks turned profit growth into faster EPS growth.', 'But stock pay is a real cost to shareholders. It creates new shares, and part of every buyback just soaks them up. So check how much the share count actually falls.'] },
 
     { id: 'mistakes', chap: 'Mistakes', type: 'cards', head: '4 MISTAKES <span style="color:var(--down)">TO AVOID</span>', perRow: 4, height: 400,

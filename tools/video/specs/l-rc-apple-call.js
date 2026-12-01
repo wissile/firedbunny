@@ -5,7 +5,7 @@ VIDEO({
   id: 'l-rc-apple-call', label: 'Read a Real Company · Lesson 5', url: 'firedbunny.com/lessons/listen-apples-earnings-call-explained',
   endLine: 'Replay the call, part by part, in the full lesson',
   scenes: [
-    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 5', title: ['LISTEN: APPLE\'S ', 'EARNINGS CALL'], size: 160,
+    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 5', title: ['LISTEN: APPLE\'S ', 'EARNINGS CALL'], size: 159,
       sub: 'The results tell you about the last three months.<br>The call tells you about the <span style="color:var(--gold)">next three</span>.',
       beats: ['The results tell you about the last three months.', 'The call tells you about the next three. And that is what moves the stock.'] },
 
@@ -28,7 +28,7 @@ VIDEO({
       lines: [{ html: 'Results describe the <b>past</b>. Guidance and tone shape the <b style="color:var(--gold)">future</b>.', at: [1, .3] }, { html: 'A weaker outlook can cut <b style="color:var(--down)">both</b> at once', at: [2, .3] }],
       beats: ['By the time the call starts, the price already reflects what analysts expected. A beat or a miss moves it after hours.', 'But the results describe the past. Guidance changes what investors expect the company to earn next, and the tone of the answers changes how much they are willing to pay for it.', 'Price is roughly EPS times the P/E, so a weaker outlook can cut both at once.'] },
 
-    { id: 'beat', chap: 'Example', type: 'formula', kick: 'Example · reading Apple\'s November 2 call', label: 'Step 1 and 2: results vs the bar, and their quality',
+    { id: 'beat', lsize: 35, chap: 'Example', type: 'formula', kick: 'Example · reading Apple\'s November 2 call', label: 'Step 1 and 2: results vs the bar, and their quality',
       formula: 'EPS $2.10 VS ≈ $1.99 EXPECTED', fsize: 100,
       lines: [{ html: 'Revenue $114.5B vs ≈ $113.4B · growth 11.7% vs Apple\'s own 9–11% guide', at: [0, 3] }, { html: 'Without $0.05 of tariff refunds: EPS ≈ <b style="color:var(--gold)">$2.05</b>, gross margin ≈ <b style="color:var(--gold)">46.9%</b>', at: [1, .3] }],
       beats: ['First, results against the bar. Revenue of one hundred fourteen and a half billion beat about one hundred thirteen point four expected. EPS of two ten beat about one ninety-nine. And growth of eleven point seven percent topped Apple\'s own July guide of nine to eleven.', 'Second, quality. Tariff refunds added five cents to EPS, and about a point to gross margin. Without them, EPS was about two oh five, and gross margin about forty-six point nine percent, a little below a year ago.'] },
@@ -38,7 +38,7 @@ VIDEO({
       notes: [{ html: 'Margin guide 45–46% vs ≈ 47% · Services 8–9% vs ≈ 10.7%', at: [1, .3], top: 250 }],
       beats: ['Third, guidance. Growth of seven to ten percent on last December\'s one hundred forty-three point eight billion is about one fifty-four to one fifty-eight billion, below the roughly one hundred sixty billion analysts expected.', 'And the gross margin guide of forty-five to forty-six percent was below the roughly forty-seven expected, mainly because memory chips cost more. Services growth was guided to eight to nine percent, against about ten point seven.'] },
 
-    { id: 'pe', chap: 'Example', type: 'formula', kick: 'Step 5: the price', label: 'P/E on fiscal 2026 EPS of $8.98',
+    { id: 'pe', lsize: 38, chap: 'Example', type: 'formula', kick: 'Step 5: the price', label: 'P/E on fiscal 2026 EPS of $8.98',
       formula: '37.7 → 37.0', fsize: 140,
       lines: [{ html: 'Closed $338.32 before the report · $331.82 on November 3 (<b style="color:var(--down)">−1.9%</b>)', at: [0, 2] }, { html: 'Same shape in July: a beat, a softer outlook, then <b style="color:var(--down)">−7.4%</b>', at: [1, .3] }, { html: 'SpaceX, October 20: a beat and a far stronger guide, then <b style="color:var(--up)">+7.8%</b>', at: [1, 4] }],
       beats: ['The stock had closed at three thirty-eight thirty-two, and closed one point nine percent lower the next day. On fiscal 2026 EPS of eight ninety-eight, the P/E went from about thirty-seven point seven to about thirty-seven. The multiple shrank.', 'Three months earlier, the June-quarter call had the same shape, and the stock fell seven point four percent the next day. SpaceX shows the mirror image: it beat and guided far above expectations, and its stock rose about seven point eight percent.'] },

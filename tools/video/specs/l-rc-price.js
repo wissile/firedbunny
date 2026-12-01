@@ -6,13 +6,13 @@ VIDEO({
   id: 'l-rc-price', label: 'Read a Real Company · Lesson 8', url: 'firedbunny.com/lessons/how-earnings-move-the-stock-price',
   endLine: 'Try both dials in the earnings and price tool',
   scenes: [
-    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 8', title: ['HOW EARNINGS MOVE ', 'THE STOCK PRICE'], size: 140,
+    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 8', title: ['HOW EARNINGS MOVE ', 'THE STOCK PRICE'], size: 139,
       sub: 'Results move EPS. The outlook moves future EPS.<br>Mood moves <span style="color:var(--gold)">the multiple</span>.',
       beats: ['Price is roughly EPS times the P E.', 'Results move EPS, the outlook moves future EPS, and mood moves the multiple.'] },
 
     { id: 'formula', chap: 'One formula', type: 'formula', kick: 'Two dials', label: 'A share price',
       formula: 'PRICE ≈ EPS × P/E', fsize: 140,
-      lines: [{ html: 'Hoppy\'s cart: $3.04 × 12 months = $36.48 · at a P/E of 10 = <b style="color:var(--gold)">$364.80</b>', at: [1, .3] }, { html: 'Apple: $8.98 of fiscal 2026 EPS × about 37.7 = <b style="color:var(--gold)">$338.32</b>, the November 2 close', at: [2, .3] }],
+      lines: [{ html: 'Hoppy: $3.04 × 12 = $36.48 a year · × P/E 10 = <b style="color:var(--gold)">$364.80</b>', at: [1, .3] }, { html: 'Apple: $8.98 of EPS × about 37.7 = <b style="color:var(--gold)">$338.32</b> (Nov 2 close)', at: [2, .3] }],
       beats: ['A share price is the yearly profit per share investors count, EPS, times how many dollars they pay for each dollar of it: the P E multiple.', 'If every month were like June, Hoppy\'s Coffee Cart earns thirty-six forty-eight a share a year. At a P E of ten, a share is worth three sixty-four eighty.', 'Apple\'s four quarters of fiscal 2026 add up to about eight ninety-eight of EPS. Times a P E of about thirty-seven point seven is three thirty-eight thirty-two, the close on November second. Every earnings report moves one dial, or both.'] },
 
     { id: 'surprise', chap: 'Markets trade the surprise', type: 'formula', kick: 'Expectations and surprise · Apple, November 2', label: 'A beat of 11¢, about 5.5%',
@@ -26,7 +26,7 @@ VIDEO({
         { icon: 'layers', h: 'Services growth', p: 'Guided 8–9%, vs ≈ 10.7% expected.', col: DN, at: [2, .3] }],
       beats: ['Guidance is management\'s forecast, and it resets what investors expect future EPS to be.', 'For the December quarter, its biggest of the year, Apple guided growth of seven to ten percent, against about eleven point four expected, and a gross margin of forty-five to forty-six percent, against about forty-seven.', 'And Services growth of eight to nine percent, against about ten point seven. Guidance covers the quarters still to come, so it usually moves the price more than the quarter just reported.'] },
 
-    { id: 'quality', chap: 'Quality of the beat', type: 'formula', kick: 'How much of the beat counts', label: 'Strip the tariff refund',
+    { id: 'quality', lsize: 36, chap: 'Quality of the beat', type: 'formula', kick: 'How much of the beat counts', label: 'Strip the tariff refund',
       formula: '$2.10 − $0.05 = $2.05', fsize: 130,
       lines: [{ html: 'Still a 6¢ beat (our math, if the estimate left the refunds out)', at: [0, 3] }, { html: 'Underlying gross margin ≈ <b style="color:var(--gold)">46.9%</b>, a little below 47.2% a year earlier', at: [1, .3] }],
       beats: ['Part of a result may be temporary. Tariff refunds added five cents to Apple\'s EPS, down from eleven cents in June. Without them, EPS was about two oh five, still six cents above the estimate.', 'But the underlying gross margin, about forty-six point nine percent, was a little below a year earlier, as memory chips cost more. Investors give less credit for profit that is temporary.'] },

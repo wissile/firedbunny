@@ -10,7 +10,7 @@ VIDEO({
       sub: 'Rebuy within <span style="color:var(--gold)">30 days</span> of a loss sale,<br>and you can\'t claim that loss yet',
       beats: ['Buy the same stock within thirty days before or after selling it at a loss,', 'and you can\'t claim that loss yet.'] },
 
-    { id: 'window', chap: 'The window', type: 'formula', kick: 'US federal rules · general education, not tax advice', label: 'The window',
+    { id: 'window', lsize: 38, chap: 'The window', type: 'formula', kick: 'US federal rules · general education, not tax advice', label: 'The window',
       formula: '30 + 1 + 30 = 61 DAYS', fsize: 130,
       lines: [{ html: '30 days before the loss sale, the day of the sale, 30 days after', at: [0, 3] }, { html: 'The same or a substantially identical security, <b style="color:var(--gold)">options included</b>', at: [1, .3] }, { html: 'Every account you own counts, <b style="color:var(--down)">IRAs too</b>', at: [1, 4] }],
       beats: ['The wash sale rule stops people from selling just to book a tax loss, and then buying right back. The window runs from thirty days before the sale to thirty days after it: sixty-one days in total.', 'The same or a substantially identical security triggers it, and buying options on the same stock can count too. And all your accounts count, including IRAs.'] },

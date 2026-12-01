@@ -39,7 +39,7 @@ VIDEO({
         { n: 'SIZE', h: '$100 ÷ 30¢ = 333', p: 'Under the daily limit, calm. Every box checked.', col: UP, at: [2, .3] }],
       beats: ['Here is the checklist on one trade. You marked DEMO\'s premarket high at forty twenty. DEMO breaks above it on strong volume, pulls back, and holds the level. That retest is one of your setups.', 'Entry forty twenty-five, stop thirty-nine ninety-five under the level, so you risk thirty cents a share. The target of forty eighty-five is sixty cents away: two R.', 'A hundred dollars divided by thirty cents is three hundred thirty-three shares. You are under your daily limit and calm, so every box is checked.'] },
 
-    { id: 'chase', chap: 'Example', type: 'formula', kick: 'Before your limit fills, DEMO spikes to $40.70', label: 'Buying now, at market, with the same stop and target',
+    { id: 'chase', lsize: 38, chap: 'Example', type: 'formula', kick: 'Before your limit fills, DEMO spikes to $40.70', label: 'Buying now, at market, with the same stop and target',
       formula: 'RISK 75¢ TO MAKE 15¢', fsize: 130,
       lines: [{ html: 'The checklist fails: cancel, and wait for the next retest', at: [0, 4] }, { html: 'Skipping cost nothing. The chase risked <b style="color:var(--down)">5×</b> the possible reward.', at: [1, .3] }],
       beats: ['Then, before your limit order fills, DEMO spikes to forty seventy. FOMO says buy now, at market. But with the same stop, you would risk seventy-five cents to make fifteen. The checklist fails, so you cancel and wait.', 'Skipping the chase cost nothing. Taking it would have risked five times the possible reward.'] },

@@ -25,7 +25,7 @@ VIDEO({
       lines: [{ html: '+2.4R = <b style="color:var(--up)">$240</b>', at: [0, 4] }, { html: 'Win rate 4 ÷ 10 = <b>40%</b> · expectancy 2.4R ÷ 10 = <b style="color:var(--gold)">+0.24R</b> a trade', at: [1, .3] }],
       beats: ['You log your last ten trades in R. Each one risked a hundred dollars. Four winners average plus two point one R, for plus eight point four. Six losers at minus one R each add up to minus six. In total: plus two point four R, or two hundred forty dollars.', 'Your win rate is forty percent, and your expectancy is plus point two four R per trade.'] },
 
-    { id: 'leak', chap: 'Example', type: 'formula', kick: 'You tag each trade with its time: 5 of the 6 losers came after 11:00', label: 'Without those 5 trades',
+    { id: 'leak', lsize: 38, chap: 'Example', type: 'formula', kick: 'You tag each trade with its time: 5 of the 6 losers came after 11:00', label: 'Without those 5 trades',
       formula: '+2.4R + 5R = +7.4R', fsize: 130,
       lines: [{ html: 'The leak: 5R × $100 = <b style="color:var(--down)">$500</b>, that you could not feel while trading', at: [0, 4] }, { html: 'A rule to test: no new trades after 11:00, for the next 20 trades', at: [1, .3] }],
       beats: ['Then you tag each trade with its time of entry. Five of the six losers came after eleven o\'clock. Without those five trades, the other five total plus seven point four R. The journal found a five hundred dollar leak, that you could not feel while trading.', 'So the new rule to test: no new trades after eleven, for the next twenty trades. Then review again.'] },

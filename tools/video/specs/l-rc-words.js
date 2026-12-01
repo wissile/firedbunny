@@ -9,7 +9,7 @@ VIDEO({
   id: 'l-rc-words', label: 'Read a Real Company · Lesson 1', url: 'firedbunny.com/lessons/earnings-words-in-plain-english',
   endLine: 'Tap every line of Apple\'s statement in the full lesson',
   scenes: [
-    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 1', title: ['EARNINGS WORDS ', 'IN PLAIN ENGLISH'], size: 150,
+    { id: 'intro', type: 'title', kick: 'Read a Real Company · lesson 1', title: ['EARNINGS WORDS ', 'IN PLAIN ENGLISH'], size: 148,
       sub: 'Every earnings word, decoded<br>with a <span style="color:var(--gold)">coffee cart</span>, then Apple and SpaceX',
       beats: ['About twenty words build every earnings headline.', 'Learn them on a coffee cart first. Then read Apple and SpaceX for real.'] },
 

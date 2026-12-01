@@ -22,7 +22,7 @@ VIDEO({
       extra: (t, c) => tag(960, 300, 'net loss: $1,500', GOLD, { fs: 26, al: 'c', op: pr(t, at(c, 2) + .3, .5) }),
       beats: ['Here is an example. This year you have six thousand dollars of short-term gains from swing trades, in a twenty-four percent bracket. Without harvesting, the tax is one thousand four hundred forty dollars.', 'Two positions are down: DEMO-A by forty-five hundred, and DEMO-B by three thousand. You sell both, and realize seventy-five hundred dollars of losses.', 'The losses cancel all six thousand of gains, and leave a net loss of fifteen hundred.'] },
 
-    { id: 'saving', chap: 'Example', type: 'formula', kick: 'Total saving this year', label: 'At a 24% bracket',
+    { id: 'saving', lsize: 35, chap: 'Example', type: 'formula', kick: 'Total saving this year', label: 'At a 24% bracket',
       formula: '$1,440 + $360 = $1,800', fsize: 130,
       lines: [{ html: 'Gains wiped out: $6,000 × 24% = <b style="color:var(--up)">$1,440</b> of tax gone', at: [0, .3] }, { html: 'Net loss under $3,000: $1,500 × 24% = <b style="color:var(--up)">$360</b> off income tax', at: [0, 4] }, { html: 'To stay invested: a similar fund, not identical. Wait <b style="color:var(--gold)">31 days</b> to rebuy.', at: [1, .3] }],
       beats: ['That fifteen hundred is under the three thousand dollar limit, so it lowers your ordinary income: three hundred sixty dollars less tax. Total saving this year: eighteen hundred dollars.', 'To stay invested, buy a similar fund that is not identical, and wait at least thirty-one days before buying DEMO-A or DEMO-B back.'] },

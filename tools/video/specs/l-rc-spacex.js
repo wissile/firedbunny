@@ -36,9 +36,9 @@ VIDEO({
       lines: [{ html: 'Fourth-quarter capex guided to <b style="color:var(--gold)">$35–40B</b>', at: [1, .3] }, { html: 'Covered by cash, borrowing or selling shares', at: [1, 3] }],
       beats: ['Over nine months, operating cash of thirteen point one billion, minus forty-eight point one billion of capex, leaves free cash flow of about minus thirty-five billion dollars.', 'Fourth-quarter capex is guided to thirty-five to forty billion. Negative free cash flow has to be covered by cash on hand, borrowing, or selling shares. A profitable quarter does not change that by itself.'] },
 
-    { id: 'dilution', chap: 'Dilution', type: 'formula', kick: 'Diluted average shares', label: 'A year earlier → September quarter',
+    { id: 'dilution', lsize: 38, chap: 'Dilution', type: 'formula', kick: 'Diluted average shares', label: 'A year earlier → September quarter',
       formula: '2,941M → 12,475M', fsize: 140,
-      lines: [{ html: 'Hoppy\'s cart: 1,000 shares become 2,000, so $3,040 of profit is <b style="color:var(--gold)">$1.52</b> a share, not $3.04', at: [1, .3] }],
+      lines: [{ html: 'Hoppy: 2,000 shares, not 1,000: $3,040 = <b style="color:var(--gold)">$1.52</b> a share, not $3.04', at: [1, .3] }],
       beats: ['Dilution: when a company issues more shares, each share owns a smaller slice. SpaceX\'s diluted share count went from two point nine billion a year earlier to twelve point five billion, with the preferred conversion, the IPO and other issuance.', 'At a coffee cart, a thousand shares becoming two thousand turns the same profit of three thousand forty dollars into one fifty-two a share, instead of three oh four. So check the share count before comparing EPS across periods.'] },
 
     { id: 'ps', chap: 'Price to sales', type: 'formula', kick: 'Still no trailing P/E', label: 'Run rate: the latest quarter × 4',

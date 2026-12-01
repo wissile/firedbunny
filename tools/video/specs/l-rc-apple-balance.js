@@ -17,8 +17,8 @@ VIDEO({
 
     { id: 'sides', chap: 'The big picture', type: 'stack', kick: 'Apple, September 26, 2026 · billions of dollars', unit: 1.05,
       cols: [{ x: 420, w: 380, label: 'What it owns', at: [0, .3], parts: [{ v: 404.5, col: INFO, label: 'Assets $404.5B', at: [0, .6] }] },
-        { x: 1120, w: 380, label: 'Who paid for it', at: [1, .3], sign: '=', parts: [{ v: 292.5, col: DN, label: 'Liabilities $292.5B', at: [1, .6] }, { v: 112.1, col: UP, label: 'Equity $112.1B', at: [2, .3] }] }],
-      beats: ['Total assets were four hundred four and a half billion dollars, up forty-five billion in a year. A hundred thirty-seven billion of it is cash and securities.', 'Total liabilities were two hundred ninety-two and a half billion: everything Apple owes to suppliers, lenders, customers who paid in advance, and tax offices. Debt fell eighteen and a half billion in the year, while bills owed to suppliers rose.', 'What is left is shareholders\' equity, or book value: one hundred twelve billion, up thirty-eight billion, because a full year of profit was more than Apple paid out in buybacks and dividends.'] },
+        { x: 1120, w: 380, label: 'Who paid for it', at: [1, .3], sign: '=', parts: [{ v: 292.5, col: DN, label: 'Liabilities $292.5B', at: [1, .6] }, { v: 112.1, col: UP, label: 'Equity $112.1B', at: [3, .3] }] }],
+      beats: ['Total assets were four hundred four and a half billion dollars, up forty-five billion in a year. A hundred thirty-seven billion of it is cash and securities.', 'Total liabilities were two hundred ninety-two and a half billion: everything Apple owes to suppliers, lenders, customers who paid in advance, and tax offices.', 'Debt fell eighteen and a half billion in the year, while bills owed to suppliers rose.', 'What is left is shareholders\' equity, or book value: one hundred twelve billion, up thirty-eight billion, because a full year of profit was more than Apple paid out in buybacks and dividends.'] },
 
     { id: 'current', chap: 'The 1-year line', type: 'formula', kick: 'Current means within a year', label: 'Current ratio',
       formula: '$173.9B ÷ $169.9B = 1.02', fsize: 116,

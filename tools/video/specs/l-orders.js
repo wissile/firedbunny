@@ -9,7 +9,7 @@ VIDEO({
       sub: 'Market buys speed. Limit controls price.<br>Stop gets you <span style="color:var(--gold)">out</span>.',
       beats: ['A market order buys speed, and a limit order controls price.', 'And a stop order gets you out when price turns against you.'] },
 
-    { id: 'spread', chap: 'Bid, ask and spread', type: 'formula', kick: 'Every stock has two prices at once', label: 'DEMO, a made-up stock',
+    { id: 'spread', lsize: 33, chap: 'Bid, ask and spread', type: 'formula', kick: 'Every stock has two prices at once', label: 'DEMO, a made-up stock',
       formula: 'ASK $25.05 − BID $25.00 = 5¢', fsize: 104,
       lines: [{ html: '<b>Bid</b>: the highest price buyers offer · <b>Ask</b>: the lowest price sellers accept', at: [0, .3] }, { html: 'The <b style="color:var(--gold)">spread</b> is a small cost you pay on every trade', at: [1, .3] }],
       beats: ['Every stock has two prices at once. The bid is the highest price buyers offer. The ask is the lowest price sellers accept.', 'The gap between them is the spread: a small cost you pay on every trade.'] },
