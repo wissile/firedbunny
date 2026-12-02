@@ -11,6 +11,10 @@
   "en": "The read-only connection service behind the Portfolio page, which charges for each person who connects.",
   "t": "El servicio de conexión de solo lectura detrás de la página de Portafolio, que cobra por cada persona que se conecta."
  },
+ "1f9ea4bf6bce": {
+  "en": "What’s free",
+  "t": "Lo que es gratis"
+ },
  "238bfd4975b4": {
   "en": "Before you chip in",
   "t": "Antes de aportar"
@@ -18,10 +22,6 @@
  "27eeec7f5011": {
   "en": "Everything. Chipping in unlocks nothing.",
   "t": "Todo. Aportar no desbloquea nada."
- },
- "295e36130c8d": {
-  "en": "Every lesson, and everything here today. Chipping in unlocks nothing.",
-  "t": "Todas las lecciones, y todo lo que hay aquí hoy. Aportar no desbloquea nada."
  },
  "31511fb4cc35": {
   "en": "The servers, the domain and the accounts database, so pages load fast, work offline and keep your progress.",
@@ -47,9 +47,9 @@
   "en": "{0}<span><b>Chipping in changes nothing you see.</b> No badge, no extra features, no special treatment. It’s a tip for lessons and tools you’ve already used, not a way into the optional <a href=\"#plans\">paid extras being considered</a>.</span>",
   "t": "{0}<span><b>Aportar no cambia nada de lo que ves.</b> Sin insignias, sin funciones extra, sin trato especial. Es una propina por lecciones y herramientas que ya usaste, no una entrada a los <a href=\"#plans\">extras pagos opcionales en consideración</a>.</span>"
  },
- "63ec8e964112": {
-  "en": "Every lesson is free, and everything here today stays free. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.",
-  "t": "Todas las lecciones son gratis, y todo lo que hay aquí hoy sigue siendo gratis. Construir y mantener FiredBunny igual cuesta tiempo y dinero. Aportar es opcional y no desbloquea nada, y si nunca lo haces, está perfecto: úsalo todo igual."
+ "60dbf53d88df": {
+  "en": "{0}<span><b>Every lesson, quiz, tool and simulator</b>, the glossary, the calendar and your dashboard. Nothing is behind a paywall or kept for members.</span>",
+  "t": "{0}<span><b>Todas las lecciones, quices, herramientas y simuladores</b>, el glosario, el calendario y tu panel. Nada está detrás de un muro de pago ni es solo para miembros.</span>"
  },
  "66bf52d8ba9e": {
   "en": "The software and AI tools used to draft lessons, build the calculators and test the site.",
@@ -90,6 +90,10 @@
  "c05daeb0c9d3": {
   "en": "Who handles the payment?",
   "t": "¿Quién maneja el pago?"
+ },
+ "c472a897ad60": {
+  "en": "Every lesson, tool and simulator here is free to use. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.",
+  "t": "Todas las lecciones, herramientas y simuladores de aquí se pueden usar gratis. Construir y mantener FiredBunny igual cuesta tiempo y dinero. Aportar es opcional y no desbloquea nada, y si nunca lo haces, está perfecto: úsalo todo igual."
  },
  "d15a09d3a7e0": {
   "en": "{0}<span><b>No ads and no affiliate links.</b> Brokers, funds and companies are named to teach, not to sell. <a class=\"ulink\" href=\"#editorial\">Editorial standards</a></span>",

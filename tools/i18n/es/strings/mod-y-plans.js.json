@@ -23,10 +23,6 @@
   "en": "Which extras would you use? (optional)",
   "t": "¿Qué extras usarías? (opcional)"
  },
- "115c5de9efe1": {
-  "en": "No. Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page stay free, and every new lesson will be free too. Paid extras would only be added on top.",
-  "t": "No. Las lecciones, los quices, las herramientas, los simuladores, el calendario, tu panel, tu cuenta y la página de Portafolio siguen siendo gratis, y cada lección nueva también será gratis. Los extras pagos solo se sumarían encima."
- },
  "15709e59bd1d": {
   "en": "What happens to my sign-up?",
   "t": "¿Qué pasa con mi inscripción?"
@@ -35,10 +31,6 @@
   "en": "What a plan would change, and what it would not.",
   "t": "Lo que cambiaría un plan, y lo que no."
  },
- "1e9ef1d0c365": {
-  "en": "Every lesson is free and always will be, and everything that’s free on FiredBunny today stays free. Some new extras may be paid one day: a few cost real money each time one person uses them, others take a lot of work to make. There is no price and no date. If you would use them, join the waitlist and tell me which extras matter.",
-  "t": "Todas las lecciones son gratis y lo serán siempre, y todo lo que hoy es gratis en FiredBunny sigue siendo gratis. Algunos extras nuevos podrían ser pagos algún día: unos cuestan dinero de verdad cada vez que una persona los usa, otros toman mucho trabajo hacerlos. No hay precio ni fecha. Si los usarías, únete a la lista de espera y cuéntame qué extras te importan."
- },
  "1eea37e8102a": {
   "en": "in all three tracks: trading, retirement and wealth, and FIRE.",
   "t": "en las tres rutas: trading, retiro y patrimonio, y FIRE."
@@ -46,6 +38,10 @@
  "202365216c12": {
   "en": "When, and how much?",
   "t": "¿Cuándo, y cuánto?"
+ },
+ "20385fa5f83f": {
+  "en": "Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page are free, and paid extras would be added on top. If what’s free ever changes, the site will say so before it happens.",
+  "t": "Las lecciones, los quices, las herramientas, los simuladores, el calendario, tu panel, tu cuenta y la página de Portafolio son gratis, y los extras pagos se sumarían encima. Si lo que es gratis llega a cambiar, el sitio lo dirá antes de que pase."
  },
  "27ad1d833422": {
   "en": "Maybe later",
@@ -99,6 +95,10 @@
   "en": "Your self-assessment results as a PDF to print or keep: your investor profile, risk picture and learning path.",
   "t": "Los resultados de tu autoevaluación en PDF para imprimir o guardar: tu perfil de inversionista, tu panorama de riesgo y tu ruta de aprendizaje."
  },
+ "5913f59da185": {
+  "en": "<b>Free to use.</b> No card, no trial, no catch.",
+  "t": "<b>Gratis para usar.</b> Sin tarjeta, sin prueba, sin trampa."
+ },
  "5e588e6b1fdc": {
   "en": "What gets stored: your email, the extras you tick, your note if you write one, and the time. The email is used only to tell you if the plan opens: no newsletter, no marketing, and it is never sold or shared. Only the person who runs FiredBunny can see the list. To leave it, send a note from the About page or the help chat with the email you used, and it will be deleted.",
   "t": "Lo que se guarda: tu correo, los extras que marques, tu nota si escribes una y la hora. El correo se usa solo para avisarte si el plan abre: sin boletines, sin mercadeo, y nunca se vende ni se comparte. Solo la persona que maneja FiredBunny puede ver la lista. Para salir, envía una nota desde la página Acerca de o el chat de ayuda con el correo que usaste, y se borrará."
@@ -114,6 +114,10 @@
  "60879cdb2d9f": {
   "en": "Why would anything cost money?",
   "t": "¿Por qué algo costaría dinero?"
+ },
+ "64e1cdc176a5": {
+  "en": "Every lesson, quiz, tool and simulator on FiredBunny is free to use. Some new extras may be paid one day: a few cost real money each time one person uses them, others take a lot of work to make. There is no price and no date. If you would use them, join the waitlist and tell me which extras matter.",
+  "t": "Todas las lecciones, quices, herramientas y simuladores de FiredBunny se pueden usar gratis. Algunos extras nuevos podrían ser pagos algún día: unos cuestan dinero de verdad cada vez que una persona los usa, otros toman mucho trabajo hacerlos. No hay precio ni fecha. Si los usarías, únete a la lista de espera y cuéntame qué extras te importan."
  },
  "64f65f83c870": {
   "en": "The self-assessment and your dashboard:",
@@ -151,6 +155,10 @@
   "en": "An AI-written explanation of your own portfolio: allocation, concentration, costs and taxes, each tied to the lesson behind it.",
   "t": "Una explicación escrita con IA de tu propio portafolio: asignación, concentración, costos e impuestos, cada cosa amarrada a la lección detrás."
  },
+ "7cc65d71df3b": {
+  "en": "Free to <em>learn.</em>",
+  "t": "Gratis para <em>aprender.</em>"
+ },
  "7e7585bb9e95": {
   "en": "Which extras you tick is the most useful thing you can tell me: it decides what gets built first, or whether anything does.",
   "t": "Los extras que marques son lo más útil que me puedes contar: deciden qué se construye primero, o si se construye algo."
@@ -163,9 +171,9 @@
   "en": "FiredBunny Plus <small>(working name)</small>",
   "t": "FiredBunny Plus <small>(nombre provisional)</small>"
  },
- "898643c0878b": {
-  "en": "No ads, no affiliate links and no lesson behind a paywall.",
-  "t": "Sin anuncios, sin enlaces de afiliados y sin lecciones detrás de un muro de pago."
+ "8a88cfdedf5f": {
+  "en": "<span class=\"pill pl-pill-on\">Here today</span>",
+  "t": "<span class=\"pill pl-pill-on\">Disponible hoy</span>"
  },
  "8d85f45410d8": {
   "en": "goals, net worth and your investor profile.",
@@ -174,6 +182,10 @@
  "8d8971b95ca8": {
   "en": "to copy and keep.",
   "t": "para copiar y guardar."
+ },
+ "8fa4a05d4d3c": {
+  "en": "What about what’s free now?",
+  "t": "¿Y lo que hoy es gratis?"
  },
  "91ad20c2db7a": {
   "en": "Two plans",
@@ -227,10 +239,6 @@
   "en": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Join the waitlist</a>",
   "t": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Únete a la lista de espera</a>"
  },
- "c2c920a60512": {
-  "en": "<b>It stays free.</b> Nothing on this list will move into a paid plan, and every new lesson will be free too.",
-  "t": "<b>Sigue siendo gratis.</b> Nada de esta lista va a pasar a un plan pago, y cada lección nueva también será gratis."
- },
  "c35d695c9784": {
   "en": "Joining doesn’t commit you to anything, and you can leave the list any time.",
   "t": "Unirte no te compromete a nada, y puedes salir de la lista cuando quieras."
@@ -238,6 +246,10 @@
  "c75f85e79961": {
   "en": "No account needed.",
   "t": "No necesitas cuenta."
+ },
+ "d0257bb12a4a": {
+  "en": "A lesson costs about the same to run whether one person reads it or many, so the lessons are free. Some extras cost money every time one person uses them, like an AI explanation of your portfolio or years of stored history. Others, like a printable report, take a lot of work to make. Paid extras would cover those costs and help keep the free lessons going.",
+  "t": "Una lección cuesta más o menos lo mismo si la lee una persona o muchas, así que las lecciones son gratis. Algunos extras cuestan dinero cada vez que una persona los usa, como una explicación con IA de tu portafolio o años de historial guardado. Otros, como un informe imprimible, toman mucho trabajo hacerlos. Los extras pagos cubrirían esos costos y ayudarían a mantener las lecciones gratis."
  },
  "d09823617885": {
   "en": "<b>It stays free.</b> Nothing on this list will move into a paid plan.",

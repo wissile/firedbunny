@@ -9,7 +9,6 @@
   'use strict';
   const SML = window.SML;
   const UPDATED = 'November 25, 2026';
-  const TERMS_UPDATED = 'December 2, 2026'; // section 05: lessons free for good, paid extras possible
 
   SML.css(`
     .lg-prose{max-width:72ch}
@@ -26,11 +25,11 @@
       ${SML.chapHead(n, h, sub, '', id)}
       <div class="prose lg-prose">${body}</div>
     </div></section>`;
-  const header = (kick, title, lede, updated = UPDATED) => `<header class="page-hdr"><div class="wrap">
+  const header = (kick, title, lede) => `<header class="page-hdr"><div class="wrap">
       ${SML.kicker('', kick)}
       <h1 class="h-page">${title}</h1>
       <p class="lede" style="margin-top:22px;max-width:62ch">${lede}</p>
-      <p class="lg-meta">Last updated ${updated}</p>
+      <p class="lg-meta">Last updated ${UPDATED}</p>
     </div></header>`;
 
   /* ---------------- privacy ---------------- */
@@ -115,7 +114,7 @@
   /* ---------------- terms ---------------- */
   SML.pages.terms = function (view) {
     view.innerHTML = `
-      ${header('Terms of use', 'The <em>rules</em> for using FiredBunny', 'In plain words, but they are a real agreement. By using the site you agree to these terms. Please read the parts on advice, liability and disputes.', TERMS_UPDATED)}
+      ${header('Terms of use', 'The <em>rules</em> for using FiredBunny', 'In plain words, but they are a real agreement. By using the site you agree to these terms. Please read the parts on advice, liability and disputes.')}
       ${sec('01', 'Who you are dealing with', 'FluidWeb LLC runs FiredBunny.', 'tm-who', `
         <p>FiredBunny (firedbunny.com and its lessons, tools, audio, help chat, embeds and any app) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). These terms are an agreement between you and FluidWeb LLC. If you don’t agree with them, please don’t use the site.</p>
         <p>You must be at least 13 to use FiredBunny. If you are under 18, you need a parent’s or guardian’s permission to create an account.</p>`)}
@@ -128,8 +127,8 @@
       ${sec('04', 'Accuracy and data', 'Checked, but not guaranteed.', 'tm-acc', `
         <p>Figures and rules are checked against the sources cited on each page (see the <a href="#editorial">editorial standards</a>), but laws, limits and prices change and mistakes happen. Most examples use made-up numbers and simulated prices. Calculators give estimates based on the assumptions they show. Past results, back-tests and simulations do not predict future returns.</p>
         <p>Prices, earnings figures, calendars and brokerage data come from third parties (such as the SEC, market data providers and SnapTrade). They may be late, incomplete or wrong, and we do not guarantee them. Check anything important with the original source before you rely on it. If something looks wrong, tell us through the <a href="#contact">contact page</a>.</p>`)}
-      ${sec('05', 'Free lessons, and tips', 'No lesson is behind a paywall.', 'tm-free', `
-        <p>Every lesson is free, and everything that is free today stays free. If tips are switched on, a tip is a voluntary payment for content that is already free: it buys nothing, unlocks nothing, is not a donation to a charity and is not tax-deductible. Tips are processed by Stripe under its terms and are not refundable, except where the law requires a refund or where we choose to give one. Optional paid extras are only being considered (see <a href="#plans">Plans</a>); if any ever open, they will have their own terms before anyone pays.</p>`)}
+      ${sec('05', 'Free to use, and tips', 'Nothing here is behind a paywall.', 'tm-free', `
+        <p>The site is free. If tips are switched on, a tip is a voluntary payment for content that is already free: it buys nothing, unlocks nothing, is not a donation to a charity and is not tax-deductible. Tips are processed by Stripe under its terms and are not refundable, except where the law requires a refund or where we choose to give one. An optional paid plan is only being considered (see <a href="#plans">Plans</a>); if one ever opens, it will have its own terms before anyone pays.</p>`)}
       ${sec('06', 'Your account and your conduct', 'Keep it fair and safe.', 'tm-acct', `
         <ul>
           <li>Give a real email address, keep your password to yourself, and tell us if you think someone else has used your account. An account is for one person, and you are responsible for what happens in it.</li>

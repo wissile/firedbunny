@@ -131,10 +131,6 @@
   "en": "Export or delete your data, or your whole account, in <a href=\"#settings\">Settings</a>, any time.",
   "t": "Exporta o borra tus datos, o toda tu cuenta, en <a href=\"#settings\">Configuración</a>, en cualquier momento."
  },
- "2df9f3bb2bc8": {
-  "en": "No lesson is behind a paywall.",
-  "t": "Ninguna lección está detrás de un muro de pago."
- },
  "2f3645470733": {
   "en": "These terms may change; the date at the top shows the latest version, and using the site after a change means you accept it. If a change is significant, we will say so on the site before it takes effect.",
   "t": "Estos términos pueden cambiar; la fecha de arriba muestra la versión más reciente, y usar el sitio después de un cambio significa que lo aceptas. Si un cambio es importante, lo diremos en el sitio antes de que entre en vigor."
@@ -363,10 +359,6 @@
   "en": "Usage statistics",
   "t": "Estadísticas de uso"
  },
- "98aef7fdb959": {
-  "en": "Every lesson is free, and everything that is free today stays free. If tips are switched on, a tip is a voluntary payment for content that is already free: it buys nothing, unlocks nothing, is not a donation to a charity and is not tax-deductible. Tips are processed by Stripe under its terms and are not refundable, except where the law requires a refund or where we choose to give one. Optional paid extras are only being considered (see <a href=\"#plans\">Plans</a>); if any ever open, they will have their own terms before anyone pays.",
-  "t": "Todas las lecciones son gratis, y todo lo que hoy es gratis sigue siendo gratis. Si las propinas están activadas, una propina es un pago voluntario por contenido que ya es gratis: no compra nada, no desbloquea nada, no es una donación a una organización benéfica y no es deducible de impuestos. Las propinas las procesa Stripe según sus términos y no son reembolsables, salvo cuando la ley exija un reembolso o cuando decidamos darlo. Los extras pagos opcionales solo se están considerando (consulta <a href=\"#plans\">Planes</a>); si alguno llega a abrirse, tendrá sus propios términos antes de que alguien pague."
- },
  "9c7e66796973": {
   "en": "Reading the site",
   "t": "Leer el sitio"
@@ -459,10 +451,6 @@
   "en": "Privacy requests",
   "t": "Solicitudes de privacidad"
  },
- "ba9fc551deb2": {
-  "en": "Free lessons, and tips",
-  "t": "Lecciones gratis y propinas"
- },
  "bbd8726be62c": {
   "en": "FiredBunny (firedbunny.com and its lessons, tools, audio, help chat, embeds and any app) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). These terms are an agreement between you and FluidWeb LLC. If you don’t agree with them, please don’t use the site.",
   "t": "FiredBunny (firedbunny.com y sus lecciones, herramientas, audios, chat de ayuda, inserciones y cualquier app) lo opera <b>FluidWeb LLC</b> (“FluidWeb”, “nosotros”). Estos términos son un acuerdo entre tú y FluidWeb LLC. Si no estás de acuerdo con ellos, por favor no uses el sitio."
@@ -530,10 +518,6 @@
  "db9d9c67eb40": {
   "en": "If you misuse the site",
   "t": "Si haces mal uso del sitio"
- },
- "dcbc582bdec7": {
-  "en": "December 2, 2026",
-  "t": "2 de diciembre de 2026"
  },
  "de59e003d67a": {
   "en": "<b>Time limit.</b> To the extent the law allows, any claim must be started within one year after it arose.",

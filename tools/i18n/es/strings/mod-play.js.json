@@ -987,6 +987,10 @@
   "en": "Example numbers on a made-up $40 stock, one contract (100 shares). Hover the chart to read any day.",
   "t": "Números de ejemplo en una acción inventada de US$40, un contrato (100 acciones). Pasa el cursor sobre el gráfico para leer cualquier día."
  },
+ "b1b42fb92d17": {
+  "en": "Three mobile apps are in development. The web tools are free, and each preview below works: tap the positions, move the sliders, run the numbers.",
+  "t": "Hay tres apps móviles en desarrollo. Las herramientas web son gratis, y cada vista previa de abajo funciona: toca las posiciones, mueve los controles, haz las cuentas."
+ },
  "b27f06546d55": {
   "en": "Age at the end",
   "t": "Edad al final"

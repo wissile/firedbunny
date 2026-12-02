@@ -15,13 +15,13 @@
   "en": "<b>Examples</b> use made-up tickers such as DEMO and simulated prices, unless the page says it uses real data, as the Read a Real Company course does.",
   "t": "<b>Los ejemplos</b> usan tickers inventados como DEMO y precios simulados, a menos que la página diga que usa datos reales, como hace el curso Lee una empresa real."
  },
+ "08079141b858": {
+  "en": "Every lesson, tool and simulator is free to use, with no paywall, no ads and no affiliate links.",
+  "t": "Todas las lecciones, herramientas y simuladores se pueden usar gratis, sin muro de pago, sin anuncios y sin enlaces de afiliados."
+ },
  "0921442d62c5": {
   "en": "Everything here is free and works in your browser.",
   "t": "Todo aquí es gratis y funciona en tu navegador."
- },
- "09a3c8cea7a7": {
-  "en": "{0}<span>Every lesson stays free. If FiredBunny has helped you, you can <a href=\"#support\" data-support-place=\"about\">chip in toward hosting and data</a>. It’s optional and unlocks nothing.</span>",
-  "t": "{0}<span>Todas las lecciones siguen siendo gratis. Si FiredBunny te ha ayudado, puedes <a href=\"#support\" data-support-place=\"about\">aportar para el hosting y los datos</a>. Es opcional y no desbloquea nada.</span>"
  },
  "0c238e787648": {
   "en": "If a figure looks wrong or out of date, use the feedback form at the bottom of the <a href=\"#about\">About page</a> and choose <b>Correct an inaccuracy</b>. Confirmed corrections are made on the page itself, and its last-checked date is updated.",
@@ -127,6 +127,10 @@
   "en": "Why start with your first paycheck",
   "t": "Por qué empezar con tu primer sueldo"
  },
+ "488af9d478c9": {
+  "en": "{0}<span>Every lesson here is free. If FiredBunny has helped you, you can <a href=\"#support\" data-support-place=\"about\">chip in toward hosting and data</a>. It’s optional and unlocks nothing.</span>",
+  "t": "{0}<span>Todas las lecciones de aquí son gratis. Si FiredBunny te ha ayudado, puedes <a href=\"#support\" data-support-place=\"about\">aportar para el hosting y los datos</a>. Es opcional y no desbloquea nada.</span>"
+ },
  "4bd6bf43305b": {
   "en": "{0}<span>Lessons link the official sources their figures were checked against, with the month they were checked. <a href=\"#editorial\">How pages are written and checked</a>.</span>",
   "t": "{0}<span>Las lecciones enlazan las fuentes oficiales con las que se verificaron sus cifras, con el mes en que se verificaron. <a href=\"#editorial\">Cómo se escriben y se revisan las páginas</a>.</span>"
@@ -154,6 +158,10 @@
  "551bea99982d": {
   "en": "Ideas, things to improve, and anything that looks wrong.",
   "t": "Ideas, cosas para mejorar y cualquier cosa que se vea mal."
+ },
+ "5a37e6668a06": {
+  "en": "Free to learn",
+  "t": "Gratis para aprender"
  },
  "5a71b222fc8c": {
   "en": "<b>Rules of thumb and opinions</b>, like risking about 1% per trade or only wheeling stocks you would hold for years, are presented as common practice or FiredBunny’s view, not as facts.",
@@ -218,10 +226,6 @@
  "6f4db1a49dce": {
   "en": "A note from the bunny.",
   "t": "Una nota del conejo."
- },
- "705796598742": {
-  "en": "Free lessons, for good",
-  "t": "Lecciones gratis, para siempre"
  },
  "712173114d89": {
   "en": "Open the tools",
@@ -426,10 +430,6 @@
  "ccc70f2dc6b5": {
   "en": "Corrections",
   "t": "Correcciones"
- },
- "ce01b97bdb35": {
-  "en": "Every lesson stays free, with no paywall. Paid extras, if they ever come, are optional and never hold back the important parts.",
-  "t": "Todas las lecciones siguen siendo gratis, sin muro de pago. Los extras pagos, si algún día llegan, son opcionales y nunca dejan por fuera lo importante."
  },
  "cf54f1b11b82": {
   "en": "Self-assessment",

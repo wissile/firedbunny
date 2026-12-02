@@ -157,7 +157,7 @@ Every page has a permanent address (`/lessons/wheel-strategy/`) and a pre-built 
 
 ## Support link (Stripe, see docs/support/README.md)
 
-- `/support/` (`src/mod-y-support.js`) says the lessons are free, what it costs to run, and that chipping in is optional,
+- `/support/` (`src/mod-y-support.js`) says the site is free, what it costs to run, and that chipping in is optional,
   unlocks nothing and is not tax-deductible. Its buttons open the owner's Stripe Payment Links from
   `src/support-config.js` (public links only: never a Stripe key, Stripe.js, server code or webhooks). Links are checked
   in the browser (https; `buy.stripe.com` for payments, `billing.stripe.com` for the customer portal) and anything else
@@ -175,10 +175,11 @@ Every page has a permanent address (`/lessons/wheel-strategy/`) and a pre-built 
 
 ## Plans and waitlist (see supabase/README.md)
 
-- `/plans/` (`src/mod-y-plans.js`, indexable, linked from the footer) says every lesson is free for good and everything
-  on FiredBunny today stays free, and that optional paid extras ("FiredBunny Plus", a working name) are only being
-  considered. The promise everywhere (Dec 2026, owner's decision): lessons always free, nothing free today becomes paid,
-  new extras may be paid. Never write "everything stays free" without "today". No prices and no dates on the site. Extras are framed as education that
+- `/plans/` (`src/mod-y-plans.js`, indexable, linked from the footer) says what is free on FiredBunny today, and that
+  optional paid extras ("FiredBunny Plus", a working name) are only being considered. Owner's decision (Dec 2026): say
+  what is free in the present tense only ("is free", "free to use") and never promise the future ("always", "for good",
+  "stays free", "will never become paid"), so lessons can be monetized later; the only forward line is that the site
+  will say so before what's free changes (the terms already promise notice before significant changes). No prices and no dates on the site. Extras are framed as education that
   explains a person's own numbers with the lessons: never what to buy or sell, no managing money, no promised returns.
   Charging for anything portfolio-specific needs the owner's securities lawyer first; don't build it without that.
 - The waitlist is `public.waitlist` (`supabase/schema.sql`): signed in, one click stores the account id (no email);

@@ -243,7 +243,7 @@
     const nTracks = (SML.tracks || []).length, nCourses = SML.courses.length, nLessons = SML.lessons.length, nTools = SML.tools.length, nGloss = SML.glossary.length, nDates = (SML.calendarEvents || []).length;
     const trackLessons = (tid) => SML.courses.filter((c) => (c.track || 'trading') === tid).reduce((s, c) => s + SML.lessons.filter((l) => l.course === c.id).length, 0);
     const beliefs = [
-      [icon('<path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7c-2-4-6-3-5-1s5 1 5 1 4 1 5-1-3-3-5 1"/>'), 'Free lessons, for good', 'Every lesson stays free, with no paywall. Paid extras, if they ever come, are optional and never hold back the important parts.'],
+      [icon('<path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7c-2-4-6-3-5-1s5 1 5 1 4 1 5-1-3-3-5 1"/>'), 'Free to learn', 'Every lesson, tool and simulator is free to use, with no paywall, no ads and no affiliate links.'],
       [icon('<path d="M4 6h16M4 12h10M4 18h13"/>'), 'Plain words', 'Every term is explained the first time it shows up, and the glossary links each one to its lesson.'],
       [icon('<path d="M6 3v4M18 3v4M3 10h18"/><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 15l2.5 2.5L16 12"/>'), 'Play to learn', 'Drag it, step through it, break it. A picture you can touch beats a page of text.'],
       [icon('<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>'), 'No hype', 'No hot tips and no promises. Risk comes first, and the boring habits get as much space as the exciting ones.'],
@@ -282,7 +282,7 @@
               <li>${SML.flame(14)}<span>Ten years of notes, turned into ${nLessons} lessons across ${nTracks} tracks.</span></li>
               <li>${SML.flame(14)}<span>Lessons link the official sources their figures were checked against, with the month they were checked. <a href="#editorial">How pages are written and checked</a>.</span></li>
               <li>${SML.flame(14)}<span>Spot something wrong or out of date? <a href="#ab-feedback" data-jump="ab-feedback">Tell me</a> and I'll fix it.</span></li>
-              ${SML.support && SML.support.live() ? `<li data-volatile>${SML.flame(14)}<span>Every lesson stays free. If FiredBunny has helped you, you can <a href="#support" data-support-place="about">chip in toward hosting and data</a>. It’s optional and unlocks nothing.</span></li>` : ''}
+              ${SML.support && SML.support.live() ? `<li data-volatile>${SML.flame(14)}<span>Every lesson here is free. If FiredBunny has helped you, you can <a href="#support" data-support-place="about">chip in toward hosting and data</a>. It’s optional and unlocks nothing.</span></li>` : ''}
             </ul>
           </aside>
         </div>

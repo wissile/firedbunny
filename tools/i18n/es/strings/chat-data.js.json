@@ -11,6 +11,10 @@
   "en": "4% rule",
   "t": "Regla del 4 %"
  },
+ "0c968d41430c": {
+  "en": "Yes. Every lesson, tool and simulator is free: no paywall, no “premium” tier for the important parts, and no ads or affiliate links.",
+  "t": "Sí. Todas las lecciones, herramientas y simuladores son gratis: sin muro de pago, sin nivel “premium” para lo importante y sin anuncios ni enlaces de afiliados."
+ },
  "0ebae7e975e3": {
   "en": "Housing",
   "t": "Vivienda"
@@ -39,10 +43,6 @@
   "en": "Traditional or Roth?",
   "t": "¿Tradicional o Roth?"
  },
- "3574c65ff4cd": {
-  "en": "Thank you for asking. Every lesson on FiredBunny stays free, and a tip unlocks nothing. If you’d like to chip in toward hosting, data and the time it takes, the Support page has the options, and you pay on Stripe’s own page.",
-  "t": "Gracias por preguntar. Todas las lecciones de FiredBunny siguen siendo gratis, y una propina no desbloquea nada. Si quieres aportar para el hosting, los datos y el tiempo que todo esto toma, la página de Apoyo tiene las opciones, y pagas en la propia página de Stripe."
- },
  "3703cd216881": {
   "en": "Health",
   "t": "Salud"
@@ -67,10 +67,6 @@
   "en": "Covered call",
   "t": "Call cubierta"
  },
- "50fd18781d1b": {
-  "en": "Why FiredBunny’s lessons are free, what running it costs, and how optional support works: it unlocks nothing and is not tax-deductible.",
-  "t": "Por qué las lecciones de FiredBunny son gratis, cuánto cuesta mantenerlo y cómo funciona el apoyo opcional: no desbloquea nada y no es deducible de impuestos."
- },
  "580910b87ec9": {
   "en": "The wheel strategy",
   "t": "La estrategia de la rueda"
@@ -78,10 +74,6 @@
  "5a8f23f567cd": {
   "en": "Risk",
   "t": "Riesgo"
- },
- "5fcbe05a9df5": {
-  "en": "Every lesson is free and always will be, and everything on FiredBunny that’s free today stays free: every lesson, quiz, tool and simulator. A few new, optional paid extras are being considered, like an AI review that explains your own portfolio numbers with the lessons (never what to buy or sell) or a printable self-assessment report. Nothing is decided: no price, no date. ",
-  "t": "Todas las lecciones son gratis y lo serán siempre, y todo lo que hoy es gratis en FiredBunny sigue siendo gratis: cada lección, quiz, herramienta y simulador. Se están considerando unos pocos extras pagos, nuevos y opcionales, como una revisión con IA que explica los números de tu propio portafolio con las lecciones (nunca qué comprar o vender) o un informe imprimible de la autoevaluación. Nada está decidido: no hay precio ni fecha. "
  },
  "63399a7334c5": {
   "en": "Correct an inaccuracy",
@@ -115,10 +107,6 @@
   "en": "About FiredBunny",
   "t": "Acerca de FiredBunny"
  },
- "79951102e3a9": {
-  "en": "Every lesson stays free, and everything free today stays free. Optional paid extras are being considered, with a waitlist.",
-  "t": "Todas las lecciones siguen siendo gratis, y todo lo que hoy es gratis sigue siendo gratis. Se están considerando extras pagos opcionales, con lista de espera."
- },
  "7aeba4cd15b1": {
   "en": "Budget",
   "t": "Presupuesto"
@@ -147,6 +135,10 @@
   "en": "Benefits",
   "t": "Beneficios"
  },
+ "93a96e71e950": {
+  "en": "Everything on FiredBunny is free to use today: every lesson, quiz, tool and simulator. A few new, optional paid extras are being considered, like an AI review that explains your own portfolio numbers with the lessons (never what to buy or sell) or a printable self-assessment report. Nothing is decided: no price, no date, and if what’s free ever changes, the site will say so first. ",
+  "t": "Hoy todo en FiredBunny se puede usar gratis: cada lección, quiz, herramienta y simulador. Se están considerando unos pocos extras pagos, nuevos y opcionales, como una revisión con IA que explica los números de tu propio portafolio con las lecciones (nunca qué comprar o vender) o un informe imprimible de la autoevaluación. Nada está decidido: no hay precio ni fecha, y si lo que es gratis llega a cambiar, el sitio lo dirá antes. "
+ },
  "9b5f04c56313": {
   "en": "Your FIRE number",
   "t": "Tu número FIRE"
@@ -158,6 +150,10 @@
  "a0460a805ac6": {
   "en": "Yes. Every lesson, tool and simulator is free: no paywall, no “premium” tier for the important parts, and no ads or affiliate links. Every lesson stays free for good.",
   "t": "Sí. Todas las lecciones, herramientas y simuladores son gratis: sin muro de pago, sin nivel “premium” para lo importante y sin anuncios ni enlaces de afiliados. Todas las lecciones siguen siendo gratis para siempre."
+ },
+ "a2d94aff5d50": {
+  "en": "Every lesson, tool and simulator is free to use. Optional paid extras are being considered, with a waitlist.",
+  "t": "Todas las lecciones, herramientas y simuladores se pueden usar gratis. Se están considerando extras pagos opcionales, con lista de espera."
  },
  "a4cbd21f4a3d": {
   "en": "Delta",
@@ -179,9 +175,9 @@
   "en": "Plan",
   "t": "Plan"
  },
- "b0a4b0896c88": {
-  "en": "Thank you for asking. Every lesson on FiredBunny stays free, and a tip unlocks nothing. Support is handled on the FiredBunny website, at firedbunny.com/support; this copy doesn’t take payments.",
-  "t": "Gracias por preguntar. Todas las lecciones de FiredBunny siguen siendo gratis, y una propina no desbloquea nada. El apoyo se maneja en el sitio web de FiredBunny, en firedbunny.com/support; esta copia no recibe pagos."
+ "b26c45aa051b": {
+  "en": "Thank you for asking. FiredBunny is free, and there’s no way to chip in yet: the person who runs it pays for it. The best help right now is a note: tell me what’s wrong, out of date or missing. The Support page explains what running the site costs.",
+  "t": "Gracias por preguntar. FiredBunny es gratis, y todavía no hay forma de aportar: la persona que lo maneja lo paga. La mejor ayuda por ahora es una nota: cuéntame qué está mal, desactualizado o qué falta. La página de Apoyo explica cuánto cuesta mantener el sitio."
  },
  "b390ab308b4e": {
   "en": "All tools",
@@ -223,10 +219,6 @@
   "en": "TradingView indicator",
   "t": "Indicador de TradingView"
  },
- "e6d5ab53649a": {
-  "en": "Thank you for asking. FiredBunny’s lessons are free, and there’s no way to chip in yet: the person who runs it pays for it. The best help right now is a note: tell me what’s wrong, out of date or missing. The Support page explains what running the site costs.",
-  "t": "Gracias por preguntar. Las lecciones de FiredBunny son gratis, y todavía no hay forma de aportar: la persona que lo maneja lo paga. La mejor ayuda por ahora es una nota: cuéntame qué está mal, desactualizado o qué falta. La página de Apoyo explica cuánto cuesta mantener el sitio."
- },
  "e8a0fe95bcd9": {
   "en": "Spreadsheets",
   "t": "Hojas de cálculo"
@@ -234,6 +226,18 @@
  "e98f2cc6db6e": {
   "en": "Trade notes",
   "t": "Notas de trading"
+ },
+ "f01380b990ca": {
+  "en": "Thank you for asking. Everything on FiredBunny is free to use, and a tip unlocks nothing. Support is handled on the FiredBunny website, at firedbunny.com/support; this copy doesn’t take payments.",
+  "t": "Gracias por preguntar. Todo en FiredBunny se puede usar gratis, y una propina no desbloquea nada. El apoyo se maneja en el sitio web de FiredBunny, en firedbunny.com/support; esta copia no recibe pagos."
+ },
+ "f6daeecd9fc8": {
+  "en": "Thank you for asking. Everything on FiredBunny is free to use, and a tip unlocks nothing. If you’d like to chip in toward hosting, data and the time it takes, the Support page has the options, and you pay on Stripe’s own page.",
+  "t": "Gracias por preguntar. Todo en FiredBunny se puede usar gratis, y una propina no desbloquea nada. Si quieres aportar para el hosting, los datos y el tiempo que todo esto toma, la página de Apoyo tiene las opciones, y pagas en la propia página de Stripe."
+ },
+ "fd9ba018715f": {
+  "en": "Why FiredBunny is free, what running it costs, and how optional support works: it unlocks nothing and is not tax-deductible.",
+  "t": "Por qué FiredBunny es gratis, cuánto cuesta mantenerlo y cómo funciona el apoyo opcional: no desbloquea nada y no es deducible de impuestos."
  },
  "fff5a7e212e9": {
   "en": "Banking",

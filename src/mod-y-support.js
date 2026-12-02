@@ -121,12 +121,12 @@
       [icon('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'), 'Time', 'Writing lessons, checking every figure against its source each year, and reading every piece of feedback.'],
     ];
     view.innerHTML = `
-      ${SML.pageHeader('', 'Support FiredBunny', 'Free to use. <em>Not free to make.</em>', `<p>Every lesson is free, and everything here today stays free. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.</p>${cta()}`).replace('class="page-hdr"', 'class="page-hdr sp-hdr"')}
+      ${SML.pageHeader('', 'Support FiredBunny', 'Free to use. <em>Not free to make.</em>', `<p>Every lesson, tool and simulator here is free to use. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.</p>${cta()}`).replace('class="page-hdr"', 'class="page-hdr sp-hdr"')}
 
       <section class="chapter" aria-labelledby="sp-free"><div class="wrap">
-        ${SML.chapHead('01', 'What stays free', 'Every lesson, and everything here today. Chipping in unlocks nothing.', '', 'sp-free')}
+        ${SML.chapHead('01', 'What’s free', 'Everything. Chipping in unlocks nothing.', '', 'sp-free')}
         <ul class="sp-list">
-          <li>${SML.flame(14)}<span><b>Every lesson, quiz, tool and simulator</b>, the glossary, the calendar and your dashboard. No lesson is behind a paywall or kept for members, and nothing here today will move into a paid plan.</span></li>
+          <li>${SML.flame(14)}<span><b>Every lesson, quiz, tool and simulator</b>, the glossary, the calendar and your dashboard. Nothing is behind a paywall or kept for members.</span></li>
           <li>${SML.flame(14)}<span><b>Chipping in changes nothing you see.</b> No badge, no extra features, no special treatment. It’s a tip for lessons and tools you’ve already used, not a way into the optional <a href="#plans">paid extras being considered</a>.</span></li>
           <li>${SML.flame(14)}<span><b>No ads and no affiliate links.</b> Brokers, funds and companies are named to teach, not to sell. <a class="ulink" href="#editorial">Editorial standards</a></span></li>
           <li>${SML.flame(14)}<span><b>No pop-ups and no reminders.</b> Nothing interrupts a lesson or a tool to ask you for money.</span></li>
