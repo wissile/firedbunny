@@ -1,5 +1,5 @@
-/* Plans (/plans/): FiredBunny is free and everything on it today stays free; an optional paid plan for a few extras that
- * cost money for each person who uses them is only being considered (no price, no date), with a waitlist.
+/* Plans (/plans/): every lesson is free for good and everything free today stays free; optional paid extras (a few that
+ * cost money for each person who uses them, or a lot of work to make) are only being considered (no price, no date), with a waitlist.
  *
  * - The waitlist is public.waitlist (supabase/schema.sql). Signed in on the website, joining is one click and stores the
  *   account id (no email is asked for); a signed-in person sees whether they are on the list and can leave it here.
@@ -196,10 +196,10 @@
       ['A free account', 'that keeps your progress on every device where you sign in.'],
       ['The Portfolio page,', 'including connecting a brokerage read-only once connections are switched on.'],
       ['The TradingView indicator and the spreadsheets,', 'to copy and keep.'],
-      ['No ads, no affiliate links and no paywall.', ''],
+      ['No ads, no affiliate links and no lesson behind a paywall.', ''],
     ];
     view.innerHTML = `
-      ${SML.pageHeader('', 'Plans', 'Free stays <em>free.</em>', `<p>Every lesson, quiz, tool and simulator on FiredBunny is free, and it stays free. An optional paid plan is being considered for a few extras that cost real money each time one person uses them. There is no price and no date. If you would use it, join the waitlist and tell me which extras matter.</p><div class="pl-hcta"><a class="btn btn-p" href="#pl-join" data-jump="pl-join">Join the waitlist ${ICO.arrow}</a></div>`).replace('class="page-hdr"', 'class="page-hdr pl-hdr"')}
+      ${SML.pageHeader('', 'Plans', 'Free stays <em>free.</em>', `<p>Every lesson is free and always will be, and everything that’s free on FiredBunny today stays free. Some new extras may be paid one day: a few cost real money each time one person uses them, others take a lot of work to make. There is no price and no date. If you would use them, join the waitlist and tell me which extras matter.</p><div class="pl-hcta"><a class="btn btn-p" href="#pl-join" data-jump="pl-join">Join the waitlist ${ICO.arrow}</a></div>`).replace('class="page-hdr"', 'class="page-hdr pl-hdr"')}
 
       <section class="chapter" aria-labelledby="pl-two-h"><div class="wrap">
         ${SML.chapHead('01', 'Two plans', 'One is here today. The other is only an idea.', '', 'pl-two-h')}
@@ -209,12 +209,12 @@
             <p class="pl-big">Everything</p>
             <p class="pl-lead">All of FiredBunny as it is today, for everyone, with or without an account.</p>
             <ul class="pl-list">${free.map(([b, t]) => `<li>${ICO.check}<span><b>${esc(b)}</b>${t ? ' ' + esc(t) : ''}</span></li>`).join('')}</ul>
-            <p class="pl-foot"><b>It stays free.</b> Nothing on this list will move into a paid plan.</p>
+            <p class="pl-foot"><b>It stays free.</b> Nothing on this list will move into a paid plan, and every new lesson will be free too.</p>
           </article>
           <article class="pl-card pl-plus" aria-labelledby="pl-plus-h">
             <div class="pl-top"><h3 id="pl-plus-h">FiredBunny Plus <small>(working name)</small></h3><span class="pill pl-pill-maybe">Being considered</span></div>
             <p class="pl-big">Maybe later</p>
-            <p class="pl-lead">A possible paid plan for a few new extras that cost money each time one person uses them. Nothing here is built, priced or promised, and the list may change.</p>
+            <p class="pl-lead">A possible paid plan for a few new, optional extras. Nothing here is built, priced or promised, and the list may change.</p>
             <ul class="pl-list">${EXTRAS.map((x) => `<li>${ICO.idea}<span><b>${esc(x.t)}.</b> ${esc(x.d)}</span></li>`).join('')}</ul>
             <p class="pl-foot"><b>Education, not advice.</b> Each extra would explain your own numbers with the lessons. None would tell you what to buy or sell, manage money for you or promise a return.</p>
             <a class="btn btn-g" href="#pl-join" data-jump="pl-join">Join the waitlist</a>
@@ -225,8 +225,8 @@
       <section class="chapter" style="padding-top:0" aria-labelledby="pl-ask-h"><div class="wrap">
         ${SML.chapHead('02', 'Plain answers', 'What a plan would change, and what it would not.', '', 'pl-ask-h')}
         <dl class="pl-faq">
-          <div><dt>Why would anything cost money?</dt><dd>A lesson costs about the same to run whether one person reads it or many. An AI explanation of your portfolio, a PDF report or years of stored history cost money every time one person uses them. A plan would pay for those running costs.</dd></div>
-          <div><dt>Will anything that’s free now become paid?</dt><dd>No. Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page stay free. A plan would only add new extras on top.</dd></div>
+          <div><dt>Why would anything cost money?</dt><dd>A lesson costs about the same to run whether one person reads it or many, so lessons stay free. Some extras cost money every time one person uses them, like an AI explanation of your portfolio or years of stored history. Others, like a printable report, take a lot of work to make. Paid extras would cover those costs and help keep the free lessons going.</dd></div>
+          <div><dt>Will anything that’s free now become paid?</dt><dd>No. Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page stay free, and every new lesson will be free too. Paid extras would only be added on top.</dd></div>
           <div><dt>Would it tell me what to buy or sell?</dt><dd>No. The extras being considered are education: they explain your own numbers using the lessons. They would not recommend trades or investments, manage money or promise returns. The <a href="#editorial">editorial standards</a> apply to them too.</dd></div>
           <div><dt>Is chipping in the same thing?</dt><dd>No. Chipping in on the <a href="#support">Support page</a> is a tip: it unlocks nothing, now or later, and it doesn’t put you on the waitlist or give early access.</dd></div>
           <div><dt>When, and how much?</dt><dd>Not decided. There is no price and no date, and the plan may change or never happen. The waitlist, and which extras people tick, is how I find out whether it’s worth building.</dd></div>

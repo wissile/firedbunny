@@ -1,4 +1,8 @@
 {
+ "03861eb438d7": {
+  "en": "A lesson costs about the same to run whether one person reads it or many, so lessons stay free. Some extras cost money every time one person uses them, like an AI explanation of your portfolio or years of stored history. Others, like a printable report, take a lot of work to make. Paid extras would cover those costs and help keep the free lessons going.",
+  "t": "Una lección cuesta más o menos lo mismo si la lee una persona o muchas, así que las lecciones siguen siendo gratis. Algunos extras cuestan dinero cada vez que una persona los usa, como una explicación con IA de tu portafolio o años de historial guardado. Otros, como un informe imprimible, toman mucho trabajo hacerlos. Los extras pagos cubrirían esos costos y ayudarían a mantener las lecciones gratis."
+ },
  "0588c9986be2": {
   "en": "Ask what your own figures mean and get explanations that point to the lessons and tools, never a recommendation.",
   "t": "Pregunta qué significan tus propias cifras y recibe explicaciones que apuntan a las lecciones y las herramientas, nunca una recomendación."
@@ -19,6 +23,10 @@
   "en": "Which extras would you use? (optional)",
   "t": "¿Qué extras usarías? (opcional)"
  },
+ "115c5de9efe1": {
+  "en": "No. Lessons, quizzes, tools, simulators, the calendar, your dashboard, your account and the Portfolio page stay free, and every new lesson will be free too. Paid extras would only be added on top.",
+  "t": "No. Las lecciones, los quices, las herramientas, los simuladores, el calendario, tu panel, tu cuenta y la página de Portafolio siguen siendo gratis, y cada lección nueva también será gratis. Los extras pagos solo se sumarían encima."
+ },
  "15709e59bd1d": {
   "en": "What happens to my sign-up?",
   "t": "¿Qué pasa con mi inscripción?"
@@ -26,6 +34,10 @@
  "1d619d2fbfd2": {
   "en": "What a plan would change, and what it would not.",
   "t": "Lo que cambiaría un plan, y lo que no."
+ },
+ "1e9ef1d0c365": {
+  "en": "Every lesson is free and always will be, and everything that’s free on FiredBunny today stays free. Some new extras may be paid one day: a few cost real money each time one person uses them, others take a lot of work to make. There is no price and no date. If you would use them, join the waitlist and tell me which extras matter.",
+  "t": "Todas las lecciones son gratis y lo serán siempre, y todo lo que hoy es gratis en FiredBunny sigue siendo gratis. Algunos extras nuevos podrían ser pagos algún día: unos cuestan dinero de verdad cada vez que una persona los usa, otros toman mucho trabajo hacerlos. No hay precio ni fecha. Si los usarías, únete a la lista de espera y cuéntame qué extras te importan."
  },
  "1eea37e8102a": {
   "en": "in all three tracks: trading, retirement and wealth, and FIRE.",
@@ -151,6 +163,10 @@
   "en": "FiredBunny Plus <small>(working name)</small>",
   "t": "FiredBunny Plus <small>(nombre provisional)</small>"
  },
+ "898643c0878b": {
+  "en": "No ads, no affiliate links and no lesson behind a paywall.",
+  "t": "Sin anuncios, sin enlaces de afiliados y sin lecciones detrás de un muro de pago."
+ },
  "8d85f45410d8": {
   "en": "goals, net worth and your investor profile.",
   "t": "metas, patrimonio neto y tu perfil de inversionista."
@@ -199,6 +215,10 @@
   "en": "Will anything that’s free now become paid?",
   "t": "¿Algo que hoy es gratis se volverá pago?"
  },
+ "b27bf1f2128e": {
+  "en": "A possible paid plan for a few new, optional extras. Nothing here is built, priced or promised, and the list may change.",
+  "t": "Un posible plan pago para unos pocos extras nuevos y opcionales. Nada de esto está construido, tiene precio ni está prometido, y la lista puede cambiar."
+ },
  "b34df9bab53f": {
   "en": "<span class=\"pill pl-pill-maybe\">Being considered</span>",
   "t": "<span class=\"pill pl-pill-maybe\">En consideración</span>"
@@ -206,6 +226,10 @@
  "be4288ab3267": {
   "en": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Join the waitlist</a>",
   "t": "<a class=\"btn btn-g\" href=\"#pl-join\" data-jump=\"pl-join\">Únete a la lista de espera</a>"
+ },
+ "c2c920a60512": {
+  "en": "<b>It stays free.</b> Nothing on this list will move into a paid plan, and every new lesson will be free too.",
+  "t": "<b>Sigue siendo gratis.</b> Nada de esta lista va a pasar a un plan pago, y cada lección nueva también será gratis."
  },
  "c35d695c9784": {
   "en": "Joining doesn’t commit you to anything, and you can leave the list any time.",

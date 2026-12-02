@@ -137,12 +137,12 @@ with sync_playwright() as p:
     view = pg.inner_text('#view')
     check(pg.locator('#view h1').count() == 1 and 'free stays free' in pg.inner_text('#view h1').replace('\n', ' ').lower(), 'the Plans page has one h1: “Free stays free.”')
     check(all(s.lower() in view.lower() for s in ['Today, and for good', 'FiredBunny Plus', 'working name', 'Being considered', 'There is no price and no date', 'Nothing on this list will move into a paid plan']), 'both plans are there: the free one (stays free) and a possible one, being considered, no price or date')
-    check(all(s in view for s in ['Every lesson and quiz', 'Every calculator and simulator', 'A free account', 'The Portfolio page', 'once connections are switched on', 'No ads, no affiliate links and no paywall']), 'the free plan lists what exists today, the Portfolio page once connections are on')
+    check(all(s in view for s in ['Every lesson and quiz', 'Every calculator and simulator', 'A free account', 'The Portfolio page', 'once connections are switched on', 'No ads, no affiliate links and no lesson behind a paywall']), 'the free plan lists what exists today, the Portfolio page once connections are on')
     check(all(x['t'] in view for x in pg.evaluate('SML.plans.EXTRAS')) and 'None would tell you what to buy or sell' in view and 'promise a return' in view and 'explain your own numbers with the lessons' in view, 'the extras being considered are listed, framed as education (nothing on what to buy or sell, no returns promised)')
     check(not re.search(r'[$€£]|\b(19|20)\d\d\b|per month|/mo\b|a month\b|\bmonthly\b|\b(January|February|March|April|June|July|August|September|October|November|December)\b', view), 'no prices and no dates anywhere on the page')
     check(pg.evaluate("document.querySelector('.pl-box').hasAttribute('data-volatile')") and pg.locator('#pl-form [name]').count() == 0, 'the waitlist box is data-volatile and its fields have no name attribute (a submit before the script starts sends nothing)')
     check(pg.evaluate(FOOT) == ['/plans/'], f'the footer has a Plans link to /plans/ ({pg.evaluate(FOOT)})')
-    check('Plans: free for everyone' in pg.title() and pg.evaluate("document.querySelector('meta[name=robots]').content").startswith('index'), f'title and robots ({pg.title()})')
+    check('Plans: what stays free' in pg.title() and pg.evaluate("document.querySelector('meta[name=robots]').content").startswith('index'), f'title and robots ({pg.title()})')
     pg.screenshot(path=os.path.join(SHOTS, 'plans-desktop.png'), full_page=True)
     for path in ['/', '/lessons/wheel-strategy/', '/tools/position-size/']:
         go(pg, path)
@@ -391,7 +391,7 @@ with sync_playwright() as p:
         lm = json.load(open(os.path.join(HERE, 'seo-lastmod.json'), encoding='utf-8'))
         check('/plans/' in lm, 'tools/seo-lastmod.json has /plans/ (commit it with the page)')
         pages = [f for f in glob.glob(os.path.join(DIST, '**', 'index.html'), recursive=True) if '<div id="pre">' in open(f, encoding='utf-8').read()]
-        missing = [os.path.relpath(f, DIST) for f in pages if 'href="/plans/">Plans</a>' not in open(f, encoding='utf-8').read()]
+        missing = [os.path.relpath(f, DIST) for f in pages if not re.search(r'href="/plans/">Plans</a>|href="/es/planes/">Planes</a>', open(f, encoding='utf-8').read())]  # Spanish pages link /es/planes/
         check(not missing, f'every pre-built page has the footer Plans link ({len(pages)} pages, {missing[:3]})')
         L = context(b); pl = L.new_page(); watch(pl, 'cls')
         pl.add_init_script("window.__cls = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true });")

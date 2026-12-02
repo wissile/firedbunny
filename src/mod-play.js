@@ -1528,7 +1528,7 @@ kbd{font:600 11px/1 var(--mono);border:1px solid var(--line);border-bottom-width
       <section class="ap-hero"><div class="wrap">
         <div><p class="kicker ap-k"><i></i><span>Apps · In development</span></p>
           <h1 class="h-page">Tools for your <em>pocket</em>.</h1>
-          <p class="l">Three mobile apps are in development. Until launch, every tool is free on the web, and each preview below works: tap the positions, move the sliders, run the numbers.</p>
+          <p class="l">Three mobile apps are in development. The web tools stay free, and each preview below works: tap the positions, move the sliders, run the numbers.</p>
           <a class="ap-btn" href="#tools">Use the web tools <span class="circ">${UR}</span></a></div>
         ${img ? `<img src="${img}" alt="Wheel Strategy Tracker and Retirement Planner app screens on two phones" width="1050" height="653">` : ''}
       </div></section>

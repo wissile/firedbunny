@@ -19,6 +19,10 @@
   "en": "Everything. Chipping in unlocks nothing.",
   "t": "Todo. Aportar no desbloquea nada."
  },
+ "295e36130c8d": {
+  "en": "Every lesson, and everything here today. Chipping in unlocks nothing.",
+  "t": "Todas las lecciones, y todo lo que hay aquí hoy. Aportar no desbloquea nada."
+ },
  "31511fb4cc35": {
   "en": "The servers, the domain and the accounts database, so pages load fast, work offline and keep your progress.",
   "t": "Los servidores, el dominio y la base de datos de cuentas, para que las páginas carguen rápido, funcionen sin conexión y guarden tu progreso."
@@ -38,6 +42,14 @@
  "5bcb4bc0ba84": {
   "en": "Thank <em>you.</em>",
   "t": "<em>Gracias.</em>"
+ },
+ "5e078b5ffa19": {
+  "en": "{0}<span><b>Chipping in changes nothing you see.</b> No badge, no extra features, no special treatment. It’s a tip for lessons and tools you’ve already used, not a way into the optional <a href=\"#plans\">paid extras being considered</a>.</span>",
+  "t": "{0}<span><b>Aportar no cambia nada de lo que ves.</b> Sin insignias, sin funciones extra, sin trato especial. Es una propina por lecciones y herramientas que ya usaste, no una entrada a los <a href=\"#plans\">extras pagos opcionales en consideración</a>.</span>"
+ },
+ "63ec8e964112": {
+  "en": "Every lesson is free, and everything here today stays free. Building and running FiredBunny still costs time and money. Chipping in is optional and unlocks nothing, and if you never do, that’s completely fine: use all of it anyway.",
+  "t": "Todas las lecciones son gratis, y todo lo que hay aquí hoy sigue siendo gratis. Construir y mantener FiredBunny igual cuesta tiempo y dinero. Aportar es opcional y no desbloquea nada, y si nunca lo haces, está perfecto: úsalo todo igual."
  },
  "66bf52d8ba9e": {
   "en": "The software and AI tools used to draft lessons, build the calculators and test the site.",
@@ -102,6 +114,10 @@
  "dc4729706138": {
   "en": "{0}<span><b>No pop-ups and no reminders.</b> Nothing interrupts a lesson or a tool to ask you for money.</span>",
   "t": "{0}<span><b>Sin ventanas emergentes y sin recordatorios.</b> Nada interrumpe una lección o una herramienta para pedirte dinero.</span>"
+ },
+ "e7b0b93af14f": {
+  "en": "{0}<span><b>Every lesson, quiz, tool and simulator</b>, the glossary, the calendar and your dashboard. No lesson is behind a paywall or kept for members, and nothing here today will move into a paid plan.</span>",
+  "t": "{0}<span><b>Todas las lecciones, quices, herramientas y simuladores</b>, el glosario, el calendario y tu panel. Ninguna lección está detrás de un muro de pago ni es solo para miembros, y nada de lo que hay aquí hoy va a pasar a un plan pago.</span>"
  },
  "e9c702b3a7f0": {
   "en": "Stripe. You pay on Stripe’s own checkout page and FiredBunny never sees or stores your card details. Like any seller using Stripe, FluidWeb LLC, which runs FiredBunny, sees the amount and the name and email you enter there.",
