@@ -583,6 +583,7 @@ ${CATS.map((c) => `.xc [data-cat="${c.k}"],.xcl [data-cat="${c.k}"]{--cc:${CC[c.
   })();
   events.sort((a, b) => (a.d < b.d ? -1 : a.d > b.d ? 1 : (a.weekly ? 1 : 0) - (b.weekly ? 1 : 0)));
   SML.calendarEvents = events;
+  SML.calendarKinds = KINDS; // also for the reminder emails (tools/email-data.js)
   const DATA_START = '2026-10-21', DATA_END = '2027-12-31'; // halving estimate sits beyond, in April 2028
 
   /* ---------------- helpers ---------------- */

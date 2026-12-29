@@ -95,6 +95,7 @@
       { tok: 'profile', title: 'Your profile', keys: 'profile my details birth year age income', say: 'The basics FiredBunny uses to tailor your dashboard, goals and assessment.' },
       { tok: 'about', title: 'About FiredBunny', keys: 'about story who why owner creator', say: 'Why FiredBunny exists, what it believes, and the feedback form.' },
       { tok: 'support', title: 'Support FiredBunny', keys: 'chip in tip jar funding', say: 'Why FiredBunny is free, what running it costs, and how optional support works: it unlocks nothing and is not tax-deductible.' },
+      ...(SML.pages.emails ? [{ tok: 'emails', title: 'Emails and reminders', keys: 'email emails reminders remind notify notification alerts newsletter unsubscribe subscribe weekly email settings', say: 'Get an email before key dates, a week-ahead email on Sundays, a course one lesson at a time or a note when a company reports. Change or stop them there too.' }] : []), // English only
       { tok: 'plans', title: 'Plans', keys: 'plans pricing waitlist paid plan', say: 'Everything on FiredBunny stays free. An optional paid plan for a few extras that cost money per person to run is being considered, with a waitlist.' },
       { tok: 'editorial', title: 'Editorial standards', keys: 'editorial standards sources fact check accuracy corrections how lessons are written', say: 'Who writes FiredBunny, how lessons are checked against sources, and how to report an error.' },
       { tok: 'sheets', title: 'Spreadsheets', keys: 'spreadsheets spreadsheet templates google sheets excel trade journal wheel tracker watchlist', say: 'Trade journal, wheel tracker, retirement planner and watchlist templates you can copy into Google Sheets or Excel.' },
@@ -112,6 +113,7 @@
         SML.portfolio && SML.portfolio.enabled() ? 'If you connect a brokerage on the Portfolio page, SnapTrade links it read-only. Your balances, positions and transactions are fetched when you open that page and kept on this device only, not in your account; your account holds just an encrypted key for SnapTrade. Disconnect there any time.' : '',
         // the Plans waitlist (src/mod-y-plans.js), on the website only
         SML.plans && SML.plans.where() === 'supabase' ? 'If you join the waitlist on the Plans page, FiredBunny’s database keeps the extras you tick, any note and the time, with your account id if you’re signed in or the email you give if you’re not, used only to tell you if the plan opens.' : '',
+        SML.pages.emails && SML.host === 'web' ? 'If you ask for emails, such as reminders or a course, the database keeps your address, what you asked for and when; change, stop or delete them from the link in any email.' : '',
       ].filter(Boolean).join(' '),
       delete: () => [
         SML.portfolio && SML.portfolio.enabled() && SML.cloud && SML.cloud.user ? 'A connected brokerage stays connected after Delete everything: press Disconnect on the Portfolio page. Delete my account too removes it as well.' : '',

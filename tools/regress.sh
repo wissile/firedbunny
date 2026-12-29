@@ -16,6 +16,8 @@ step chattest python3 tools/chattest.py
 step supporttest python3 tools/supporttest.py
 step planstest python3 tools/planstest.py
 step accounts python3 tools/accounts/e2e.py
+# the email test needs a local Worker and Postgres: set WRANGLER and PGLITE (docs in tools/emailtest.py) to include it
+[ -n "$WRANGLER" ] && [ -n "$PGLITE" ] && step emailtest python3 tools/emailtest.py --wrangler "$WRANGLER" --pglite "$PGLITE"
 step offlinetest python3 tools/offlinetest.py
 step build-full python3 tools/build.py
 if grep -qv " rc=0 " "$LOG/summary.txt"; then echo "SOME FAILED" | tee -a "$LOG/summary.txt"; exit 1; fi

@@ -16,5 +16,7 @@
   },
   // SEC asks automated tools to identify themselves with a contact email. Set SEC_UA (e.g. "FiredBunny you@example.com")
   // in the Cloudflare dashboard (Worker > Settings > Variables and Secrets); keep_vars stops deploys from erasing it.
-  "keep_vars": true
+  "keep_vars": true,
+  // the reminder emails (worker/email.js): does nothing until the email settings are in the dashboard (docs/email/README.md)
+  "triggers": { "crons": ["*/10 * * * *"] }
 }

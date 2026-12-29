@@ -17,8 +17,12 @@
 
    POST /api/brokerage/...          the read-only portfolio (SnapTrade) for signed-in visitors: see worker/brokerage.js.
                                    Needs the secrets SNAPTRADE_CLIENT_ID, SNAPTRADE_CONSUMER_KEY and BROKERAGE_KEY;
-                                   /api/health says whether each is set, never what it is. */
+                                   /api/health says whether each is set, never what it is.
+
+   POST /api/email/...              emails people ask for (reminders, reports, courses): see worker/email.js. The cron trigger
+                                   in wrangler.jsonc runs its schedule every ten minutes. */
 import { brokerage, brokerageHealth, config as brokerageConfig } from './brokerage.js';
+import { email, emailCron, emailHealth } from './email.js';
 
 const DEFAULT_UA = 'FiredBunny earnings lookup https://github.com/wissile/firedbunny';
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
@@ -33,6 +37,7 @@ export default {
     const url = new URL(request.url);
     // the portfolio relay answers with its own short error codes and never passes an exception's message on
     if (url.pathname === '/api/brokerage' || url.pathname.startsWith('/api/brokerage/')) return brokerage(request, env, url);
+    if (url.pathname.startsWith('/api/email/')) return email(request, env, url);
     if (url.pathname === '/api' || url.pathname.startsWith('/api/')) {
       try { return await api(url, request, env, ctx); }
       catch (e) { return json({ error: 'server_error', message: 'Something went wrong in the data relay. Try again in a moment.', detail: String((e && e.message) || e).slice(0, 200) }, 502); }
@@ -41,6 +46,7 @@ export default {
     if (url.pathname.startsWith('/tools/') && /(^|&)embed(=|&|$)/.test(url.search.slice(1))) return embed(request, env);
     return env.ASSETS.fetch(request);
   },
+  async scheduled(event, env, ctx) { ctx.waitUntil(emailCron(env, event.scheduledTime)); },
 };
 
 /* A calculator page opened as /tools/<name>/?embed may be framed by any site (public/_headers sets SAMEORIGIN for
@@ -232,6 +238,7 @@ async function health(env, ua) {
     ok: secOk, verdict, time: new Date().toISOString(),
     secUserAgent: env && env.SEC_UA ? 'SEC_UA is set' : 'SEC_UA is not set (using a default without a contact email)',
     brokerage: brokerageHealth(env),
+    email: emailHealth(env),
     checks: [tickers, facts, subs, yh, st].concat(snap ? [snap] : []),
   }, secOk ? 200 : 503);
 }

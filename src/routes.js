@@ -43,6 +43,7 @@
     "support": "/support/",
     "support-thanks": "/support/thanks/",
     "plans": "/plans/",
+    "emails": "/emails/",
     "privacy": "/privacy/",
     "terms": "/terms/",
     "contact": "/contact/",
@@ -305,7 +306,7 @@
   // addresses above never change.
   const LANG = SML.LANG || null;
   const FROZEN = LANG ? (LANG.frozen || {}) : FROZEN_EN;
-  const PRIVATE = ["results", "dashboard", "profile", "settings", "signin", "offline", "portfolio", "support-thanks"];
+  const PRIVATE = ["results", "dashboard", "profile", "settings", "signin", "offline", "portfolio", "support-thanks", "emails"];
   // pages whose content is the same as another page's: they point search engines at that one (rel=canonical)
   const CANONICAL_OF = { learn: 'track-trading', tracks: 'courses' };
   const PREFIX_EN = [['l-', '/lessons/'], ['c-', '/courses/'], ['tool-', '/tools/'], ['track-', '/tracks/'], ['post-', '/notes/']];

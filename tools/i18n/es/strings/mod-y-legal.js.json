@@ -71,6 +71,10 @@
   "en": "FiredBunny is written for adults and is not directed at children under 13. Please don’t create an account or send us personal data if you are under 13. If we learn that we have personal data from a child under 13, we delete it. If you believe a child has given us personal data, tell us through the contact page.",
   "t": "FiredBunny está escrito para adultos y no está dirigido a niños menores de 13 años. Por favor, no crees una cuenta ni nos envíes datos personales si tienes menos de 13 años. Si nos enteramos de que tenemos datos personales de un niño menor de 13 años, los borramos. Si crees que un niño nos dio datos personales, avísanos por la página de contacto."
  },
+ "14afc19faf26": {
+  "en": "<b>Supabase</b>: the database and sign-in for accounts, feedback, the waitlist and the email list (United States).",
+  "t": "<b>Supabase</b>: la base de datos y el inicio de sesión para las cuentas, los comentarios, la lista de espera y la lista de correos (Estados Unidos)."
+ },
  "1617526092e2": {
   "en": "Pick what fits.",
   "t": "Escoge lo que aplique."
@@ -107,6 +111,10 @@
   "en": "When what we collect or how we use it changes, this page changes in the same update and the date at the top moves. If a change is significant, we will say so on the site before it takes effect. Questions: see the <a href=\"#contact\">contact page</a>.",
   "t": "Cuando cambia lo que recogemos o cómo lo usamos, esta página cambia en la misma actualización y se mueve la fecha de arriba. Si un cambio es importante, lo diremos en el sitio antes de que entre en vigor. Preguntas: mira la <a href=\"#contact\">página de contacto</a>."
  },
+ "21d8fa7d4761": {
+  "en": "On the <a href=\"#emails\">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s report card. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report card, your browser passes that company’s published figures to our server, which does not keep them. This browser remembers your address and settings link so you don’t have to type them again.",
+  "t": "En la <a href=\"/emails/\">página de correos</a> (en inglés) y junto a algunas lecciones y herramientas en inglés, puedes pedir recordatorios, un correo semanal, un curso por correo o el informe de una empresa. Guardamos tu correo electrónico, lo que pediste (como tipos de fechas, símbolos de acciones, un curso o una fecha que quieres que te recordemos), en qué parte del sitio lo pediste y cuándo lo confirmaste, cambiaste o detuviste. No se guardan montos. Una dirección nueva recibe un solo correo para confirmar; los correos regulares empiezan solo después de eso. Guardamos un registro de cada correo enviado durante 60 días, con una forma cifrada de la dirección IP para las solicitudes hechas en el sitio, para evitar abusos. Para enviar el informe de una empresa, tu navegador pasa las cifras publicadas de esa empresa a nuestro servidor, que no las guarda. Este navegador recuerda tu dirección y el enlace a tus ajustes para que no tengas que escribirlos de nuevo."
+ },
  "231399a7da6d": {
   "en": "FluidWeb LLC is based in the United States, and FiredBunny’s database and services are in the United States. If you use the site from elsewhere, including the European Union or the United Kingdom, your data is transferred to and processed in the United States, where privacy law may differ from yours.",
   "t": "FluidWeb LLC tiene sede en Estados Unidos, y la base de datos y los servicios de FiredBunny están en Estados Unidos. Si usas el sitio desde otro lugar, incluidos la Unión Europea o el Reino Unido, tus datos se transfieren a Estados Unidos y se procesan allá, donde la ley de privacidad puede ser distinta a la tuya."
@@ -130,6 +138,10 @@
  "2781d75fcae9": {
   "en": "Export or delete your data, or your whole account, in <a href=\"#settings\">Settings</a>, any time.",
   "t": "Exporta o borra tus datos, o toda tu cuenta, en <a href=\"#settings\">Configuración</a>, en cualquier momento."
+ },
+ "2c0b7d90031c": {
+  "en": "December 28, 2026",
+  "t": "28 de diciembre de 2026"
  },
  "2f3645470733": {
   "en": "These terms may change; the date at the top shows the latest version, and using the site after a change means you accept it. If a change is significant, we will say so on the site before it takes effect.",
@@ -263,6 +275,10 @@
   "en": "<b>Google</b> (Analytics and Tag Manager): usage statistics, as described above.",
   "t": "<b>Google</b> (Analytics y Tag Manager): estadísticas de uso, como se describe arriba."
  },
+ "66160e1e03be": {
+  "en": "<b>Resend</b>: sends account emails and the emails you ask for.",
+  "t": "<b>Resend</b>: envía los correos de la cuenta y los correos que tú pides."
+ },
  "6dade51a9b84": {
   "en": "Use it at your own risk.",
   "t": "Úsalo bajo tu propio riesgo."
@@ -306,6 +322,10 @@
  "85b2258ed636": {
   "en": "The company responsible for your data.",
   "t": "La empresa responsable de tus datos."
+ },
+ "86064a23ad86": {
+  "en": "Emails you ask for (when this is switched on)",
+  "t": "Correos que tú pides (cuando se active)"
  },
  "861aa716a27e": {
   "en": "<b>Where we are liable for anything, our total liability to you is limited to the greater of US$50 or the amount you paid FluidWeb LLC in the 12 months before the claim.</b>",
@@ -370,6 +390,10 @@
  "9f2aa45591dd": {
   "en": "<b>Usage statistics</b> are kept by Google for the retention period set in Google Analytics.",
   "t": "<b>Las estadísticas de uso</b> las guarda Google durante el periodo de conservación configurado en Google Analytics."
+ },
+ "a2e40a14d054": {
+  "en": "<b>Email sign-ups</b> are kept until you delete them on the emails page or delete an account with the same address. If you only stop the emails, we keep the address so we know not to write. Sign-ups never confirmed are deleted after 30 days.",
+  "t": "<b>Las inscripciones a correos</b> se conservan hasta que las borres en la página de correos o elimines una cuenta con la misma dirección. Si solo detienes los correos, conservamos la dirección para saber que no debemos escribirte. Las inscripciones que nunca se confirman se borran a los 30 días."
  },
  "a38ef3476233": {
   "en": "Feedback and the help chat",
@@ -539,6 +563,10 @@
   "en": "FiredBunny (firedbunny.com) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). FluidWeb LLC decides how the personal data described here is used and is responsible for it (in European terms, the data controller). To reach us about privacy, use the <a href=\"#contact\">contact page</a>.",
   "t": "FiredBunny (firedbunny.com) lo opera <b>FluidWeb LLC</b> (“FluidWeb”, “nosotros”). FluidWeb LLC decide cómo se usan los datos personales descritos aquí y es responsable de ellos (en términos europeos, el responsable del tratamiento). Para contactarnos sobre privacidad, usa la <a href=\"#contact\">página de contacto</a>."
  },
+ "e913583b47fc": {
+  "en": "Change, stop or delete the emails you get from the link in any of them.",
+  "t": "Cambia, detén o borra los correos que recibes desde el enlace de cualquiera de ellos."
+ },
  "e990f3e6716c": {
   "en": "Live data",
   "t": "Datos en vivo"
@@ -570,6 +598,10 @@
  "f2d56106fe7d": {
   "en": "FluidWeb LLC runs FiredBunny.",
   "t": "FluidWeb LLC maneja FiredBunny."
+ },
+ "f40867c610a7": {
+  "en": "<b>Emails you ask for</b>: your consent, which you can withdraw from any of them.",
+  "t": "<b>Correos que tú pides</b>: tu consentimiento, que puedes retirar desde cualquiera de ellos."
  },
  "f474152e7289": {
   "en": "No warranty",

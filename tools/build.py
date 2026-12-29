@@ -30,6 +30,10 @@ if LANG and not L:
 LANGS_JS = '/* languages */\n(function () { const SML = (window.SML = window.SML || {}); SML.LANGS = ' + json.dumps(
     {k: {'name': v['name'], 'prefix': v['prefix'], 'htmlLang': v['htmlLang'], 'hreflang': v['hreflang'], 'live': bool(v.get('live')), **{f: v[f] for f in ('beta', 'betaNote', 'betaLink', 'hint', 'hintGo', 'hintClose') if f in v}} for k, v in ACTIVE.items()},
     ensure_ascii=False, separators=(',', ':')) + '; })();\n'
+# the data behind the reminder emails (worker/email-data.js, worker/email-earn.js) comes from the same sources as the pages
+if not LANG:
+    import subprocess
+    subprocess.run(['node', os.path.join(ROOT, 'tools', 'email-data.js')], check=True)
 read = lambda f: open(os.path.join(SRC, f), encoding='utf-8').read()
 if '--no-mods' in sys.argv:
     mods = []

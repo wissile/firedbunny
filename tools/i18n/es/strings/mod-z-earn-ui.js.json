@@ -351,6 +351,10 @@
   "en": "The cash the business actually brought in from customers after paying suppliers, staff, interest and taxes.",
   "t": "El efectivo que el negocio de verdad recibió de los clientes después de pagar proveedores, personal, intereses e impuestos."
  },
+ "38c0953a6f6a": {
+  "en": "A mixed quarter",
+  "t": "Un trimestre mixto"
+ },
  "39491275b8ca": {
   "en": "Long term (10 years)",
   "t": "Largo plazo (10 años)"
@@ -418,6 +422,10 @@
  "3e90e4cbf473": {
   "en": "Ownership",
   "t": "Propiedad"
+ },
+ "3f26079604f0": {
+  "en": "More bad than good",
+  "t": "Más malo que bueno"
  },
  "3f5518489af3": {
   "en": "Matching companies",
@@ -502,6 +510,10 @@
  "4ce8c39ddd79": {
   "en": "Where to find it",
   "t": "Dónde encontrarlo"
+ },
+ "4d19548668ed": {
+  "en": "More good than bad",
+  "t": "Más bueno que malo"
  },
  "4e350a4e396d": {
   "en": "It works when there is no profit yet, so it is used for young or loss-making companies, and to compare companies with very different margins.",
@@ -1187,6 +1199,10 @@
   "en": "Margins need revenue and profit, which are not reported.",
   "t": "Los márgenes necesitan ingresos y utilidad, que no están reportados."
  },
+ "cdb9d58d5263": {
+  "en": "Not enough data",
+  "t": "No hay datos suficientes"
+ },
  "cdec2fe51e85": {
   "en": "For comparison, it grew {0} a year from fiscal {1} to {2}.",
   "t": "Para comparar, creció {0} al año del año fiscal {1} al {2}."
@@ -1446,5 +1462,9 @@
  "ff9f764b2fc5": {
   "en": ": {0} {1} cents of profit from each sales dollar",
   "t": ": {0} {1} centavos de utilidad por cada dólar de ventas"
+ },
+ "ffd6dc4a3c11": {
+  "en": "Mostly weakening",
+  "t": "Mayormente debilitándose"
  }
 }

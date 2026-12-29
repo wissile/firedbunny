@@ -9,6 +9,9 @@
   const SML = window.SML, S = SML.svg, ui = SML.ui, F = SML.fmt;
   const esc = SML.esc, clamp = SML.clamp;
 
+  /* The parts between @worker:start and @worker:end also run in the Worker: tools/email-data.js copies them into
+     worker/email-earn.js, so an emailed earnings report says exactly what the page says. Keep them free of the DOM. */
+  /* @worker:start */
   /* ---------------- small helpers ---------------- */
   const isN = (v) => typeof v === 'number' && isFinite(v);
   const N = (v) => (isN(v) ? v : null);
@@ -68,6 +71,8 @@
   }
   const shortLab = (label, end) => { const p = labParts(label, end); return p ? `${MONS[p.m]} ’${String(p.y).slice(2)}` : '?'; };
   const longLab = (label, end) => { const p = labParts(label, end); return p ? `${MONL[p.m]} ${p.y}` : 'latest'; };
+
+  /* @worker:end */
 
   /* ---------------- CSS ---------------- */
   SML.css(`
@@ -470,6 +475,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
   }
   const learnRow = (keys) => `<div class="ern-learn"><span class="ern-lk">Tap to learn</span>${keys.filter((k) => C[k]).map((k) => `<button type="button" class="ern-q" data-c="${k}" aria-expanded="false">${C[k].t}</button>`).join('')}</div><div class="ern-slot"></div>`;
 
+  /* @worker:start */
   /* ---------------- derive every number from the model ---------------- */
   function derive(m) {
     const D = { m, sample: !!m.sample };
@@ -710,6 +716,15 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
     return out;
   }
 
+  /* the report card in one line: how many of the seven business verdicts improved, held or weakened */
+  function headline(VS) {
+    const biz = VS.filter((v) => !v.neutral);
+    const n = { up: 0, flat: 0, down: 0, na: 0 }; biz.forEach((v) => { n[v.v] = (n[v.v] || 0) + 1; });
+    const head = n.na >= 5 ? 'Not enough data' : n.up >= 5 && n.down === 0 ? 'Mostly improving' : n.up >= 4 && n.down <= 1 ? 'More good than bad' : n.down >= 4 ? 'Mostly weakening' : n.down >= 3 && n.up <= 1 ? 'More bad than good' : 'A mixed quarter';
+    return { n, head, tot: biz.length || 1 };
+  }
+  /* @worker:end */
+
   /* ---------------- small svg pieces ---------------- */
   const ARR = {
     up: '<svg class="ern-ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5l4.5 5H7.6V11H4.4V6.5H1.5z"/></svg>',
@@ -938,7 +953,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
         if (!m || typeof m !== 'object') { showError({ code: 'sec_error' }, t); return; }
         setStatus(m.sample ? sampleNote(null) : '');
         render(m);
-        if (!m.sample) SML.store.set(STORE, t);
+        if (!m.sample) { SML.store.set(STORE, t); if (m.quarters && m.quarters.length) try { document.dispatchEvent(new CustomEvent('sml:earnings', { detail: { model: m, after: out.querySelector('.ern-sec') || out.firstElementChild } })); } catch (e) {} } // the email offer (mod-y-emails.js)
         SML.track('earnings_lookup', { target: String(t).toUpperCase(), label: m.sample ? 'sample' : 'ok', content_title: m.name });
         SML.track('search', { search_term: String(t).toUpperCase(), target_type: 'earnings', count: m.sample ? 0 : 1 });
       }, (e) => {
@@ -1029,10 +1044,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
       </section>`;
     }
     function reportHTML(D, VS) {
-      const biz = VS.filter((v) => !v.neutral);
-      const n = { up: 0, flat: 0, down: 0, na: 0 }; biz.forEach((v) => { n[v.v] = (n[v.v] || 0) + 1; });
-      const head = n.na >= 5 ? 'Not enough data' : n.up >= 5 && n.down === 0 ? 'Mostly improving' : n.up >= 4 && n.down <= 1 ? 'More good than bad' : n.down >= 4 ? 'Mostly weakening' : n.down >= 3 && n.up <= 1 ? 'More bad than good' : 'A mixed quarter';
-      const tot = biz.length || 1;
+      const { n, head, tot } = headline(VS);
       const tile = (v) => {
         const vk = v.neutral ? 'neu' : v.v; const lab = v.neutral ? (v.vl || 'No data') : VL[v.v];
         const ar = v.neutral ? ARR[v.arrow || (v.v === 'na' ? 'na' : 'flat')] : ARR[v.v];
@@ -1566,6 +1578,9 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
     (function start() {
       if (!E) { engineMissing(); return; }
       if (opts.ticker) { load(opts.ticker); return; }
+      // a link to one company, as the emails use: /tools/earnings-lookup/?t=AAPL
+      const asked = SML.host === 'web' ? (/[?&]t=([A-Za-z][A-Za-z0-9.\-]{0,9})(?:&|$)/.exec(location.search) || [])[1] : null;
+      if (asked) { load(asked); return; }
       if (!live) { showSample(null); return; }
       const last = SML.store.get(STORE, null);
       if (typeof last === 'string' && /^[A-Z][A-Z0-9.\-]{0,9}$/.test(last)) load(last); else showEmpty();

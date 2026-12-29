@@ -9,6 +9,7 @@
   'use strict';
   const SML = window.SML;
   const UPDATED = 'November 25, 2026';
+  const PRIVACY_UPDATED = 'December 28, 2026'; // the emails people ask for (worker/email.js)
 
   SML.css(`
     .lg-prose{max-width:72ch}
@@ -25,17 +26,17 @@
       ${SML.chapHead(n, h, sub, '', id)}
       <div class="prose lg-prose">${body}</div>
     </div></section>`;
-  const header = (kick, title, lede) => `<header class="page-hdr"><div class="wrap">
+  const header = (kick, title, lede, updated = UPDATED) => `<header class="page-hdr"><div class="wrap">
       ${SML.kicker('', kick)}
       <h1 class="h-page">${title}</h1>
       <p class="lede" style="margin-top:22px;max-width:62ch">${lede}</p>
-      <p class="lg-meta">Last updated ${UPDATED}</p>
+      <p class="lg-meta">Last updated ${updated}</p>
     </div></header>`;
 
   /* ---------------- privacy ---------------- */
   SML.pages.privacy = function (view) {
     view.innerHTML = `
-      ${header('Privacy', 'What FiredBunny <em>keeps</em>, and why', 'FiredBunny is a free education site with no ads, run by FluidWeb LLC. This page says what is stored about you, where, why, for how long and how to remove it, in plain words.')}
+      ${header('Privacy', 'What FiredBunny <em>keeps</em>, and why', 'FiredBunny is a free education site with no ads, run by FluidWeb LLC. This page says what is stored about you, where, why, for how long and how to remove it, in plain words.', PRIVACY_UPDATED)}
       ${SML.host === 'claude' ? `<div class="wrap" style="margin-top:20px"><div class="callout info">This policy is for the website, firedbunny.com. In this copy on claude.ai, a signed-in visitor’s data is kept in this page’s private storage on claude.ai, and feedback is the only thing the owner reads.</div></div>` : ''}
       ${sec('01', 'Who we are', 'The company responsible for your data.', 'lg-who-we', `
         <p>FiredBunny (firedbunny.com) is operated by <b>FluidWeb LLC</b> (“FluidWeb”, “we”, “us”). FluidWeb LLC decides how the personal data described here is used and is responsible for it (in European terms, the data controller). To reach us about privacy, use the <a href="#contact">contact page</a>.</p>`)}
@@ -59,6 +60,8 @@
         <p>Feedback you send from the About page or the help chat is saved in FiredBunny’s database for us to read: your message, its kind, the page, the time and your browser type, plus your email only if you give one and your account id if you are signed in. The help chat’s conversation stays in your browser tab and is not sent anywhere.</p>
         <h3>The Plans waitlist</h3>
         <p>If you join the waitlist on the <a href="#plans">Plans</a> page, the extras you tick, any note and the time are saved, with your account id if you are signed in, or the email you give if you are not. That email is used only to tell you if the plan opens.</p>
+        <h3>Emails you ask for (when this is switched on)</h3>
+        <p>On the <a href="#emails">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s report card. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report card, your browser passes that company’s published figures to our server, which does not keep them. This browser remembers your address and settings link so you don’t have to type them again.</p>
         <h3>Connecting a brokerage (when this is switched on)</h3>
         <p>The <a href="#portfolio">Portfolio</a> page can connect a brokerage account read-only through SnapTrade. When you open the page, FiredBunny’s server fetches your balances, positions and transactions and passes them to your browser, which keeps a copy on that device only and deletes it when you sign out. Holdings are not saved to your account; the database keeps only an encrypted key for SnapTrade. You can disconnect at any time.</p>
         <h3>Chipping in (when this is switched on)</h3>
@@ -71,14 +74,15 @@
           <li><b>To run your account</b> (sign-in, syncing, emails about your account) and <b>to show your connected brokerage</b> when you ask: to provide the service you signed up for.</li>
           <li><b>Usage statistics</b>: your consent where the law requires it (we ask visitors in Europe first); elsewhere our legitimate interest in knowing which lessons help, which you can switch off at any time.</li>
           <li><b>Feedback and the waitlist</b>: to answer what you sent and to tell you if the plan opens, because you asked us to.</li>
+          <li><b>Emails you ask for</b>: your consent, which you can withdraw from any of them.</li>
           <li><b>Payment records</b>: to keep accounts and meet tax and legal obligations.</li>
         </ul>
         <p>We do not use your data for advertising, profiling or automated decisions that affect you. The Portfolio page’s explanations are calculated in your browser for you to read; nothing is decided about you.</p>`)}
       ${sec('05', 'Who else handles your data', 'The services FiredBunny runs on.', 'lg-who', `
         <ul>
           <li><b>Cloudflare</b>: hosts the site and its server code.</li>
-          <li><b>Supabase</b>: the database and sign-in for accounts, feedback and the waitlist (United States).</li>
-          <li><b>Resend</b>: sends account emails.</li>
+          <li><b>Supabase</b>: the database and sign-in for accounts, feedback, the waitlist and the email list (United States).</li>
+          <li><b>Resend</b>: sends account emails and the emails you ask for.</li>
           <li><b>Google</b> (Analytics and Tag Manager): usage statistics, as described above.</li>
           <li><b>SnapTrade</b>: brokerage connections, only if you connect one.</li>
           <li><b>Stripe</b>: payments, only if you chip in.</li>
@@ -92,6 +96,7 @@
           <li><b>Account data</b> stays until you delete your account in Settings, which removes your saved data, waitlist sign-up and brokerage key.</li>
           <li><b>Feedback</b> is kept while it is useful, and no longer than two years; sooner on request.</li>
           <li><b>Guest waitlist emails</b> are kept until the plan opens and you have been told, or until you ask us to remove yours.</li>
+          <li><b>Email sign-ups</b> are kept until you delete them on the emails page or delete an account with the same address. If you only stop the emails, we keep the address so we know not to write. Sign-ups never confirmed are deleted after 30 days.</li>
           <li><b>Payment records</b> are kept as long as tax law requires.</li>
           <li><b>Usage statistics</b> are kept by Google for the retention period set in Google Analytics.</li>
         </ul>`)}
@@ -100,6 +105,7 @@
       ${sec('09', 'Your rights and choices', 'See, export, correct or delete.', 'lg-choices', `
         <ul>
           <li>Export or delete your data, or your whole account, in <a href="#settings">Settings</a>, any time.</li>
+          <li>Change, stop or delete the emails you get from the link in any of them.</li>
           <li>Turn usage statistics off in Settings &gt; Privacy. Withdrawing consent does not affect what happened before.</li>
           <li>For anything else (a copy of what we hold, a correction, removing feedback or a guest waitlist sign-up, or objecting to a use), send a request through the <a href="#contact">contact page</a> and say which email or page it concerns. We answer within 30 days and may ask you to confirm the request comes from you.</li>
         </ul>

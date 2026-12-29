@@ -19,6 +19,10 @@
   "en": "<span>Typical monthly spending</span>",
   "t": "<span>Gasto mensual típico</span>"
  },
+ "0be7386dbc66": {
+  "en": "{0}<span>If you ask for emails (reminders, the Sunday email, a course, company reports), FiredBunny’s database keeps your address, what you asked for and when, never an amount. Change, stop or delete them from the link in any email or on the <a class=\"ulink\" href=\"#emails\">emails page</a>; deleting your account removes a sign-up with the same address.</span>",
+  "t": "{0}<span>Si pides correos (recordatorios, el correo del domingo, un curso, informes de empresas), la base de datos de FiredBunny guarda tu dirección, lo que pediste y cuándo, nunca un monto. Puedes cambiarlos, detenerlos o borrarlos desde el enlace de cualquier correo o en la <a class=\"ulink\" href=\"/emails/\">página de correos</a> (en inglés); al eliminar tu cuenta se borra la inscripción con la misma dirección.</span>"
+ },
  "1117a7eacc00": {
   "en": "{0}Household",
   "t": "{0}Hogar"

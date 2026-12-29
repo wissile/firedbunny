@@ -19,6 +19,10 @@
 --   waitlist             people who want to hear when the optional paid plan on the Plans page opens (src/mod-y-plans.js):
 --                        an account id or an email, the extras they ticked, an optional short note. Anyone can join;
 --                        only a signed-in person can see and remove their own sign-up. Read it in the Table Editor.
+--   email_subscribers    the email list: who asked for which emails (calendar reminders, the Sunday email, company
+--                        reports, courses by email, personal date reminders). Only the site's Worker can touch it.
+--   email_companies      the companies someone asked to be told about, and the last report the Worker saw.
+--   email_sends          one line per email sent, for the daily limit and to stop abuse; deleted after 60 days.
 --
 -- The website talks to this with the project's publishable (anon) key, which is public by design. These rules are
 -- what keep each person's data private, so do not turn row-level security off.
@@ -96,6 +100,9 @@ begin
   end if;
   if to_regclass('public.waitlist') is not null then
     execute 'delete from public.waitlist where user_id = $1' using me;
+  end if;
+  if to_regclass('public.email_subscribers') is not null then
+    execute 'delete from public.email_subscribers where email = (select lower(u.email) from auth.users u where u.id = $1)' using me;
   end if;
   delete from auth.users where id = me;
 end;
@@ -330,3 +337,108 @@ drop trigger if exists waitlist_before_insert on public.waitlist;
 create trigger waitlist_before_insert
   before insert on public.waitlist
   for each row execute function public.waitlist_before_insert();
+
+-- ---------------------------------------------------------------------------------------------------------------------
+-- Emails people ask for (worker/email.js, src/mod-y-emails.js, docs/email/README.md).
+--
+-- The Worker is the only one that reads or writes these tables, with the project's secret key; visitors have no access
+-- at all, signed in or not. Someone is on the list only once confirmed_at is set (they pressed the button in an email we
+-- sent them) and unsubscribed_at is empty. Read the list in Table Editor → email_list.
+--   source        where they first signed up: calendar, earnings, course, washsale, longterm, zeroapr, home, emails
+--   cal_groups    calendar reminders: fed, inflation, jobs, growth, markets, tax, benefits
+--   cal_when      days before the date: 7, 1 and 0 (the morning of)
+--   weekly        the Sunday week-ahead email
+--   watch         tickers: an email when the company files its next quarterly or yearly report
+--   course        a course sent one lesson each weekday, and course_pos, the next lesson to send
+--   dates         personal date reminders: [{"k": "wash" | "long" | "apr", "d": "2027-01-15", "s": "AAPL"}]
+--   pending       what they asked for and have not confirmed yet
+--   daily_on      the last day (New York time) the daily email was worked out for them; weekly_on, the Sunday one
+create table if not exists public.email_subscribers (
+  id              uuid        primary key default gen_random_uuid(),
+  created_at      timestamptz not null default now(),
+  email           text        not null unique,
+  source          text,
+  confirmed_at    timestamptz,
+  unsubscribed_at timestamptz,
+  cal_groups      text[]      not null default '{}',
+  cal_when        smallint[]  not null default '{1,0}',
+  weekly          boolean     not null default false,
+  watch           text[]      not null default '{}',
+  course          text,
+  course_pos      smallint    not null default 0,
+  dates           jsonb       not null default '[]',
+  pending         jsonb,
+  daily_on        date,
+  weekly_on       date,
+  constraint email_subscribers_email  check (email = lower(email) and char_length(email) <= 254 and email ~ '^[^@[:space:]]+@[^@[:space:]]+\.[^@[:space:]]+$'),
+  constraint email_subscribers_groups check (cal_groups <@ array['fed', 'inflation', 'jobs', 'growth', 'markets', 'tax', 'benefits']::text[]),
+  constraint email_subscribers_when   check (cal_when <@ array[7, 1, 0]::smallint[]),
+  constraint email_subscribers_sizes  check (cardinality(watch) <= 30 and pg_column_size(dates) <= 4096 and (pending is null or pg_column_size(pending) <= 8192) and char_length(source) <= 20 and char_length(course) <= 40)
+);
+comment on table public.email_subscribers is 'FiredBunny: who asked for which emails. Only the Worker reads or writes it (see supabase/schema.sql in the site repo).';
+create index if not exists email_subscribers_watch on public.email_subscribers using gin (watch);
+create index if not exists email_subscribers_daily on public.email_subscribers (daily_on) where confirmed_at is not null and unsubscribed_at is null;
+
+create table if not exists public.email_companies (
+  ticker     text        primary key,
+  cik        bigint      not null,
+  name       text        not null,
+  last_filed text,                              -- accession number of the newest report seen
+  checked_at timestamptz
+);
+create table if not exists public.email_sends (
+  id    bigint      generated always as identity primary key,
+  at    timestamptz not null default now(),
+  email text        not null,
+  kind  text        not null,
+  ip    text                                    -- a keyed hash, only for emails someone asked for on the site
+);
+create index if not exists email_sends_at    on public.email_sends (at desc);
+create index if not exists email_sends_email on public.email_sends (email, at desc);
+
+alter table public.email_subscribers enable row level security;
+alter table public.email_companies   enable row level security;
+alter table public.email_sends       enable row level security;
+revoke all on table public.email_subscribers, public.email_companies, public.email_sends from anon, authenticated;
+grant select, insert, update, delete on table public.email_subscribers, public.email_companies, public.email_sends to service_role;
+
+-- The list as the owner reads it: only people who confirmed and have not unsubscribed.
+create or replace view public.email_list with (security_invoker = true) as
+  select email, confirmed_at, source, cal_groups, cal_when, weekly, watch, course, dates
+  from public.email_subscribers where confirmed_at is not null and unsubscribed_at is null
+  order by confirmed_at desc;
+revoke all on public.email_list from anon, authenticated;
+grant select on public.email_list to service_role;
+
+-- After the daily or Sunday email: note the day, move the course on, drop dates that have passed. Changes only rows that
+-- still exist, so someone who deletes their sign-up in the same second stays deleted.
+create or replace function public.email_mark(p jsonb)
+returns void
+language sql
+set search_path = ''
+as $$
+  update public.email_subscribers s set
+    daily_on   = coalesce(x.daily_on, s.daily_on),
+    weekly_on  = coalesce(x.weekly_on, s.weekly_on),
+    course     = case when x.course_done then null else s.course end,
+    course_pos = case when x.course_done then 0 else coalesce(x.course_pos, s.course_pos) end,
+    dates      = case when x.drop_dates is null then s.dates else
+                   coalesce((select jsonb_agg(d) from jsonb_array_elements(s.dates) d where not x.drop_dates @> jsonb_build_array(d)), '[]') end
+  from jsonb_to_recordset(p) as x(id uuid, daily_on date, weekly_on date, course_pos smallint, course_done boolean, drop_dates jsonb)
+  where s.id = x.id;
+$$;
+revoke all on function public.email_mark(jsonb) from public, anon, authenticated;
+grant execute on function public.email_mark(jsonb) to service_role;
+
+-- Housekeeping, once a day: old send records, and sign-ups nobody confirmed within 30 days.
+create or replace function public.email_tidy()
+returns void
+language sql
+set search_path = ''
+as $$
+  delete from public.email_sends where at < now() - interval '60 days';
+  delete from public.email_subscribers where confirmed_at is null and created_at < now() - interval '30 days';
+  delete from public.email_companies c where not exists (select 1 from public.email_subscribers s where c.ticker = any (s.watch));
+$$;
+revoke all on function public.email_tidy() from public, anon, authenticated;
+grant execute on function public.email_tidy() to service_role;

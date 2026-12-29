@@ -194,6 +194,21 @@ Every page has a permanent address (`/lessons/wheel-strategy/`) and a pre-built 
 - Test with `python3 tools/build.py --no-prerender && python3 tools/planstest.py` (stand-in Supabase, including
   "table missing").
 
+## Emails people ask for (see docs/email/README.md)
+
+- `src/mod-y-emails.js` adds the offers (calendar, earnings lookup, courses, a few lessons and tools, home) and draws
+  `/emails/`; `worker/email.js` is the API and the ten-minute cron; `worker/email-mail.js` is every email's wording and the
+  PDF. Off, and invisible, until the owner sets the Worker's email settings; `/api/health` says which are missing.
+- `worker/email-data.js` and `worker/email-earn.js` are made from `src/` by `tools/email-data.js` on every build: never edit
+  them, commit them when they change. A calendar kind reaches emails only if it is in `GROUPS` (`src/mod-y-emails.js`);
+  a new group also needs the `email_subscribers_groups` check in `supabase/schema.sql`.
+- Rules: nothing goes to an address that has not pressed the button in its confirmation email, except that one email and a
+  report asked for on the spot. No answer may show whether an address is on the list. The browser sends only choices,
+  dates, tickers and numbers, never words that end up in an email. No amounts are stored. Every regular email has its
+  settings and stop links, the one-click unsubscribe header and FluidWeb's mailing address. Don't email the Plans waitlist.
+- `SUPABASE_SECRET_KEY` bypasses row-level security: only `worker/email.js` may use it, and only for the `email_*` tables.
+- Test: `python3 tools/build.py --no-prerender && python3 tools/emailtest.py --wrangler PATH --pglite DIR`.
+
 ## Other languages (see docs/i18n/README.md)
 
 - Colombian Spanish is live as a beta under `/es/` (`tools/i18n/langs.json`). Translations are in
