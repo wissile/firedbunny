@@ -9,7 +9,7 @@
   'use strict';
   const SML = window.SML;
   const UPDATED = 'November 25, 2026';
-  const PRIVACY_UPDATED = 'December 28, 2026'; // the emails people ask for (worker/email.js)
+  const PRIVACY_UPDATED = 'December 29, 2026'; // the emails people ask for (worker/email.js)
 
   SML.css(`
     .lg-prose{max-width:72ch}
@@ -61,7 +61,7 @@
         <h3>The Plans waitlist</h3>
         <p>If you join the waitlist on the <a href="#plans">Plans</a> page, the extras you tick, any note and the time are saved, with your account id if you are signed in, or the email you give if you are not. That email is used only to tell you if the plan opens.</p>
         <h3>Emails you ask for (when this is switched on)</h3>
-        <p>On the <a href="#emails">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s report card. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report card, your browser passes that company’s published figures to our server, which does not keep them. This browser remembers your address and settings link so you don’t have to type them again.</p>
+        <p>On the <a href="#emails">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s earnings report. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report, your browser passes that company’s published figures to our server, which does not save them with your address. The charts in it are pictures loaded from firedbunny.com; their addresses hold those figures and nothing about you. This browser remembers your address and settings link so you don’t have to type them again.</p>
         <h3>Connecting a brokerage (when this is switched on)</h3>
         <p>The <a href="#portfolio">Portfolio</a> page can connect a brokerage account read-only through SnapTrade. When you open the page, FiredBunny’s server fetches your balances, positions and transactions and passes them to your browser, which keeps a copy on that device only and deletes it when you sign out. Holdings are not saved to your account; the database keeps only an encrypted key for SnapTrade. You can disconnect at any time.</p>
         <h3>Chipping in (when this is switched on)</h3>

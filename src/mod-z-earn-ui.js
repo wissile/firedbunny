@@ -291,6 +291,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
   /* ---------------- concepts: every metric or idea shown, explained four ways ----------------
      t title · full (acronym spelled out) · what · why · st (short term: around earnings) · lt (long term: a 10-year
      owner) · hop (Hoppy's Coffee Cart, SPEC-realco.md numbers, one line) · where (optional) · here(D) (this company) */
+  /* @worker:start */
   const C = {
     gaap: { t: 'GAAP vs non-GAAP', full: 'GAAP = Generally Accepted Accounting Principles',
       what: 'GAAP is the official US rulebook for counting revenue, costs and profit. Every number on this page is GAAP, taken from the company’s filings with the SEC. Non-GAAP (or “adjusted”) figures are the company’s own versions that leave out some costs, such as stock-based pay or one-time charges.',
@@ -457,6 +458,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
       here: (D) => isN(D.avgMove) ? `On average it moved ${P(D.avgMove)} either way after its last ${D.reac.length} reports (biggest: ${SP(D.maxMove.pct)}).` : null },
   };
   const ORDER = ['gaap', 'filings', 'fiscal', 'revenue', 'yoy', 'seasonality', 'ttm', 'grossMargin', 'opMargin', 'netMargin', 'netIncome', 'eps', 'shares', 'sbc', 'ocf', 'capex', 'fcf', 'netCash', 'marketCap', 'pe', 'ps', 'fcfYield', 'reaction', 'guidance'];
+  /* @worker:end */
 
   function cardHTML(k, D) {
     const c = C[k]; if (!c) return '';
@@ -735,6 +737,7 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
   const DOT = '<svg class="ern-ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 3a3 3 0 1 1 0 6a3 3 0 1 1 0-6z"/></svg>';
   const MAG = '<svg class="ern-mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>';
   const EXT = '<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6" style="fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"/></svg>';
+  /* @worker:start */
   function spark(vals, zero) {
     const v = vals.map((x) => (isN(x) ? x : null)); const ok = v.filter(isN); if (ok.length < 2) return '';
     const W = 92, H = 30; let lo = Math.min.apply(null, ok), hi = Math.max.apply(null, ok);
@@ -858,11 +861,405 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
     const xs = c.labels.map((_, i) => cx(i));
     return { svg: S.wrap(W, H, c.aria, s), hover: { xs, x0, x1, W, H, hl: (i) => S.line(cx(i), y0 - 4, cx(i), y1, 's-mut dash2'), tip: c.tip } };
   }
+  /* @worker:end */
+
+  /* @worker:start */
+  /* ---------------- what each section draws and says ---------------- */
+  const H0 = (W) => Math.round(clamp(W * 0.46, 210, 300));
+  const nQ = (W) => (W < 480 ? 8 : W < 700 ? 12 : 16);
+  const qTitle = (q) => `${q.long} quarter${q.fq && q.fy ? ` · fiscal ${esc(q.fq)} ${esc(q.fy)}` : ''}`;
+  /* Every chart as a function of its width (and view). G draws: on the page the functions above; in the Worker they only
+     take down what to draw (worker/email-chart.js). */
+  function figures(D, G) {
+    const L = D.L, YA = D.YA;
+    return {
+      rev(W) {
+      const Qs = D.QL.slice(-G.n(W)), iL = Qs.length - 1, iY = YA ? Qs.indexOf(YA) : -1;
+      return G.bars(W, {
+        H: H0(W) + 18, labels: Qs.map((q) => q.short), fmt: axMoney,
+        series: [{ vals: Qs.map((q) => q.rev), cls: (v, i) => (i === iL ? 'f-acc' : i === iY ? 'ern-bya' : 'ern-bar') }],
+        strip: { label: 'YoY', vals: Qs.map((q) => q.revY) },
+        arc: iY >= 0 && isN(L.revY) ? { a: iY, b: iL, text: SP(L.revY, W < 480 ? 0 : 1) + ' vs a year ago' } : null,
+        aria: `Revenue for the last ${Qs.length} quarters. Latest ${money(L.rev)}, ${SP(L.revY)} from a year earlier.`,
+        empty: 'Revenue is not reported in these filings.',
+        tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Revenue', money(q.rev)], ['vs a year ago', SP(q.revY), cls(q.revY)], ['vs the quarter before', SP(q.revQ), cls(q.revQ)]], q.derived ? 'Fourth quarter worked out from the annual report minus the first nine months.' : ''); },
+      });
+      },
+      profit(W, pm) {
+      const Qs = D.QL.slice(-G.n(W)), iL = Qs.length - 1, eps = pm === 'eps';
+      const vals = Qs.map((q) => (eps ? q.eps : q.ni)), yoy = Qs.map((q) => (eps ? q.epsY : q.niY));
+      return G.bars(W, {
+        H: H0(W) + 18, labels: Qs.map((q) => q.short), fmt: eps ? axUsd : axMoney,
+        series: [{ vals, cls: (v, i) => (v >= 0 ? 'f-up' : 'f-dn') + (i === iL ? '' : ' o70') }],
+        strip: { label: 'YoY', vals: yoy },
+        marks: eps && W >= 480 ? Qs.map((q, i) => (q.derived ? { i, text: '≈' } : null)).filter(Boolean) : [],
+        aria: eps ? `Diluted EPS for the last ${Qs.length} quarters.` : `Net income for the last ${Qs.length} quarters.`,
+        empty: eps ? 'Diluted EPS is not reported.' : 'Net income is not reported.',
+        tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Net income', smoney(q.ni), cls(q.ni)], ['Net income YoY', SP(q.niY), cls(q.niY)], ['Diluted EPS', (q.derived && isN(q.eps) ? '≈' : '') + usd(q.eps), cls(q.eps)], ['EPS YoY', SP(q.epsY), cls(q.epsY)]], q.derived ? '≈ Fourth-quarter EPS is approximate: the full year minus the first nine months.' : ''); },
+      });
+      },
+      margin(W, mOn) {
+      const Qs = D.QL.slice(-G.n(W));
+      const ser = [];
+      if (mOn.gm) ser.push({ name: 'Gross', vals: Qs.map((q) => q.gm), cls: 's-info', dot: 'f-info', tcls: 'info' });
+      if (mOn.om) ser.push({ name: 'Operating', vals: Qs.map((q) => q.om), cls: 's-acc', dot: 'f-acc', tcls: 'acc' });
+      if (mOn.nm) ser.push({ name: 'Net', vals: Qs.map((q) => q.nm), cls: 's-up', dot: 'f-up', tcls: 'up' });
+      if (!ser.length) return { svg: G.empty(W, 180, mOn.gm || mOn.om || mOn.nm ? 'Turn on a line with the chips above.' : 'Margins need revenue and profit, which are not reported.'), hover: null };
+      return G.lines(W, {
+        H: H0(W), labels: Qs.map((q) => q.short), fmt: axPct, fmt2: (v) => P(v), series: ser,
+        aria: 'Gross, operating and net margin by quarter, in percent of revenue.',
+        tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Gross margin', P(q.gm)], ['Operating margin', P(q.om)], ['Net margin', P(q.nm)]], isN(q.gm) ? '' : 'No gross margin: cost of sales is not reported.'); },
+      });
+      },
+      fcf(W, fm) {
+      const Qs = D.QL.slice(-G.n(W)), t = fm === 'ttm', iL = Qs.length - 1;
+      const f = Qs.map((q) => (t ? q.ttmFc : q.fc)), o = Qs.map((q) => (t ? q.ttmCfo : q.cfo));
+      const onlyO = !f.some(isN) && o.some(isN);
+      return G.bars(W, {
+        H: H0(W), labels: Qs.map((q) => q.short), fmt: axMoney,
+        ghost: onlyO ? null : { vals: o, cls: 'ern-ghost' },
+        series: [{ vals: onlyO ? o : f, cls: (v, i) => (onlyO ? (i === iL ? 'f-info' : 'ern-bar') : (v >= 0 ? 'f-up' : 'f-dn') + (i === iL ? '' : ' o70')) }],
+        aria: `Operating cash flow and free cash flow, ${t ? 'rolling 12 months' : 'each quarter'}.`,
+        empty: 'Cash flow is not reported in these filings.',
+        tip: (i) => { const q = Qs[i]; return t ? tipRows('12 months to ' + q.long, [['Operating cash flow', smoney(q.ttmCfo)], ['Capex', q.ttmCx != null ? NEG + money(q.ttmCx) : 'n/a'], ['Free cash flow', smoney(q.ttmFc), cls(q.ttmFc)]]) : tipRows(qTitle(q), [['Operating cash flow', smoney(q.cfo)], ['Capex', q.cx != null ? NEG + money(q.cx) : 'n/a'], ['Free cash flow', smoney(q.fc), cls(q.fc)]], q.derived ? 'Fourth quarter worked out from the annual report minus the first nine months.' : ''); },
+      });
+      },
+      debt(W) {
+      const Bs = D.B.slice(-G.n(W)), iL = Bs.length - 1;
+      return G.bars(W, {
+        H: H0(W), labels: Bs.map((b) => b.short), fmt: axMoney, last: iL,
+        series: [{ vals: Bs.map((b) => b.ci), cls: () => 'f-info' }, { vals: Bs.map((b) => (D.noDebt ? 0 : b.dt)), cls: () => 'f-dn o70' }],
+        line: { vals: Bs.map((b) => b.nc), cls: 's-acc w2', dot: 'f-acc' },
+        aria: 'Cash and investments, debt and net cash at each quarter end.',
+        empty: 'The balance sheet has no cash or debt figures.',
+        tip: (i) => { const b = Bs[i]; return tipRows(dShort(b.end), [['Cash + investments', money(b.ci)], ['Debt', D.noDebt ? 'none reported' : money(b.dt)], [isN(b.nc) && b.nc < 0 ? 'Net debt' : 'Net cash', isN(b.nc) ? money(Math.abs(b.nc)) : 'n/a', isN(b.nc) ? (b.nc >= 0 ? 'up' : 'dn') : '']]); },
+      });
+      },
+      shares(W) {
+      const Qs = D.QL.slice(-G.n(W));
+      return G.lines(W, {
+        H: Math.round(H0(W) * 0.85), labels: Qs.map((q) => q.short), fmt: (v) => shares(v), zero: false, endLabels: true, bridge: true,
+        series: [{ name: 'Diluted shares', vals: Qs.map((q) => q.sh), cls: 's-vio', dot: 'f-vio', tcls: 'vio' }],
+        aria: 'Diluted share count by quarter.', empty: 'The share count is not reported.',
+        tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Diluted shares', shares(q.sh)], ['Buybacks', money(q.bb)], ['Dividends', money(q.dv)], ['Stock-based pay', money(q.sb)]], q.sh == null ? 'No share count for this quarter (common for fourth quarters worked out from the annual report).' : ''); },
+      });
+      },
+      annual(W, am) {
+      const A = D.A.slice(-10), k = aKey[am], tv = D.ttm[tKey[am]];
+      const labels = A.map((a) => 'FY' + String(a.fy).slice(2)), vals = A.map((a) => a[k]);
+      const hasT = isN(tv); if (hasT) { labels.push(W < 480 ? 'TTM' : 'Last 12m'); vals.push(tv); }
+      const n = vals.length;
+      return G.bars(W, {
+        H: H0(W), labels, fmt: am === 'eps' ? axUsd : axMoney, maxBar: 40,
+        series: [{ vals, cls: (v, i) => (hasT && i === n - 1 ? 'ern-ttm' : v < 0 ? 'f-dn' : i === n - (hasT ? 2 : 1) ? 'f-acc' : 'ern-bar') }],
+        aria: `${aNm[am]} by fiscal year.`, empty: `Yearly ${aNm[am].toLowerCase()} is not reported.`,
+        tip: (i) => { if (hasT && i === n - 1) return tipRows('Last 12 months (TTM)', [[aNm[am], am === 'eps' ? usd(tv) : smoney(tv)]], 'The latest four quarters added together.'); const a = A[i]; const p = i > 0 ? A[i - 1] : null; const g = p ? gr(a[k], p[k]) : null; return tipRows('Fiscal ' + a.fy + (a.end ? ' (ended ' + dShort(a.end) + ')' : ''), [[aNm[am], am === 'eps' ? usd(a[k]) : smoney(a[k]), cls(a[k])], ['vs the year before', SP(g), cls(g)], am === 'fcf' ? ['FCF per share', usd(a.fcps)] : null]); },
+      });
+      },
+      price(W) { return G.price(W, priceFig(D)); },
+      reac(W) {
+      const R = D.reac.slice(W < 480 ? -8 : -12);
+      if (!R.length) return { svg: G.empty(W, 120, 'No earnings reactions in the data.'), hover: null };
+      return G.bars(W, {
+        H: Math.round(clamp(W * 0.3, 160, 210)), labels: R.map((r) => r.short), fmt: axPct,
+        series: [{ vals: R.map((r) => r.pct), cls: (v) => (v >= 0 ? 'f-up' : 'f-dn') }],
+        refs: isN(D.avgMove) ? [{ v: D.avgMove, label: 'typical move ±' + P(D.avgMove) }, { v: -D.avgMove }] : [],
+        aria: 'Stock move around each earnings report, in percent.',
+        tip: (i) => { const r = R[i]; return tipRows(r.long + ' quarter', [['Report date', dShort(r.release)], ['Move', SP(r.pct), cls(r.pct)]], 'From the last close before the results to the first close after.'); },
+      });
+      },
+    };
+  }
+  const aKey = { rev: 'rev', eps: 'eps', fcf: 'fc' }, tKey = { rev: 'revenue', eps: 'eps', fcf: 'fcf' }, aNm = { rev: 'Revenue', eps: 'Diluted EPS', fcf: 'Free cash flow' };
+  const marginsOn = (D) => ({ gm: D.QL.some((q) => isN(q.gm)), om: D.QL.some((q) => isN(q.om)), nm: D.QL.some((q) => isN(q.nm)) });
+
+  /* the sentence under each chart: [pill, color, text] */
+  function says(D, VS) {
+    const L = D.L, YA = D.YA, V = (k) => VS.find((x) => x.k === k) || {};
+    const sv = D.season, pv = V('profit'), ev = V('eps'), mv = V('margin'), cv = V('cash'), bv = V('balance'), shv = V('shares'), vv = V('value');
+    const capexNA = !D.QL.some((q) => isN(q.cx));
+    const bbTxt = !isN(L.ttmBb) || !isN(L.ttmSb) || L.ttmSb <= 0 ? '' : L.ttmBb > 0.5 ? ` Buybacks over the last year (${money(L.ttmBb)}) were ${F.num(L.ttmBb / L.ttmSb, 1)} times the stock-based pay (${money(L.ttmSb)}).` : ` There were no buybacks in the last year, while stock-based pay was ${money(L.ttmSb)}.`;
+    const pmsg = [];
+    if (D.ser.length >= 2) { const a = D.ser[0], z = D.ser[D.ser.length - 1]; pmsg.push(`The stock went from ${usd(a.c)} (${dShort(a.s)}) to ${usd(z.c)} (${dShort(z.s)}), ${SP((z.c / a.c - 1) * 100)}.`); }
+    else if (!isN(D.price)) pmsg.push('No price data came with this lookup, so the price chart and valuation ratios are not available.');
+    else pmsg.push('No price history came with this lookup.');
+    if (isN(D.avgMove)) pmsg.push(`Around its last ${D.reac.length} reports it moved ${P(D.avgMove)} on average, either way.`);
+    if (vv.text && isN(D.price)) pmsg.push(vv.text);
+    return {
+      rev: [isN(L.revY) ? (L.revY >= 0 ? 'Growing' : 'Shrinking') : 'Sales', isN(L.revY) ? (L.revY >= 0 ? 'up' : 'dn') : 'info',
+        (isN(L.revY) ? `Sales ${SP(L.revY)} vs the same quarter a year ago (${money(L.rev)} vs ${money(YA.rev)}). ` : isN(L.rev) ? `Sales were ${money(L.rev)}. ` : 'Revenue is not reported. ') + (sv ? sv.text : 'Compare each quarter with the same quarter last year: many businesses have a busy season.')],
+      profit: [VL[pv.v] || 'Profit', pv.v === 'up' ? 'up' : pv.v === 'down' ? 'dn' : 'acc', `${pv.text}${ev.text && ev.v !== 'na' ? ' ' + ev.text : ''}`],
+      margin: [VL[mv.v] || 'Margins', mv.v === 'up' ? 'up' : mv.v === 'down' ? 'dn' : 'acc', mv.text + (D.QL.some((q) => isN(q.gm)) ? '' : ' There is no gross margin line: this company does not report a cost of sales, which is normal for banks and many service firms.')],
+      fcf: [VL[cv.v] || 'Cash', cv.v === 'up' ? 'up' : cv.v === 'down' ? 'dn' : 'acc', capexNA ? `Capex is not reported in these filings, so free cash flow cannot be worked out (common for banks and insurers).${D.QL.some((q) => isN(q.cfo)) ? ' The bars show operating cash flow only.' : ''}` : cv.text + (isN(D.ttm.fcf) && isN(D.ttm.netInc) && D.ttm.netInc > 0 ? ` That is ${F.num(D.ttm.fcf / D.ttm.netInc * 100, 0)}% of net income over the same 12 months.` : '')],
+      debt: [VL[bv.v] || 'Balance', bv.v === 'up' ? 'up' : bv.v === 'down' ? 'dn' : 'acc', bv.text + (D.noDebt ? ' No debt appears in the filings.' : '')],
+      shares: [VL[shv.v] || 'Shares', shv.v === 'up' ? 'up' : shv.v === 'down' ? 'dn' : 'acc', shv.text + bbTxt],
+      price: [vv.vl || 'Price', 'vio', pmsg.join(' ')],
+      annual(am) {
+        const A = D.A.filter((a) => isN(a[aKey[am]]));
+        if (A.length < 2) return ['Long view', 'info', `Not enough yearly ${aNm[am].toLowerCase()} figures to show a trend.`];
+        const f = A[0], l = A[A.length - 1], yrs = l.fy - f.fy, a = f[aKey[am]], b = l[aKey[am]];
+        let falls = 0; for (let i = 1; i < A.length; i++) if (A[i][aKey[am]] < A[i - 1][aKey[am]]) falls++;
+        const fm2 = am === 'eps' ? (v) => usd(v) : money;
+        let h = `${aNm[am]} went from ${fm2(a)} in fiscal ${f.fy} to ${fm2(b)} in fiscal ${l.fy}`;
+        let pill = 'Long view', pc = 'info';
+        if (a > 0 && b > 0 && yrs > 0) { const cg = (Math.pow(b / a, 1 / yrs) - 1) * 100; h += `: about ${SP(cg)} a year on average over ${yrs} years`; pill = cg >= 0 ? 'Grew' : 'Shrank'; pc = cg >= 0 ? 'up' : 'dn'; }
+        h += falls ? `. It fell from one year to the next ${falls === 1 ? 'once' : falls + ' times'} in ${A.length - 1} years.` : '. It rose every single year.';
+        if (am === 'eps') h += ' For a value investor, a long record of rising EPS and free cash flow per share matters more than any one quarter.';
+        return [pill, pc, h];
+      },
+    };
+  }
+  const shareReads = (D) => [['Buybacks, 12 months', money(D.L.ttmBb)], ['Dividends, 12 months', money(D.L.ttmDv)], ['Stock-based pay, 12 months', money(D.L.ttmSb)]];
+
+  /* what happened this quarter, as sentences: [kind, text] */
+  function happened(D, VS) {
+    const L = D.L, YA = D.YA, items = [];
+    const add = (k, h) => items.push([k, h]);
+    const b = (v, t) => `<b class="${v > 0 ? 'up' : v < 0 ? 'dn' : ''}">${t}</b>`;
+    const rel = D.m.latest && D.m.latest.release && D.m.latest.release.date;
+    add('info', `${esc(D.m.name || D.m.ticker)} reported its ${D.qName}${D.fiscal ? ` (${D.fiscal})` : ''}${rel ? ` on ${dShort(rel)}` : ''}.`);
+    const vs = (k) => VS.find((v) => v.k === k) || {};
+    if (isN(L.rev)) {
+      if (isN(L.revY)) {
+        const prior = D.QL.slice(0, -1).slice(-3).map((q) => q.revY).filter(isN), gp = prior.length ? mean(prior) : null;
+        let s = `Sales were <b>${moneyW(L.rev)}</b>, ${L.revY >= 0 ? 'up' : 'down'} ${b(L.revY, P(Math.abs(L.revY)))} from a year ago`;
+        if (isN(gp)) s += Math.abs(L.revY - gp) < 2 ? `, close to the ${P(gp)} average of the quarters before.` : L.revY > gp ? `, faster than the ${P(gp)} average of the quarters before.` : `, slower than the ${P(gp)} average of the quarters before.`;
+        else s += '.';
+        if (isN(L.revQ) && Math.sign(L.revQ) !== Math.sign(L.revY) && Math.abs(L.revQ) >= 1) s += ` Against the quarter just before, sales were ${L.revQ >= 0 ? 'up' : 'down'} ${P(Math.abs(L.revQ))}, which is why the year-ago comparison is the fair one.`;
+        add(vs('sales').v || 'flat', s);
+      } else add('info', `Sales were <b>${moneyW(L.rev)}</b>. There is no year-ago quarter in the data to compare with.`);
+    }
+    const mg = vs('margin');
+    if (mg.v && mg.v !== 'na') add(mg.v, mg.text.replace(/^(Operating|Net) margin/, (x) => 'The ' + x.toLowerCase()) + (mg.v === 'up' ? ' More of each sale turned into profit.' : mg.v === 'down' ? ' Less of each sale turned into profit.' : ''));
+    if (isN(L.ni)) {
+      const c = cmp(L.ni, YA && YA.ni, 5);
+      let s;
+      if (c && c.kind === 'pos') s = `Net income ${c.p >= 0 ? 'rose' : 'fell'} ${b(c.p, P(Math.abs(c.p)))} to <b>${moneyW(L.ni)}</b>`;
+      else if (c && c.kind === 'toProfit') s = `It made a <b>${moneyW(L.ni)}</b> profit (after a loss a year ago)`;
+      else if (c && c.kind === 'toLoss') s = `It lost <b>${moneyW(Math.abs(L.ni))}</b> (after a profit a year ago)`;
+      else if (c && c.kind === 'neg') s = `It lost <b>${moneyW(Math.abs(L.ni))}</b> (a ${c.p < 0 ? 'smaller' : 'bigger'} loss than a year ago)`;
+      else s = `Net income was <b>${moneyW(L.ni)}</b>`;
+      if (isN(L.eps)) { s += ` and diluted EPS was <b>${L.derived ? '≈' : ''}${usd(L.eps)}</b>`; if (isN(L.epsY)) s += ` (${b(L.epsY, SP(L.epsY))})`; }
+      s += '.';
+      if (isN(L.epsY) && isN(L.niY) && L.epsY - L.niY >= 1.5 && isN(D.shChg) && D.shChg < 0) s += ` EPS grew faster than profit because the share count fell ${P(-D.shChg)}.`;
+      add(c ? c.v : 'info', s);
+    }
+    const cs = vs('cash'); if (cs.v && cs.v !== 'na') add(cs.v, cs.text);
+    if (D.BL && isN(D.BL.ci)) {
+      const nc = D.BL.nc; let s = `It ended the quarter with <b>${moneyW(D.BL.ci)}</b> of cash and investments and ${D.noDebt ? 'no debt reported' : `<b>${moneyW(D.BL.dt)}</b> of debt`}`;
+      if (isN(nc)) s += ` (${nc >= 0 ? 'net cash' : 'net debt'} ${moneyW(Math.abs(nc))}${D.BYA && isN(D.BYA.nc) ? `, against ${D.BYA.nc >= 0 ? 'net cash' : 'net debt'} of ${moneyW(Math.abs(D.BYA.nc))} a year earlier` : ''})`;
+      add(vs('balance').v || 'info', s + '.');
+    }
+    if (isN(L.bb) || isN(L.dv)) {
+      const parts = []; if (isN(L.bb) && L.bb > 0) parts.push(`<b>${moneyW(L.bb)}</b> buying back its own shares`); if (isN(L.dv) && L.dv > 0) parts.push(`<b>${moneyW(L.dv)}</b> on dividends`);
+      if (parts.length) add('info', `In the quarter it spent ${parts.join(' and ')}.`);
+    }
+    if (D.lastReac) add(D.lastReac.pct > 0.5 ? 'up' : D.lastReac.pct < -0.5 ? 'down' : 'flat', `The stock moved ${b(D.lastReac.pct, SP(D.lastReac.pct))} around the report, from the last close before the results to the first close after${isN(D.avgMove) ? `. Its typical move after a report is about ${P(D.avgMove)} either way` : ''}.`);
+    add('info', 'Analyst estimates and the company’s guidance are not part of this data, so this page cannot say whether the quarter beat expectations. Check the earnings release and the call for the outlook.');
+    return items;
+  }
+
+  function priceFig(D) {
+    const ser = D.ser; if (ser.length < 2) return { ser, marks: [] };
+    const d0 = ser[0].d, d1 = ser[ser.length - 1].d, last = ser[ser.length - 1].c;
+    const marks = D.reac.filter((r) => r.d >= d0 && r.d <= d1 + 7).map((r) => ({ r, d: r.d, p: D.priceAt(r.d) || last }));
+    if (!marks.length) D.QL.forEach((q) => { const d = q.release ? dn(q.release) : null; const px = d != null ? D.priceAt(d) : null; if (d != null && d >= d0 && d <= d1 && isN(px)) marks.push({ r: null, d, p: px }); });
+    return { ser, marks };
+  }
+  function drawPrice(W, c) {
+    const ser = c.ser, compact = W < 480, H = Math.round(clamp(W * 0.42, 230, 340));
+    if (ser.length < 2) return { svg: emptySVG(W, 180, 'No price history for this stock.'), hover: null };
+    const padL = compact ? 40 : 48, padR = 10, padT = compact ? 16 : 30, padB = 22;
+    const x0 = padL, x1 = W - padR, y0 = padT, y1 = H - padB;
+    const d0 = ser[0].d, d1 = ser[ser.length - 1].d, xd = SML.lin(d0, d1 === d0 ? d0 + 1 : d1, x0, x1);
+    const cs = ser.map((p) => p.c), sc = scaleOf(cs, false, compact ? 4 : 5), y = SML.lin(sc.lo, sc.hi, y1, y0);
+    const gid = SML.uid('erng');
+    let s = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="ern-st0"/><stop offset="1" class="ern-st1"/></linearGradient></defs>`;
+    sc.tk.forEach((v) => { s += S.line(x0, y(v), x1, y(v), 's-grid'); s += S.text(x0 - 6, y(v) + 3.5, axUsd(v), 'xs mono', 'end'); });
+    const yr0 = new Date(d0 * 864e5).getUTCFullYear(), yr1 = new Date(d1 * 864e5).getUTCFullYear();
+    for (let yr = yr0 + 1; yr <= yr1; yr++) { const xx = xd(Date.UTC(yr, 0, 1) / 864e5); if (xx < x0 + 4 || xx > x1 - 4) continue; s += S.line(xx, y0, xx, y1, 's-grid'); s += S.text(xx, y1 + 14, String(yr), 'xs mono', 'middle'); }
+    s += '<g class="ern-hl"></g>';
+    const step = Math.max(1, Math.floor(ser.length / Math.max(60, x1 - x0)));
+    const pts = []; ser.forEach((p, i) => { if (i % step === 0 || i === ser.length - 1) pts.push([xd(p.d), y(p.c)]); });
+    s += `<polygon points="${SML.R1(x0)},${SML.R1(y1)} ${pts.map((p) => SML.R1(p[0]) + ',' + SML.R1(p[1])).join(' ')} ${SML.R1(pts[pts.length - 1][0])},${SML.R1(y1)}" fill="url(#${gid})"/>`;
+    s += S.poly(pts, 's-ink w15');
+    /* report markers */
+    const marks = c.marks.map((mk) => ({ r: mk.r, x: xd(Math.min(mk.d, d1)), y: y(mk.p) }));
+    let lastLX = -1e9;
+    marks.forEach((mk, k) => {
+      s += S.line(mk.x, mk.y + 5, mk.x, y1, 's-line dash2');
+      const col = mk.r ? (mk.r.pct >= 0 ? 'f-up' : 'f-dn') : 'f-mut';
+      s += S.circle(mk.x, mk.y, k === marks.length - 1 ? 5.5 : 4.5, col + ' ern-mk');
+      if (k === marks.length - 1) s += S.circle(mk.x, mk.y, 8.5, 'ern-ring');
+      if (!compact && mk.r) { const t = F.spct(mk.r.pct, Math.abs(mk.r.pct) < 1 ? 1 : 0), w = tw(t, 10, true) + 6; if (mk.x - lastLX >= w) { const ty = Math.max(11, mk.y - (k === marks.length - 1 ? 14 : 10)); s += S.text(clamp(mk.x, x0 + w / 2, x1 - w / 2), ty, t, 'xs mono b ' + (mk.r.pct >= 0 ? 'up' : 'dn'), 'middle'); lastLX = mk.x; } }
+    });
+    const lp = pts[pts.length - 1]; s += S.circle(lp[0], lp[1], 3.5, 'f-ink');
+    const xs = ser.map((p) => xd(p.d));
+    return {
+      svg: S.wrap(W, H, `Share price over about five years with ${marks.length} earnings reports marked.`, s),
+      hover: { xs, x0, x1, W, H,
+        hl: (i) => S.line(xs[i], y0 - 6, xs[i], y1, 's-mut dash2') + S.circle(xs[i], y(ser[i].c), 4, 'f-ink ern-mk'),
+        tip: (i) => { const p = ser[i]; const near = marks.filter((mk) => mk.r && Math.abs(mk.r.d - p.d) <= 6)[0]; return tipRows(dShort(p.s), [['Close', usd(p.c)], near ? ['Report: ' + near.r.long + ' quarter', SP(near.r.pct), cls(near.r.pct)] : null], near ? 'Move from the last close before the results to the first close after.' : ''); } },
+    };
+  }
+  /* ---- 10-year lens ---- */
+  function lensBasis(D) {
+    const sh = nz(D.SH && D.SH.sh, D.shOut);
+    const fcfps = isN(D.ttm.fcf) && isN(sh) && sh > 0 ? D.ttm.fcf / sh : null;
+    const eps = D.ttm.eps;
+    const hist = (k) => { const A = D.A.filter((a) => isN(a[k]) && a[k] > 0); if (A.length < 2) return null; const f = A[0], l = A[A.length - 1], yrs = l.fy - f.fy; if (yrs < 3) return null; return { cg: (Math.pow(l[k] / f[k], 1 / yrs) - 1) * 100, f: f.fy, l: l.fy }; };
+    const div = D.L ? D.L.ttmDv : null;
+    return {
+      fcf: { m0: fcfps, nm: 'Free cash flow per share', short: 'FCF/share', hist: hist('fcps'), payout: isN(div) && isN(D.ttm.fcf) && D.ttm.fcf > 0 ? div / D.ttm.fcf * 100 : 0 },
+      eps: { m0: eps, nm: 'EPS', short: 'EPS', hist: hist('eps'), payout: isN(div) && isN(D.ttm.netInc) && D.ttm.netInc > 0 ? div / D.ttm.netInc * 100 : 0 },
+    };
+  }
+  const defaultsFor = (b, price) => ({
+    g: b.hist ? clamp(Math.round(b.hist.cg * 2) / 2, 0, 15) : 5,
+    m: isN(b.m0) && b.m0 > 0 && isN(price) ? clamp(Math.round(price / b.m0), 8, 30) : 18,
+    d: clamp(Math.round((b.payout || 0) / 5) * 5, 0, 100),
+  });
+  const lensStart = (D) => { const B = lensBasis(D), basis = isN(B.fcf.m0) && B.fcf.m0 > 0 ? 'fcf' : isN(B.eps.m0) && B.eps.m0 > 0 ? 'eps' : 'fcf'; return { B, basis, df: defaultsFor(B[basis], D.price) }; };
+  function irr(P0, flows) {
+    const npv = (r) => flows.reduce((s, f, k) => s + f / Math.pow(1 + r, k + 1), 0) - P0;
+    let lo = -0.99, hi = 3;
+    if (npv(lo) < 0) return -0.99; if (npv(hi) > 0) return hi;
+    for (let k = 0; k < 90; k++) { const mid = (lo + hi) / 2; if (npv(mid) > 0) lo = mid; else hi = mid; }
+    return (lo + hi) / 2;
+  }
+  function lensMath(P0, m0, g, mult, pay) {
+    const flows = []; let div = 0, m = m0;
+    for (let t = 1; t <= 10; t++) { m = m0 * Math.pow(1 + g, t); const d = pay * m; div += d; flows.push(d + (t === 10 ? mult * m : 0)); }
+    return { m10: m, V: mult * m, div, r: irr(P0, flows) };
+  }
+  /* the 10-year lens for one set of assumptions: { res (what to draw), recipe, reads [label, value, color], msg [color, pill, text] } */
+  function lensCalc(D, B, basis, P0, g, mult, pay, bm) {
+    const b = B[basis];
+    if (!isN(b.m0) || b.m0 <= 0) return { res: null,
+      recipe: `<span>${b.nm} over the last 12 months is ${isN(b.m0) ? `<b>${usd(b.m0)}</b>, below zero` : 'not available'}, so growth math cannot start from it.</span>`,
+      reads: [['Implied yearly return', 'n/a'], ['Growth the price implies', 'n/a']],
+      msg: ['info', 'No starting point', `${isN(b.m0) ? 'A loss or negative cash flow cannot be grown into a price.' : 'This number is missing from the data.'} ${basis === 'fcf' && isN(B.eps.m0) && B.eps.m0 > 0 ? 'Try starting from EPS instead.' : basis === 'eps' && isN(B.fcf.m0) && B.fcf.m0 > 0 ? 'Try starting from free cash flow per share instead.' : 'Companies without profits are usually valued on sales (P/S) and on when profits might arrive.'}`] };
+    if (!isN(P0) || P0 <= 0) return { res: null,
+      recipe: '<span>Type the price you would pay per share to see the math.</span>',
+      reads: [['Implied yearly return', 'n/a'], ['Growth the price implies', 'n/a']],
+      msg: ['info', 'Need a price', isN(D.price) ? 'Type a price above zero.' : 'No share price came with the data. Type the current price from your broker to use the calculator.'] };
+    const r = lensMath(P0, b.m0, g, mult, pay);
+    /* reverse: the growth that makes the implied return equal the benchmark */
+    const f = (gg) => lensMath(P0, b.m0, gg, mult, pay).r - bm;
+    let gImp = null, gTxt;
+    if (f(-0.5) > 0) gTxt = 'below −50%';
+    else if (f(1.0) < 0) gTxt = 'above 100%';
+    else { let lo = -0.5, hi = 1.0; for (let k = 0; k < 60; k++) { const mid = (lo + hi) / 2; if (f(mid) > 0) hi = mid; else lo = mid; } gImp = (lo + hi) / 2; gTxt = F.spct(gImp * 100, 1); }
+    const rp = r.r * 100;
+    const hi = b.hist ? ` For comparison, it grew ${F.spct(b.hist.cg, 1)} a year from fiscal ${b.hist.f} to ${b.hist.l}.` : '';
+    const gap = rp - bm * 100;
+    return { res: { P0, r: r.r, bm },
+      recipe: `<span>${b.short} now</span><b>${usd(b.m0)}</b><span>grows ${F.spct(g * 100, 1)} a year →</span><b>${usd(r.m10)}</b><span>in year 10, × ${mult} =</span><b class="acc">${usd(r.V)} a share</b>${pay > 0 ? `<span>+ dividends along the way</span><b>${usd(r.div)}</b>` : ''}<span>vs</span><b>${usd(P0)} today</b>`,
+      reads: [['Price in year 10', usd(r.V)], ['Implied yearly return', r.r <= -0.989 ? '−100%' : F.spct(rp, 1), rp >= bm * 100 ? 'up' : 'dn'], ['Your benchmark', F.num(bm * 100, 1) + '%'], ['Growth the price implies', gTxt]],
+      msg: [gap >= 0 ? 'up' : 'dn', 'Math, not advice', `If ${b.nm.toLowerCase()} grows ${F.spct(g * 100, 1)} a year and investors pay ${mult}× it in year 10, buying at ${usd(P0)} works out to about <b>${r.r <= -0.989 ? '−100%' : F.spct(rp, 1)} a year</b>, ${Math.abs(gap) < 0.5 ? 'about the same as' : gap > 0 ? 'above' : 'below'} your ${F.num(bm * 100, 1)}% benchmark. To match the benchmark at that multiple, it would need to grow about <b>${gTxt}</b> a year for 10 years.${hi} The real question is whether those assumptions are believable.`] };
+  }
+  function drawLens(W, res) {
+    if (!res) return { svg: emptySVG(W, 140, 'The math needs a positive starting number and a price.', 'Nothing to project yet'), hover: null };
+    const compact = W < 480, H = Math.round(clamp(W * 0.36, 190, 260));
+    const padL = compact ? 46 : 54, padR = compact ? 12 : 92, padT = 14, padB = 22;
+    const x0 = padL, x1 = W - padR, y0 = padT, y1 = H - padB;
+    const a = [], b = []; for (let t = 0; t <= 10; t++) { a.push(1000 * Math.pow(1 + Math.max(res.r, -0.99), t)); b.push(1000 * Math.pow(1 + res.bm, t)); }
+    const sc = scaleOf(a.concat(b), false, 4), y = SML.lin(sc.lo, sc.hi, y1, y0), x = (t) => x0 + (t / 10) * (x1 - x0);
+    let s = '';
+    sc.tk.forEach((v) => { s += S.line(x0, y(v), x1, y(v), 's-grid'); s += S.text(x0 - 6, y(v) + 3.5, '$' + F.num(v, 0), 'xs mono', 'end'); });
+    for (let t = 0; t <= 10; t += compact ? 2 : 1) s += S.text(x(t), y1 + 14, t === 0 ? 'Now' : 'Y' + t, 'xs mono', 'middle');
+    s += '<g class="ern-hl"></g>';
+    s += S.poly(b.map((v, t) => [x(t), y(v)]), 's-info w2 dash');
+    s += S.poly(a.map((v, t) => [x(t), y(v)]), 's-acc w25');
+    s += S.circle(x(10), y(a[10]), 4.5, 'f-acc ern-mk') + S.circle(x(10), y(b[10]), 4, 'f-info ern-mk');
+    if (!compact) {
+      let ya = y(a[10]), yb = y(b[10]); if (Math.abs(ya - yb) < 30) { if (ya <= yb) { ya = yb - 30; } else { yb = ya - 30; } }
+      s += S.text(x1 + 10, ya - 2, '$' + F.num(a[10], 0), 'md mono b acc') + S.text(x1 + 10, ya + 12, 'your math', 'xs mut');
+      s += S.text(x1 + 10, yb - 2, '$' + F.num(b[10], 0), 'md mono b info') + S.text(x1 + 10, yb + 12, 'benchmark', 'xs mut');
+    }
+    const xs = a.map((_, t) => x(t));
+    return { svg: S.wrap(W, H, '$1,000 growing at the implied return vs your benchmark over 10 years.', s),
+      hover: { xs, x0, x1, W, H, hl: (t) => S.line(x(t), y0, x(t), y1, 's-mut dash2'), tip: (t) => tipRows(t === 0 ? 'Today' : 'Year ' + t, [['$1,000 at your math', '$' + F.num(a[t], 0), 'up'], ['$1,000 at the benchmark', '$' + F.num(b[t], 0)]]) } };
+  }
+
+  /* ---------------- titles, figures, table and notes ---------------- */
+  /* section titles: [number, title, one line under it] */
+  const heads = (D) => ({
+    report: ['01', 'Report card', `The ${D.qName} compared with the same quarter a year earlier.`],
+    happened: ['02', 'What happened this quarter', `Written automatically from the filed numbers, in plain words.`],
+    charts: ['03', 'Is it improving? The charts', `Hover or tap any chart to see the numbers. Each chart has the words it uses, explained underneath.`],
+    lens: ['04', 'The 10-year lens', `What would you need to believe for today’s price to pay off? An educational calculator with the company’s real numbers and your assumptions.`],
+    words: ['05', 'Words to know', `Every idea on this page: what it is, why it matters, how it moves the stock around earnings, and what it means for a 10-year owner.`],
+  });
+  const countLine = (n) => `${n.up} improving · ${n.flat} steady · ${n.down} weakening${n.na ? ` · ${n.na} without data` : ''} (valuation is shown apart)`;
+  const SNAPSHOT = 'A snapshot of one report, worked out with simple rules from the filed numbers. It is not a forecast and not a reason to buy or sell.';
+  const ONEQ = 'One quarter is a snapshot. Look at the trend across several quarters and years before you decide what it means, and remember the price already reflects what investors expected.';
+  const kpis = (D) => [
+    ['Share price', usd(D.price), D.priceDate ? 'close ' + dShort(D.priceDate) : 'not available'],
+    ['Market cap', money(D.mcap), 'price × shares'],
+    ['Revenue, 12 months', money(D.ttm.revenue), 'TTM'],
+    ['Net income, 12 months', money(D.ttm.netInc), 'TTM'],
+    ['P/E', isN(D.pe) ? X(D.pe) : 'n/a', isN(D.pe) ? 'price ÷ TTM EPS' : isN(D.ttm.eps) && D.ttm.eps <= 0 ? 'no profit, no P/E' : 'not available'],
+    ['FCF yield', P(D.fcfYield), isN(D.fcfYield) ? 'TTM free cash ÷ market cap' : 'not available'],
+  ];
+  const datesLine = (D) => { const lt = D.m.latest || {}, rel = lt.release || null; return `${rel && rel.date ? `<span>Results released <b>${dShort(rel.date)}</b></span>` : ''}${lt.form ? `<span>${esc(lt.form)} filed <b>${dShort(lt.filed)}</b></span>` : ''}<span>Quarter ended <b>${dShort(D.L.end)}</b></span>`; };
+  const filingLinks = (D) => {
+    const m = D.m, lt = m.latest || {}, rel = lt.release || null, out = [];
+    if (lt.url) out.push([esc(lt.url), `${esc(lt.form || 'Filing')} on SEC.gov`]);
+    if (rel && rel.url) out.push([esc(rel.url), 'Earnings release (8-K)']);
+    if (isN(m.cik)) out.push([`https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=${String(m.cik).padStart(10, '0')}&amp;type=10-&amp;dateb=&amp;owner=include&amp;count=40`, 'All filings on EDGAR']);
+    return out;
+  };
+  /* chart panels: [kicker, title, how to read it] */
+  const PANELS = {
+    rev: ['Sales', 'Revenue by quarter', 'The orange bar is the latest quarter; the dashed one is the same quarter a year earlier, the fair comparison.'],
+    profit: ['Profit', 'Net income and EPS', 'Green bars are profits, red bars are losses. The row underneath shows the change from a year earlier.'],
+    margin: ['Margins', 'How much of each sales dollar is kept', 'Gross, operating and net margin each quarter. Tap the chips to show or hide a line.'],
+    fcf: ['Cash', 'Free cash flow', 'Pale bars are operating cash flow; the solid bars inside are what is left after capex (free cash flow).'],
+    debt: ['Balance sheet', 'Cash vs debt', 'Blue: cash and investments. Red: debt. The orange line is the difference (net cash above zero, net debt below).'],
+    shares: ['Ownership', 'Share count', 'Diluted shares each quarter, in millions. Falling means buybacks; rising means dilution.'],
+    annual: ['The long view', 'Ten years, one bar per fiscal year', 'Yearly totals from the annual reports. The dashed bar is the last 12 months.'],
+    price: ['The stock', 'Five years of price, with every earnings report', 'Dots mark each report: green if the stock rose around it, red if it fell. Below: the size of each move.'],
+  };
+  const tableCols = ['Quarter', 'Revenue', 'YoY', 'Gross margin', 'Operating margin', 'Net income', 'EPS (diluted)', 'Op. cash flow', 'Capex', 'Free cash flow', 'Shares'];
+  function tableRows(D) {
+    const td = (v, f, c2) => [isN(v) ? f(v) : 'n/a', !isN(v) ? 'na' : c2 || ''];
+    return D.QL.slice(-12).reverse().map((q) => ({ now: q === D.L, q: `${esc(q.label || q.short)}${q.fq ? ` · ${esc(q.fq)}` : ''}`, c: [
+      td(q.rev, money),
+      td(q.revY, (v) => F.spct(v, 1), cls(q.revY)),
+      td(q.gm, (v) => P(v), q.gm < 0 ? 'dn' : ''),
+      td(q.om, (v) => P(v), q.om < 0 ? 'dn' : ''),
+      td(q.ni, smoney, q.ni < 0 ? 'dn' : ''),
+      td(q.eps, (v) => (q.derived ? '≈' : '') + usd(v), q.eps < 0 ? 'dn' : ''),
+      td(q.cfo, smoney),
+      td(q.cx, money),
+      td(q.fc, smoney, q.fc < 0 ? 'dn' : ''),
+      td(q.sh, shares),
+    ] }));
+  }
+  const MORE = [
+    ['l-rc-words', 'Earnings words in plain English', 'Every earnings term, with Hoppy’s Coffee Cart and Apple side by side.'],
+    ['l-rc-apple-income', 'Apple’s earnings, line by line', 'A real income statement as a waterfall, from revenue to EPS.'],
+    ['l-rc-price', 'How earnings move the stock price', 'Price = EPS × P/E, and why guidance matters most.'],
+    ['l-rc-apple-call', 'Listen: Apple’s earnings call, explained', 'A plain-words retelling of a real call, with the numbers on screen.'],
+  ];
+  const LENSNOTE = 'Educational model, not a recommendation. It assumes the per-share number grows at one steady rate, the stock trades at your multiple in year 10, and dividends are a fixed share of it, paid each year and not reinvested. The default growth is the company’s own yearly growth over the annual reports shown (kept between 0% and 15%); the default benchmark of 8% is a placeholder you can change. Real results will differ, sometimes by a lot.';
+  /* data notes and sources, as paragraphs */
+  function noteLines(D) {
+    const m = D.m, notes = Array.isArray(m.notes) ? m.notes.filter((x) => typeof x === 'string') : [], pr = m.price || {};
+    return [
+      `<p>From the company’s SEC filings (GAAP, as filed). The quarterly report (10-Q) usually appears a few days after the earnings release; analyst estimates and guidance are not included.${D.sample ? ' <b>This result uses made-up sample data.</b>' : ''}</p>`,
+      notes.length ? `<ul>${notes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '',
+      `<p>Money in US dollars${m.units && m.units.money ? ` (${esc(m.units.money)} in the data)` : ''}. Net cash on this page = cash + short- and long-term investments − short- and long-term debt. Margins, growth rates, TTM sums, the report card and the 10-year lens are worked out on this page from the filed numbers.${pr.source ? ` Prices: ${esc(pr.source)}${pr.lastDate ? `, last close ${dShort(pr.lastDate)}` : ''}.` : ''}</p>`,
+      !D.sample && m.latest && m.latest.url ? `<p><a href="${esc(m.latest.url)}" target="_blank" rel="noopener noreferrer">Open the ${esc(m.latest.form || 'filing')} on SEC.gov</a>${m.latest.release && m.latest.release.url ? ` · <a href="${esc(m.latest.release.url)}" target="_blank" rel="noopener noreferrer">the earnings release</a>` : ''}</p>` : '',
+      `<p>Education only. Nothing here is investment advice or a prediction; it is not a reason to buy or sell any stock.</p>`,
+    ].filter(Boolean);
+  }
+  /* @worker:end */
 
   /* ---------------- the widget ---------------- */
   const QUICK = ['AAPL', 'MSFT', 'NVDA', 'AMZN', 'GOOGL', 'TSLA', 'JPM', 'KO'];
   const STORE = 'earn:last';
-  const H0 = (W) => Math.round(clamp(W * 0.46, 210, 300));
 
   SML.widgets.earnLookup = function (root, opts) {
     opts = opts || {};
@@ -1016,33 +1413,24 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
       return `<div class="ern-banner" role="note"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l10 18H2z" style="fill:none;stroke:var(--violet);stroke-width:2;stroke-linejoin:round"/><path d="M12 9v5M12 16.6v.4" style="stroke:var(--violet);stroke-width:2.2;stroke-linecap:round"/></svg><div><b>Sample data, not a real company</b>${esc(D.m.name || 'Demo company')} is made up so you can see what a result looks like. None of these numbers describe a real stock.</div></div>`;
     }
     function headerHTML(D) {
-      const m = D.m, L = D.L, lt = m.latest || {}, rel = lt.release || null;
-      const links = [];
-      if (!D.sample) {
-        if (lt.url) links.push(`<a href="${esc(lt.url)}" target="_blank" rel="noopener noreferrer">${esc(lt.form || 'Filing')} on SEC.gov ${EXT}</a>`);
-        if (rel && rel.url) links.push(`<a href="${esc(rel.url)}" target="_blank" rel="noopener noreferrer">Earnings release (8-K) ${EXT}</a>`);
-        if (isN(m.cik)) links.push(`<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=${String(m.cik).padStart(10, '0')}&amp;type=10-&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener noreferrer">All filings on EDGAR ${EXT}</a>`);
-      }
+      const m = D.m;
+      const links = D.sample ? [] : filingLinks(D).map(([u, t]) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${t} ${EXT}</a>`);
       const kp = (l, v, sub) => `<div class="ern-kpi"><span>${l}</span><b>${v}</b>${sub ? `<small>${sub}</small>` : ''}</div>`;
       return `<section class="ern-panel" aria-label="Company and quarter">
         <div class="ern-hd">
           <div class="ern-hd-top"><span class="ern-tk">${esc(m.ticker || '?')}</span>${m.exchange ? `<span>${esc(m.exchange)}</span>` : ''}${m.sic ? `<span>${esc(m.sic)}</span>` : ''}${D.sample ? '<span class="ern-stag">Sample data</span>' : ''}</div>
           <h3 class="ern-co">${esc(m.name || m.ticker || 'Company')}</h3>
           <p class="ern-qline">Latest report: the <b>${D.qName}</b>${D.fiscal ? ` <span>· ${D.fiscal}</span>` : ''}</p>
-          <div class="ern-meta">${rel && rel.date ? `<span>Results released <b>${dShort(rel.date)}</b></span>` : ''}${lt.form ? `<span>${esc(lt.form)} filed <b>${dShort(lt.filed)}</b></span>` : ''}<span>Quarter ended <b>${dShort(L.end)}</b></span></div>
+          <div class="ern-meta">${datesLine(D)}</div>
           ${links.length ? `<div class="ern-links">${links.join('')}</div>` : D.sample ? '<p class="ern-hint">For a real company, links to its SEC filing and earnings release appear here.</p>' : ''}
         </div>
         <div class="ern-kpis">
-          ${kp('Share price', usd(D.price), D.priceDate ? 'close ' + dShort(D.priceDate) : 'not available')}
-          ${kp('Market cap', money(D.mcap), 'price × shares')}
-          ${kp('Revenue, 12 months', money(D.ttm.revenue), 'TTM')}
-          ${kp('Net income, 12 months', money(D.ttm.netInc), 'TTM')}
-          ${kp('P/E', isN(D.pe) ? X(D.pe) : 'n/a', isN(D.pe) ? 'price ÷ TTM EPS' : isN(D.ttm.eps) && D.ttm.eps <= 0 ? 'no profit, no P/E' : 'not available')}
-          ${kp('FCF yield', P(D.fcfYield), isN(D.fcfYield) ? 'TTM free cash ÷ market cap' : 'not available')}
+          ${kpis(D).map((x) => kp(...x)).join('')}
         </div>
         ${learnRow(['gaap', 'filings', 'fiscal', 'marketCap'])}
       </section>`;
     }
+    const secHead = (k, h, D) => { const x = heads(D)[k]; return `<div class="ern-sh"><h3 id="${id}-${h}"><i>${x[0]}</i>${x[1]}</h3><p>${x[2]}</p></div>`; };
     function reportHTML(D, VS) {
       const { n, head, tot } = headline(VS);
       const tile = (v) => {
@@ -1056,65 +1444,23 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
         </article>`;
       };
       return `<section class="ern-sec" aria-labelledby="${id}-rc">
-        <div class="ern-sh"><h3 id="${id}-rc"><i>01</i>Report card</h3><p>The ${D.qName} compared with the same quarter a year earlier.</p></div>
+        ${secHead('report', 'rc', D)}
         <div class="ern-panel ern-score">
-          <div class="ern-score-t"><b>${head}</b><span>${n.up} improving · ${n.flat} steady · ${n.down} weakening${n.na ? ` · ${n.na} without data` : ''} (valuation is shown apart)</span></div>
+          <div class="ern-score-t"><b>${head}</b><span>${countLine(n)}</span></div>
           <div class="ern-meter" role="img" aria-label="${n.up} improving, ${n.flat} steady, ${n.down} weakening, ${n.na} without data">${['up', 'flat', 'down', 'na'].map((k) => (n[k] ? `<i class="${k}" style="flex:${n[k] / tot}"></i>` : '')).join('')}</div>
           <div class="ern-leg"><span><i class="up"></i>Improving</span><span><i class="flat"></i>Steady</span><span><i class="down"></i>Weakening</span><span><i class="na"></i>No data</span></div>
         </div>
         <div class="ern-tiles">${VS.map(tile).join('')}</div>
-        <p class="ern-hint">A snapshot of one report, worked out with simple rules from the filed numbers. It is not a forecast and not a reason to buy or sell.</p>
+        <p class="ern-hint">${SNAPSHOT}</p>
       </section>`;
     }
     function happenedHTML(D, VS) {
-      const L = D.L, YA = D.YA, items = [];
-      const add = (k, h) => items.push(`<li><span class="ern-dot ${k}">${k === 'info' ? DOT : ARR[k] || ARR.flat}</span><span>${h}</span></li>`);
-      const b = (v, t) => `<b class="${v > 0 ? 'up' : v < 0 ? 'dn' : ''}">${t}</b>`;
-      const rel = D.m.latest && D.m.latest.release && D.m.latest.release.date;
-      add('info', `${esc(D.m.name || D.m.ticker)} reported its ${D.qName}${D.fiscal ? ` (${D.fiscal})` : ''}${rel ? ` on ${dShort(rel)}` : ''}.`);
-      const vs = (k) => VS.find((v) => v.k === k) || {};
-      if (isN(L.rev)) {
-        if (isN(L.revY)) {
-          const prior = D.QL.slice(0, -1).slice(-3).map((q) => q.revY).filter(isN), gp = prior.length ? mean(prior) : null;
-          let s = `Sales were <b>${moneyW(L.rev)}</b>, ${L.revY >= 0 ? 'up' : 'down'} ${b(L.revY, P(Math.abs(L.revY)))} from a year ago`;
-          if (isN(gp)) s += Math.abs(L.revY - gp) < 2 ? `, close to the ${P(gp)} average of the quarters before.` : L.revY > gp ? `, faster than the ${P(gp)} average of the quarters before.` : `, slower than the ${P(gp)} average of the quarters before.`;
-          else s += '.';
-          if (isN(L.revQ) && Math.sign(L.revQ) !== Math.sign(L.revY) && Math.abs(L.revQ) >= 1) s += ` Against the quarter just before, sales were ${L.revQ >= 0 ? 'up' : 'down'} ${P(Math.abs(L.revQ))}, which is why the year-ago comparison is the fair one.`;
-          add(vs('sales').v || 'flat', s);
-        } else add('info', `Sales were <b>${moneyW(L.rev)}</b>. There is no year-ago quarter in the data to compare with.`);
-      }
-      const mg = vs('margin');
-      if (mg.v && mg.v !== 'na') add(mg.v, mg.text.replace(/^(Operating|Net) margin/, (x) => 'The ' + x.toLowerCase()) + (mg.v === 'up' ? ' More of each sale turned into profit.' : mg.v === 'down' ? ' Less of each sale turned into profit.' : ''));
-      if (isN(L.ni)) {
-        const c = cmp(L.ni, YA && YA.ni, 5);
-        let s;
-        if (c && c.kind === 'pos') s = `Net income ${c.p >= 0 ? 'rose' : 'fell'} ${b(c.p, P(Math.abs(c.p)))} to <b>${moneyW(L.ni)}</b>`;
-        else if (c && c.kind === 'toProfit') s = `It made a <b>${moneyW(L.ni)}</b> profit (after a loss a year ago)`;
-        else if (c && c.kind === 'toLoss') s = `It lost <b>${moneyW(Math.abs(L.ni))}</b> (after a profit a year ago)`;
-        else if (c && c.kind === 'neg') s = `It lost <b>${moneyW(Math.abs(L.ni))}</b> (a ${c.p < 0 ? 'smaller' : 'bigger'} loss than a year ago)`;
-        else s = `Net income was <b>${moneyW(L.ni)}</b>`;
-        if (isN(L.eps)) { s += ` and diluted EPS was <b>${L.derived ? '≈' : ''}${usd(L.eps)}</b>`; if (isN(L.epsY)) s += ` (${b(L.epsY, SP(L.epsY))})`; }
-        s += '.';
-        if (isN(L.epsY) && isN(L.niY) && L.epsY - L.niY >= 1.5 && isN(D.shChg) && D.shChg < 0) s += ` EPS grew faster than profit because the share count fell ${P(-D.shChg)}.`;
-        add(c ? c.v : 'info', s);
-      }
-      const cs = vs('cash'); if (cs.v && cs.v !== 'na') add(cs.v, cs.text);
-      if (D.BL && isN(D.BL.ci)) {
-        const nc = D.BL.nc; let s = `It ended the quarter with <b>${moneyW(D.BL.ci)}</b> of cash and investments and ${D.noDebt ? 'no debt reported' : `<b>${moneyW(D.BL.dt)}</b> of debt`}`;
-        if (isN(nc)) s += ` (${nc >= 0 ? 'net cash' : 'net debt'} ${moneyW(Math.abs(nc))}${D.BYA && isN(D.BYA.nc) ? `, against ${D.BYA.nc >= 0 ? 'net cash' : 'net debt'} of ${moneyW(Math.abs(D.BYA.nc))} a year earlier` : ''})`;
-        add(vs('balance').v || 'info', s + '.');
-      }
-      if (isN(L.bb) || isN(L.dv)) {
-        const parts = []; if (isN(L.bb) && L.bb > 0) parts.push(`<b>${moneyW(L.bb)}</b> buying back its own shares`); if (isN(L.dv) && L.dv > 0) parts.push(`<b>${moneyW(L.dv)}</b> on dividends`);
-        if (parts.length) add('info', `In the quarter it spent ${parts.join(' and ')}.`);
-      }
-      if (D.lastReac) add(D.lastReac.pct > 0.5 ? 'up' : D.lastReac.pct < -0.5 ? 'down' : 'flat', `The stock moved ${b(D.lastReac.pct, SP(D.lastReac.pct))} around the report, from the last close before the results to the first close after${isN(D.avgMove) ? `. Its typical move after a report is about ${P(D.avgMove)} either way` : ''}.`);
-      add('info', 'Analyst estimates and the company’s guidance are not part of this data, so this page cannot say whether the quarter beat expectations. Check the earnings release and the call for the outlook.');
+      const items = happened(D, VS).map(([k, h]) => `<li><span class="ern-dot ${k}">${k === 'info' ? DOT : ARR[k] || ARR.flat}</span><span>${h}</span></li>`);
       return `<section class="ern-sec" aria-labelledby="${id}-wh">
-        <div class="ern-sh"><h3 id="${id}-wh"><i>02</i>What happened this quarter</h3><p>Written automatically from the filed numbers, in plain words.</p></div>
+        ${secHead('happened', 'wh', D)}
         <div class="ern-panel"><div class="ern-news">${D.sample ? '<span class="ern-stag" style="align-self:flex-start">Sample data</span>' : ''}<ul>${items.join('')}</ul></div>
         ${learnRow(['guidance', 'gaap'])}</div>
-        ${SML.bunnyTip ? SML.bunnyTip('One quarter is a snapshot. Look at the trend across several quarters and years before you decide what it means, and remember the price already reflects what investors expected.') : ''}
+        ${SML.bunnyTip ? SML.bunnyTip(ONEQ) : ''}
       </section>`;
     }
 
@@ -1131,16 +1477,16 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
       const hasGM = D.QL.some((q) => isN(q.gm)), hasOM = D.QL.some((q) => isN(q.om)), hasNM = D.QL.some((q) => isN(q.nm));
       const mChips = ui.chips(id + '-mg', [{ k: 'gm', label: 'Gross', color: 'var(--info)', on: hasGM }, { k: 'om', label: 'Operating', color: 'var(--accent)', on: hasOM }, { k: 'nm', label: 'Net', color: 'var(--up)', on: hasNM }]);
       return `<section class="ern-sec" aria-labelledby="${id}-ch">
-        <div class="ern-sh"><h3 id="${id}-ch"><i>03</i>Is it improving? The charts</h3><p>Hover or tap any chart to see the numbers. Each chart has the words it uses, explained underneath.</p></div>
+        ${secHead('charts', 'ch', D)}
         <div class="ern-grid">
-          ${panel('rev', 'Sales', 'Revenue by quarter', 'The orange bar is the latest quarter; the dashed one is the same quarter a year earlier, the fair comparison.', '', fig('rev'), ['revenue', 'yoy', 'seasonality', 'ttm'])}
-          ${panel('profit', 'Profit', 'Net income and EPS', 'Green bars are profits, red bars are losses. The row underneath shows the change from a year earlier.', ui.seg(id + '-pm', [{ v: 'ni', label: 'Net income' }, { v: 'eps', label: 'EPS (diluted)' }], 'ni', 'Show'), fig('profit'), ['netIncome', 'eps', 'gaap'])}
-          ${panel('margin', 'Margins', 'How much of each sales dollar is kept', 'Gross, operating and net margin each quarter. Tap the chips to show or hide a line.', mChips, fig('margin'), ['grossMargin', 'opMargin', 'netMargin'])}
-          ${panel('fcf', 'Cash', 'Free cash flow', 'Pale bars are operating cash flow; the solid bars inside are what is left after capex (free cash flow).', ui.seg(id + '-fm', [{ v: 'q', label: 'Each quarter' }, { v: 'ttm', label: 'Rolling 12 months' }], 'q', 'Period'), fig('fcf'), ['ocf', 'capex', 'fcf'])}
-          ${panel('debt', 'Balance sheet', 'Cash vs debt', 'Blue: cash and investments. Red: debt. The orange line is the difference (net cash above zero, net debt below).', '', fig('debt'), ['netCash'])}
-          ${panel('shares', 'Ownership', 'Share count', 'Diluted shares each quarter, in millions. Falling means buybacks; rising means dilution.', '', fig('shares') + `<div class="ern-reads ern-r3" data-reads="shares"></div>`, ['shares', 'sbc', 'marketCap'])}
-          ${panel('annual', 'The long view', 'Ten years, one bar per fiscal year', 'Yearly totals from the annual reports. The dashed bar is the last 12 months.', ui.seg(id + '-am', [{ v: 'rev', label: 'Revenue' }, { v: 'eps', label: 'EPS' }, { v: 'fcf', label: 'Free cash flow' }], 'rev', 'Metric'), fig('annual'), ['ttm', 'fiscal', 'filings'], true)}
-          ${panel('price', 'The stock', 'Five years of price, with every earnings report', 'Dots mark each report: green if the stock rose around it, red if it fell. Below: the size of each move.', '', fig('price') + fig('reac'), ['reaction', 'pe', 'ps', 'fcfYield'], true)}
+          ${panel('rev', ...PANELS.rev, '', fig('rev'), ['revenue', 'yoy', 'seasonality', 'ttm'])}
+          ${panel('profit', ...PANELS.profit, ui.seg(id + '-pm', [{ v: 'ni', label: 'Net income' }, { v: 'eps', label: 'EPS (diluted)' }], 'ni', 'Show'), fig('profit'), ['netIncome', 'eps', 'gaap'])}
+          ${panel('margin', ...PANELS.margin, mChips, fig('margin'), ['grossMargin', 'opMargin', 'netMargin'])}
+          ${panel('fcf', ...PANELS.fcf, ui.seg(id + '-fm', [{ v: 'q', label: 'Each quarter' }, { v: 'ttm', label: 'Rolling 12 months' }], 'q', 'Period'), fig('fcf'), ['ocf', 'capex', 'fcf'])}
+          ${panel('debt', ...PANELS.debt, '', fig('debt'), ['netCash'])}
+          ${panel('shares', ...PANELS.shares, '', fig('shares') + `<div class="ern-reads ern-r3" data-reads="shares"></div>`, ['shares', 'sbc', 'marketCap'])}
+          ${panel('annual', ...PANELS.annual, ui.seg(id + '-am', [{ v: 'rev', label: 'Revenue' }, { v: 'eps', label: 'EPS' }, { v: 'fcf', label: 'Free cash flow' }], 'rev', 'Metric'), fig('annual'), ['ttm', 'fiscal', 'filings'], true)}
+          ${panel('price', ...PANELS.price, '', fig('price') + fig('reac'), ['reaction', 'pe', 'ps', 'fcfYield'], true)}
         </div>
       </section>`;
     }
@@ -1205,235 +1551,38 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
     }
     const setMsg = (k, pill, pc, h) => { const el = out.querySelector(`[data-msg="${k}"]`); if (el) { el.innerHTML = h ? ui.msg(pc, pill, h) : ''; el.hidden = !h; } };
     const figOf = (k) => out.querySelector(`[data-fig="${k}"]`);
-    const nQ = (W) => (W < 480 ? 8 : W < 700 ? 12 : 16);
-    const qTitle = (q) => `${q.long} quarter${q.fq && q.fy ? ` · fiscal ${esc(q.fq)} ${esc(q.fy)}` : ''}`;
 
+    const DRAW = { bars: drawBars, lines: drawLines, price: drawPrice, empty: emptySVG, n: nQ };
     function wireCharts(D) {
-      const L = D.L, YA = D.YA;
-      /* revenue */
-      chart(figOf('rev'), (W) => {
-        const Qs = D.QL.slice(-nQ(W)), iL = Qs.length - 1, iY = YA ? Qs.indexOf(YA) : -1;
-        return drawBars(W, {
-          H: H0(W) + 18, labels: Qs.map((q) => q.short), fmt: axMoney,
-          series: [{ vals: Qs.map((q) => q.rev), cls: (v, i) => (i === iL ? 'f-acc' : i === iY ? 'ern-bya' : 'ern-bar') }],
-          strip: { label: 'YoY', vals: Qs.map((q) => q.revY) },
-          arc: iY >= 0 && isN(L.revY) ? { a: iY, b: iL, text: SP(L.revY, W < 480 ? 0 : 1) + ' vs a year ago' } : null,
-          aria: `Revenue for the last ${Qs.length} quarters. Latest ${money(L.rev)}, ${SP(L.revY)} from a year earlier.`,
-          empty: 'Revenue is not reported in these filings.',
-          tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Revenue', money(q.rev)], ['vs a year ago', SP(q.revY), cls(q.revY)], ['vs the quarter before', SP(q.revQ), cls(q.revQ)]], q.derived ? 'Fourth quarter worked out from the annual report minus the first nine months.' : ''); },
-        });
-      });
-      const sv = D.season;
-      setMsg('rev', isN(L.revY) ? (L.revY >= 0 ? 'Growing' : 'Shrinking') : 'Sales', isN(L.revY) ? (L.revY >= 0 ? 'up' : 'dn') : 'info',
-        (isN(L.revY) ? `Sales ${SP(L.revY)} vs the same quarter a year ago (${money(L.rev)} vs ${money(YA.rev)}). ` : isN(L.rev) ? `Sales were ${money(L.rev)}. ` : 'Revenue is not reported. ') + (sv ? sv.text : 'Compare each quarter with the same quarter last year: many businesses have a busy season.'));
-
-      /* profit: net income / EPS */
-      let pm = 'ni';
-      const pRedraw = chart(figOf('profit'), (W) => {
-        const Qs = D.QL.slice(-nQ(W)), iL = Qs.length - 1, eps = pm === 'eps';
-        const vals = Qs.map((q) => (eps ? q.eps : q.ni)), yoy = Qs.map((q) => (eps ? q.epsY : q.niY));
-        return drawBars(W, {
-          H: H0(W) + 18, labels: Qs.map((q) => q.short), fmt: eps ? axUsd : axMoney,
-          series: [{ vals, cls: (v, i) => (v >= 0 ? 'f-up' : 'f-dn') + (i === iL ? '' : ' o70') }],
-          strip: { label: 'YoY', vals: yoy },
-          marks: eps && W >= 480 ? Qs.map((q, i) => (q.derived ? { i, text: '≈' } : null)).filter(Boolean) : [],
-          aria: eps ? `Diluted EPS for the last ${Qs.length} quarters.` : `Net income for the last ${Qs.length} quarters.`,
-          empty: eps ? 'Diluted EPS is not reported.' : 'Net income is not reported.',
-          tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Net income', smoney(q.ni), cls(q.ni)], ['Net income YoY', SP(q.niY), cls(q.niY)], ['Diluted EPS', (q.derived && isN(q.eps) ? '≈' : '') + usd(q.eps), cls(q.eps)], ['EPS YoY', SP(q.epsY), cls(q.epsY)]], q.derived ? '≈ Fourth-quarter EPS is approximate: the full year minus the first nine months.' : ''); },
-        });
-      });
+      const X2 = figures(D, DRAW), say = says(D, vsCache.get(D)), tell = (k, m) => setMsg(k, m[0], m[1], m[2]);
+      ['rev', 'profit', 'margin', 'fcf', 'debt', 'shares', 'price'].forEach((k) => tell(k, say[k]));
+      chart(figOf('rev'), X2.rev);
+      let pm = 'ni', fm = 'q', am = 'rev';
+      const pRedraw = chart(figOf('profit'), (W) => X2.profit(W, pm));
       segWire(id + '-pm', (v) => { pm = v; pRedraw(); });
-      const pv = VS_cache(D, 'profit'), ev = VS_cache(D, 'eps');
-      setMsg('profit', VL[pv.v] || 'Profit', pv.v === 'up' ? 'up' : pv.v === 'down' ? 'dn' : 'acc', `${pv.text}${ev.text && ev.v !== 'na' ? ' ' + ev.text : ''}`);
-
-      /* margins */
-      const mOn = { gm: D.QL.some((q) => isN(q.gm)), om: D.QL.some((q) => isN(q.om)), nm: D.QL.some((q) => isN(q.nm)) };
-      const mRedraw = chart(figOf('margin'), (W) => {
-        const Qs = D.QL.slice(-nQ(W));
-        const ser = [];
-        if (mOn.gm) ser.push({ name: 'Gross', vals: Qs.map((q) => q.gm), cls: 's-info', dot: 'f-info', tcls: 'info' });
-        if (mOn.om) ser.push({ name: 'Operating', vals: Qs.map((q) => q.om), cls: 's-acc', dot: 'f-acc', tcls: 'acc' });
-        if (mOn.nm) ser.push({ name: 'Net', vals: Qs.map((q) => q.nm), cls: 's-up', dot: 'f-up', tcls: 'up' });
-        if (!ser.length) return { svg: emptySVG(W, 180, mOn.gm || mOn.om || mOn.nm ? 'Turn on a line with the chips above.' : 'Margins need revenue and profit, which are not reported.'), hover: null };
-        return drawLines(W, {
-          H: H0(W), labels: Qs.map((q) => q.short), fmt: axPct, fmt2: (v) => P(v), series: ser,
-          aria: 'Gross, operating and net margin by quarter, in percent of revenue.',
-          tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Gross margin', P(q.gm)], ['Operating margin', P(q.om)], ['Net margin', P(q.nm)]], isN(q.gm) ? '' : 'No gross margin: cost of sales is not reported.'); },
-        });
-      });
+      const mOn = marginsOn(D), mRedraw = chart(figOf('margin'), (W) => X2.margin(W, mOn));
       const mg = root.querySelector('#' + id + '-mg');
       if (mg) mg.addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (!b) return; const on = !b.classList.contains('on'); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); mOn[b.dataset.k] = on; mRedraw(); });
-      const mv = VS_cache(D, 'margin');
-      setMsg('margin', VL[mv.v] || 'Margins', mv.v === 'up' ? 'up' : mv.v === 'down' ? 'dn' : 'acc', mv.text + (D.QL.some((q) => isN(q.gm)) ? '' : ' There is no gross margin line: this company does not report a cost of sales, which is normal for banks and many service firms.'));
-
-      /* free cash flow */
-      let fm = 'q';
-      const fRedraw = chart(figOf('fcf'), (W) => {
-        const Qs = D.QL.slice(-nQ(W)), t = fm === 'ttm', iL = Qs.length - 1;
-        const f = Qs.map((q) => (t ? q.ttmFc : q.fc)), o = Qs.map((q) => (t ? q.ttmCfo : q.cfo));
-        const onlyO = !f.some(isN) && o.some(isN);
-        return drawBars(W, {
-          H: H0(W), labels: Qs.map((q) => q.short), fmt: axMoney,
-          ghost: onlyO ? null : { vals: o, cls: 'ern-ghost' },
-          series: [{ vals: onlyO ? o : f, cls: (v, i) => (onlyO ? (i === iL ? 'f-info' : 'ern-bar') : (v >= 0 ? 'f-up' : 'f-dn') + (i === iL ? '' : ' o70')) }],
-          aria: `Operating cash flow and free cash flow, ${t ? 'rolling 12 months' : 'each quarter'}.`,
-          empty: 'Cash flow is not reported in these filings.',
-          tip: (i) => { const q = Qs[i]; return t ? tipRows('12 months to ' + q.long, [['Operating cash flow', smoney(q.ttmCfo)], ['Capex', q.ttmCx != null ? NEG + money(q.ttmCx) : 'n/a'], ['Free cash flow', smoney(q.ttmFc), cls(q.ttmFc)]]) : tipRows(qTitle(q), [['Operating cash flow', smoney(q.cfo)], ['Capex', q.cx != null ? NEG + money(q.cx) : 'n/a'], ['Free cash flow', smoney(q.fc), cls(q.fc)]], q.derived ? 'Fourth quarter worked out from the annual report minus the first nine months.' : ''); },
-        });
-      });
+      const fRedraw = chart(figOf('fcf'), (W) => X2.fcf(W, fm));
       segWire(id + '-fm', (v) => { fm = v; fRedraw(); });
-      const cv = VS_cache(D, 'cash');
-      const capexNA = !D.QL.some((q) => isN(q.cx));
-      setMsg('fcf', VL[cv.v] || 'Cash', cv.v === 'up' ? 'up' : cv.v === 'down' ? 'dn' : 'acc', capexNA ? `Capex is not reported in these filings, so free cash flow cannot be worked out (common for banks and insurers).${D.QL.some((q) => isN(q.cfo)) ? ' The bars show operating cash flow only.' : ''}` : cv.text + (isN(D.ttm.fcf) && isN(D.ttm.netInc) && D.ttm.netInc > 0 ? ` That is ${F.num(D.ttm.fcf / D.ttm.netInc * 100, 0)}% of net income over the same 12 months.` : ''));
-
-      /* cash vs debt */
-      chart(figOf('debt'), (W) => {
-        const Bs = D.B.slice(-nQ(W)), iL = Bs.length - 1;
-        return drawBars(W, {
-          H: H0(W), labels: Bs.map((b) => b.short), fmt: axMoney, last: iL,
-          series: [{ vals: Bs.map((b) => b.ci), cls: () => 'f-info' }, { vals: Bs.map((b) => (D.noDebt ? 0 : b.dt)), cls: () => 'f-dn o70' }],
-          line: { vals: Bs.map((b) => b.nc), cls: 's-acc w2', dot: 'f-acc' },
-          aria: 'Cash and investments, debt and net cash at each quarter end.',
-          empty: 'The balance sheet has no cash or debt figures.',
-          tip: (i) => { const b = Bs[i]; return tipRows(dShort(b.end), [['Cash + investments', money(b.ci)], ['Debt', D.noDebt ? 'none reported' : money(b.dt)], [isN(b.nc) && b.nc < 0 ? 'Net debt' : 'Net cash', isN(b.nc) ? money(Math.abs(b.nc)) : 'n/a', isN(b.nc) ? (b.nc >= 0 ? 'up' : 'dn') : '']]); },
-        });
-      });
-      const bv = VS_cache(D, 'balance');
-      setMsg('debt', VL[bv.v] || 'Balance', bv.v === 'up' ? 'up' : bv.v === 'down' ? 'dn' : 'acc', bv.text + (D.noDebt ? ' No debt appears in the filings.' : ''));
-
-      /* shares */
-      chart(figOf('shares'), (W) => {
-        const Qs = D.QL.slice(-nQ(W));
-        return drawLines(W, {
-          H: Math.round(H0(W) * 0.85), labels: Qs.map((q) => q.short), fmt: (v) => shares(v), zero: false, endLabels: true, bridge: true,
-          series: [{ name: 'Diluted shares', vals: Qs.map((q) => q.sh), cls: 's-vio', dot: 'f-vio', tcls: 'vio' }],
-          aria: 'Diluted share count by quarter.', empty: 'The share count is not reported.',
-          tip: (i) => { const q = Qs[i]; return tipRows(qTitle(q), [['Diluted shares', shares(q.sh)], ['Buybacks', money(q.bb)], ['Dividends', money(q.dv)], ['Stock-based pay', money(q.sb)]], q.sh == null ? 'No share count for this quarter (common for fourth quarters worked out from the annual report).' : ''); },
-        });
-      });
+      chart(figOf('debt'), X2.debt);
+      chart(figOf('shares'), X2.shares);
       const rd = out.querySelector('[data-reads="shares"]');
-      if (rd) { const r = (l, v) => `<div><span>${l}</span><b>${v}</b></div>`; rd.innerHTML = r('Buybacks, 12 months', money(L.ttmBb)) + r('Dividends, 12 months', money(L.ttmDv)) + r('Stock-based pay, 12 months', money(L.ttmSb)); }
-      const shv = VS_cache(D, 'shares');
-      const bbTxt = !isN(L.ttmBb) || !isN(L.ttmSb) || L.ttmSb <= 0 ? '' : L.ttmBb > 0.5 ? ` Buybacks over the last year (${money(L.ttmBb)}) were ${F.num(L.ttmBb / L.ttmSb, 1)} times the stock-based pay (${money(L.ttmSb)}).` : ` There were no buybacks in the last year, while stock-based pay was ${money(L.ttmSb)}.`;
-      setMsg('shares', VL[shv.v] || 'Shares', shv.v === 'up' ? 'up' : shv.v === 'down' ? 'dn' : 'acc', shv.text + bbTxt);
-
-      /* annual */
-      let am = 'rev';
-      const aKey = { rev: 'rev', eps: 'eps', fcf: 'fc' }, tKey = { rev: 'revenue', eps: 'eps', fcf: 'fcf' }, aNm = { rev: 'Revenue', eps: 'Diluted EPS', fcf: 'Free cash flow' };
-      const annMsg = () => {
-        const A = D.A.filter((a) => isN(a[aKey[am]]));
-        if (A.length < 2) { setMsg('annual', 'Long view', 'info', `Not enough yearly ${aNm[am].toLowerCase()} figures to show a trend.`); return; }
-        const f = A[0], l = A[A.length - 1], yrs = l.fy - f.fy, a = f[aKey[am]], b = l[aKey[am]];
-        let falls = 0; for (let i = 1; i < A.length; i++) if (A[i][aKey[am]] < A[i - 1][aKey[am]]) falls++;
-        const fm2 = am === 'eps' ? (v) => usd(v) : money;
-        let h = `${aNm[am]} went from ${fm2(a)} in fiscal ${f.fy} to ${fm2(b)} in fiscal ${l.fy}`;
-        let pill = 'Long view', pc = 'info';
-        if (a > 0 && b > 0 && yrs > 0) { const cg = (Math.pow(b / a, 1 / yrs) - 1) * 100; h += `: about ${SP(cg)} a year on average over ${yrs} years`; pill = cg >= 0 ? 'Grew' : 'Shrank'; pc = cg >= 0 ? 'up' : 'dn'; }
-        h += falls ? `. It fell from one year to the next ${falls === 1 ? 'once' : falls + ' times'} in ${A.length - 1} years.` : '. It rose every single year.';
-        if (am === 'eps') h += ' For a value investor, a long record of rising EPS and free cash flow per share matters more than any one quarter.';
-        setMsg('annual', pill, pc, h);
-      };
-      const aRedraw = chart(figOf('annual'), (W) => {
-        const A = D.A.slice(-10), k = aKey[am], tv = D.ttm[tKey[am]];
-        const labels = A.map((a) => 'FY' + String(a.fy).slice(2)), vals = A.map((a) => a[k]);
-        const hasT = isN(tv); if (hasT) { labels.push(W < 480 ? 'TTM' : 'Last 12m'); vals.push(tv); }
-        const n = vals.length;
-        return drawBars(W, {
-          H: H0(W), labels, fmt: am === 'eps' ? axUsd : axMoney, maxBar: 40,
-          series: [{ vals, cls: (v, i) => (hasT && i === n - 1 ? 'ern-ttm' : v < 0 ? 'f-dn' : i === n - (hasT ? 2 : 1) ? 'f-acc' : 'ern-bar') }],
-          aria: `${aNm[am]} by fiscal year.`, empty: `Yearly ${aNm[am].toLowerCase()} is not reported.`,
-          tip: (i) => { if (hasT && i === n - 1) return tipRows('Last 12 months (TTM)', [[aNm[am], am === 'eps' ? usd(tv) : smoney(tv)]], 'The latest four quarters added together.'); const a = A[i]; const p = i > 0 ? A[i - 1] : null; const g = p ? gr(a[k], p[k]) : null; return tipRows('Fiscal ' + a.fy + (a.end ? ' (ended ' + dShort(a.end) + ')' : ''), [[aNm[am], am === 'eps' ? usd(a[k]) : smoney(a[k]), cls(a[k])], ['vs the year before', SP(g), cls(g)], am === 'fcf' ? ['FCF per share', usd(a.fcps)] : null]); },
-        });
-      });
-      segWire(id + '-am', (v) => { am = v; aRedraw(); annMsg(); });
-      annMsg();
-
-      /* price + reactions */
-      chart(figOf('price'), (W) => drawPrice(W, D));
-      chart(figOf('reac'), (W) => {
-        const R = D.reac.slice(W < 480 ? -8 : -12);
-        if (!R.length) return { svg: emptySVG(W, 120, 'No earnings reactions in the data.'), hover: null };
-        return drawBars(W, {
-          H: Math.round(clamp(W * 0.3, 160, 210)), labels: R.map((r) => r.short), fmt: axPct,
-          series: [{ vals: R.map((r) => r.pct), cls: (v) => (v >= 0 ? 'f-up' : 'f-dn') }],
-          refs: isN(D.avgMove) ? [{ v: D.avgMove, label: 'typical move ±' + P(D.avgMove) }, { v: -D.avgMove }] : [],
-          aria: 'Stock move around each earnings report, in percent.',
-          tip: (i) => { const r = R[i]; return tipRows(r.long + ' quarter', [['Report date', dShort(r.release)], ['Move', SP(r.pct), cls(r.pct)]], 'From the last close before the results to the first close after.'); },
-        });
-      });
-      const vv = VS_cache(D, 'value');
-      const pmsg = [];
-      if (D.ser.length >= 2) { const a = D.ser[0], z = D.ser[D.ser.length - 1]; pmsg.push(`The stock went from ${usd(a.c)} (${dShort(a.s)}) to ${usd(z.c)} (${dShort(z.s)}), ${SP((z.c / a.c - 1) * 100)}.`); }
-      else if (!isN(D.price)) pmsg.push('No price data came with this lookup, so the price chart and valuation ratios are not available.');
-      else pmsg.push('No price history came with this lookup.');
-      if (isN(D.avgMove)) pmsg.push(`Around its last ${D.reac.length} reports it moved ${P(D.avgMove)} on average, either way.`);
-      if (vv.text && isN(D.price)) pmsg.push(vv.text);
-      setMsg('price', vv.vl || 'Price', 'vio', pmsg.join(' '));
+      if (rd) rd.innerHTML = shareReads(D).map((r) => `<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+      const aRedraw = chart(figOf('annual'), (W) => X2.annual(W, am));
+      segWire(id + '-am', (v) => { am = v; aRedraw(); tell('annual', say.annual(am)); });
+      tell('annual', say.annual(am));
+      chart(figOf('price'), X2.price);
+      chart(figOf('reac'), X2.reac);
     }
     const vsCache = new WeakMap();
-    function VS_cache(D, k) { let v = vsCache.get(D); if (!v) { v = verdicts(D); vsCache.set(D, v); } return v.find((x) => x.k === k) || {}; }
 
-    function drawPrice(W, D) {
-      const ser = D.ser, compact = W < 480, H = Math.round(clamp(W * 0.42, 230, 340));
-      if (ser.length < 2) return { svg: emptySVG(W, 180, 'No price history for this stock.'), hover: null };
-      const padL = compact ? 40 : 48, padR = 10, padT = compact ? 16 : 30, padB = 22;
-      const x0 = padL, x1 = W - padR, y0 = padT, y1 = H - padB;
-      const d0 = ser[0].d, d1 = ser[ser.length - 1].d, xd = SML.lin(d0, d1 === d0 ? d0 + 1 : d1, x0, x1);
-      const cs = ser.map((p) => p.c), sc = scaleOf(cs, false, compact ? 4 : 5), y = SML.lin(sc.lo, sc.hi, y1, y0);
-      const gid = SML.uid('erng');
-      let s = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="ern-st0"/><stop offset="1" class="ern-st1"/></linearGradient></defs>`;
-      sc.tk.forEach((v) => { s += S.line(x0, y(v), x1, y(v), 's-grid'); s += S.text(x0 - 6, y(v) + 3.5, axUsd(v), 'xs mono', 'end'); });
-      const yr0 = new Date(d0 * 864e5).getUTCFullYear(), yr1 = new Date(d1 * 864e5).getUTCFullYear();
-      for (let yr = yr0 + 1; yr <= yr1; yr++) { const xx = xd(Date.UTC(yr, 0, 1) / 864e5); if (xx < x0 + 4 || xx > x1 - 4) continue; s += S.line(xx, y0, xx, y1, 's-grid'); s += S.text(xx, y1 + 14, String(yr), 'xs mono', 'middle'); }
-      s += '<g class="ern-hl"></g>';
-      const step = Math.max(1, Math.floor(ser.length / Math.max(60, x1 - x0)));
-      const pts = []; ser.forEach((p, i) => { if (i % step === 0 || i === ser.length - 1) pts.push([xd(p.d), y(p.c)]); });
-      s += `<polygon points="${R(x0)},${R(y1)} ${pts.map((p) => R(p[0]) + ',' + R(p[1])).join(' ')} ${R(pts[pts.length - 1][0])},${R(y1)}" fill="url(#${gid})"/>`;
-      s += S.poly(pts, 's-ink w15');
-      /* report markers */
-      const marks = D.reac.filter((r) => r.d >= d0 && r.d <= d1 + 7).map((r) => ({ r, x: xd(Math.min(r.d, d1)), y: y(D.priceAt(r.d) || ser[ser.length - 1].c) }));
-      if (!marks.length) D.QL.forEach((q) => { const d = q.release ? dn(q.release) : null; const px = d != null ? D.priceAt(d) : null; if (d != null && d >= d0 && d <= d1 && isN(px)) marks.push({ r: null, q, x: xd(d), y: y(px) }); });
-      let lastLX = -1e9;
-      marks.forEach((mk, k) => {
-        s += S.line(mk.x, mk.y + 5, mk.x, y1, 's-line dash2');
-        const c = mk.r ? (mk.r.pct >= 0 ? 'f-up' : 'f-dn') : 'f-mut';
-        s += S.circle(mk.x, mk.y, k === marks.length - 1 ? 5.5 : 4.5, c + ' ern-mk');
-        if (k === marks.length - 1) s += S.circle(mk.x, mk.y, 8.5, 'ern-ring');
-        if (!compact && mk.r) { const t = F.spct(mk.r.pct, Math.abs(mk.r.pct) < 1 ? 1 : 0), w = tw(t, 10, true) + 6; if (mk.x - lastLX >= w) { const ty = Math.max(11, mk.y - (k === marks.length - 1 ? 14 : 10)); s += S.text(clamp(mk.x, x0 + w / 2, x1 - w / 2), ty, t, 'xs mono b ' + (mk.r.pct >= 0 ? 'up' : 'dn'), 'middle'); lastLX = mk.x; } }
-      });
-      const lp = pts[pts.length - 1]; s += S.circle(lp[0], lp[1], 3.5, 'f-ink');
-      const xs = ser.map((p) => xd(p.d));
-      return {
-        svg: S.wrap(W, H, `Share price over about five years with ${marks.length} earnings reports marked.`, s),
-        hover: { xs, x0, x1, W, H,
-          hl: (i) => S.line(xs[i], y0 - 6, xs[i], y1, 's-mut dash2') + S.circle(xs[i], y(ser[i].c), 4, 'f-ink ern-mk'),
-          tip: (i) => { const p = ser[i]; const near = marks.filter((mk) => mk.r && Math.abs(mk.r.d - p.d) <= 6)[0]; return tipRows(dShort(p.s), [['Close', usd(p.c)], near ? ['Report: ' + near.r.long + ' quarter', SP(near.r.pct), cls(near.r.pct)] : null], near ? 'Move from the last close before the results to the first close after.' : ''); } },
-      };
-    }
-    const R = (v) => SML.R1(v);
 
     /* ---- 10-year lens ---- */
-    function lensBasis(D) {
-      const sh = nz(D.SH && D.SH.sh, D.shOut);
-      const fcfps = isN(D.ttm.fcf) && isN(sh) && sh > 0 ? D.ttm.fcf / sh : null;
-      const eps = D.ttm.eps;
-      const hist = (k) => { const A = D.A.filter((a) => isN(a[k]) && a[k] > 0); if (A.length < 2) return null; const f = A[0], l = A[A.length - 1], yrs = l.fy - f.fy; if (yrs < 3) return null; return { cg: (Math.pow(l[k] / f[k], 1 / yrs) - 1) * 100, f: f.fy, l: l.fy }; };
-      const div = D.L ? D.L.ttmDv : null;
-      return {
-        fcf: { m0: fcfps, nm: 'Free cash flow per share', short: 'FCF/share', hist: hist('fcps'), payout: isN(div) && isN(D.ttm.fcf) && D.ttm.fcf > 0 ? div / D.ttm.fcf * 100 : 0 },
-        eps: { m0: eps, nm: 'EPS', short: 'EPS', hist: hist('eps'), payout: isN(div) && isN(D.ttm.netInc) && D.ttm.netInc > 0 ? div / D.ttm.netInc * 100 : 0 },
-      };
-    }
-    const defaultsFor = (b, price) => ({
-      g: b.hist ? clamp(Math.round(b.hist.cg * 2) / 2, 0, 15) : 5,
-      m: isN(b.m0) && b.m0 > 0 && isN(price) ? clamp(Math.round(price / b.m0), 8, 30) : 18,
-      d: clamp(Math.round((b.payout || 0) / 5) * 5, 0, 100),
-    });
     function lensHTML(D) {
-      const B = lensBasis(D), basis = isN(B.fcf.m0) && B.fcf.m0 > 0 ? 'fcf' : isN(B.eps.m0) && B.eps.m0 > 0 ? 'eps' : 'fcf';
-      const df = defaultsFor(B[basis], D.price), L = id + '-l';
+      const { basis, df } = lensStart(D), L = id + '-l';
       return `<section class="ern-sec" aria-labelledby="${id}-lz">
-        <div class="ern-sh"><h3 id="${id}-lz"><i>04</i>The 10-year lens</h3><p>What would you need to believe for today’s price to pay off? An educational calculator with the company’s real numbers and your assumptions.</p></div>
+        ${secHead('lens', 'lz', D)}
         <div class="ern-panel ern-lens" data-lens="1">
           <div class="ern-bar">${ui.seg(L + '-b', [{ v: 'fcf', label: 'Free cash flow per share' }, { v: 'eps', label: 'EPS' }], basis, 'Start from')}${ui.field({ id: L + '-p', label: 'Price you pay', value: isN(D.price) ? D.price.toFixed(2) : '', step: 0.01, min: 0 })}</div>
           <div class="ern-fig" data-fig="lens"><div class="ern-svg"></div><div class="wg-tip ern-tip" hidden></div></div>
@@ -1447,22 +1596,10 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
           <div class="ern-reads" data-lreads="1"></div>
           <div class="wg-msg" data-lmsg="1"></div>
           <div class="wg-actions"><button type="button" class="btn btn-g sm" data-lreset="1">Reset to the company’s history</button></div>
-          <div class="wg-note">Educational model, not a recommendation. It assumes the per-share number grows at one steady rate, the stock trades at your multiple in year 10, and dividends are a fixed share of it, paid each year and not reinvested. The default growth is the company’s own yearly growth over the annual reports shown (kept between 0% and 15%); the default benchmark of 8% is a placeholder you can change. Real results will differ, sometimes by a lot.</div>
+          <div class="wg-note">${LENSNOTE}</div>
           ${learnRow(['fcf', 'eps', 'pe', 'fcfYield'])}
         </div>
       </section>`;
-    }
-    function irr(P0, flows) {
-      const npv = (r) => flows.reduce((s, f, k) => s + f / Math.pow(1 + r, k + 1), 0) - P0;
-      let lo = -0.99, hi = 3;
-      if (npv(lo) < 0) return -0.99; if (npv(hi) > 0) return hi;
-      for (let k = 0; k < 90; k++) { const mid = (lo + hi) / 2; if (npv(mid) > 0) lo = mid; else hi = mid; }
-      return (lo + hi) / 2;
-    }
-    function lensMath(P0, m0, g, mult, pay) {
-      const flows = []; let div = 0, m = m0;
-      for (let t = 1; t <= 10; t++) { m = m0 * Math.pow(1 + g, t); const d = pay * m; div += d; flows.push(d + (t === 10 ? mult * m : 0)); }
-      return { m10: m, V: mult * m, div, r: irr(P0, flows) };
     }
     function wireLens(D) {
       const el = out.querySelector('[data-lens]'); if (!el) return;
@@ -1480,97 +1617,37 @@ svg .ern-ring{fill:none;stroke:var(--accent);stroke-width:2}
       const redraw = chart(el.querySelector('[data-fig="lens"]'), (W) => drawLens(W, res));
       const recipe = el.querySelector('[data-recipe]'), reads = el.querySelector('[data-lreads]'), msg = el.querySelector('[data-lmsg]');
       function update() {
-        const b = B[basis], P0 = st.n(L + '-p'), g = st.n(L + '-g') / 100, mult = st.n(L + '-m'), pay = st.n(L + '-d') / 100, bm = st.n(L + '-r') / 100;
-        const rd = (l, v, c2) => `<div><span>${l}</span><b${c2 ? ` class="${c2}"` : ''}>${v}</b></div>`;
-        if (!isN(b.m0) || b.m0 <= 0) {
-          res = null;
-          recipe.innerHTML = `<span>${b.nm} over the last 12 months is ${isN(b.m0) ? `<b>${usd(b.m0)}</b>, below zero` : 'not available'}, so growth math cannot start from it.</span>`;
-          reads.innerHTML = rd('Implied yearly return', 'n/a') + rd('Growth the price implies', 'n/a');
-          msg.innerHTML = ui.msg('info', 'No starting point', `${isN(b.m0) ? 'A loss or negative cash flow cannot be grown into a price.' : 'This number is missing from the data.'} ${basis === 'fcf' && isN(B.eps.m0) && B.eps.m0 > 0 ? 'Try starting from EPS instead.' : basis === 'eps' && isN(B.fcf.m0) && B.fcf.m0 > 0 ? 'Try starting from free cash flow per share instead.' : 'Companies without profits are usually valued on sales (P/S) and on when profits might arrive.'}`);
-          redraw(); return;
-        }
-        if (!isN(P0) || P0 <= 0) {
-          res = null;
-          recipe.innerHTML = '<span>Type the price you would pay per share to see the math.</span>';
-          reads.innerHTML = rd('Implied yearly return', 'n/a') + rd('Growth the price implies', 'n/a');
-          msg.innerHTML = ui.msg('info', 'Need a price', isN(D.price) ? 'Type a price above zero.' : 'No share price came with the data. Type the current price from your broker to use the calculator.');
-          redraw(); return;
-        }
-        const r = lensMath(P0, b.m0, g, mult, pay);
-        /* reverse: the growth that makes the implied return equal the benchmark */
-        const f = (gg) => lensMath(P0, b.m0, gg, mult, pay).r - bm;
-        let gImp = null, gTxt;
-        if (f(-0.5) > 0) gTxt = 'below −50%';
-        else if (f(1.0) < 0) gTxt = 'above 100%';
-        else { let lo = -0.5, hi = 1.0; for (let k = 0; k < 60; k++) { const mid = (lo + hi) / 2; if (f(mid) > 0) hi = mid; else lo = mid; } gImp = (lo + hi) / 2; gTxt = F.spct(gImp * 100, 1); }
-        res = { P0, r: r.r, bm };
-        recipe.innerHTML = `<span>${b.short} now</span><b>${usd(b.m0)}</b><span>grows ${F.spct(g * 100, 1)} a year →</span><b>${usd(r.m10)}</b><span>in year 10, × ${mult} =</span><b class="acc">${usd(r.V)} a share</b>${pay > 0 ? `<span>+ dividends along the way</span><b>${usd(r.div)}</b>` : ''}<span>vs</span><b>${usd(P0)} today</b>`;
-        const rp = r.r * 100;
-        reads.innerHTML = rd('Price in year 10', usd(r.V)) + rd('Implied yearly return', r.r <= -0.989 ? '−100%' : F.spct(rp, 1), rp >= bm * 100 ? 'up' : 'dn') + rd('Your benchmark', F.num(bm * 100, 1) + '%') + rd('Growth the price implies', gTxt);
-        const hi = b.hist ? ` For comparison, it grew ${F.spct(b.hist.cg, 1)} a year from fiscal ${b.hist.f} to ${b.hist.l}.` : '';
-        const gap = rp - bm * 100;
-        msg.innerHTML = ui.msg(gap >= 0 ? 'up' : 'dn', 'Math, not advice', `If ${b.nm.toLowerCase()} grows ${F.spct(g * 100, 1)} a year and investors pay ${mult}× it in year 10, buying at ${usd(P0)} works out to about <b>${r.r <= -0.989 ? '−100%' : F.spct(rp, 1)} a year</b>, ${Math.abs(gap) < 0.5 ? 'about the same as' : gap > 0 ? 'above' : 'below'} your ${F.num(bm * 100, 1)}% benchmark. To match the benchmark at that multiple, it would need to grow about <b>${gTxt}</b> a year for 10 years.${hi} The real question is whether those assumptions are believable.`);
+        const P0 = st.n(L + '-p'), o = lensCalc(D, B, basis, P0, st.n(L + '-g') / 100, st.n(L + '-m'), st.n(L + '-d') / 100, st.n(L + '-r') / 100);
+        res = o.res;
+        recipe.innerHTML = o.recipe;
+        reads.innerHTML = o.reads.map(([l, v, c2]) => `<div><span>${l}</span><b${c2 ? ` class="${c2}"` : ''}>${v}</b></div>`).join('');
+        msg.innerHTML = ui.msg(o.msg[0], o.msg[1], o.msg[2]);
         redraw();
       }
       update();
     }
-    function drawLens(W, res) {
-      if (!res) return { svg: emptySVG(W, 140, 'The math needs a positive starting number and a price.', 'Nothing to project yet'), hover: null };
-      const compact = W < 480, H = Math.round(clamp(W * 0.36, 190, 260));
-      const padL = compact ? 46 : 54, padR = compact ? 12 : 92, padT = 14, padB = 22;
-      const x0 = padL, x1 = W - padR, y0 = padT, y1 = H - padB;
-      const a = [], b = []; for (let t = 0; t <= 10; t++) { a.push(1000 * Math.pow(1 + Math.max(res.r, -0.99), t)); b.push(1000 * Math.pow(1 + res.bm, t)); }
-      const sc = scaleOf(a.concat(b), false, 4), y = SML.lin(sc.lo, sc.hi, y1, y0), x = (t) => x0 + (t / 10) * (x1 - x0);
-      let s = '';
-      sc.tk.forEach((v) => { s += S.line(x0, y(v), x1, y(v), 's-grid'); s += S.text(x0 - 6, y(v) + 3.5, '$' + F.num(v, 0), 'xs mono', 'end'); });
-      for (let t = 0; t <= 10; t += compact ? 2 : 1) s += S.text(x(t), y1 + 14, t === 0 ? 'Now' : 'Y' + t, 'xs mono', 'middle');
-      s += '<g class="ern-hl"></g>';
-      s += S.poly(b.map((v, t) => [x(t), y(v)]), 's-info w2 dash');
-      s += S.poly(a.map((v, t) => [x(t), y(v)]), 's-acc w25');
-      s += S.circle(x(10), y(a[10]), 4.5, 'f-acc ern-mk') + S.circle(x(10), y(b[10]), 4, 'f-info ern-mk');
-      if (!compact) {
-        let ya = y(a[10]), yb = y(b[10]); if (Math.abs(ya - yb) < 30) { if (ya <= yb) { ya = yb - 30; } else { yb = ya - 30; } }
-        s += S.text(x1 + 10, ya - 2, '$' + F.num(a[10], 0), 'md mono b acc') + S.text(x1 + 10, ya + 12, 'your math', 'xs mut');
-        s += S.text(x1 + 10, yb - 2, '$' + F.num(b[10], 0), 'md mono b info') + S.text(x1 + 10, yb + 12, 'benchmark', 'xs mut');
-      }
-      const xs = a.map((_, t) => x(t));
-      return { svg: S.wrap(W, H, '$1,000 growing at the implied return vs your benchmark over 10 years.', s),
-        hover: { xs, x0, x1, W, H, hl: (t) => S.line(x(t), y0, x(t), y1, 's-mut dash2'), tip: (t) => tipRows(t === 0 ? 'Today' : 'Year ' + t, [['$1,000 at your math', '$' + F.num(a[t], 0), 'up'], ['$1,000 at the benchmark', '$' + F.num(b[t], 0)]]) } };
-    }
-
     /* ---- the numbers table, glossary, more, notes ---- */
     function tableHTML(D) {
-      const Qs = D.QL.slice(-12).reverse();
-      const td = (v, f, c2) => `<td class="${!isN(v) ? 'na' : c2 || ''}">${isN(v) ? f(v) : 'n/a'}</td>`;
       return `<details class="ern-panel ern-tblx"><summary>See every quarterly number in a table</summary><div class="ern-tblw scroll"><table class="ern-tbl">
-        <thead><tr><th>Quarter</th><th>Revenue</th><th>YoY</th><th>Gross margin</th><th>Operating margin</th><th>Net income</th><th>EPS (diluted)</th><th>Op. cash flow</th><th>Capex</th><th>Free cash flow</th><th>Shares</th></tr></thead>
-        <tbody>${Qs.map((q) => `<tr class="${q === D.L ? 'cur' : ''}"><td>${esc(q.label || q.short)}${q.fq ? ` · ${esc(q.fq)}` : ''}</td>${td(q.rev, money)}${td(q.revY, (v) => F.spct(v, 1), cls(q.revY))}${td(q.gm, (v) => P(v), q.gm < 0 ? 'dn' : '')}${td(q.om, (v) => P(v), q.om < 0 ? 'dn' : '')}${td(q.ni, smoney, q.ni < 0 ? 'dn' : '')}${td(q.eps, (v) => (q.derived ? '≈' : '') + usd(v), q.eps < 0 ? 'dn' : '')}${td(q.cfo, smoney)}${td(q.cx, money)}${td(q.fc, smoney, q.fc < 0 ? 'dn' : '')}${td(q.sh, shares)}</tr>`).join('')}</tbody></table></div></details>`;
+        <thead><tr>${tableCols.map((x) => `<th>${x}</th>`).join('')}</tr></thead>
+        <tbody>${tableRows(D).map((r) => `<tr class="${r.now ? 'cur' : ''}"><td>${r.q}</td>${r.c.map((x) => `<td class="${x[1]}">${x[0]}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
     }
     function glossaryHTML(D) {
       return `<section class="ern-sec" aria-labelledby="${id}-gl">
-        <div class="ern-sh"><h3 id="${id}-gl"><i>05</i>Words to know</h3><p>Every idea on this page: what it is, why it matters, how it moves the stock around earnings, and what it means for a 10-year owner.</p></div>
+        ${secHead('words', 'gl', D)}
         <div class="ern-gl">${ORDER.map((k) => `<details><summary><span class="t"><b>${C[k].t}</b>${C[k].full ? `<span>${C[k].full}</span>` : ''}</span></summary>${cardHTML(k, D).replace(/^[\s\S]*?<dl/, '<dl')}</details>`).join('')}</div>
       </section>`;
     }
     function moreHTML() {
       const L = (lid, t0, d) => { const l = SML.lessons.find((x) => x.id === lid); return `<a href="#${lid}"><span>Read a Real Company</span><b>${esc(l ? l.title : t0)}</b><small>${d}</small></a>`; };
       return `<section class="ern-sec" aria-label="Keep learning"><div class="ern-more">
-        ${L('l-rc-words', 'Earnings words in plain English', 'Every earnings term, with Hoppy’s Coffee Cart and Apple side by side.')}
-        ${L('l-rc-apple-income', 'Apple’s earnings, line by line', 'A real income statement as a waterfall, from revenue to EPS.')}
-        ${L('l-rc-price', 'How earnings move the stock price', 'Price = EPS × P/E, and why guidance matters most.')}
-        ${L('l-rc-apple-call', 'Listen: Apple’s earnings call, explained', 'A plain-words retelling of a real call, with the numbers on screen.')}
+        ${MORE.map((x) => L(...x)).join('')}
       </div></section>`;
     }
     function notesHTML(D) {
-      const m = D.m, notes = Array.isArray(m.notes) ? m.notes.filter((x) => typeof x === 'string') : [];
-      const pr = m.price || {};
       return `<section class="ern-panel ern-notes" aria-label="Data notes and sources">
         <p class="ern-lk">Data notes and sources</p>
-        <p>From the company’s SEC filings (GAAP, as filed). The quarterly report (10-Q) usually appears a few days after the earnings release; analyst estimates and guidance are not included.${D.sample ? ' <b>This result uses made-up sample data.</b>' : ''}</p>
-        ${notes.length ? `<ul>${notes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
-        <p>Money in US dollars${m.units && m.units.money ? ` (${esc(m.units.money)} in the data)` : ''}. Net cash on this page = cash + short- and long-term investments − short- and long-term debt. Margins, growth rates, TTM sums, the report card and the 10-year lens are worked out on this page from the filed numbers.${pr.source ? ` Prices: ${esc(pr.source)}${pr.lastDate ? `, last close ${dShort(pr.lastDate)}` : ''}.` : ''}</p>
-        ${!D.sample && m.latest && m.latest.url ? `<p><a href="${esc(m.latest.url)}" target="_blank" rel="noopener noreferrer">Open the ${esc(m.latest.form || 'filing')} on SEC.gov</a>${m.latest.release && m.latest.release.url ? ` · <a href="${esc(m.latest.release.url)}" target="_blank" rel="noopener noreferrer">the earnings release</a>` : ''}</p>` : ''}
-        <p>Education only. Nothing here is investment advice or a prediction; it is not a reason to buy or sell any stock.</p>
+        ${noteLines(D).join('')}
       </section>`;
     }
 

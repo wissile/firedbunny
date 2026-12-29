@@ -111,10 +111,6 @@
   "en": "When what we collect or how we use it changes, this page changes in the same update and the date at the top moves. If a change is significant, we will say so on the site before it takes effect. Questions: see the <a href=\"#contact\">contact page</a>.",
   "t": "Cuando cambia lo que recogemos o cómo lo usamos, esta página cambia en la misma actualización y se mueve la fecha de arriba. Si un cambio es importante, lo diremos en el sitio antes de que entre en vigor. Preguntas: mira la <a href=\"#contact\">página de contacto</a>."
  },
- "21d8fa7d4761": {
-  "en": "On the <a href=\"#emails\">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s report card. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report card, your browser passes that company’s published figures to our server, which does not keep them. This browser remembers your address and settings link so you don’t have to type them again.",
-  "t": "En la <a href=\"/emails/\">página de correos</a> (en inglés) y junto a algunas lecciones y herramientas en inglés, puedes pedir recordatorios, un correo semanal, un curso por correo o el informe de una empresa. Guardamos tu correo electrónico, lo que pediste (como tipos de fechas, símbolos de acciones, un curso o una fecha que quieres que te recordemos), en qué parte del sitio lo pediste y cuándo lo confirmaste, cambiaste o detuviste. No se guardan montos. Una dirección nueva recibe un solo correo para confirmar; los correos regulares empiezan solo después de eso. Guardamos un registro de cada correo enviado durante 60 días, con una forma cifrada de la dirección IP para las solicitudes hechas en el sitio, para evitar abusos. Para enviar el informe de una empresa, tu navegador pasa las cifras publicadas de esa empresa a nuestro servidor, que no las guarda. Este navegador recuerda tu dirección y el enlace a tus ajustes para que no tengas que escribirlos de nuevo."
- },
  "231399a7da6d": {
   "en": "FluidWeb LLC is based in the United States, and FiredBunny’s database and services are in the United States. If you use the site from elsewhere, including the European Union or the United Kingdom, your data is transferred to and processed in the United States, where privacy law may differ from yours.",
   "t": "FluidWeb LLC tiene sede en Estados Unidos, y la base de datos y los servicios de FiredBunny están en Estados Unidos. Si usas el sitio desde otro lugar, incluidos la Unión Europea o el Reino Unido, tus datos se transfieren a Estados Unidos y se procesan allá, donde la ley de privacidad puede ser distinta a la tuya."
@@ -138,10 +134,6 @@
  "2781d75fcae9": {
   "en": "Export or delete your data, or your whole account, in <a href=\"#settings\">Settings</a>, any time.",
   "t": "Exporta o borra tus datos, o toda tu cuenta, en <a href=\"#settings\">Configuración</a>, en cualquier momento."
- },
- "2c0b7d90031c": {
-  "en": "December 28, 2026",
-  "t": "28 de diciembre de 2026"
  },
  "2f3645470733": {
   "en": "These terms may change; the date at the top shows the latest version, and using the site after a change means you accept it. If a change is significant, we will say so on the site before it takes effect.",
@@ -178,6 +170,10 @@
  "3c6936acf836": {
   "en": "The lessons, tools, images, audio and code of FiredBunny belong to FluidWeb LLC, except third-party material such as the fonts and the narration model, which are used under their own licenses. You may use the site for your own learning. You are welcome to link to any page, to quote short passages with credit and a link, and to embed a calculator with the code shown under “Embed this calculator”, unchanged and with its link back. Please don’t republish whole lessons, tools or the audio, or present them as your own, without permission.",
   "t": "Las lecciones, herramientas, imágenes, audios y código de FiredBunny pertenecen a FluidWeb LLC, excepto el material de terceros, como las fuentes tipográficas y el modelo de narración, que se usan bajo sus propias licencias. Puedes usar el sitio para tu propio aprendizaje. Eres bienvenido a enlazar cualquier página, a citar pasajes cortos con crédito y un enlace, y a insertar una calculadora con el código que aparece en “Inserta esta calculadora”, sin cambios y con su enlace de vuelta. Por favor, no vuelvas a publicar lecciones, herramientas o audios completos, ni los presentes como tuyos, sin permiso."
+ },
+ "3f46f6e5a740": {
+  "en": "December 29, 2026",
+  "t": "29 de diciembre de 2026"
  },
  "407eaf935bd1": {
   "en": "We do not use your data for advertising, profiling or automated decisions that affect you. The Portfolio page’s explanations are calculated in your browser for you to read; nothing is decided about you.",
@@ -254,6 +250,10 @@
  "587bdb2f61e5": {
   "en": "Your account and your conduct",
   "t": "Tu cuenta y tu conducta"
+ },
+ "5b143f3dec71": {
+  "en": "On the <a href=\"#emails\">emails page</a> and beside some lessons and tools, you can ask for reminders, a weekly email, a course by email or a company’s earnings report. We save your email address, what you asked for (such as kinds of dates, tickers, a course, or a date you want to be reminded of), where on the site you asked, and when you confirmed, changed or stopped it. No amounts are saved. A new address gets one email to confirm; regular emails start only after that. We keep a record of each email sent for 60 days, with a scrambled form of the IP address for requests made on the site, to prevent abuse. To send a report, your browser passes that company’s published figures to our server, which does not save them with your address. The charts in it are pictures loaded from firedbunny.com; their addresses hold those figures and nothing about you. This browser remembers your address and settings link so you don’t have to type them again.",
+  "t": "En la <a href=\"/emails/\">página de correos</a> (en inglés) y junto a algunas lecciones y herramientas en inglés, puedes pedir recordatorios, un correo semanal, un curso por correo o el informe de una empresa. Guardamos tu correo electrónico, lo que pediste (como tipos de fechas, símbolos de acciones, un curso o una fecha que quieres que te recordemos), en qué parte del sitio lo pediste y cuándo lo confirmaste, cambiaste o detuviste. No se guardan montos. Una dirección nueva recibe un solo correo para confirmar; los correos regulares empiezan solo después de eso. Guardamos un registro de cada correo enviado durante 60 días, con una forma cifrada de la dirección IP para las solicitudes hechas en el sitio, para evitar abusos. Para enviar el informe de una empresa, tu navegador pasa las cifras publicadas de esa empresa a nuestro servidor, que no las guarda junto con tu dirección. Los gráficos del informe son imágenes que se cargan desde firedbunny.com; sus direcciones contienen esas cifras y nada sobre ti. Este navegador recuerda tu dirección y el enlace a tus ajustes para que no tengas que escribirlos de nuevo."
  },
  "60b6d816f92f": {
   "en": "FiredBunny is a free education site with no ads, run by FluidWeb LLC. This page says what is stored about you, where, why, for how long and how to remove it, in plain words.",

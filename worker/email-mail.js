@@ -1,22 +1,21 @@
 /* What FiredBunny's emails look like and say (worker/email.js decides who gets which, and when). Same dark card as the
-   account emails (supabase/email/). Every value that came from outside goes through esc(). Each maker returns
+   account emails (supabase/email/). The earnings report is worker/email-report.js. Every value that came from outside goes through esc(). Each maker returns
    { subject, html, text }. */
 import { KINDS, EVENTS, COURSES, CAL_END } from './email-data.js';
-import { derive, verdicts, headline, VL, money, usd, isN, dShort } from './email-earn.js';
 
 export const SITE = 'https://firedbunny.com';
-const SANS = "'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+export const SANS = "'IBM Plex Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 const DISP = "'Bebas Neue','Arial Narrow','Roboto Condensed',Arial,sans-serif";
-const INK = '#e8edf5', SOFT = '#c4cad5', MUTE = '#8b95a8', DIM = '#7d879a', GOLD = '#e8ad4f', LINE = '#1f2a3d', UP = '#4cc38a', DOWN = '#ff7a6b';
+export const INK = '#e8edf5', SOFT = '#c4cad5', MUTE = '#8b95a8', DIM = '#7d879a', GOLD = '#e8ad4f', LINE = '#1f2a3d', UP = '#4cc38a', DOWN = '#ff7a6b';
 export const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const link = (path, campaign) => SITE + path + (path.indexOf('?') < 0 ? '?' : '&') + 'utm_source=firedbunny&utm_medium=email&utm_campaign=' + campaign;
-const p = (html, style) => `<p style="margin:0 0 16px;font:400 16px/1.6 ${SANS};color:${SOFT};${style || ''}">${html}</p>`;
-const h2 = (t) => `<h2 style="margin:26px 0 12px;font:600 12px/1.3 ${SANS};letter-spacing:.12em;text-transform:uppercase;color:${GOLD}">${t}</h2>`;
-const a = (href, t) => `<a href="${esc(href)}" target="_blank" style="color:${GOLD};text-decoration:underline">${t}</a>`;
-const btn = (href, t) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 20px"><tr><td align="center" bgcolor="${GOLD}" style="border-radius:6px;background:${GOLD}"><a href="${esc(href)}" target="_blank" style="display:inline-block;padding:14px 26px;font:600 16px/1 ${SANS};color:#1a1206;text-decoration:none;border-radius:6px">${t}</a></td></tr></table>`;
+export const link = (path, campaign) => SITE + path + (path.indexOf('?') < 0 ? '?' : '&') + 'utm_source=firedbunny&utm_medium=email&utm_campaign=' + campaign;
+export const p = (html, style) => `<p style="margin:0 0 16px;font:400 16px/1.6 ${SANS};color:${SOFT};${style || ''}">${html}</p>`;
+export const h2 = (t) => `<h2 style="margin:26px 0 12px;font:600 12px/1.3 ${SANS};letter-spacing:.12em;text-transform:uppercase;color:${GOLD}">${t}</h2>`;
+export const a = (href, t) => `<a href="${esc(href)}" target="_blank" style="color:${GOLD};text-decoration:underline">${t}</a>`;
+export const btn = (href, t) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:8px 0 20px"><tr><td align="center" bgcolor="${GOLD}" style="border-radius:6px;background:${GOLD}"><a href="${esc(href)}" target="_blank" style="display:inline-block;padding:14px 26px;font:600 16px/1 ${SANS};color:#1a1206;text-decoration:none;border-radius:6px">${t}</a></td></tr></table>`;
 
 /* o = { pre: preview line, title, body, foot: html under the card } */
-function shell(o) {
+export function shell(o) {
   return `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><meta name="supported-color-schemes" content="dark light"><title>${esc(o.title)}</title>
 <style>@font-face{font-family:'Bebas Neue';src:url(${SITE}/email/fonts/bebas-neue-latin-400-normal.woff2) format('woff2')}body{margin:0;padding:0;background:#0b0f19}@media (max-width:600px){.fbp{padding:28px 20px!important}.fbt{font-size:34px!important}}</style></head>
@@ -34,10 +33,10 @@ ${o.body}
 }
 const f = (href, t) => `<a href="${esc(href)}" style="color:${DIM};text-decoration:underline">${t}</a>`;
 /* why = "You asked for..."; u = { manage, unsub } links; postal = FluidWeb's mailing address */
-function foot(why, u, postal) {
+export function foot(why, u, postal) {
   return `${esc(why)}<br>${u ? `${f(u.manage, 'Change what you get')} &middot; ${f(u.unsub, 'Stop all emails')}<br>` : ''}Education, not advice. FiredBunny is run by FluidWeb LLC, ${esc(postal)}.`;
 }
-const footText = (why, u, postal) => `\n--\n${why}\n${u ? `Change what you get: ${u.manage}\nStop all emails: ${u.unsub}\n` : ''}Education, not advice. FiredBunny is run by FluidWeb LLC, ${postal}.\n`;
+export const footText = (why, u, postal) => `\n--\n${why}\n${u ? `Change what you get: ${u.manage}\nStop all emails: ${u.unsub}\n` : ''}Education, not advice. FiredBunny is run by FluidWeb LLC, ${postal}.\n`;
 
 /* ---------------- dates ---------------- */
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -160,70 +159,4 @@ export function filedMail(co, form, filed, u, postal) {
   const url = link('/tools/earnings-lookup/?t=' + encodeURIComponent(co.ticker), 'filed'), kind = form === '10-Q' ? 'quarterly report' : 'yearly report';
   const why = `You asked to hear when ${co.ticker} reports.`;
   return { subject: `${co.ticker} filed its ${kind}`, html: shell({ pre: 'See it in plain words.', title: `${co.ticker} just reported`, body: p(`${esc(co.name)} filed its ${kind} (${esc(form)}) with the SEC on ${full(filed)}. The report card compares it with a year ago: sales, profit, margins, cash, debt and share count, in plain words.`) + btn(url, `Open the ${esc(co.ticker)} report card`) + p('The numbers can take a few hours to appear after a filing.', `font-size:14px;color:${MUTE}`), foot: foot(why, u, postal) }), text: `${co.name} filed its ${kind} (${form}) on ${full(filed)}.\n${url}\n` + footText(why, u, postal) };
-}
-
-/* ---------------- the earnings report ---------------- */
-const clean = (s) => String(s).replace(/<[^>]+>/g, '').replace(/\u2060/g, '');
-/** The report card for a checked model (worker/email.js cleanModel), worked out here with the page's own rules. */
-export function report(m) {
-  const d = derive(m); if (!d.L) return null;
-  const VS = verdicts(d), H = headline(VS);
-  return { ticker: m.ticker, name: m.name, quarter: d.qName, end: dShort(d.L.end), released: m.latest.release ? dShort(m.latest.release.date) : '', head: H.head,
-    count: `${H.n.up} improving, ${H.n.flat} steady, ${H.n.down} weakening${H.n.na ? `, ${H.n.na} without data` : ''}`,
-    facts: [['Revenue, 12 months', money(d.ttm.revenue)], ['Net income, 12 months', money(d.ttm.netInc)], ['Share price', isN(d.price) ? usd(d.price) + ' (' + dShort(d.priceDate) + ')' : 'n/a'], ['P/E', isN(d.pe) ? d.pe.toFixed(1) + '×' : 'n/a']].map((x) => [x[0], clean(x[1])]),
-    rows: VS.map((v) => ({ t: clean(v.title), v: v.neutral ? 'neu' : v.v, l: clean(v.neutral ? v.vl || 'No data' : VL[v.v]), big: clean(v.big), text: clean(v.text) })) };
-}
-export const REPORT_NOTE = 'A snapshot of one report, worked out with simple rules from the numbers filed with the SEC. It has no analyst estimates or company guidance, and it is not a forecast or a reason to buy or sell.';
-export function reportMail(r, o, postal) {
-  const col = { up: UP, down: DOWN, flat: SOFT, neu: GOLD, na: MUTE }, url = link('/tools/earnings-lookup/?t=' + encodeURIComponent(r.ticker), 'report');
-  const why = `You asked for this ${r.ticker} report on firedbunny.com.`;
-  const rows = r.rows.map((x) => `<div style="padding:14px 0;border-top:1px solid ${LINE}"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="font:600 16px/1.4 ${SANS};color:${INK}">${esc(x.t)} <span style="color:${MUTE};font-weight:400">${esc(x.big)}</span></td><td align="right" style="font:600 13px/1.4 ${SANS};color:${col[x.v]};white-space:nowrap">${esc(x.l)}</td></tr></table><p style="margin:4px 0 0;font:400 14px/1.55 ${SANS};color:${SOFT}">${esc(x.text)}</p></div>`).join('');
-  const body = p(`<b style="color:${INK}">${esc(r.name)}</b>, ${esc(r.quarter)} (ended ${esc(r.end)}${r.released ? `, results out ${esc(r.released)}` : ''}), against the same quarter a year earlier.`)
-    + `<p style="margin:0 0 4px;font:600 24px/1.2 ${SANS};color:${GOLD}">${esc(r.head)}</p>` + p(esc(r.count), `font-size:14px;color:${MUTE}`)
-    + `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px">${r.facts.map((x) => `<tr><td style="padding:3px 0;font:400 14px/1.5 ${SANS};color:${MUTE}">${esc(x[0])}</td><td align="right" style="padding:3px 0;font:600 14px/1.5 ${SANS};color:${INK}">${esc(x[1])}</td></tr>`).join('')}</table>` + rows
-    + `<div style="height:22px"></div>` + btn(url, 'Open it with the charts')
-    + (o.watchUrl ? p(`<b style="color:${INK}">Want the next one?</b> ${a(o.watchUrl, `Email me when ${esc(r.ticker)} files its next report`)}`) : '') + p(REPORT_NOTE, `font-size:13px;color:${MUTE}`);
-  return { subject: `${r.ticker} report card: ${r.head.toLowerCase()} (${r.quarter})`, html: shell({ pre: r.count, title: `${r.ticker} report card`, body, foot: foot(why, o.u, postal) }),
-    text: `${r.name}, ${r.quarter}\n${r.head}: ${r.count}\n\n${r.rows.map((x) => `${x.t}: ${x.l} (${x.big})\n${x.text}`).join('\n\n')}\n\nCharts: ${url}\n${o.watchUrl ? `\nEmail me when ${r.ticker} files its next report: ${o.watchUrl}\n` : ''}\n${REPORT_NOTE}\n` + footText(why, o.u, postal) };
-}
-
-/* ---------------- the same report as a PDF ----------------
-   One or two Letter pages, written by hand with the PDF standard fonts, so nothing is embedded and it costs almost no
-   CPU. Text is WinAnsi: the few signs outside it are swapped first. */
-const WIN = { '−': '-', '≈': '~', '’': '\x92', '‘': '\x91', '“': '\x93', '”': '\x94', '–': '\x96', '—': '\x97', '…': '\x85', '•': '\x95' };
-const win = (s) => String(s).replace(/[−≈’‘“”–—…•]/g, (c) => WIN[c]).replace(/[^\x20-\x7e\x80-\xff]/g, '');
-const pq = (s) => win(s).replace(/[\\()]/g, '\\$&');
-// Helvetica widths (1/1000 em) for ASCII 32-126; anything else counts as an average letter
-const HW = [278, 278, 355, 556, 556, 889, 667, 191, 333, 333, 389, 584, 278, 333, 278, 278, 556, 556, 556, 556, 556, 556, 556, 556, 556, 556, 278, 278, 584, 584, 584, 556, 1015, 667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611, 278, 278, 278, 469, 556, 333, 556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500, 334, 260, 334, 584];
-const width = (s, size, bold) => { let w = 0; const t = win(s); for (let i = 0; i < t.length; i++) w += HW[t.charCodeAt(i) - 32] || 556; return (w / 1000) * size * (bold ? 1.07 : 1); };
-function wrap(s, size, max) { const out = []; let line = ''; String(s).split(' ').forEach((w) => { const t = line ? line + ' ' + w : w; if (line && width(t, size) > max) { out.push(line); line = w; } else line = t; }); if (line) out.push(line); return out; }
-export function reportPDF(r) {
-  const L = 54, R = 558, pages = []; let y, c;
-  const page = () => { c = []; pages.push(c); y = 738; };
-  const rgb = { ink: '0.09 0.11 0.16', mute: '0.38 0.42 0.5', up: '0.05 0.5 0.3', down: '0.75 0.2 0.12', gold: '0.65 0.42 0.05' };
-  const put = (x, s, size, bold, col) => c.push(`BT /F${bold ? 2 : 1} ${size} Tf ${rgb[col || 'ink']} rg ${x.toFixed(1)} ${y.toFixed(1)} Td (${pq(s)}) Tj ET`);
-  const para = (s, size, col) => wrap(s, size, R - L).forEach((l) => { put(L, l, size, false, col); y -= size * 1.4; });
-  const rule = () => c.push(`0.82 0.85 0.9 RG 0.7 w ${L} ${y.toFixed(1)} m ${R} ${y.toFixed(1)} l S`);
-  page();
-  put(L, 'FiredBunny', 12, true, 'gold'); put(R - width('firedbunny.com', 10), 'firedbunny.com', 10, false, 'mute'); y -= 32;
-  put(L, `${r.ticker} report card`, 24, true); y -= 20;
-  para(`${r.name}. ${r.quarter[0].toUpperCase() + r.quarter.slice(1)}, ended ${r.end}, against the same quarter a year earlier.`, 10.5, 'mute'); y -= 12;
-  put(L, r.head, 16, true, 'gold'); y -= 15; para(r.count, 10.5, 'mute'); y -= 6;
-  r.facts.forEach((x) => { put(L, x[0], 10.5, false, 'mute'); put(L + 170, x[1], 10.5, true); y -= 15; }); y -= 4;
-  r.rows.forEach((x) => {
-    const lines = wrap(x.text, 10, R - L);
-    if (y - 34 - lines.length * 13.5 < 60) page();
-    rule(); y -= 17; put(L, x.t, 12, true); put(L + width(x.t, 12, true) + 8, x.big, 12, false, 'mute');
-    put(R - width(x.l, 11, true), x.l, 11, true, { up: 'up', down: 'down', neu: 'gold' }[x.v] || 'mute'); y -= 16;
-    lines.forEach((l) => { put(L, l, 10); y -= 13.5; }); y -= 1;
-  });
-  if (y < 84) page();
-  rule(); y -= 16; para(REPORT_NOTE, 9, 'mute'); para('Published by FluidWeb LLC. Education, not advice.', 9, 'mute');
-  const objs = ['<< /Type /Catalog /Pages 2 0 R >>', `<< /Type /Pages /Kids [${pages.map((_, i) => `${5 + i * 2} 0 R`).join(' ')}] /Count ${pages.length} >>`,
-    '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
-  pages.forEach((q, i) => { const s = q.join('\n'); objs.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${6 + i * 2} 0 R >>`, `<< /Length ${s.length} >>\nstream\n${s}\nendstream`); });
-  let out = '%PDF-1.4\n'; const at = [];
-  objs.forEach((o, i) => { at.push(out.length); out += `${i + 1} 0 obj\n${o}\nendobj\n`; });
-  const x = out.length;
-  return out + `xref\n0 ${objs.length + 1}\n0000000000 65535 f \n${at.map((n) => String(n).padStart(10, '0') + ' 00000 n \n').join('')}trailer\n<< /Size ${objs.length + 1} /Root 1 0 R >>\nstartxref\n${x}\n%%EOF\n`; // one character = one byte: btoa() encodes it as is
 }

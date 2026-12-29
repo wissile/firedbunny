@@ -1,12 +1,13 @@
 /* FiredBunny's emails: the ones people ask for on the site (src/mod-y-emails.js), and nothing else. Guide for the owner:
-   docs/email/README.md. What each email says: worker/email-mail.js.
+   docs/email/README.md. What each email says: worker/email-mail.js; the earnings report: worker/email-report.js.
 
    POST /api/email/status       is email switched on (all the settings below are there)
    POST /api/email/subscribe    ask for something: { email, want, src, t? }. A new address gets one email with a button;
                                 nothing else is sent until it is pressed. Someone already known (their link's token, or
                                 signed in with the same confirmed address) is changed at once.
    POST /api/email/confirm      { c }: the button in that email
-   POST /api/email/report       { email, model, pdf, watch, t? }: one company's report card, now
+   POST /api/email/report       { email, model, pdf, watch, t? }: one company's full earnings report, now
+   GET  /api/email/chart.png    ?d=&s=: one chart of such a report, drawn from the signed numbers in its address
    POST /api/email/prefs        { t }            what I get
    POST /api/email/update       { t, prefs }     change it
    POST /api/email/unsubscribe  { t } or ?t=     stop everything (also the mail app's own Unsubscribe button, RFC 8058)
@@ -29,8 +30,10 @@
                                    is kept for confirmations and account emails
      EMAIL_BATCH           text    optional; people handled per run, default 25 (fits the free Workers plan), up to 100 */
 import { b64u, config as siteConfig, verifyJwt } from './brokerage.js';
-import { GROUPS, COURSES } from './email-data.js';
+import { GROUPS, COURSES, NOTES } from './email-data.js';
 import * as M from './email-mail.js';
+import { report, reportMail, reportPDF } from './email-report.js';
+import { chartPNG, pack, unpack } from './email-chart.js';
 
 const ORIGINS = ['https://firedbunny.com', 'https://firedbunny.dosfirm.workers.dev'];
 const MAX_BODY = 96 * 1024;
@@ -86,16 +89,16 @@ const envelope = (c, to, m, u) => Object.assign({ from: c.from, to: [to], subjec
 
 /* ---------------- links: <id>.<purpose><signature>; purpose c = confirm, m = my settings ---------------- */
 async function mac(c, s, n) {
-  const k = await crypto.subtle.importKey('raw', enc.encode(c.key), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const k = await (c.mac || (c.mac = crypto.subtle.importKey('raw', enc.encode(c.key), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign'])));
   return b64u(new Uint8Array(await crypto.subtle.sign('HMAC', k, enc.encode(s))).slice(0, n || 18));
 }
 const token = async (c, id, purpose) => id.replace(/-/g, '') + purpose + (await mac(c, purpose + ':' + id));
 async function readToken(c, t, purpose) {
   const m = typeof t === 'string' && /^([0-9a-f]{32})([cm])([A-Za-z0-9_-]{24})$/.exec(t); if (!m || m[2] !== purpose) return null;
   const id = m[1].replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-$3-$4-$5'), want = await mac(c, purpose + ':' + id);
-  let d = 0; for (let i = 0; i < 24; i++) d |= want.charCodeAt(i) ^ m[3].charCodeAt(i);
-  return d ? null : id;
+  return same(want, m[3]) ? id : null;
 }
+function same(a, b) { let d = a.length ^ b.length; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return !d; }
 // the token sits after the #, so it reaches neither server logs nor analytics; the page takes it off the address at once
 async function links(c, id) { const t = await token(c, id, 'm'); return { manage: `${M.SITE}/emails/#m=${t}`, unsub: `${M.SITE}/emails/#u=${t}`, oneClick: `${M.SITE}/api/email/unsubscribe?t=${t}` }; }
 
@@ -128,22 +131,56 @@ function grant(row, w) {
 const addCompanies = (c, watch) => (arr(watch).length ? db(c, 'POST', 'email_companies?on_conflict=ticker', watch.map((x) => ({ ticker: x.t, cik: x.cik, name: x.t })), 'resolution=ignore-duplicates,return=minimal') : null);
 const prefsOf = (r) => ({ email: r.email, on: !!r.confirmed_at && !r.unsubscribed_at, cal: { g: r.cal_groups, w: r.cal_when }, weekly: r.weekly, watch: r.watch, course: r.course, coursePos: r.course_pos, dates: r.dates });
 
-/** The model behind a report (src/mod-z-earn-data.js), keeping numbers and dates only, so no one can write the email. */
+/** The model behind a report (src/mod-z-earn-data.js), keeping numbers, dates and labels of a fixed form only, so no one can
+    write the email. The words about the company (name, industry, exchange) come from the SEC: see identity(). */
 export function cleanModel(m) {
   if (!m || typeof m !== 'object' || m.sample || !TICKER.test(m.ticker || '')) return null;
-  const n = (v) => (typeof v === 'number' && isFinite(v) && Math.abs(v) < 1e15 ? v : null), d = (v) => (M.isDate(v) ? v : null);
+  const n = (v) => (typeof v === 'number' && isFinite(v) && Math.abs(v) < 1e15 ? v : null), d = (v) => (M.isDate(v) ? v : null), like = (v, re) => (typeof v === 'string' && re.test(v) ? v : null);
   const nums = (o, ks) => { const r = {}; ks.forEach((k) => { r[k] = n(o && o[k]); }); return r; };
-  const quarters = arr(m.quarters).slice(-16).filter((x) => x && d(x.end)).map((x) => Object.assign(nums(x, ['revenue', 'cost', 'gross', 'opInc', 'netInc', 'epsDil', 'shDil', 'ocf', 'capex', 'fcf', 'buybacks', 'dividends', 'sbc']), { end: x.end, release: d(x.release), derived: x.derived === true }));
+  const label = (x) => like(x.label, /^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}$/), year = (v) => (Number.isInteger(v) && v > 1950 && v < 2200 ? v : null), cik = Number.isInteger(m.cik) && m.cik > 0 && m.cik < 1e10 ? m.cik : null;
+  // a filing's own page on SEC.gov, for this company number
+  const filing = (v) => { const x = /^https:\/\/www\.sec\.gov\/Archives\/edgar\/data\/(\d{1,10})\/(\d{18})\/(\d{10}-\d{2}-\d{6})-index\.html?$/.exec(typeof v === 'string' ? v : ''); return x && +x[1] === cik && x[3].replace(/-/g, '') === x[2] ? v : null; };
+  const quarters = arr(m.quarters).slice(-16).filter((x) => x && d(x.end)).map((x) => Object.assign(nums(x, ['revenue', 'cost', 'gross', 'opInc', 'netInc', 'epsDil', 'shDil', 'ocf', 'capex', 'fcf', 'buybacks', 'dividends', 'sbc']), { end: x.end, release: d(x.release), derived: x.derived === true, label: label(x), fq: like(x.fq, /^Q[1-4]$/), fy: year(x.fy) }));
   if (!quarters.length) return null;
-  const t = (x) => nums(x, ['revenue', 'netInc', 'eps', 'ocf', 'fcf']), dv = m.derived || {}, pr = m.price, l = m.latest || {};
-  // a company name in ordinary letters, with nothing that looks like a web address; otherwise the ticker stands in
+  const t = (x) => nums(x, ['revenue', 'netInc', 'eps', 'ocf', 'fcf']), dv = m.derived || {}, pr = m.price, l = m.latest || {}, rel = l.release && d(l.release.date) ? { date: l.release.date, url: filing(l.release.url) } : null;
+  // until the SEC answers: a name in ordinary letters, with nothing that looks like a web address; otherwise the ticker stands in
   const raw = String(m.name || '').trim(), name = /^[\p{L}\p{N} .,&'’()\-/!]{2,60}$/u.test(raw) && !/https?|www\.|\.[a-z]{2,}(?:\/|$)|\/\//i.test(raw.replace(/\.com\b/i, '')) ? raw : m.ticker;
-  return { ok: true, ticker: m.ticker, name, cik: Number.isInteger(m.cik) && m.cik > 0 ? m.cik : null, quarters, annual: [],
-    latest: { end: d(l.end), release: l.release && d(l.release.date) ? { date: l.release.date } : null },
+  return { ok: true, ticker: m.ticker, name, cik, exchange: null, sic: null, quarters, fiscalYearEnd: like(m.fiscalYearEnd, /^(0[1-9]|1[0-2])[0-3]\d$/), units: { money: 'USD millions' }, notes: arr(m.notes).filter((x, i, all) => NOTES.indexOf(x) >= 0 && all.indexOf(x) === i),
+    annual: arr(m.annual).slice(-10).filter((x) => x && year(x.fy)).map((x) => Object.assign(nums(x, ['revenue', 'netInc', 'epsDil', 'ocf', 'capex', 'shDil', 'fcf']), { fy: x.fy, end: d(x.end) })),
+    latest: { end: d(l.end), form: like(l.form, /^10-[QK]T?(\/A)?$/), filed: d(l.filed), url: filing(l.url), release: rel },
     balance: arr(m.balance).slice(-16).filter((x) => x && d(x.end)).map((x) => Object.assign(nums(x, ['cash', 'stInv', 'ltInv', 'debt', 'debtCur', 'debtLong', 'assets']), { end: x.end })),
     sharesOut: m.sharesOut && n(m.sharesOut.value) ? { value: m.sharesOut.value } : null,
-    price: pr && n(pr.last) ? { last: pr.last, lastDate: d(pr.lastDate), reactions: [], series: arr(pr.series).slice(-300).filter((x) => Array.isArray(x) && d(x[0]) && n(x[1])).map((x) => [x[0], x[1]]) } : null,
+    price: pr && n(pr.last) ? { last: pr.last, lastDate: d(pr.lastDate), source: ['Yahoo Finance', 'Stooq'].indexOf(pr.source) >= 0 ? pr.source : null, series: arr(pr.series).slice(-300).filter((x) => Array.isArray(x) && d(x[0]) && n(x[1])).map((x) => [x[0], x[1]]),
+      reactions: arr(pr.reactions).slice(-16).filter((x) => x && d(x.end) && n(x.pct) !== null && Math.abs(x.pct) < 1000).map((x) => ({ end: x.end, release: d(x.release), pct: x.pct })) } : null,
     derived: Object.assign(nums(dv, ['marketCap', 'pe', 'ps', 'fcfYield']), { ttm: t(dv.ttm), ttmPrev: t(dv.ttmPrev) }) };
+}
+const sameTicker = (list, t) => arr(list).some((x) => String(x).toUpperCase().replace('-', '.') === t.replace('-', '.'));
+/** The company's name, industry and exchange from the SEC, by its number: the first few kilobytes of its record hold them, so
+    the rest is not read. A number that belongs to another ticker is dropped. */
+async function identity(c, m) {
+  if (!m.cik || !c.ua) return m;
+  let s = '';
+  try {
+    const r = await fetch(`${c.sec}/submissions/CIK${String(m.cik).padStart(10, '0')}.json`, { headers: { 'User-Agent': c.ua, Accept: 'application/json' }, signal: timeout(6000) }); if (!r.ok || !r.body) return m;
+    const rd = r.body.getReader(), dec = new TextDecoder();
+    while (s.length < 20000 && !/"exchanges":\s*\[[^\]]*\]/.test(s)) { const x = await rd.read(); if (x.done) break; s += dec.decode(x.value, { stream: true }); }
+    rd.cancel().catch(() => {});
+  } catch (e) { return m; }
+  const list = (k) => { const x = new RegExp(`"${k}":\\s*(\\[[^\\]]*\\])`).exec(s); try { return x ? JSON.parse(x[1]) : []; } catch (e) { return []; } }, str = (k) => { const x = new RegExp(`"${k}":\\s*("(?:[^"\\\\]|\\\\.)*")`).exec(s); try { return x ? JSON.parse(x[1]).slice(0, 80) : null; } catch (e) { return null; } };
+  if (!/"tickers"/.test(s)) return m;
+  if (!sameTicker(list('tickers'), m.ticker)) return Object.assign(m, { cik: null, name: m.ticker, latest: Object.assign(m.latest, { url: null, release: m.latest.release && Object.assign(m.latest.release, { url: null }) }) });
+  return Object.assign(m, { name: str('name') || m.name, sic: str('sicDescription') || null, exchange: list('exchanges').filter(Boolean)[0] || null });
+}
+/* a chart of a report: the numbers sit in the address, signed, so nothing is stored and nobody can have their own drawn */
+const chartURL = (c) => async (spec) => { const d = await pack(spec); return `${M.SITE}/api/email/chart.png?d=${d}&s=${await mac(c, 'chart:' + d, 12)}`; };
+async function chart(request, c, url) {
+  const d = url.searchParams.get('d') || '', none = (n) => new Response('', { status: n, headers: { 'Cache-Control': 'no-store' } });
+  if (request.method !== 'GET' && request.method !== 'HEAD') return none(405);
+  if (d.length > 6000 || !/^[A-Za-z0-9_-]+$/.test(d) || !same(await mac(c, 'chart:' + d, 12), url.searchParams.get('s') || '')) return none(404);
+  const store = typeof caches !== 'undefined' && caches.default, key = new Request(`${url.origin}/api/email/chart.png?d=${d}`), hit = store && (await store.match(key).catch(() => null)); if (hit) return hit;
+  const res = new Response(await chartPNG(await unpack(d)), { headers: { 'Content-Type': 'image/png', 'Cache-Control': 'public, max-age=31536000, immutable', 'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff', 'Cross-Origin-Resource-Policy': 'cross-origin' } });
+  if (store) await store.put(key, res.clone()).catch(() => {});
+  return res;
 }
 
 /* ---------------- New York time ---------------- */
@@ -155,8 +192,9 @@ const reply = (o, status) => new Response(JSON.stringify(o), { status: status ||
 export async function email(request, env, url) {
   const act = url.pathname.replace(/^\/api\/email\/?/, '').replace(/\/$/, '');
   try {
-    if (request.method !== 'POST') return reply({ error: 'method_not_allowed' }, 405);
     const c = emailConfig(env);
+    if (act === 'chart.png') return c.key.length < 32 ? new Response('', { status: 404 }) : await chart(request, c, url);
+    if (request.method !== 'POST') return reply({ error: 'method_not_allowed' }, 405);
     if (act === 'status') return reply({ on: c.ready });
     if (!c.ready) return reply({ error: 'off' }, 503);
     // the mail app's own Unsubscribe button: a form post with no Origin, trusted for its signed link alone
@@ -204,8 +242,9 @@ export async function email(request, env, url) {
         return reply({ ok: true, state: 'check' });
       }
       // a report
-      const m = cleanModel(b.model), r = m && M.report(m); if (!r) stop(400, 'report');
+      const m = cleanModel(b.model); if (!m) stop(400, 'report');
       await quota('report');
+      const r = report(await identity(c, m)); if (!r) stop(400, 'report');
       const watch = m.cik ? [{ t: m.ticker, cik: m.cik }] : [];
       let u = null, watchUrl = null, state = 'sent';
       if (mine && row && b.watch === true && watch.length) { await addCompanies(c, watch); row = await patch(c, row.id, Object.assign(grant(row, { watch }), { unsubscribed_at: null })); state = 'on'; }
@@ -216,8 +255,8 @@ export async function email(request, env, url) {
         watchUrl = `${M.SITE}/emails/#c=${await token(c, row.id, 'c')}`;
       }
       if (row && row.confirmed_at && !row.unsubscribed_at) u = await links(c, row.id);
-      const msg = envelope(c, to, M.reportMail(r, { u, watchUrl }, c.postal), u);
-      if (b.pdf === true) msg.attachments = [{ filename: `FiredBunny ${m.ticker} report.pdf`, content: btoa(M.reportPDF(r)) }];
+      const msg = envelope(c, to, await reportMail(r, { u, watchUrl, pdf: b.pdf === true }, c.postal, chartURL(c)), u);
+      if (b.pdf === true) msg.attachments = [{ filename: `FiredBunny ${m.ticker} report.pdf`, content: btoa(reportPDF(r)) }];
       if (!(await resend(c, '/emails', msg))) stop(502, 'send');
       return reply({ ok: true, state });
     }
@@ -313,7 +352,7 @@ async function filings(c, ms) {
     try { const r = await fetch(`${c.sec}/submissions/CIK${String(co.cik).padStart(10, '0')}.json`, { headers: { 'User-Agent': c.ua, Accept: 'application/json' }, signal: timeout(12000) }); if (r.ok) s = await r.json(); } catch (e) { /* next time */ }
     if (!s) { await seen({}); continue; }
     // the number came from a browser: keep it only if the SEC says this company has that ticker
-    if (arr(s.tickers).map((x) => String(x).toUpperCase().replace('-', '.')).indexOf(co.ticker.replace('-', '.')) < 0) { await db(c, 'DELETE', 'email_companies?ticker=eq.' + q(co.ticker), undefined, 'return=minimal'); continue; }
+    if (!sameTicker(s.tickers, co.ticker)) { await db(c, 'DELETE', 'email_companies?ticker=eq.' + q(co.ticker), undefined, 'return=minimal'); continue; }
     const f = (s.filings && s.filings.recent) || {}, i = arr(f.form).findIndex((x) => /^(10-Q|10-K|20-F|40-F)$/.test(x)), accn = i >= 0 ? f.accessionNumber[i] : null, name = String(s.name || co.ticker).slice(0, 80);
     if (!accn || accn === co.last_filed || !co.last_filed) { await seen({ name, last_filed: accn || co.last_filed || 'none' }); continue; } // the first look only takes note
     let from = 0, all = true;

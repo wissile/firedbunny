@@ -40,9 +40,17 @@ opt-in first.
 | Calendar reminders, personal dates and course lessons | one email a day, from 7 am New York time, only when something is due |
 | The week ahead | Sunday from 5 pm New York time |
 | A company filed its report | within a few hours of the 10-Q, 10-K, 20-F or 40-F |
-| An earnings report card | at once, when someone presses the button |
+| A company's full earnings report, with every chart | at once, when someone presses the button |
 
 Three quarters of the daily limit is for these; the rest is kept for confirmations and account emails, which share the same
 Resend plan. People over the limit are tried again until 11 am, then the next day.
+
+### The earnings report and the Workers plan
+
+The report email holds everything the lookup page shows; the PDF is the same on about 15 pages. Making one takes far more
+computing than any other request (roughly 50 to 100 ms for the email with its PDF, about 10 ms for each chart picture),
+and the free Workers plan allows 10 ms per request, with some slack when that happens rarely. A few reports a day may get
+through on the free plan; if reports fail ("Something went wrong") or charts are missing, or before promoting the feature,
+switch the account to Workers Paid (Cloudflare dashboard > Workers & Pages > Plans). Everything else fits the free plan.
 
 The calendar ends in December 2027: extend `src/mod-x-calendar.js` before then, or reminders run out.

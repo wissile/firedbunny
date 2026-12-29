@@ -124,14 +124,29 @@ check(api('confirm', {'c': c})[1]['state'] == 'off', 'an old confirm link does n
 check(api('link', {'email': 'nobody@example.com'})[1] == api('link', {'email': A})[1] and len(mails()) == 1, 'the settings link goes only to people on the list, with the same answer')
 check(api('forget', {'t': T})[0] == 200 and not sql("select * from email_subscribers where email='ann@example.com'"), 'delete my sign-up deletes it')
 # the report
+http(M + '/__set', {'sec': {'CIK0000320193.json': {'cik': '0000320193', 'sic': '3571', 'sicDescription': 'Electronic Computers', 'name': 'Apple Inc.', 'tickers': ['TEST'], 'exchanges': ['Nasdaq'], 'filings': {'recent': {'form': []}}}}})
 model = json.loads(subprocess.run(['node', os.path.join(HERE, 'email', 'sample.cjs')], capture_output=True, text=True).stdout)
 r = api('report', {'email': 'rep@example.com', 'model': model, 'pdf': True}); m = mails()
 check(r[1] == {'ok': True, 'state': 'sent'} and m and m[0]['attachments'][0]['filename'].endswith('.pdf'), f'a report goes out with its PDF {r}')
 if m:
     open(SHOTS + '/report.html', 'w').write(m[0]['html']); open(SHOTS + '/report.pdf', 'wb').write(base64.b64decode(m[0]['attachments'][0]['content']))
     check(api('confirm', {'c': key(m[0], 'c')})[1]['prefs']['watch'] == [model['ticker']], 'one tap in the report switches the company alerts on')
-bad = dict(model, name='Win at http://evil.example now', notes=['<script>'], latest=dict(model['latest'], release={'date': '<b>x'}))
-api('report', {'email': 'rep@example.com', 'model': bad}); m = mails(); check(m and 'evil' not in json.dumps(m) and '<script>' not in m[0]['html'], 'nobody can put their own words in a report')
+    # everything on the page is in both, and every chart is a real picture
+    ht = m[0]['html']; imgs = [x.replace('&amp;', '&') for x in re.findall(r'src="(https://firedbunny.com/api/email/chart.png[^"]+)"', ht)]
+    pdf = subprocess.run(['pdftotext', '-layout', f'{SHOTS}/report.pdf', '-'], capture_output=True, text=True).stdout; flat = re.sub(r'\s+', ' ', pdf)
+    for part in ('Report card', 'What happened this quarter', 'Revenue by quarter', 'Net income and EPS', 'EPS (diluted)', 'How much of each sales dollar is kept', 'Free cash flow', 'Rolling 12 months', 'Cash vs debt', 'Share count', 'Buybacks, 12 months', 'Ten years, one bar per fiscal year', 'Five years of price', 'The 10-year lens', 'Every quarterly number', 'Words to know', 'Seasonality', 'Keep learning', 'Data notes and sources', 'Market cap', 'FCF yield'):
+        if part not in ht or part not in flat: check(False, f'missing from the report: {part} (email {part in ht}, PDF {part in flat})')
+    check(len(imgs) == 22, f'the email has all 14 charts and 8 trend lines ({len(imgs)})'); check(len(ht.encode()) < 102000, f'Gmail shows all of it ({len(ht.encode())} bytes)')
+    pics = [urllib.request.urlopen(x.replace('https://firedbunny.com', B)) for x in imgs]; data = [p.read() for p in pics]
+    check(all(p.headers['Content-Type'] == 'image/png' and 'immutable' in p.headers['Cache-Control'] and d[:8] == b'\x89PNG\r\n\x1a\n' for p, d in zip(pics, data)), 'every chart is drawn')
+    os.makedirs(SHOTS + '/charts', exist_ok=True); local = ht
+    for i, x in enumerate(imgs): open(f'{SHOTS}/charts/{i}.png', 'wb').write(data[i]); local = local.replace(x.replace('&', '&amp;'), f'charts/{i}.png', 1)
+    open(SHOTS + '/report.html', 'w').write(local)
+    check(http(imgs[0].replace('https://firedbunny.com', B).replace('?d=', '?d=A'), raw=None, method='GET')[0] == 404 and 'rep@' not in ''.join(imgs), 'a chart nobody signed is not drawn, and a chart’s address says nothing about the reader')
+    check('Apple Inc.' in ht and 'Electronic Computers' in ht and 'Nasdaq' in ht, 'the company’s name, industry and exchange come from the SEC')
+http(M + '/__set', {'sec': {}})  # and with the SEC not answering
+bad = dict(model, sic='Call now', exchange='Win big', name='Win at http://evil.example now', notes=['<script>'], latest=dict(model['latest'], release={'date': '<b>x'}))
+api('report', {'email': 'rep@example.com', 'model': bad}); m = mails(); check(m and not re.search('evil|Call now|Win big', json.dumps(m)) and '<script>' not in m[0]['html'], 'nobody can put their own words in a report')
 for i in range(7): r = api('report', {'email': 'rep@example.com', 'model': model})
 check(r[1] == {'error': 'busy'}, 'a sixth email a day to one address is the last'); mails()
 # many people, many runs

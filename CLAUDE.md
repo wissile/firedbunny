@@ -207,6 +207,10 @@ Every page has a permanent address (`/lessons/wheel-strategy/`) and a pre-built 
   dates, tickers and numbers, never words that end up in an email. No amounts are stored. Every regular email has its
   settings and stop links, the one-click unsubscribe header and FluidWeb's mailing address. Don't email the Plans waitlist.
 - `SUPABASE_SECRET_KEY` bypasses row-level security: only `worker/email.js` may use it, and only for the `email_*` tables.
+- The emailed earnings report (`worker/email-report.js`: email and PDF) shows everything the lookup page shows, from the
+  page's own code: the `@worker` parts of `src/mod-z-earn-ui.js` hold every number, sentence and chart. A new section on the
+  page goes into those parts and into both functions there. Charts in the email are PNGs drawn on request from signed
+  numbers in the address (`worker/email-chart.js`); a new SVG class used by a chart needs its color there.
 - Test: `python3 tools/build.py --no-prerender && python3 tools/emailtest.py --wrangler PATH --pglite DIR`.
 
 ## Other languages (see docs/i18n/README.md)

@@ -2,7 +2,7 @@
  *
  * Each offer sits where someone already wants the thing sent to them, and says what they get:
  *   calendar page         reminders a week before, the day before or on the morning; "Email me before this" on each date
- *   earnings lookup       this report card by email, as a PDF too; and a note when that company next files
+ *   earnings lookup       this whole report by email, charts included, as a PDF too; and a note when that company next files
  *   course pages          the course, one lesson each weekday morning
  *   wash sale, tax-loss   when the 30-day window closes            } one date each, no amounts
  *   capital gains         when shares turn long-term               }
@@ -186,7 +186,7 @@
 
   function reportOffer(m) {
     const t = esc(m.ticker);
-    return offer({ src: 'earnings', cls: 'em-gap', title: `Email me this ${t} report`, text: 'The report card in plain words, to read later or pass on.', go: 'Send it now',
+    return offer({ src: 'earnings', cls: 'em-gap', title: `Email me this ${t} report`, text: 'The full report with every chart, to read later or pass on.', go: 'Send it now',
       fields: `<div class="em-ch"><label class="em-c"><input type="checkbox" name="pdf" checked>Attach it as a PDF</label><label class="em-c"><input type="checkbox" name="watch">Also tell me when ${t} files its next one</label></div>`,
       fine: 'The report comes once.', want: (f) => ({ pdf: f.elements.pdf.checked, watch: f.elements.watch.checked }),
       send: async (base, w) => {
@@ -253,7 +253,7 @@
     function all(msg, err) {
       box.innerHTML = `${msg ? `<div class="em-say${err ? ' err' : ''}" role="status" style="margin-bottom:20px">${msg}</div>` : ''}<div class="em-list"></div>
         <section class="em em-gap"><h2>Already get our emails?</h2><p>We’ll send you a link to your settings.</p><form novalidate id="em-find"><div class="em-row"><label class="fld"><span>Email</span><input type="email" autocomplete="email" maxlength="254"></label><button class="btn btn-g">Send my link</button></div><div class="em-say" role="status" tabindex="-1" hidden></div></form></section>
-        <p class="note">Looking for one company’s results? Open the <a href="#tool-earnings">earnings lookup</a> and press “Send it now” under the report card.</p>`;
+        <p class="note">Looking for one company’s results? Open the <a href="#tool-earnings">earnings lookup</a> and press “Send it now” under the report.</p>`;
       const l = $('.em-list', box);
       const track = SML.courses.map((c) => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join('');
       l.append(calOffer(null, 'emails'), weekOffer('emails'), offer({ src: 'emails', title: 'A course by email', text: 'One lesson each weekday morning until the course is done.', go: 'Start the course', fields: `<label class="fld" style="max-width:360px"><span>Course</span><select name="c">${track}</select></label>`, want: (f) => ({ course: f.elements.c.value }), done: () => '<b>You’re enrolled.</b> The first lesson comes on the next weekday morning.' }), dateOffer('wash'), dateOffer('long'), dateOffer('apr'));

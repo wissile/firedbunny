@@ -115,6 +115,10 @@
   "en": "Your benchmark return",
   "t": "Tu rentabilidad de referencia"
  },
+ "1504a692b77d": {
+  "en": "The 10-year lens",
+  "t": "El lente de 10 años"
+ },
  "1552057731cf": {
   "en": "The fiscal year ends around {0} {1}. The latest quarter is fiscal {2} {3}.",
   "t": "El año fiscal termina hacia el {0} de {1}. El último trimestre es el {2} fiscal de {3}."
@@ -223,6 +227,10 @@
   "en": "The long view",
   "t": "La visión larga"
  },
+ "264581ee6369": {
+  "en": "{0} on SEC.gov",
+  "t": "{0} en SEC.gov"
+ },
  "27d37b026d5e": {
   "en": "Analyst estimates and the company’s guidance are not part of this data, so this page cannot say whether the quarter beat expectations. Check the earnings release and the call for the outlook.",
   "t": "Los estimados de los analistas y las proyecciones de la empresa no hacen parte de estos datos, así que esta página no puede decir si el trimestre superó lo esperado. Revisa el comunicado de resultados y la llamada para las perspectivas."
@@ -286,6 +294,10 @@
  "2f11407b72c0": {
   "en": "The stock went from {0} ({1}) to {2} ({3}), {4}.",
   "t": "La acción pasó de {0} ({1}) a {2} ({3}), {4}."
+ },
+ "2f8cc7dc1838": {
+  "en": "Words to know",
+  "t": "Palabras que hay que conocer"
  },
  "303f150e0c0f": {
   "en": ", {0} from a year ago",
@@ -551,6 +563,10 @@
   "en": "Diluted share count by quarter.",
   "t": "Número de acciones diluidas por trimestre."
  },
+ "55fbb7803779": {
+  "en": "What happened this quarter",
+  "t": "Qué pasó este trimestre"
+ },
  "5837521820c9": {
   "en": "Ten years, one bar per fiscal year",
   "t": "Diez años, una barra por año fiscal"
@@ -594,6 +610,10 @@
  "60978877a0db": {
   "en": "Apple’s earnings, line by line",
   "t": "Los resultados de Apple, línea por línea"
+ },
+ "60d442d15fc7": {
+  "en": "Report card",
+  "t": "Boletín de calificaciones"
  },
  "616794f2b539": {
   "en": "Money in US dollars{0}. Net cash on this page = cash + short- and long-term investments − short- and long-term debt. Margins, growth rates, TTM sums, the report card and the 10-year lens are worked out on this page from the filed numbers.{1}",
@@ -711,13 +731,13 @@
   "en": "The stock",
   "t": "La acción"
  },
+ "75c644e54c1d": {
+  "en": "Is it improving? The charts",
+  "t": "¿Está mejorando? Los gráficos"
+ },
  "765e2dca05c0": {
   "en": "For a real company, links to its SEC filing and earnings release appear here.",
   "t": "Para una empresa real, aquí aparecen los enlaces a su documento ante la SEC y a su comunicado de resultados."
- },
- "77251632be91": {
-  "en": "<b>{0}</b><span>{1} improving · {2} steady · {3} weakening{4} (valuation is shown apart)</span>",
-  "t": "<b>{0}</b><span>{1} mejorando · {2} estables · {3} empeorando{4} (la valoración se muestra aparte)</span>"
  },
  "775eeeef18f0": {
   "en": "typical move ±",
@@ -779,9 +799,17 @@
   "en": "Net income and EPS",
   "t": "Utilidad neta y UPA"
  },
+ "8335c38839c9": {
+  "en": "{0} improving · {1} steady · {2} weakening{3} (valuation is shown apart)",
+  "t": "{0} mejorando · {1} estables · {2} empeorando{3} (la valoración se muestra aparte)"
+ },
  "83834378a741": {
   "en": "Sales grew {0} from a year ago to {1}{2}.",
   "t": "Las ventas crecieron {0} frente a hace un año, a {1}{2}."
+ },
+ "83cc7c0fb8f7": {
+  "en": "Earnings release (8-K)",
+  "t": "Comunicado de resultados (8-K)"
  },
  "84844e9ca2f9": {
   "en": "{0} quarter",
@@ -806,10 +834,6 @@
  "8861d0c2711e": {
   "en": "Capex is an investment in future sales, but the cash is gone today. Some businesses need a lot of it just to stand still.",
   "t": "El capex es una inversión en ventas futuras, pero el efectivo se va hoy. Algunos negocios necesitan mucho solo para quedarse en el mismo lugar."
- },
- "88db0427d832": {
-  "en": "<i>01</i>Report card",
-  "t": "<i>01</i>Boletín de calificaciones"
  },
  "89813484cc66": {
   "en": "and diluted EPS was <b>{0}{1}</b>",
@@ -891,17 +915,9 @@
   "en": "It moves every second with the share price.",
   "t": "Se mueve cada segundo con el precio de la acción."
  },
- "9d501e5b57d9": {
-  "en": "<i>04</i>The 10-year lens",
-  "t": "<i>04</i>El lente de 10 años"
- },
  "9df55acd6db5": {
   "en": "Green bars are profits, red bars are losses. The row underneath shows the change from a year earlier.",
   "t": "Las barras verdes son utilidades y las rojas, pérdidas. La fila de abajo muestra el cambio frente a un año antes."
- },
- "9e0eaaed15e1": {
-  "en": "<i>02</i>What happened this quarter",
-  "t": "<i>02</i>Qué pasó este trimestre"
  },
  "9e142113fbee": {
   "en": "Cash, debt and net cash",
@@ -914,10 +930,6 @@
  "9eac52b18e8b": {
   "en": "A higher FCF yield gives a 10-year owner more cash per dollar invested, as long as the cash holds up or grows.",
   "t": "Un rendimiento del FCL más alto le da a un dueño a 10 años más efectivo por cada dólar invertido, siempre que el efectivo se mantenga o crezca."
- },
- "9f16ae98cb90": {
-  "en": "<i>05</i>Words to know",
-  "t": "<i>05</i>Palabras que hay que conocer"
  },
  "9f7ed32a201b": {
   "en": "The ",
@@ -1127,6 +1139,10 @@
   "en": "Dots mark each report: green if the stock rose around it, red if it fell. Below: the size of each move.",
   "t": "Los puntos marcan cada informe: verde si la acción subió alrededor de él, rojo si bajó. Abajo: el tamaño de cada movimiento."
  },
+ "bd73308c89c9": {
+  "en": "All filings on EDGAR",
+  "t": "Todos los informes en EDGAR"
+ },
  "bd82ce8915c7": {
   "en": "Revenue for the last {0} quarters. Latest {1}, {2} from a year earlier.",
   "t": "Ingresos de los últimos {0} trimestres. Último: {1}, {2} frente a un año antes."
@@ -1274,10 +1290,6 @@
  "d82cc55403e0": {
   "en": "Prices: {0}{1}.",
   "t": "Precios: {0}{1}."
- },
- "d83efad3de99": {
-  "en": "<i>03</i>Is it improving? The charts",
-  "t": "<i>03</i>¿Está mejorando? Los gráficos"
  },
  "d8cc874a81d6": {
   "en": "Net income as a percent of revenue: how many cents of each sales dollar end up as profit after all costs, interest and taxes.",

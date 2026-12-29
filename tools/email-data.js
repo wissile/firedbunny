@@ -1,6 +1,6 @@
 // Make what the email Worker (worker/email.js) needs from the site's own sources, so emails and pages never disagree:
 //   worker/email-data.js  the calendar's events in the groups people can choose, and every course with its lessons
-//   worker/email-earn.js  the earnings report card's math and sentences (the @worker parts of src/mod-z-earn-ui.js)
+//   worker/email-earn.js  the earnings report's math, sentences and charts (the @worker parts of src/mod-z-earn-ui.js)
 // tools/build.py runs it on every build; commit the two files when they change. Usage: node tools/email-data.js [--check]
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.resolve(__dirname, '..'), SRC = path.join(ROOT, 'src');
@@ -39,6 +39,8 @@ const courses = SML.courses.map((c) => ({
   id: c.id, t: strip(c.title), u: SML.routes.path('c-' + c.id),
   ls: SML.lessons.filter((l) => l.course === c.id).sort((a, b) => (a.order || 0) - (b.order || 0)).map((l) => ({ t: strip(l.title), u: SML.routes.path(l.id), i: strip(l.idea || l.summary), p: (l.points || []).slice(0, 3).map(strip), m: l.mins || 4 })),
 })).filter((c) => c.ls.length);
+/* ---- the reading list under an earnings report, and the notes a lookup may carry ---- */
+const urls = {}; SML.lessons.forEach((l) => { urls[l.id] = [strip(l.title), SML.routes.path(l.id)]; });
 const last = SML.calendarEvents.filter((e) => e.d < '2028').map((e) => e.d).sort().pop();
 const data = `// Made by tools/email-data.js from src/ (calendar, courses, lessons). Do not edit: change src/ and build.
 export const CAL_END = ${JSON.stringify(last)};
@@ -51,11 +53,15 @@ ${events.map((e) => JSON.stringify(e)).join(',\n')}
 export const COURSES = [
 ${courses.map((c) => JSON.stringify(c)).join(',\n')}
 ];
+// lessons a report links to: id -> [title, address]
+export const LESSONS = ${JSON.stringify(Object.fromEntries(Object.entries(urls).filter(([id]) => /^l-rc-/.test(id))))};
+// every data note src/mod-z-earn-data.js can write; a report repeats no other
+export const NOTES = ${JSON.stringify(Object.values(SML.earn.NOTES))};
 `;
 /* ---- the earnings math ---- */
 const ui = fs.readFileSync(path.join(SRC, 'mod-z-earn-ui.js'), 'utf8');
 const parts = [...ui.matchAll(/\/\* @worker:start \*\/\n([\s\S]*?)\/\* @worker:end \*\//g)].map((m) => m[1]);
-if (parts.length !== 2) throw new Error('email-data: expected two @worker parts in mod-z-earn-ui.js, found ' + parts.length);
+if (parts.length !== 5) throw new Error('email-data: expected five @worker parts in mod-z-earn-ui.js, found ' + parts.length);
 const earn = `// Made by tools/email-data.js from the @worker parts of src/mod-z-earn-ui.js. Do not edit: change src/ and build.
 const MINUS = '−';
 const NF = {};
@@ -67,8 +73,17 @@ const F = {
   pct: (v, d) => (v < 0 ? MINUS : '') + num0(v, d == null ? 1 : d) + '%',
   spct: (v, d) => (v > 0 ? '+' : v < 0 ? MINUS : '') + num0(v, d == null ? 1 : d) + '%',
 };
+// drawing helpers of src/core.js
+const esc = ${SML.esc};
+const clamp = ${SML.clamp};
+const R1 = ${SML.R1};
+const SML = { R1, uid: (s) => s, lin: ${SML.lin}, ticks: ${SML.ticks} };
+const S = {
+${['wrap', 'line', 'rect', 'text', 'poly', 'polygon', 'path', 'circle'].map((k) => `  ${k}: ${SML.svg[k]},`).join('\n')}
+};
 ${parts.join('\n')}
-export { derive, verdicts, headline, VL, money, usd, isN, dShort };
+export { derive, verdicts, headline, VL, money, usd, isN, dShort, esc, tw, figures, marginsOn, says, shareReads, happened, lensStart, lensCalc, heads, countLine, SNAPSHOT, ONEQ, kpis, datesLine, filingLinks, PANELS, tableCols, tableRows, MORE, LENSNOTE, noteLines, C, ORDER,
+  drawBars, drawLines, drawPrice, drawLens, emptySVG, spark, axMoney, axPct, axUsd, shares, P };
 `;
 const out = { 'email-data.js': data, 'email-earn.js': earn };
 let stale = 0;
